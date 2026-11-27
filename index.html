@@ -1698,6 +1698,7 @@ function estRowHtml(r){
   if(r.na) sig='<div class="small dim" style="margin-top:4px;">'+esc(r.na)+'</div>'+sig;
   return '<button class="prog-row" data-act="school" data-region="us" data-level="ug" data-slug="'+r.slug+'"><span style="display:flex;justify-content:space-between;gap:10px;align-items:center;"><span style="font-weight:700;">'+esc(name)+' <span class="small dim" style="font-weight:400;">'+L(r.cat,US_CAT_EN[r.cat]||r.cat)+' · '+L("录取率 ","rate ")+pct(r.ar)+'</span></span><span style="flex:0 0 auto;">'+right+'</span></span>'+sig+'</button>';
 }
+var ESTBAND_IDS=["estband:reach","estband:match","estband:safety","estband:na"];
 function renderEstResults(){
   var zone=$("estzone"); if(!zone||!S.est) return;
   if(window.CM) S.est.results.forEach(function(r){ if(r.band) CM.saveAssessment("us","ug",r.slug,{"冲刺":"reach","匹配":"match","保底":"safety"}[r.band],r.band,{"冲刺":"Reach","匹配":"Match","保底":"Safety"}[r.band]); });
@@ -1709,16 +1710,30 @@ function renderEstResults(){
     var pli=lightBySlug("us","ug",S.calcPin);
     h+='<h3 class="sub-title">'+L("你正在看的学校","The school you were viewing")+'<button class="btn-fav" style="margin-left:10px;" data-act="unpin">'+L("取消置顶","Unpin")+'</button></h3>'+estRowHtml(pin[0]);
   }
+  /* 置顶模式（从详情页进入）：其余学校与当前分数下每次都相同，整表展开只会挡住下方
+     板块——按档收进共用展开条（§21），条上数字 = 点开后实际卡片数（置顶校已扣除）；
+     无置顶（底部页签进入）时保持全清单展开，与改前一致。 */
+  var pinMode=pin.length>0;
+  var bandKey={"冲刺":"reach","匹配":"match","保底":"safety"};
   ["冲刺","匹配","保底"].forEach(function(b){
     var rows=rest.filter(function(r){return r.band===b;});
     if(!rows.length) return;
-    h+='<h3 class="sub-title" style="margin-top:20px;"><span class="band '+bandClass(b)+'">'+bandLabel(b)+'</span> '+L("共 "+rows.length+" 所",rows.length+" schools")+'</h3>';
-    rows.forEach(function(r){h+=estRowHtml(r);});
+    var cards=""; rows.forEach(function(r){cards+=estRowHtml(r);});
+    if(pinMode){
+      var bid="estband:"+bandKey[b];
+      h+='<div style="margin-top:14px;">'+expandBarHtml(bid,bandLabel(b)+L("学校"," schools"),L("共 "+rows.length+" 所",rows.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
+    } else {
+      h+='<h3 class="sub-title" style="margin-top:20px;"><span class="band '+bandClass(b)+'">'+bandLabel(b)+'</span> '+L("共 "+rows.length+" 所",rows.length+" schools")+'</h3>'+cards;
+    }
   });
   var nas=rest.filter(function(r){return !r.band;});
   if(nas.length){
-    h+='<h3 class="sub-title" style="margin-top:20px;">'+L("不做概率测算","No probability estimate")+'</h3>';
-    nas.forEach(function(r){h+=estRowHtml(r);});
+    var naCards=""; nas.forEach(function(r){naCards+=estRowHtml(r);});
+    if(pinMode){
+      h+='<div style="margin-top:14px;">'+expandBarHtml("estband:na",L("不做概率测算的学校","Schools with no estimate"),L("共 "+nas.length+" 所",nas.length+" schools"))+expBodyHtml("estband:na",naCards)+'</div>';
+    } else {
+      h+='<h3 class="sub-title" style="margin-top:20px;">'+L("不做概率测算","No probability estimate")+'</h3>'+naCards;
+    }
   }
   h+='<p class="small dim" style="margin-top:14px;">'+L("结果是估算，不是录取承诺；很多学校国际生录取率低于整体，算出的概率请往下打折看。艺术院校看作品集 / 试演、三所军校只招美国公民，不做概率测算（在结果末尾单独列出）。","Results are estimates, not admission promises; many schools admit international students at rates below their overall rate, so discount the figures. Arts schools (portfolio/audition) and the three federal academies (US citizens only) get no probability and are listed separately at the end.")+'</p>';
   zone.innerHTML=h;
@@ -2115,7 +2130,7 @@ document.addEventListener("click",function(e){
     loadData("jp").then(function(){ runJpThreshold(); var z=$("jpzone"); if(z) z.scrollIntoView({behavior:"smooth",block:"start"}); });
   }
   else if(act==="gocalc"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"home"}; S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
-  else if(act==="calcfor"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"schools"}; S.calcPin=el.getAttribute("data-slug"); S.region="us"; S.level="ug"; S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
+  else if(act==="calcfor"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"schools"}; S.calcPin=el.getAttribute("data-slug"); ESTBAND_IDS.forEach(function(k){ delete S.expanded[k]; }); S.region="us"; S.level="ug"; S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
   else if(act==="unpin"){ S.calcPin=null; if(S.tab==="calc"&&S.region==="us"&&S.level==="ug"){ render(); if(S.est) renderEstResults(); } else render(); }
   else if(act==="syssel"){ S.thrSys[S.region]=el.getAttribute("data-sys"); render(); }
   else if(act==="estgo"){
@@ -2128,7 +2143,7 @@ document.addEventListener("click",function(e){
       return;
     }
     if(err) err.style.display="none";
-    loadData("us").then(function(){ S.est=estimateChances(inp); renderEstResults(); var z=$("estzone"); if(z) z.scrollIntoView({behavior:"smooth",block:"start"}); });
+    loadData("us").then(function(){ ESTBAND_IDS.forEach(function(k){ delete S.expanded[k]; }); S.est=estimateChances(inp); renderEstResults(); var z=$("estzone"); if(z) z.scrollIntoView({behavior:"smooth",block:"start"}); });
   }
   else if(act==="thrgo"){
     var region=S.region, sys=S.thrSys[region], score=null;
