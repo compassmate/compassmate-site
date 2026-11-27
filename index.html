@@ -112,14 +112,21 @@
         flex: 0 0 auto; display: flex; align-items: center; gap: 6px; background: var(--red); color: #fff;
         border-radius: 12px; padding: 0 20px; font-size: 18px; font-weight: 700; min-height: 56px;
       }
-      /* expand bar (shared ListExpandBar) */
+      /* expand bar (shared ListExpandBar) — 构建 2 第二组：金色描边 + 左侧金竖条 +
+         大箭头 + 条数，与普通深蓝按钮明确区分（Lan：原样太不显眼会被直觉划过，
+         而展开区恰是全 App 数据量最大的板块）。全 App 所有展开条统一此样式。 */
       .expandbar {
-        width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px;
-        background: var(--fill); color: var(--fill-text); border-radius: var(--radius);
-        padding: 14px 18px; font-size: 16px; font-weight: 700; min-height: 52px; text-align: left;
+        width: 100%; display: flex; align-items: center; gap: 10px;
+        background: var(--surface); color: var(--text);
+        border: 1.5px solid var(--gold); border-left: 7px solid var(--gold);
+        border-radius: var(--radius);
+        padding: 14px 16px; font-size: 16px; font-weight: 700; min-height: 56px; text-align: left;
+        box-shadow: 0 2px 10px rgba(169,127,44,.20);
       }
       .expandbar:active { opacity: .9; }
-      .expandbar .cnt { font-weight: 500; font-size: 14px; opacity: .85; }
+      .expandbar .exmain { flex: 1; min-width: 0; font-weight: 800; }
+      .expandbar .cnt { font-weight: 700; font-size: 14px; color: var(--gold); white-space: nowrap; }
+      .expandbar .exarrow { font-size: 22px; font-weight: 900; color: var(--gold); line-height: 1; flex: 0 0 auto; }
       /* school cards */
       .cards { display: grid; grid-template-columns: 1fr; gap: 12px; }
       @media (min-width: 720px) { .cards { grid-template-columns: 1fr 1fr; } }
@@ -194,9 +201,8 @@
       .footer-note { text-align: center; color: var(--dim); font-size: 13px; padding: 34px 16px 10px; }
       select.sortsel { border: 1.5px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); padding: 8px 12px; font-size: 15px; min-height: 44px; }
       .disc-intro { font-size: 14px; color: var(--dim); margin: 6px 0 12px; }
-      details.thr-text { margin-top: 6px; }
-      details.thr-text summary { color: var(--accent); font-size: 14px; font-weight: 700; padding: 6px 0; }
-      @media (prefers-color-scheme: dark) { details.thr-text summary { color: var(--gold); } }
+      details.thr-text { margin-top: 8px; border-left: 4px solid var(--gold); padding-left: 10px; }
+      details.thr-text summary { color: var(--gold); font-size: 15px; font-weight: 800; padding: 6px 0; cursor: pointer; }
       /* teaching-language box (Europe school pages) */
       .teachbox { border: 2px solid var(--accent); border-radius: var(--radius); background: var(--surface); padding: 12px 16px; margin-top: 14px; }
       .teachbox .tk { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--dim); }
@@ -497,7 +503,7 @@ function favBtnHtml(region,level,slug){
 }
 function expandBarHtml(id,label,countText){
   var open=!!S.expanded[id];
-  return '<button class="expandbar" data-act="expand" data-id="'+id+'" data-label="'+esc(label)+'" data-cnt="'+esc(countText||"")+'" aria-expanded="'+open+'"><span class="exmain">'+(open?L("收起","Hide ")+label:L("展开","Show ")+label)+'</span><span class="cnt">'+esc(countText||"")+(open?" ▴":" ▾")+'</span></button>';
+  return '<button class="expandbar" data-act="expand" data-id="'+id+'" data-label="'+esc(label)+'" data-cnt="'+esc(countText||"")+'" aria-expanded="'+open+'"><span class="exmain">'+(open?L("收起","Hide ")+label:L("展开","Show ")+label)+'</span><span class="cnt">'+esc(countText||"")+'</span><span class="exarrow">'+(open?"▴":"▾")+'</span></button>';
 }
 function expBodyHtml(id,inner){
   return '<div class="expbody" data-exp="'+id+'" style="display:'+(S.expanded[id]?"":"none")+'">'+inner+'</div>';
@@ -1187,8 +1193,11 @@ function gradSchoolDetailHtml(region,slug){
       gradField(L("特点","Features"),pick(gs.features_text,gs.features_text_en));
     if(rows) h+='<div class="card" style="padding:6px 16px;">'+rows+'</div>';
   }
-  if(pick(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究生院 / 学院名单","Graduate schools & colleges")+'</h2><div class="prose">'+nl(pick(gs.colleges_text,gs.colleges_text_en))+'</div>';
+  /* 申请季板块前置（构建 2 第二组）：研究生校页没有学校级截止板块，
+     提醒开关连同下一截止放在本板块顶部，故板块须靠前——置于概况之后、
+     学院名单之前，不埋进长名单之后。 */
   h+=seasonToolsHtml(region,"grad",slug);
+  if(pick(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究生院 / 学院名单","Graduate schools & colleges")+'</h2><div class="prose">'+nl(pick(gs.colleges_text,gs.colleges_text_en))+'</div>';
   /* featured programs at this school */
   var fps=gd.programs.filter(function(p){return p.slug===slug;});
   if(fps.length){
@@ -1263,8 +1272,9 @@ function usDetailHtml(slug){
     '<div class="rowline"><div class="rl">'+L("标化考试","Testing")+'</div><div class="rv">'+esc(testVal)+'</div></div>'+
     (pick(d.langCn,d.langEn)?'<div class="rowline"><div class="rl">'+L("语言要求","English proficiency")+'</div><div class="rv">'+nl(pick(d.langCn,d.langEn))+'</div></div>':"")+
     (pick(d.dlCn,d.dlEn)?'<div class="rowline"><div class="rl">'+L("申请截止","Deadlines")+'</div><div class="rv">'+nl(pick(d.dlCn,d.dlEn))+'</div></div>':"")+
+    remindRowsHtml("us","ug",slug)+
     '</div>';
-  h+=seasonToolsHtml("us","ug",slug);
+  h+=seasonToolsHtml("us","ug",slug,{remindPlaced:true});
   /* majors */
   h+='<h2 class="sec-title">'+L("专业","Majors")+'</h2>';
   if(pick(d.majCn,d.majEn)) h+='<h3 class="sub-title">'+L("优势专业","Notable majors")+'</h3><div class="prose">'+nl(pick(d.majCn,d.majEn))+'</div>';
@@ -1385,8 +1395,10 @@ function regionDetailHtml(region,slug){
     if(pick(t.text_cn,t.text_en)) h+='<div class="prose">'+nl(pick(t.text_cn,t.text_en))+'</div>';
   });
   if(pick(s.language_cn,s.language_en)) h+='<h2 class="sec-title">'+L("语言要求","Language requirements")+'</h2><div class="prose">'+nl(pick(s.language_cn,s.language_en))+'</div>';
-  if(pick(s.deadline_cn,s.deadline_en)) h+='<h2 class="sec-title">'+(region==="ca"?L("申请系统与截止日期","Application system & deadlines"):L("申请与截止","Applications & deadlines"))+'</h2><div class="prose">'+nl(pick(s.deadline_cn,s.deadline_en))+'</div>';
-  h+=seasonToolsHtml(region,"ug",slug);
+  var rmRegion=remindRowsHtml(region,"ug",slug), hasDlRegion=!!pick(s.deadline_cn,s.deadline_en);
+  if(hasDlRegion) h+='<h2 class="sec-title">'+(region==="ca"?L("申请系统与截止日期","Application system & deadlines"):L("申请与截止","Applications & deadlines"))+'</h2><div class="prose">'+nl(pick(s.deadline_cn,s.deadline_en))+'</div>';
+  if(hasDlRegion&&rmRegion) h+='<div class="card" style="padding:6px 16px;margin-top:12px;">'+rmRegion+'</div>';
+  h+=seasonToolsHtml(region,"ug",slug,(hasDlRegion&&rmRegion)?{remindPlaced:true}:null);
   var tc=gradField(L("学费","Tuition"),pick(s.tuition_cn,s.tuition_en))+gradField(L("年总费用","Total annual cost"),pick(s.total_cost_cn,s.total_cost_en));
   if(tc) h+='<h2 class="sec-title">'+L("学费与费用（"+cur+"）","Tuition & costs ("+cur+")")+'</h2><div class="card" style="padding:6px 16px;">'+tc+'</div>';
   if(pick(s.contact_cn,s.contact_en)||s.school_url){
@@ -1441,8 +1453,10 @@ function euDetailHtml(slug){
       (pick(t.note_cn,t.note_en)?'<div class="notice small" style="margin-top:8px;"><b>'+L("口径注记：","Basis note: ")+'</b>'+nl(pick(t.note_cn,t.note_en))+'</div>':"")+'</div>';
   });
   if(pick(s.language_cn,s.language_en)) h+='<h2 class="sec-title">'+L("语言要求","Language requirements")+'</h2><div class="prose">'+nl(pick(s.language_cn,s.language_en))+'</div>';
-  if(pick(s.deadline_cn,s.deadline_en)) h+='<h2 class="sec-title">'+L("申请通道、入学季与截止","Application channels, intakes & deadlines")+'</h2><div class="prose">'+nl(pick(s.deadline_cn,s.deadline_en))+'</div>';
-  h+=seasonToolsHtml("eu","ug",slug);
+  var rmEu=remindRowsHtml("eu","ug",slug), hasDlEu=!!pick(s.deadline_cn,s.deadline_en);
+  if(hasDlEu) h+='<h2 class="sec-title">'+L("申请通道、入学季与截止","Application channels, intakes & deadlines")+'</h2><div class="prose">'+nl(pick(s.deadline_cn,s.deadline_en))+'</div>';
+  if(hasDlEu&&rmEu) h+='<div class="card" style="padding:6px 16px;margin-top:12px;">'+rmEu+'</div>';
+  h+=seasonToolsHtml("eu","ug",slug,(hasDlEu&&rmEu)?{remindPlaced:true}:null);
   var tc=gradField(L("学费","Tuition"),pick(s.tuition_cn,s.tuition_en))+gradField(L("年总花费","Total cost per year"),pick(s.total_cost_cn,s.total_cost_en));
   if(tc) h+='<h2 class="sec-title">'+L("学费与费用（"+cur+"）","Tuition & costs ("+cur+")")+'</h2><div class="card" style="padding:6px 16px;">'+tc+'</div>';
   if(pick(s.contact_cn,s.contact_en)||s.school_url){
@@ -1508,8 +1522,10 @@ function jpDetailHtml(slug){
       (pick(t.note_cn,t.note_en)?'<div class="notice small" style="margin-top:8px;"><b>'+L("口径注记：","Basis note: ")+'</b>'+nl(pick(t.note_cn,t.note_en))+'</div>':"")+'</div>';
   });
   if(pick(s.language_cn,s.language_en)) h+='<h2 class="sec-title">'+L("语言要求","Language requirements")+'</h2>'+structuredHtml(pick(s.language_cn,s.language_en));
-  if(pick(s.deadline_cn,s.deadline_en)) h+='<h2 class="sec-title">'+L("申请窗口与截止","Application windows & deadlines")+'</h2>'+structuredHtml(pick(s.deadline_cn,s.deadline_en));
-  h+=seasonToolsHtml("jp","ug",slug);
+  var rmJp=remindRowsHtml("jp","ug",slug), hasDlJp=!!pick(s.deadline_cn,s.deadline_en);
+  if(hasDlJp) h+='<h2 class="sec-title">'+L("申请窗口与截止","Application windows & deadlines")+'</h2>'+structuredHtml(pick(s.deadline_cn,s.deadline_en));
+  if(hasDlJp&&rmJp) h+='<div class="card" style="padding:6px 16px;margin-top:12px;">'+rmJp+'</div>';
+  h+=seasonToolsHtml("jp","ug",slug,(hasDlJp&&rmJp)?{remindPlaced:true}:null);
   if(pick(s.tuition_cn,s.tuition_en)||pick(s.total_cost_cn,s.total_cost_en)){
     h+='<h2 class="sec-title">'+L("学费与费用","Tuition & costs")+'</h2>';
     if(pick(s.tuition_cn,s.tuition_en)) h+=structuredHtml(pick(s.tuition_cn,s.tuition_en));
@@ -2044,7 +2060,8 @@ document.addEventListener("click",function(e){
     var id=el.getAttribute("data-id"); S.expanded[id]=!S.expanded[id];
     var body=document.querySelector('[data-exp="'+id+'"]'); if(body) body.style.display=S.expanded[id]?"":"none";
     var lbl=el.querySelector(".exmain"); if(lbl) lbl.textContent=(S.expanded[id]?L("收起","Hide "):L("展开","Show "))+el.getAttribute("data-label");
-    var cnt=el.querySelector(".cnt"); if(cnt) cnt.textContent=(el.getAttribute("data-cnt")||"")+(S.expanded[id]?" ▴":" ▾");
+    var cnt=el.querySelector(".cnt"); if(cnt) cnt.textContent=(el.getAttribute("data-cnt")||"");
+    var arr=el.querySelector(".exarrow"); if(arr) arr.textContent=S.expanded[id]?"▴":"▾";
     el.setAttribute("aria-expanded",String(!!S.expanded[id]));
   }
   else if(act==="catgo"){ S.filt["us:ug"]=el.getAttribute("data-cat"); S.tab="schools"; S.view=null; window.scrollTo(0,0); render(); }

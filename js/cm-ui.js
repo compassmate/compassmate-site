@@ -90,30 +90,46 @@ function seasonCardHtml() {
   return h + '</div>';
 }
 
-/* ---------------- 详情页「申请季」板块（提醒开关 + 双钮） ---------------- */
-function seasonToolsHtml(region, level, slug) {
+/* ---------------- 详情页截止区：下一截止 + 提醒开关 + 加入日历 ----------------
+ * 构建 2 第二组（可发现性）：提醒开关归位到截止日期信息旁边——有结构化
+ * 截止板块的详情页把本函数输出嵌进该板块；没有的页由 seasonToolsHtml
+ * 放在「申请季」板块顶部。开关下原有说明（提前 7 天、上午 9:00）保留。 */
+function remindRowsHtml(region, level, slug) {
   if (!window.CM || !CM.ready) return "";
   var key = region + ":" + level + ":" + slug;
   var nx = CM.nextEvent(region, level, slug);
-  var prog = CM.progressOrNull(region, level, slug);
-  var h = '<h2 class="sec-title">' + L("申请季", "Application Season") + '</h2><div class="card" style="padding:6px 16px 16px;">';
+  var h = "";
   if (nx) {
     h += '<div class="rowline"><div class="rl">' + L("下一截止", "Next deadline") + '</div><div class="rv">' +
       esc(en() ? nx.labelEn : nx.labelCn) + ' · ' + esc(nx.dateText) + ' · <b class="' + (nx.days != null && nx.days <= 7 ? "days-red" : "") + '">' + esc(cmCountdown(nx.days)) + '</b>' +
       (nx.entryTerm ? '<br><span class="small dim">' + esc(nx.entryTerm) + '</span>' : "") + '</div></div>';
     var on = CM.reminderOn(region, level, slug);
     h += '<div class="remind-row"><div><div style="font-weight:700;">' + L("截止提醒", "Deadline reminders") + '</div>' +
-      '<div class="small dim">' + L("每个截止提前 7 天、上午 9:00 本地通知", "A local notification 7 days before each deadline, at 9:00 AM") + '</div></div>' +
+      '<div class="small dim">' + L("打开后，每个截止提前 7 天、上午 9:00 本地通知你，不用自己记日期。", "When on, a local notification reaches you 7 days before each deadline, at 9:00 AM — no need to remember dates yourself.") + '</div></div>' +
       '<button class="switch' + (on ? " on" : "") + '" role="switch" aria-checked="' + on + '" data-act="remind" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '" aria-label="' + L("截止提醒开关", "Deadline reminder toggle") + '"><span class="knob"></span></button></div>';
-    h += '<div style="margin-top:8px;"><button class="btn-fav" data-act="caladd" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("加入日历", "Add to calendar") + '</button></div>';
+    h += '<div style="margin-top:8px;"><button class="btn-fav" data-act="caladd" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("加入日历", "Add to calendar") + '</button>' +
+      '<div class="small dim" style="margin-top:6px;">' + L("点一下生成日历文件，打开后这所学校的截止日期就进你的手机日历。", "Creates a calendar file — open it and this school's deadlines land in your phone calendar.") + '</div></div>';
     var msg = CMX.remindMsg[key];
     if (msg) h += '<p class="small" style="margin:8px 0 0;color:var(--gold);">' + esc(msg) + '</p>';
   } else {
     h += '<p class="small dim" style="margin:12px 0 0;">' + L("这所学校暂无结构化截止日期，不生成提醒；具体日期以上方公布的截止说明为准。", "No structured deadline dates for this school, so no reminders are generated — follow the published deadline notes above.") + '</p>';
   }
+  return h;
+}
+
+/* ---------------- 详情页「申请季」板块（分享卡 + 申请清单双钮） ----------------
+ * opts.remindPlaced=true 表示提醒区已嵌进本页截止板块，这里不再重复；
+ * 否则提醒区（remindRowsHtml）放在本板块顶部。 */
+function seasonToolsHtml(region, level, slug, opts) {
+  if (!window.CM || !CM.ready) return "";
+  var prog = CM.progressOrNull(region, level, slug);
+  var h = '<h2 class="sec-title">' + L("申请季", "Application Season") + '</h2><div class="card" style="padding:6px 16px 16px;">';
+  if (!(opts && opts.remindPlaced)) h += remindRowsHtml(region, level, slug);
+  h += '<p class="small dim" style="margin:12px 0 0;">' + L("把这所学校放进你的申请季：做一张能发给家人的学校卡片，或建一份逐项打勾的申请清单。", "Put this school into your application season: make a school card you can send to family, or build an application checklist you tick off item by item.") + '</p>';
   h += '<div class="btn-pair"><button class="btn-dark" data-act="sharecard" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("生成分享卡", "Share card") + '</button>' +
     '<button class="btn-dark" data-act="checklist" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' +
     (prog ? L("申请清单 · ", "Checklist · ") + prog.done + "/" + prog.total : L("＋ 申请清单", "+ Checklist")) + '</button></div>';
+  h += '<p class="small dim" style="margin:8px 0 0;">' + L("分享卡：学校照片与关键数字做成一张图片，可保存或分享。申请清单：按这所学校自动生成待办，点开后逐项勾选，进度同步到收藏页。", "Share card: the school's photo and key figures on one image — save or share it. Checklist: a to-do list generated for this school; open it, tick items off, and progress syncs to the Saved page.") + '</p>';
   return h + '</div>';
 }
 
@@ -126,7 +142,8 @@ function savedHtml() {
   h += '<p class="small dim">' + L("收藏、清单与提醒只保存在这台设备上。学校按最近的截止日期排序，最急的在最上面。", "Saved schools, checklists and reminders live only on this device. Schools are sorted by nearest deadline, most urgent first.") + '</p>';
   var rows = CMX.seasonRows;
   if (!rows.length) {
-    h += '<div class="notice" style="margin-top:14px;">' + L("还没有收藏的学校。在学校卡片或详情页点「收藏」就能加到这里。", "No saved schools yet. Tap “Save” on a school card or detail page to add it here.") + '</div>';
+    h += '<div class="notice" style="margin-top:14px;">' + L("还没有收藏的学校。收藏之后，这里就是你的申请季中心：每所学校自动生成一份申请清单、显示最近的申请截止倒计时，倒计时还会同步到桌面小组件，不怕错过日期。在学校卡片或详情页点「收藏」就能加进来。", "No saved schools yet. Once you save schools, this page becomes your Application Season Center: a checklist is generated for each school, the nearest deadline countdown shows here, and the countdown syncs to the home-screen widget so you never miss a date. Tap “Save” on a school card or detail page to add it.") + '</div>' +
+      '<div style="margin-top:12px;"><button class="btn-dark" data-act="nav" data-tab="schools">' + L("去选校", "Browse schools") + '</button></div>';
   }
   rows.forEach(function (r, i) {
     var f = r.fav;
@@ -189,11 +206,12 @@ function checklistHtml(region, level, slug) {
   if (!v.checklist.items.length) {
     h += '<p class="small dim" style="padding:10px 0;margin:0;">' + L("清单是空的，在下面添加你的第一项。", "The checklist is empty — add your first item below.") + '</p>';
   }
-  v.checklist.items.forEach(function (it) {
+  v.checklist.items.forEach(function (it, idx) {
+    var nIt = v.checklist.items.length;
     h += '<div class="cl-row"><button class="cl-check' + (it.done ? " on" : "") + '" data-act="cl-toggle"' + attrs + ' data-id="' + esc(it.id) + '" aria-label="' + L("勾选完成", "Mark done") + '">✓</button>' +
       '<span class="cl-text' + (it.done ? " done" : "") + '">' + esc(it.text) + '</span>' +
-      '<button class="cl-mini" data-act="cl-up"' + attrs + ' data-id="' + esc(it.id) + '" aria-label="' + L("上移", "Move up") + '">↑</button>' +
-      '<button class="cl-mini" data-act="cl-down"' + attrs + ' data-id="' + esc(it.id) + '" aria-label="' + L("下移", "Move down") + '">↓</button>' +
+      '<button class="cl-mini" data-act="cl-up"' + attrs + ' data-id="' + esc(it.id) + '" aria-label="' + L("上移", "Move up") + '"' + (idx === 0 ? ' disabled style="opacity:.35;"' : '') + '>↑</button>' +
+      '<button class="cl-mini" data-act="cl-down"' + attrs + ' data-id="' + esc(it.id) + '" aria-label="' + L("下移", "Move down") + '"' + (idx === nIt - 1 ? ' disabled style="opacity:.35;"' : '') + '>↓</button>' +
       '<button class="cl-mini" data-act="cl-edit"' + attrs + ' data-id="' + esc(it.id) + '">' + L("改", "Edit") + '</button>' +
       '<button class="cl-mini" data-act="cl-del"' + attrs + ' data-id="' + esc(it.id) + '">' + L("删", "Del") + '</button></div>';
   });
@@ -285,6 +303,23 @@ function closeShareCard() {
   if (modal) { modal.style.display = "none"; modal.innerHTML = ""; }
 }
 
+/* ---------------- 「我的」页功能指南卡（构建 2 第二组：新功能自解释） ---------------- */
+function guideRowHtml(title, text) {
+  return '<div class="rowline"><div class="rl">' + esc(title) + '</div><div class="rv">' + esc(text) + '</div></div>';
+}
+function featureGuideHtml() {
+  return '<h2 class="sec-title">' + L("功能指南", "Guide") + '</h2><div class="card" style="padding:6px 16px;">' +
+    guideRowHtml(L("截止提醒", "Deadline reminders"),
+      L("在学校详情页的截止日期旁边打开开关，截止前 7 天上午 9:00 会收到本地通知，不怕错过申请截止。", "Switch it on next to the deadlines on a school's detail page — a local notification arrives 7 days before each deadline, at 9:00 AM.")) +
+    guideRowHtml(L("申请清单", "Application checklist"),
+      L("在学校详情页点「＋ 申请清单」，按这所学校生成的待办逐项打勾；进度会同步显示在收藏页。", "Tap “+ Checklist” on a school's detail page and tick off the to-dos generated for that school; progress shows on the Saved page too.")) +
+    guideRowHtml(L("选校分享卡", "Share card"),
+      L("在学校详情页点「生成分享卡」，学校照片与关键数字会做成一张图片，可保存下来或发给家人。", "Tap “Share card” on a school's detail page — its photo and key figures become one image you can save or send to family.")) +
+    guideRowHtml(L("桌面小组件", "Home-screen widget"),
+      L("把最近的申请截止倒计时放到手机主屏幕。添加方法：长按主屏幕空白处 → 点「添加小组件」→ 选「留学罗盘 / CompassMate」。", "Puts your nearest deadline countdown on the home screen. To add: long-press an empty area of the home screen → tap “Add Widget” → choose “CompassMate”.")) +
+    '</div>';
+}
+
 /* ---------------- 「我的」页（覆盖主脚本同名函数） ---------------- */
 function widgetPreviewHtml() {
   var w = CMX.widget;
@@ -314,6 +349,7 @@ function meHtml() {
     '<p class="dim" style="margin:4px 0;">CompassMate</p>' +
     '<p style="margin:6px 0 0;">' + L("世界那么大，选校不迷路", "Follow your compass, find your campus.") + '</p>' +
     '<p class="dim small" style="margin:0;">' + L("Follow your compass, find your campus.", "世界那么大，选校不迷路") + '</p></div>';
+  h += featureGuideHtml();
   h += '<h2 class="sec-title">' + L("语言", "Language") + '</h2><div style="display:flex;">' + langToggleHtml() + '</div>';
   h += '<h2 class="sec-title">' + L("桌面小组件", "Home-screen widget") + '</h2><div class="card" style="padding:16px;">' +
     '<p style="margin:0 0 12px;">' + L("把「截止倒计时」小组件放到主屏幕，随时看最近的申请截止：长按主屏幕空白处 → 点左上角「+」→ 搜索「留学罗盘」→ 选择小号（最近一个截止）或中号（接下来三个）添加。下面是按你当前收藏生成的预览。", "Put the Deadline Countdown widget on your home screen: long-press an empty area → tap “+” → search “CompassMate” → add the small (nearest deadline) or medium (next three) size. Preview below uses your current saved schools.") + '</p>' +
@@ -372,6 +408,7 @@ document.addEventListener("click", function (e) {
     if (!window.CM || !CM.ready) return;
     var inp = $("cl-new");
     if (inp && inp.value.trim()) { CM.clAdd(region, level, slug, inp.value.trim()); render(); }
+    else cmToast(L("先在输入框里写一项内容，再点「添加」", "Type an item in the box first, then tap Add"));
   } else if (act === "card-close") {
     closeShareCard();
   } else if (act === "card-refresh") {
