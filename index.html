@@ -29,6 +29,7 @@
         margin: 0; background: var(--bg); color: var(--text);
         font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
         font-size: 16px; line-height: 1.55;
+        padding-top: env(safe-area-inset-top);
         padding-bottom: calc(76px + env(safe-area-inset-bottom));
       }
       .serif { font-family: "Noto Serif SC", "Songti SC", serif; }
@@ -240,9 +241,9 @@
       .cl-mini { flex:0 0 auto; font-size:13px; color: var(--dim); border:1px solid var(--border); border-radius:8px; padding:2px 8px; min-height:28px; }
       .cl-add { display:flex; gap:8px; margin-top:12px; }
       .cl-add input { flex:1; font:inherit; padding:8px 10px; border:1.5px solid var(--border); border-radius:10px; background: var(--surface); color: var(--text); }
-      #cmtoast { position:fixed; left:50%; bottom:calc(96px + env(safe-area-inset-bottom)); transform:translateX(-50%) translateY(20px); background: var(--fill); color: var(--fill-text); padding:10px 18px; border-radius:99px; font-size:14px; opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease; z-index:60; max-width:88vw; text-align:center; }
+      #cmtoast { position:fixed; left:50%; bottom:calc(96px + env(safe-area-inset-bottom)); transform:translateX(-50%) translateY(20px); background: var(--fill); color: var(--fill-text); padding:10px 18px; border-radius:99px; font-size:14px; opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease; z-index:80; max-width:88vw; text-align:center; }
       #cmtoast.show { opacity:1; transform:translateX(-50%) translateY(0); }
-      #cardmodal { position:fixed; inset:0; background:rgba(8,14,24,.72); z-index:70; overflow-y:auto; padding:22px 14px calc(30px + env(safe-area-inset-bottom)); }
+      #cardmodal { position:fixed; inset:0; background:rgba(8,14,24,.72); z-index:70; overflow-y:auto; padding:calc(22px + env(safe-area-inset-top)) 14px calc(30px + env(safe-area-inset-bottom)); }
       .cardmodal-box { max-width:430px; margin:0 auto; background: var(--surface); border-radius:16px; padding:16px; }
       .cardmodal-box canvas { width:100%; height:auto; border-radius:10px; display:block; }
       .widget-prev { background:#0A2342; color:#fff; border-radius:16px; padding:14px 16px; }
@@ -280,7 +281,7 @@ var S={
   favs:{},
   q:{}, filt:{}, sort:{},
   gradTab:"school", disc:"all", majorQ:"", majorDone:false,
-  calcPin:null, pinRegion:null,
+  calcPin:null, pinRegion:null, calcFrom:null,
   thrSys:{ca:"ib",uk:"alevel",au:"alevel"}, thrScore:{}, jpScore:null,
   euCountry:"de", euCalcSys:"gaokao", euCalcScore:null,
   est:null, estInput:{},
@@ -1128,7 +1129,7 @@ function gradField(label,value){
 function programDetailHtml(region,code){
   var gd=DATA[gradFile(region)]; if(!gd) return "";
   var p=null; gd.programs.forEach(function(x){if(x.code===code)p=x;});
-  if(!p) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这个项目。","Program not found.")+'</div></div>';
+  if(!p) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这个项目。","Program not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var li=lightBySlug(region,"grad",p.slug);
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;padding-top:16px;">'+backBtnHtml(L("返回项目列表","Back to programs"))+'</div>';
   h+='<h1 class="serif" style="font-size:26px;margin:16px 0 2px;">'+esc(en()?(p.nameEn||p.nameCn):(p.nameCn||p.nameEn))+'</h1>';
@@ -1232,7 +1233,7 @@ function fillAllPrograms(region,slug){
 function statCell(k,v){return '<div class="cell"><div class="k">'+esc(k)+'</div><div class="v tnum">'+esc(v)+'</div></div>';}
 function usDetailHtml(slug){
   var li=lightBySlug("us","ug",slug), d=(DATA.us||{})[slug];
-  if(!li||!d) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div></div>';
+  if(!li||!d) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回大学列表","Back to the school list"))+favBtnHtml("us","ug",slug)+'</div>';
   h+=detailPhotoHtml(li);
@@ -1343,7 +1344,7 @@ function sysLabel(region,sys){
 function regionDetailHtml(region,slug){
   var rd=DATA[region]; if(!rd) return "";
   var s=rd.schools[slug], li=lightBySlug(region,"ug",slug);
-  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div></div>';
+  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var cur=region==="ca"?L("加元 CAD","CAD"):region==="uk"?L("英镑 GBP","GBP"):L("澳元 AUD","AUD");
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml(region,"ug",slug)+'</div>';
@@ -1406,7 +1407,7 @@ function euStatusChip(status){
 function euDetailHtml(slug){
   var rd=DATA.eu; if(!rd) return "";
   var s=rd.schools[slug], li=lightBySlug("eu","ug",slug);
-  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div></div>';
+  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var cur=s.country==="ch"?L("瑞郎 CHF","CHF"):L("欧元 EUR","EUR");
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml("eu","ug",slug)+'</div>';
@@ -1463,7 +1464,7 @@ function jpStatusChip(status){
 function jpDetailHtml(slug){
   var rd=DATA.jp; if(!rd) return "";
   var s=rd.schools[slug], li=lightBySlug("jp","ug",slug);
-  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div></div>';
+  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml("jp","ug",slug)+'</div>';
   h+=detailPhotoHtml(li);
@@ -1880,9 +1881,11 @@ function runJpThreshold(){
 }
 /* ================= calc page ================= */
 function calcHtml(){
-  var h='<div class="wrap"><div style="padding-top:16px;">'+switchersHtml()+'</div>';
+  var backTop='<div style="padding-top:16px;">'+backBtnHtml()+'</div>';
+  var backBottom='<div style="margin:22px 0 26px;">'+backBtnHtml()+'</div>';
+  var h='<div class="wrap">'+backTop+'<div style="padding-top:12px;">'+switchersHtml()+'</div>';
   if(!regionAvailable(S.region,S.level)){
-    h+='<div class="notice" style="margin-top:18px;text-align:center;padding:30px 16px;">'+L("即将上线，敬请期待","Coming soon — stay tuned.")+'</div></div>';
+    h+='<div class="notice" style="margin-top:18px;text-align:center;padding:30px 16px;">'+L("即将上线，敬请期待","Coming soon — stay tuned.")+'</div>'+backBottom+'</div>';
     return h;
   }
   if(S.level==="grad"){
@@ -1897,11 +1900,12 @@ function calcHtml(){
       : S.region==="jp"
       ? L("日本研究生录取由各研究科逐个决定，没有统一的录取概率可算。请看精选项目详情页：每个项目都列了官网公布的报考资格、导师同意、语言与截止要求，可以逐项对照自己是否达标。注意「研究生」是非学位预备身份、不是硕士——每所学校的研究生页有专节说明。","Graduate admission in Japan is decided by each graduate school, so there is no honest single probability to compute. See the featured program pages: each lists the published eligibility, supervisor-consent, language and deadline requirements to check yourself against. Note that a kenkyusei is a non-degree preparatory status, not a master's student — every school's graduate page has a dedicated section on it.")
       : L("研究生录取由各项目逐个决定，英国项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科成绩要求（英国学位等级 First / 2:1 与项目公布的中国本科对应口径）、语言等级带、GRE/GMAT 口径与截止要求，可以逐项对照自己是否达标。","Graduate admission is decided program by program, and UK programs do not publish admission rates, so there is no honest probability to compute. See the featured program pages: each lists the published degree requirements (UK First / 2:1 and the program's stated Chinese-degree equivalents), language bands, GRE/GMAT stance and deadlines.");
-    h+='<h2 class="sec-title">'+L("测算","Chances")+'</h2><div class="notice">'+txt+'</div></div>';
+    h+='<h2 class="sec-title">'+L("测算","Chances")+'</h2><div class="notice">'+txt+'</div>'+backBottom+'</div>';
     return h;
   }
   if(S.region==="eu"){
     h+=euCalcHtml();
+    h+=backBottom;
     h+='<div class="footer-note">'+L("数据截至 2026 年 11 月 27 日","Data as of 27 November 2026")+'</div></div>';
     return h;
   }
@@ -1941,6 +1945,7 @@ function calcHtml(){
     else h+='<div class="field"><label>'+L("A-Level 三门等级","Three A-Level grades")+'</label><div style="display:flex;gap:8px;">'+[0,1,2].map(function(i){return '<select id="in-tg'+i+'" aria-label="A-Level '+(i+1)+'">'+["A*","A","B","C","D","E"].map(function(g){return '<option value="'+g+'"'+(i===0&&g==="A"?" selected":"")+'>'+g+'</option>';}).join("")+'</select>';}).join("")+'</div><p class="hint" style="margin-top:6px;">'+L("按三门平均等级分对照（A*=5、A=4、B=3、C=2、D=1、E=0）。","Compared as the average grade points of three subjects (A*=5, A=4, B=3, C=2, D=1, E=0).")+'</p></div>';
     h+='<button class="btn-red" data-act="thrgo" style="width:100%;">'+L("开始对照","Check thresholds")+'</button></div><div id="thrzone" style="margin-top:16px;"></div>';
   }
+  h+=backBottom;
   h+='<div class="footer-note">'+L("数据截至 2026 年 11 月 27 日","Data as of 27 November 2026")+'</div></div>';
   return h;
 }
@@ -2005,11 +2010,13 @@ function render(){
   else if(S.tab==="me") app.innerHTML=meHtml();
 }
 function openSchool(region,level,slug){
+  S.calcFrom=null;
   S.fromTab=S.view?S.fromTab:(S.tab||"schools");
   S.view={type:"school",region:region,level:level,slug:slug};
   window.scrollTo(0,0); render();
 }
 function openProgram(region,code){
+  S.calcFrom=null;
   S.fromTab=S.view?S.fromTab:(S.tab||"schools");
   S.view={type:"program",region:region,code:code};
   window.scrollTo(0,0); render();
@@ -2018,14 +2025,21 @@ document.addEventListener("click",function(e){
   var el=e.target.closest?e.target.closest("[data-act]"):null;
   if(!el) return;
   var act=el.getAttribute("data-act");
-  if(act==="nav"){ S.view=null; S.tab=el.getAttribute("data-tab"); window.scrollTo(0,0); render(); }
+  if(act==="nav"){ S.view=null; S.calcFrom=null; S.tab=el.getAttribute("data-tab"); window.scrollTo(0,0); render(); }
   else if(act==="lang"){ S.lang=el.getAttribute("data-lang"); render(); }
   else if(act==="region"){ S.region=el.getAttribute("data-region"); S.est=null; render(); }
   else if(act==="level"){ S.level=el.getAttribute("data-level"); S.est=null; render(); }
   else if(act==="fav"){ toggleFav(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
   else if(act==="school"){ openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
   else if(act==="program"){ openProgram(el.getAttribute("data-region"),el.getAttribute("data-code")); }
-  else if(act==="back"){ S.view=null; S.tab=S.fromTab||"schools"; window.scrollTo(0,0); render(); }
+  else if(act==="back"){
+    if(!S.view&&S.tab==="calc"&&S.calcFrom){
+      var cf=S.calcFrom; S.calcFrom=null;
+      if(cf.view){ S.view=cf.view; } else { S.tab=cf.tab||"schools"; }
+      window.scrollTo(0,0); render();
+    }
+    else { S.view=null; S.tab=S.fromTab||"schools"; window.scrollTo(0,0); render(); }
+  }
   else if(act==="expand"){
     var id=el.getAttribute("data-id"); S.expanded[id]=!S.expanded[id];
     var body=document.querySelector('[data-exp="'+id+'"]'); if(body) body.style.display=S.expanded[id]?"":"none";
@@ -2075,8 +2089,8 @@ document.addEventListener("click",function(e){
     S.jpScore=jv;
     loadData("jp").then(function(){ runJpThreshold(); var z=$("jpzone"); if(z) z.scrollIntoView({behavior:"smooth",block:"start"}); });
   }
-  else if(act==="gocalc"){ S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
-  else if(act==="calcfor"){ S.calcPin=el.getAttribute("data-slug"); S.region="us"; S.level="ug"; S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
+  else if(act==="gocalc"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"home"}; S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
+  else if(act==="calcfor"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"schools"}; S.calcPin=el.getAttribute("data-slug"); S.region="us"; S.level="ug"; S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
   else if(act==="unpin"){ S.calcPin=null; if(S.tab==="calc"&&S.region==="us"&&S.level==="ug"){ render(); if(S.est) renderEstResults(); } else render(); }
   else if(act==="syssel"){ S.thrSys[S.region]=el.getAttribute("data-sys"); render(); }
   else if(act==="estgo"){

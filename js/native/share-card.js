@@ -7,7 +7,9 @@
  *
  * Lan 2026-11-27 三条硬规则（已写入规格）：
  *   1. 个性化区块必须有：对照结论档位（只结论、不露分数）、距截止天数、清单进度、
- *      用户自填一句话；未收藏且未测算该校 → 区块整体不出现，退回纯信息卡；
+ *      用户自填一句话；出现条件（2026-11-27 Lan 追加）：已收藏、已测算、写了目标
+ *      一句话，三者任一满足区块即出现（只写一句话时至少带标题+这句话出现）；
+ *      三者皆无 → 区块整体不出现，退回纯信息卡；
  *   2. 费用类数字一律不上卡：pickCardRows 强制过滤 fee 标记及学费/费用类标签，
  *      快照侧就算误传也会被拦下（详情页内学费照常显示，不受影响）；
  *   3. 卡面底部带生成当日日期（本机按生成日写入，与「距截止 X 天」口径一致）。
@@ -55,6 +57,24 @@ export function pickCardRows(facts, lang = 'cn', maxRows = 3) {
     }));
 }
 
+/* 键值行布局（构建 2 修复）：数值列起点 = 本组最长标签实测宽 + 固定间距，
+ * 不用固定偏移——旧版事实行固定 190、个性化区块固定 220，在「SAT 中间50%」
+ * 「Grad students total」「My check result」等长标签下数值会压住标签末尾
+ * （Lan 2026-11-27 真机实测）。measure(text) 须按目标字体返回像素宽；
+ * labels 为空时回退 fallback（旧偏移）。 */
+export const FACT_LABEL_GAP = 36;
+export const BLOCK_LABEL_GAP = 32;
+export function kvValueOffset(labels, measure, gap, fallback) {
+  let w = 0;
+  for (const t of labels ?? []) w = Math.max(w, measure(String(t ?? '')));
+  return w > 0 ? Math.ceil(w) + gap : fallback;
+}
+/** 按卡面字体实测文本宽（布局计算与验证断言共用同一把尺）。 */
+export function measureCardText(ctx, text, px, weight = 400) {
+  ctx.font = font(px, weight);
+  return ctx.measureText(String(text ?? '')).width;
+}
+
 const VERDICT_COLORS = {
   met: 'green',
   match: 'green',
@@ -72,7 +92,9 @@ const VERDICT_COLORS = {
  */
 export function buildPersonalBlock(input, lang = 'cn') {
   const { isFavorite, assessment, daysToDeadline, checklist, note } = input ?? {};
-  if (!isFavorite && !assessment) return null;
+  const trimmedNote = String(note ?? '').trim();
+  /* 只写了目标一句话也要出区块（输入框承诺「会印在卡上」），不能被收藏/测算门槛拦掉 */
+  if (!isFavorite && !assessment && !trimmedNote) return null;
   const en = lang === 'en';
   const lines = [];
 
@@ -100,7 +122,6 @@ export function buildPersonalBlock(input, lang = 'cn') {
     }
     lines.push(line);
   }
-  const trimmedNote = String(note ?? '').trim();
   return {
     title: en ? 'My Application Season' : '我的申请季',
     lines,
@@ -323,15 +344,19 @@ export async function renderShareCard(school, personal, opts = {}) {
   const maxBySpace = Math.max(0, Math.floor((rowsLimitY - rowsStart) / 76));
   const maxRows = Math.min(block ? 3 : 4, maxBySpace);
   const rows = pickCardRows(school.facts, lang, maxRows);
+  const factValueX = MARGIN + kvValueOffset(
+    rows.map((r) => r.label),
+    (t) => measureCardText(ctx, t, 32, 700),
+    FACT_LABEL_GAP, 190);
   let ry = rowsStart;
   for (const row of rows) {
     ctx.font = font(32, 700);
     ctx.fillStyle = COLORS.goldLight;
     ctx.fillText(row.label, MARGIN, ry);
-    const valPx = fitFontPx(ctx, row.value, CARD_W - MARGIN - (MARGIN + 190), 37, 27);
+    const valPx = fitFontPx(ctx, row.value, CARD_W - MARGIN - factValueX, 37, 27);
     ctx.font = font(valPx);
     ctx.fillStyle = COLORS.white;
-    ctx.fillText(row.value, MARGIN + 190, ry - 3);
+    ctx.fillText(row.value, factValueX, ry - 3);
     ry += 76;
   }
 
@@ -349,18 +374,31 @@ export async function renderShareCard(school, personal, opts = {}) {
     ctx.fillStyle = COLORS.goldLight;
     ctx.fillText(block.title, MARGIN + 32, by);
     by += 58;
+    const blockLabelX = MARGIN + 32;
+    const blockValueX = blockLabelX + kvValueOffset(
+      block.lines.map((l) => l.label),
+      (t) => measureCardText(ctx, t, 32),
+      BLOCK_LABEL_GAP, 220);
+    const blockRight = MARGIN + maxTextW - 32;
     for (const line of block.lines) {
       ctx.font = font(32);
       ctx.fillStyle = COLORS.mist;
-      ctx.fillText(line.label, MARGIN + 32, by + 4);
-      ctx.font = font(38, 700);
+      ctx.fillText(line.label, blockLabelX, by + 4);
+      /* 值与 suffix 同行：按实测宽缩字号，保证整行不出区块右界 */
+      let valPx = 38;
+      let vw = measureCardText(ctx, line.value, valPx, 700);
+      const suffixW = line.suffix ? measureCardText(ctx, line.suffix, 32) + 18 : 0;
+      while (valPx > 27 && blockValueX + vw + suffixW > blockRight) {
+        valPx -= 2;
+        vw = measureCardText(ctx, line.value, valPx, 700);
+      }
+      ctx.font = font(valPx, 700);
       ctx.fillStyle = COLORS[line.colorKey] ?? COLORS.white;
-      ctx.fillText(line.value, MARGIN + 252, by);
+      ctx.fillText(line.value, blockValueX, by);
       if (line.suffix) {
-        const vw = ctx.measureText(line.value).width;
         ctx.font = font(32);
         ctx.fillStyle = COLORS.mist;
-        ctx.fillText(line.suffix, MARGIN + 252 + vw + 18, by + 4);
+        ctx.fillText(line.suffix, blockValueX + vw + 18, by + 4);
       }
       by += 58;
     }

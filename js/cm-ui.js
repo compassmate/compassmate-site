@@ -378,6 +378,7 @@ document.addEventListener("click", function (e) {
     var noteInp = $("card-note");
     if (noteInp && window.CM && CM.ready) CM.setNote(region, level, slug, noteInp.value);
     openShareCard(region, level, slug);
+    cmToast(L("卡片已更新", "Card updated"));
   } else if (act === "card-share") {
     if (!window.CM || !CM.ready) return;
     CM.shareCurrentCard().then(function (r) {
