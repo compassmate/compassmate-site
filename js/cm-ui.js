@@ -346,9 +346,8 @@ function meHtml() {
   var h = '<div class="wrap"><div style="text-align:center;padding-top:22px;">' +
     '<img src="assets/logo.webp" alt="" width="64" height="64" style="border-radius:14px;">' +
     '<h2 class="serif" style="margin:8px 0 0;font-size:24px;">' + L("关于留学罗盘", "About CompassMate") + '</h2>' +
-    '<p class="dim" style="margin:4px 0;">CompassMate</p>' +
     '<p style="margin:6px 0 0;">' + L("世界那么大，选校不迷路", "Follow your compass, find your campus.") + '</p>' +
-    '<p class="dim small" style="margin:0;">' + L("Follow your compass, find your campus.", "世界那么大，选校不迷路") + '</p></div>';
+    '<p class="dim small" style="margin:0;">' + L("CompassMate", "留学罗盘") + '</p></div>';
   h += featureGuideHtml();
   h += '<h2 class="sec-title">' + L("语言", "Language") + '</h2><div style="display:flex;">' + langToggleHtml() + '</div>';
   h += '<h2 class="sec-title">' + L("桌面小组件", "Home-screen widget") + '</h2><div class="card" style="padding:16px;">' +
