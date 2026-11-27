@@ -1796,7 +1796,7 @@ function euCalcHtml(){
     h+='<div class="field" style="margin-top:12px;"><label for="in-euthr">'+(sys==="hsavg"
       ? L("高中均分百分比（例如平均分 85 分、按百分制即 85）","Senior-high average as a percentage (e.g. 85 means an 85% average)")
       : L("高考总分占本省满分的百分比（例如总分 600、满分 750，即 80%）","Gaokao total as a percentage of your province's full marks (e.g. 600 out of 750 = 80%)"))+'</label>'+
-      '<input type="number" id="in-euthr" min="0" max="100" step="0.5" inputmode="decimal" placeholder="'+L("例如 75","e.g. 75")+'" value="'+(S.euCalcScore!=null?S.euCalcScore:"")+'"></div>';
+      '<input type="number" id="in-euthr" min="0" max="100" step="0.5" inputmode="decimal" value="'+(S.euCalcScore!=null?S.euCalcScore:"")+'"></div>';
     h+='<p class="small" id="euerr" style="color:var(--red);display:none;"></p>';
     h+='<button class="btn-red" data-act="euthrgo" style="width:100%;">'+L("对照"+info.zh+" "+info.count+" 所大学","Check against the "+info.count+" universities in "+info.en)+'</button>';
   } else {
@@ -1858,7 +1858,7 @@ function jpCalcHtml(){
   h+='<div class="card" style="padding:16px;">';
   h+='<p class="serif" style="font-size:18px;font-weight:700;margin:0;">'+L("输入你的 EJU 日语分数","Enter your EJU Japanese score")+'</p>';
   h+='<div class="field" style="margin-top:12px;"><label for="in-jpeju">'+L("EJU 日语科目总分，满分 450（读解、听解与记述 50 分合计）","EJU Japanese subject score, out of 450 (reading, listening and the 50-point writing section combined)")+'</label>'+
-    '<input type="number" id="in-jpeju" min="0" max="450" step="1" inputmode="numeric" placeholder="'+L("例如 300","e.g. 300")+'" value="'+(S.jpScore!=null?S.jpScore:"")+'"></div>';
+    '<input type="number" id="in-jpeju" min="0" max="450" step="1" inputmode="numeric" value="'+(S.jpScore!=null?S.jpScore:"")+'"></div>';
   h+='<p class="small" id="jperr" style="color:var(--red);display:none;"></p>';
   h+='<button class="btn-red" data-act="jpgo" style="width:100%;">'+L("对照 26 所大学的公布口径","Check against the 26 universities' published bases")+'</button>';
   h+='<p class="small dim" style="margin-top:12px;">'+L("这是把你的分数与各校针对留学生公布的学部级 EJU 口径对照，不是录取概率。「门槛边缘」指低于公布线 15 分以内。多数公布口径还要求理科或综合科目、各校校内考或面试，以及英语成绩（常见 TOEFL）——EJU 日语分数只是其中一项，完整要求见各校学校页。","This compares your score with the faculty-level EJU bases published for international applicants — it is not an admission probability. “Borderline” means within 15 points below the published line. Most published bases also require science or comprehensive-studies subjects, the university's own exams or interviews, and an English score (often TOEFL) — the EJU Japanese score is only one part; see each school page for the full requirements.")+'</p>';
@@ -1939,10 +1939,10 @@ function calcHtml(){
     if(pinLi) h+='<p class="notice" style="margin-bottom:12px;">'+L("你正在看的学校："+pinLi.cn+"（测算结果会置顶显示）","The school you were viewing: "+pinLi.en+" (pinned at the top of the results)")+'<button class="btn-fav" style="margin-left:10px;" data-act="unpin">'+L("取消置顶","Unpin")+'</button></p>';
     h+='<p class="disc-intro">'+L("填任意一项或多项：GPA（4.0 制）、SAT、ACT、IB 预估分、A-Level 等级。结果是估算，不是录取承诺。","Fill in any one or more: GPA (4.0 scale), SAT, ACT, IB predicted score, A-Level grades. An estimate, not a guarantee of admission.")+'</p>';
     h+='<div class="card" style="padding:16px;">'+
-      '<div class="field"><label for="in-gpa">GPA <span class="hint">'+L("（4.0 制，可空）","(4.0 scale, optional)")+'</span></label><input type="number" id="in-gpa" min="0" max="4.3" step="0.01" inputmode="decimal" placeholder="3.8"></div>'+
-      '<div class="field"><label for="in-sat">SAT <span class="hint">'+L("（400–1600，可空）","(400–1600, optional)")+'</span></label><input type="number" id="in-sat" min="400" max="1600" step="10" inputmode="numeric" placeholder="1450"></div>'+
-      '<div class="field"><label for="in-act">ACT <span class="hint">'+L("（1–36，可空）","(1–36, optional)")+'</span></label><input type="number" id="in-act" min="1" max="36" step="1" inputmode="numeric" placeholder="32"></div>'+
-      '<div class="field"><label for="in-ib">IB '+L("预估分","predicted score")+' <span class="hint">'+L("（0–45，可空）","(0–45, optional)")+'</span></label><input type="number" id="in-ib" min="0" max="45" step="1" inputmode="numeric" placeholder="38"></div>'+
+      '<div class="field"><label for="in-gpa">GPA <span class="hint">'+L("（4.0 制，可空）","(4.0 scale, optional)")+'</span></label><input type="number" id="in-gpa" min="0" max="4.3" step="0.01" inputmode="decimal"></div>'+
+      '<div class="field"><label for="in-sat">SAT <span class="hint">'+L("（400–1600，可空）","(400–1600, optional)")+'</span></label><input type="number" id="in-sat" min="400" max="1600" step="10" inputmode="numeric"></div>'+
+      '<div class="field"><label for="in-act">ACT <span class="hint">'+L("（1–36，可空）","(1–36, optional)")+'</span></label><input type="number" id="in-act" min="1" max="36" step="1" inputmode="numeric"></div>'+
+      '<div class="field"><label for="in-ib">IB '+L("预估分","predicted score")+' <span class="hint">'+L("（0–45，可空）","(0–45, optional)")+'</span></label><input type="number" id="in-ib" min="0" max="45" step="1" inputmode="numeric"></div>'+
       '<div class="field"><label>A-Level '+L("等级","grades")+' <span class="hint">'+L("（最多 4 门，可空）","(up to 4, optional)")+'</span></label><div style="display:flex;gap:8px;">'+
       [0,1,2,3].map(function(i){return '<select id="in-al'+i+'" aria-label="A-Level '+(i+1)+'"><option value="">'+L("不填","—")+'</option>'+["A*","A","B","C","D","E"].map(function(g){return '<option value="'+g+'">'+g+'</option>';}).join("")+'</select>';}).join("")+
       '</div></div>'+
@@ -1963,10 +1963,10 @@ function calcHtml(){
       : L("先选课程体系（A-Level / IB / 中国普高），再输入你的成绩，逐校对照各校官网公布的学校层面数值：达到典型区间 · 门槛边缘 · 低于典型要求，每条结果都连同门槛原文一起显示。澳洲按课程录取、各校计分口径不同，具体要求以课程页为准。这是对照官方公布门槛，不是录取概率。","Pick a curriculum system (A-Level / IB / Chinese senior high), enter your score, and compare with each school's published figures: Met · Edge · Below, each with the original wording. Australian admission is by course and bases differ. A threshold check, not an admission probability."))+'</p>';
     h+='<div class="seg" role="tablist">'+sysList.map(function(x){return '<button data-act="syssel" data-sys="'+x[0]+'" class="'+(sys===x[0]?"on":"")+'">'+x[1]+'</button>';}).join("")+'</div>';
     h+='<div class="card" style="padding:16px;margin-top:14px;">';
-    if(sys==="ib") h+='<div class="field"><label for="in-thr">IB '+L("总分","total score")+' <span class="hint">(0–45)</span></label><input type="number" id="in-thr" min="0" max="45" step="1" inputmode="numeric" placeholder="36"></div>';
-    else if(sys==="cn") h+='<div class="field"><label for="in-thr">'+(region==="ca"?L("中国普高均分（百分比）","Chinese senior-high average (%)"):L("高考总分占满分的百分比","Gaokao score as % of the full mark"))+' <span class="hint">(0–100)</span></label><input type="number" id="in-thr" min="0" max="100" step="0.5" inputmode="decimal" placeholder="85"></div>';
-    else if(region==="au") h+='<div class="field"><label for="in-thr">'+L("A-Level 总点数（把各科点数相加；各校分制不同，见每行标注）","A-Level total points (add up your subjects' points on the scale your target schools use)")+' <span class="hint">(0–18)</span></label><input type="number" id="in-thr" min="0" max="18" step="1" inputmode="numeric" placeholder="14"></div>';
-    else h+='<div class="field"><label>'+L("A-Level 三门等级","Three A-Level grades")+'</label><div style="display:flex;gap:8px;">'+[0,1,2].map(function(i){return '<select id="in-tg'+i+'" aria-label="A-Level '+(i+1)+'">'+["A*","A","B","C","D","E"].map(function(g){return '<option value="'+g+'"'+(i===0&&g==="A"?" selected":"")+'>'+g+'</option>';}).join("")+'</select>';}).join("")+'</div><p class="hint" style="margin-top:6px;">'+L("按三门平均等级分对照（A*=5、A=4、B=3、C=2、D=1、E=0）。","Compared as the average grade points of three subjects (A*=5, A=4, B=3, C=2, D=1, E=0).")+'</p></div>';
+    if(sys==="ib") h+='<div class="field"><label for="in-thr">IB '+L("总分","total score")+' <span class="hint">(0–45)</span></label><input type="number" id="in-thr" min="0" max="45" step="1" inputmode="numeric"></div>';
+    else if(sys==="cn") h+='<div class="field"><label for="in-thr">'+(region==="ca"?L("中国普高均分（百分比）","Chinese senior-high average (%)"):L("高考总分占满分的百分比","Gaokao score as % of the full mark"))+' <span class="hint">(0–100)</span></label><input type="number" id="in-thr" min="0" max="100" step="0.5" inputmode="decimal"></div>';
+    else if(region==="au") h+='<div class="field"><label for="in-thr">'+L("A-Level 总点数（把各科点数相加；各校分制不同，见每行标注）","A-Level total points (add up your subjects' points on the scale your target schools use)")+' <span class="hint">(0–18)</span></label><input type="number" id="in-thr" min="0" max="18" step="1" inputmode="numeric"></div>';
+    else h+='<div class="field"><label>'+L("A-Level 三门等级","Three A-Level grades")+'</label><div style="display:flex;gap:8px;">'+[0,1,2].map(function(i){return '<select id="in-tg'+i+'" aria-label="A-Level '+(i+1)+'"><option value="">'+L("不填","—")+'</option>'+["A*","A","B","C","D","E"].map(function(g){return '<option value="'+g+'">'+g+'</option>';}).join("")+'</select>';}).join("")+'</div><p class="hint" style="margin-top:6px;">'+L("按所填科目的平均等级分对照（A*=5、A=4、B=3、C=2、D=1、E=0）；三门都填最准。","Compared as the average grade points of the subjects you enter (A*=5, A=4, B=3, C=2, D=1, E=0); entering all three is most accurate.")+'</p></div>';
     h+='<button class="btn-red" data-act="thrgo" style="width:100%;">'+L("开始对照","Check thresholds")+'</button></div><div id="thrzone" style="margin-top:16px;"></div>';
   }
   h+=backBottom;
@@ -2133,9 +2133,9 @@ document.addEventListener("click",function(e){
   else if(act==="thrgo"){
     var region=S.region, sys=S.thrSys[region], score=null;
     if(sys==="alevel"&&region!=="au"){
-      var pts={"A*":5,"A":4,"B":3,"C":2,"D":1,"E":0}, sum=0;
-      [0,1,2].forEach(function(i){var s=$("in-tg"+i); sum+=pts[s?s.value:"A"]||0;});
-      score=Math.round((sum/3)*100)/100;
+      var pts={"A*":5,"A":4,"B":3,"C":2,"D":1,"E":0}, sum=0, cnt=0;
+      [0,1,2].forEach(function(i){var s=$("in-tg"+i); if(s&&s.value&&pts[s.value]!=null){ sum+=pts[s.value]; cnt++; }});
+      score=cnt?Math.round((sum/cnt)*100)/100:null;
     } else {
       var n=$("in-thr"); score=n&&n.value!==""?parseFloat(n.value):null;
     }
