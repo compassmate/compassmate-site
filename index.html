@@ -1290,7 +1290,7 @@ function usDetailHtml(slug){
     h+='<h3 class="sub-title">'+L("完整专业名单","Full List of Majors")+'</h3>';
     if(off.majNote) h+='<div class="prose small" style="margin-bottom:10px;">'+nl(off.majNote)+'</div>';
     if(off.majFull){
-      h+=expandBarHtml(mid,L("完整专业名单","the full list of majors"),"");
+      h+=expandBarHtml(mid,L("完整专业名单","the full list of majors"),off.majCount?L("共 "+off.majCount+" 个",off.majCount+" in total"):"");
       h+=expBodyHtml(mid,'<div class="prose" style="margin-top:12px;">'+nl(off.majFull)+'</div>');
     }
   }
