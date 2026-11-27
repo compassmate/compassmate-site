@@ -1,0 +1,173 @@
+/**
+ * 本地存储层 — 四件原生功能共用的数据地基。
+ *
+ * 口径（packaging-plan / privacy-policy 快照版）：无账号、无后端；
+ * 收藏、清单、测算结论、提醒开关、一句话全部只存设备本地，卸载即删，不回传。
+ * 存储介质：localStorage（键前缀 cm:，值 JSON，带 schema 版本号）。
+ * 如后续要换 @capacitor/preferences，只改本文件的 read/write 两个函数即可，
+ * 上层模块一律通过这里的 API 读写，不直接碰 localStorage。
+ *
+ * 数据结构：
+ *   favorites:     Favorite[]                       收藏（本科/研究生分开收藏）
+ *   checklists:    { [schoolKey]: Checklist }       申请清单
+ *   assessments:   { [schoolKey]: Assessment }      门槛对照/录取测算结论
+ *   notes:         { [schoolKey]: string }          分享卡上的一句话（用户自填）
+ *   reminderPrefs: { [schoolKey]: { enabled } }     截止提醒开关（校级总开关）
+ *
+ *   schoolKey = `${slug}|${level}`，level ∈ 'undergrad' | 'grad'
+ *   Favorite   = { slug, level, region, country?, nameCn, nameEn, addedAt }
+ *                region ∈ 'us'|'ca'|'uk'|'au'|'eu'|'jp'；country 为欧洲校的国家码（DE/NL/FR/IE/CH）
+ *   Checklist  = { templateId, templateVersion, createdAt, updatedAt,
+ *                  items: [{ id, text, done }] }
+ *   Assessment = { verdict, labelCn, labelEn, updatedAt }
+ *                verdict ∈ 'reach'|'match'|'safety'（美国冲刺/匹配/保底）
+ *                        | 'met'|'edge'|'below'（其他地区：达到/边缘/低于官方门槛）
+ */
+
+const PREFIX = 'cm:';
+const SCHEMA_VERSION = 1;
+
+const KEYS = {
+  favorites: 'favorites',
+  checklists: 'checklists',
+  assessments: 'assessments',
+  notes: 'notes',
+  reminderPrefs: 'reminder-prefs',
+};
+
+function backend() {
+  // 延迟取，便于测试注入替身、也避免模块加载期就依赖浏览器环境
+  return globalThis.localStorage ?? null;
+}
+
+function read(key, fallback) {
+  try {
+    const raw = backend()?.getItem(PREFIX + key);
+    if (!raw) return fallback;
+    const parsed = JSON.parse(raw);
+    return parsed ?? fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function write(key, value) {
+  try {
+    backend()?.setItem(PREFIX + key, JSON.stringify(value));
+  } catch {
+    /* 存储满/无痕模式：静默失败，上层状态以内存为准，不让 App 崩 */
+  }
+}
+
+export function schoolKey(slug, level) {
+  return `${slug}|${level}`;
+}
+
+export function parseSchoolKey(key) {
+  const [slug, level] = String(key).split('|');
+  return { slug, level };
+}
+
+/* ---------------- 收藏 ---------------- */
+
+export function getFavorites() {
+  return read(KEYS.favorites, []);
+}
+
+export function isFavorite(slug, level) {
+  return getFavorites().some((f) => f.slug === slug && f.level === level);
+}
+
+export function addFavorite(fav) {
+  const list = getFavorites();
+  if (list.some((f) => f.slug === fav.slug && f.level === fav.level)) return list;
+  const next = [...list, { ...fav, addedAt: fav.addedAt ?? Date.now() }];
+  write(KEYS.favorites, next);
+  return next;
+}
+
+/** 取消收藏：只删收藏本身；清单与提醒的联动清除由调用方走 checklist/reminders 模块处理。 */
+export function removeFavorite(slug, level) {
+  const next = getFavorites().filter((f) => !(f.slug === slug && f.level === level));
+  write(KEYS.favorites, next);
+  return next;
+}
+
+/* ---------------- 申请清单 ---------------- */
+
+export function getChecklist(key) {
+  return read(KEYS.checklists, {})[key] ?? null;
+}
+
+export function saveChecklist(key, checklist) {
+  const all = read(KEYS.checklists, {});
+  all[key] = { ...checklist, updatedAt: Date.now() };
+  write(KEYS.checklists, all);
+  return all[key];
+}
+
+export function deleteChecklist(key) {
+  const all = read(KEYS.checklists, {});
+  delete all[key];
+  write(KEYS.checklists, all);
+}
+
+export function getAllChecklists() {
+  return read(KEYS.checklists, {});
+}
+
+/* ---------------- 测算/对照结论 ---------------- */
+
+export function getAssessment(key) {
+  return read(KEYS.assessments, {})[key] ?? null;
+}
+
+export function setAssessment(key, assessment) {
+  const all = read(KEYS.assessments, {});
+  all[key] = { ...assessment, updatedAt: Date.now() };
+  write(KEYS.assessments, all);
+  return all[key];
+}
+
+/* ---------------- 分享卡一句话 ---------------- */
+
+export function getNote(key) {
+  return read(KEYS.notes, {})[key] ?? '';
+}
+
+export function setNote(key, text) {
+  const all = read(KEYS.notes, {});
+  const trimmed = String(text ?? '').trim();
+  if (trimmed) all[key] = trimmed;
+  else delete all[key];
+  write(KEYS.notes, all);
+}
+
+/* ---------------- 提醒开关 ---------------- */
+
+export function isReminderEnabled(key) {
+  return read(KEYS.reminderPrefs, {})[key]?.enabled === true;
+}
+
+export function setReminderEnabled(key, enabled) {
+  const all = read(KEYS.reminderPrefs, {});
+  all[key] = { enabled: Boolean(enabled) };
+  write(KEYS.reminderPrefs, all);
+}
+
+/* ---------------- 杂项 ---------------- */
+
+export function storageSchemaVersion() {
+  return SCHEMA_VERSION;
+}
+
+/** 清空全部本地数据（「我的」页的重置入口用；隐私口径：数据只在本机，删了即净）。 */
+export function clearAllLocalData() {
+  for (const key of Object.values(KEYS)) {
+    try {
+      backend()?.removeItem(PREFIX + key);
+    } catch {
+      /* 忽略 */
+    }
+  }
+}

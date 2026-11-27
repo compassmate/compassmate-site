@@ -1,0 +1,404 @@
+"use strict";
+/* ================================================================
+ * 上架版 UI 集成层（经典脚本，与主脚本共享全局：S / esc / L / pick /
+ * lightBySlug / render / REGION_ZH / REGION_EN 等）。
+ * 四个原生功能的界面都经 window.CM（js/cm-bridge.js，模块）读写本地
+ * 数据；CM 未就绪时收藏退回会话级行为，其余功能区不渲染。
+ * ================================================================ */
+window.CMX = window.CMX || {
+  ready: false, favs: [], seasonRows: [], summary: { empty: true },
+  remindMsg: {}, widget: null, favCount: 0, checklistCount: 0
+};
+
+function cmCountdown(days) {
+  if (days === null || days === undefined) return "";
+  if (en()) {
+    if (days <= 0) return "Due today";
+    if (days === 1) return "1 day left";
+    return days + " days left";
+  }
+  if (days <= 0) return "今天截止";
+  if (days === 1) return "明天截止";
+  return "还有 " + days + " 天";
+}
+function pbarHtml(done, total) {
+  var pctv = total > 0 ? Math.round(done / total * 100) : 0;
+  return '<div class="pbar"><span style="width:' + pctv + '%"></span></div>';
+}
+var cmToastTimer = null;
+function cmToast(msg) {
+  var t = $("cmtoast"); if (!t) return;
+  t.textContent = msg;
+  t.classList.add("show");
+  if (cmToastTimer) clearTimeout(cmToastTimer);
+  cmToastTimer = setTimeout(function () { t.classList.remove("show"); }, 2600);
+}
+
+/* ---------------- 收藏（覆盖主脚本同名函数：走本地持久化） ---------------- */
+function toggleFav(region, level, slug) {
+  if (window.CM && CM.ready) {
+    if (CM.isFav(region, level, slug)) {
+      if (CM.checklistExists(region, level, slug)) {
+        if (!window.confirm(L("取消收藏将一并删除这所学校的申请清单，确定取消收藏？", "Removing this school will also delete its application checklist. Continue?"))) return;
+      }
+      CM.removeFavorite(region, level, slug);
+      cmToast(L("已取消收藏", "Removed from Saved"));
+    } else {
+      var r = CM.addFavorite(region, level, slug);
+      if (r && r.ok) {
+        cmToast(r.hasEvents
+          ? L("已收藏 — 详情页截止板块可开启截止提醒", "Saved — deadline reminders can be switched on in the detail page")
+          : L("已收藏", "Saved"));
+      }
+    }
+    render();
+    return;
+  }
+  /* 桥未就绪时的兜底：会话级收藏（与展示版一致） */
+  var k = favKey(region, level, slug), li = lightBySlug(region, level, slug);
+  if (S.favs[k]) delete S.favs[k];
+  else if (li) S.favs[k] = { region: region, level: level, slug: slug, cn: li.cn, en: li.en };
+  render();
+}
+
+/* ---------------- 首页「我的申请季」卡 ---------------- */
+function seasonCardHtml() {
+  if (!window.CMX || !CMX.ready) return "";
+  var s = CMX.summary;
+  var h = '<div class="card season-card">';
+  h += '<h2 class="serif" style="font-size:18px;margin:0 0 6px;">' + L("我的申请季", "My Application Season") + '</h2>';
+  if (s.empty) {
+    h += '<p class="small dim" style="margin:0 0 12px;">' + L("收藏你心仪的学校后，这里会显示最近的申请截止倒计时和申请清单进度，桌面小组件也会同步。", "Save schools you like and this card will show your nearest deadline countdown and checklist progress — the home-screen widget syncs too.") + '</p>' +
+      '<button class="btn-dark" data-act="nav" data-tab="schools">' + L("去选校", "Browse schools") + '</button>';
+  } else {
+    if (s.nextEvent) {
+      var nx = s.nextEvent;
+      h += '<div class="small dim">' + L("最近的截止", "Nearest deadline") + '</div>' +
+        '<div style="font-weight:700;font-size:17px;">' + esc(en() ? nx.nameEn : nx.nameCn) + ' · ' + esc(en() ? nx.labelEn : nx.labelCn) + '</div>' +
+        '<div class="season-big' + (s.daysToNext != null && s.daysToNext <= 7 ? " days-red" : "") + '">' + esc(cmCountdown(s.daysToNext)) + '</div>' +
+        '<div class="small dim">' + esc(nx.dateText) + (nx.entryTerm ? ' · ' + esc(nx.entryTerm) : "") + '</div>';
+    } else {
+      h += '<p class="small dim" style="margin:0;">' + L("收藏的学校暂无未过期的结构化截止日期。", "None of your saved schools has an upcoming structured deadline on record.") + '</p>';
+    }
+    if (s.checklistTotal > 0) {
+      h += '<div style="margin-top:12px;"><div class="small dim" style="margin-bottom:6px;">' +
+        L("申请清单总进度 " + s.checklistDone + "/" + s.checklistTotal, "Checklists overall: " + s.checklistDone + "/" + s.checklistTotal) + '</div>' +
+        pbarHtml(s.checklistDone, s.checklistTotal) + '</div>';
+    }
+    h += '<div style="margin-top:12px;"><button class="btn-dark" data-act="nav" data-tab="saved">' + L("打开申请季中心", "Open Application Season Center") + '</button></div>';
+  }
+  return h + '</div>';
+}
+
+/* ---------------- 详情页「申请季」板块（提醒开关 + 双钮） ---------------- */
+function seasonToolsHtml(region, level, slug) {
+  if (!window.CM || !CM.ready) return "";
+  var key = region + ":" + level + ":" + slug;
+  var nx = CM.nextEvent(region, level, slug);
+  var prog = CM.progressOrNull(region, level, slug);
+  var h = '<h2 class="sec-title">' + L("申请季", "Application Season") + '</h2><div class="card" style="padding:6px 16px 16px;">';
+  if (nx) {
+    h += '<div class="rowline"><div class="rl">' + L("下一截止", "Next deadline") + '</div><div class="rv">' +
+      esc(en() ? nx.labelEn : nx.labelCn) + ' · ' + esc(nx.dateText) + ' · <b class="' + (nx.days != null && nx.days <= 7 ? "days-red" : "") + '">' + esc(cmCountdown(nx.days)) + '</b>' +
+      (nx.entryTerm ? '<br><span class="small dim">' + esc(nx.entryTerm) + '</span>' : "") + '</div></div>';
+    var on = CM.reminderOn(region, level, slug);
+    h += '<div class="remind-row"><div><div style="font-weight:700;">' + L("截止提醒", "Deadline reminders") + '</div>' +
+      '<div class="small dim">' + L("每个截止提前 7 天、上午 9:00 本地通知", "A local notification 7 days before each deadline, at 9:00 AM") + '</div></div>' +
+      '<button class="switch' + (on ? " on" : "") + '" role="switch" aria-checked="' + on + '" data-act="remind" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '" aria-label="' + L("截止提醒开关", "Deadline reminder toggle") + '"><span class="knob"></span></button></div>';
+    h += '<div style="margin-top:8px;"><button class="btn-fav" data-act="caladd" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("加入日历", "Add to calendar") + '</button></div>';
+    var msg = CMX.remindMsg[key];
+    if (msg) h += '<p class="small" style="margin:8px 0 0;color:var(--gold);">' + esc(msg) + '</p>';
+  } else {
+    h += '<p class="small dim" style="margin:12px 0 0;">' + L("这所学校暂无结构化截止日期，不生成提醒；具体日期以上方公布的截止说明为准。", "No structured deadline dates for this school, so no reminders are generated — follow the published deadline notes above.") + '</p>';
+  }
+  h += '<div class="btn-pair"><button class="btn-dark" data-act="sharecard" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("生成分享卡", "Share card") + '</button>' +
+    '<button class="btn-dark" data-act="checklist" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' +
+    (prog ? L("申请清单 · ", "Checklist · ") + prog.done + "/" + prog.total : L("＋ 申请清单", "+ Checklist")) + '</button></div>';
+  return h + '</div>';
+}
+
+/* ---------------- 收藏页 = 申请季中心（覆盖主脚本同名函数） ---------------- */
+function savedHtml() {
+  var h = '<div class="wrap"><h2 class="sec-title" style="margin-top:20px;">' + L("申请季中心", "Application Season Center") + '</h2>';
+  if (!window.CMX || !CMX.ready) {
+    return h + '<div class="notice" style="margin-top:14px;">' + L("正在载入本机收藏…", "Loading your saved schools…") + '</div></div>';
+  }
+  h += '<p class="small dim">' + L("收藏、清单与提醒只保存在这台设备上。学校按最近的截止日期排序，最急的在最上面。", "Saved schools, checklists and reminders live only on this device. Schools are sorted by nearest deadline, most urgent first.") + '</p>';
+  var rows = CMX.seasonRows;
+  if (!rows.length) {
+    h += '<div class="notice" style="margin-top:14px;">' + L("还没有收藏的学校。在学校卡片或详情页点「收藏」就能加到这里。", "No saved schools yet. Tap “Save” on a school card or detail page to add it here.") + '</div>';
+  }
+  rows.forEach(function (r, i) {
+    var f = r.fav;
+    var name = en() ? f.nameEn : f.nameCn, sub = en() ? f.nameCn : f.nameEn;
+    h += '<div class="card" style="padding:14px 16px;margin-top:12px;">';
+    h += '<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;"><button class="cardlink" data-act="school" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" style="font-weight:700;font-size:17px;">' + esc(name) + ' ›</button>' + favBtnHtml(f.region, f.level, f.slug) + '</div>';
+    h += '<div class="small dim">' + esc(sub) + ' · ' + esc((en() ? REGION_EN[f.region] : REGION_ZH[f.region]) || f.region) + ' · ' + (f.level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</div>';
+    if (r.next) {
+      h += '<div style="margin-top:8px;">' + esc(en() ? r.next.labelEn : r.next.labelCn) + ' · ' + esc(r.next.dateText) + ' · <b class="' + ((i === 0 || (r.days != null && r.days <= 7)) ? "days-red" : "") + '">' + esc(cmCountdown(r.days)) + '</b></div>';
+    } else {
+      h += '<div class="small dim" style="margin-top:8px;">' + L("暂无未过期的结构化截止日期", "No upcoming structured deadline") + '</div>';
+    }
+    if (r.progress && r.progress.total > 0) {
+      h += '<div style="margin-top:10px;"><div class="small dim" style="margin-bottom:6px;">' + L("申请清单 " + r.progress.done + "/" + r.progress.total, "Checklist " + r.progress.done + "/" + r.progress.total) + '</div>' + pbarHtml(r.progress.done, r.progress.total) + '</div>';
+    } else {
+      h += '<div class="small dim" style="margin-top:10px;">' + L("尚未生成申请清单", "No checklist yet") + '</div>';
+    }
+    h += '<div class="btn-pair"><button class="btn-dark" data-act="checklist" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '">' + L("打开申请清单", "Open checklist") + '</button></div>';
+    h += '</div>';
+  });
+  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div>';
+  return h;
+}
+
+/* ---------------- 清单页 ---------------- */
+function openChecklist(region, level, slug) {
+  if (window.CM && CM.ready) CM.ensureChecklist(region, level, slug);
+  S.clFrom = S.view ? { view: S.view } : { tab: S.tab || "saved" };
+  S.view = { type: "checklist", region: region, level: level, slug: slug };
+  window.scrollTo(0, 0);
+  render();
+}
+function checklistHtml(region, level, slug) {
+  var backTop = '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;"><button class="btn-back" data-act="clback">← ' + L("返回", "Back") + '</button>' + favBtnHtml(region, level, slug) + '</div>';
+  var backBottom = '<div style="margin:22px 0 26px;"><button class="btn-back" data-act="clback">← ' + L("返回", "Back") + '</button></div>';
+  if (!window.CM || !CM.ready) {
+    return '<div class="wrap">' + backTop + '<div class="notice" style="margin-top:16px;">' + L("清单功能正在载入…", "Checklist is loading…") + '</div>' + backBottom + '</div>';
+  }
+  var v = CM.getChecklistView(region, level, slug);
+  if (!v) {
+    return '<div class="wrap">' + backTop + '<div class="notice" style="margin-top:16px;">' + L("没有找到这所学校。", "School not found.") + '</div>' + backBottom + '</div>';
+  }
+  var attrs = ' data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '"';
+  var h = '<div class="wrap">' + backTop;
+  h += '<h1 class="serif" style="font-size:24px;margin:16px 0 2px;">' + esc(en() ? v.nameEn : v.nameCn) + '</h1>' +
+    '<p class="dim" style="margin:0;">' + esc(en() ? v.nameCn : v.nameEn) + ' · ' + L("申请清单", "Application checklist") + ' · ' + (level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</p>';
+  h += '<div class="card" style="padding:14px 16px;margin-top:14px;">';
+  if (v.next) {
+    h += '<div>' + esc(en() ? v.next.labelEn : v.next.labelCn) + ' · ' + esc(v.next.dateText) + ' · <b class="' + (v.days != null && v.days <= 7 ? "days-red" : "") + '">' + esc(cmCountdown(v.days)) + '</b></div>';
+  } else {
+    h += '<div class="small dim">' + L("暂无未过期的结构化截止日期", "No upcoming structured deadline") + '</div>';
+  }
+  var p = v.progress;
+  h += '<div style="margin-top:10px;"><div class="small dim" style="margin-bottom:6px;">' +
+    (p.total ? L("进度 " + p.done + "/" + p.total, "Progress " + p.done + "/" + p.total) : L("清单为空", "Checklist is empty")) + '</div>' +
+    (p.total ? pbarHtml(p.done, p.total) : "") + '</div>';
+  if (p.total && p.done === p.total) h += '<p style="margin:10px 0 0;color:var(--green);font-weight:700;">' + L("全部完成，祝申请顺利！", "All done — good luck with your application!") + '</p>';
+  h += '</div>';
+  h += '<div class="card" style="padding:6px 16px;margin-top:14px;">';
+  if (!v.checklist.items.length) {
+    h += '<p class="small dim" style="padding:10px 0;margin:0;">' + L("清单是空的，在下面添加你的第一项。", "The checklist is empty — add your first item below.") + '</p>';
+  }
+  v.checklist.items.forEach(function (it) {
+    h += '<div class="cl-row"><button class="cl-check' + (it.done ? " on" : "") + '" data-act="cl-toggle"' + attrs + ' data-id="' + esc(it.id) + '" aria-label="' + L("勾选完成", "Mark done") + '">✓</button>' +
+      '<span class="cl-text' + (it.done ? " done" : "") + '">' + esc(it.text) + '</span>' +
+      '<button class="cl-mini" data-act="cl-up"' + attrs + ' data-id="' + esc(it.id) + '" aria-label="' + L("上移", "Move up") + '">↑</button>' +
+      '<button class="cl-mini" data-act="cl-down"' + attrs + ' data-id="' + esc(it.id) + '" aria-label="' + L("下移", "Move down") + '">↓</button>' +
+      '<button class="cl-mini" data-act="cl-edit"' + attrs + ' data-id="' + esc(it.id) + '">' + L("改", "Edit") + '</button>' +
+      '<button class="cl-mini" data-act="cl-del"' + attrs + ' data-id="' + esc(it.id) + '">' + L("删", "Del") + '</button></div>';
+  });
+  h += '</div>';
+  h += '<div class="cl-add"><input id="cl-new" type="text" enterkeyhint="done" placeholder="' + L("添加一项…", "Add an item…") + '"><button class="btn-dark" data-act="cl-add"' + attrs + '>' + L("添加", "Add") + '</button></div>';
+  h += '<p class="small dim" style="margin-top:10px;">' + L("清单按学校类型自动生成默认项，你可以自由勾选、增删、改名和排序；改动只保存在这台设备上。", "Default items are generated from the school type; check, add, rename and reorder freely — changes stay on this device.") + '</p>';
+  return h + backBottom + '</div>';
+}
+
+/* ---------------- 分享卡：数据组装 + 弹窗 ---------------- */
+function cmCardFacts(region, level, slug) {
+  var li = lightBySlug(region, level, slug);
+  if (!li) return null;
+  var facts = [];
+  function add(cn, enT, vcn, ven) {
+    if (vcn !== null && vcn !== undefined && String(vcn).trim() !== "") {
+      facts.push({ labelCn: cn, labelEn: enT, valueCn: String(vcn), valueEn: String(ven !== null && ven !== undefined ? ven : vcn) });
+    }
+  }
+  if (region === "us" && level === "ug") {
+    add("录取率", "Admission rate", li.ar != null ? pct(li.ar) : null);
+    add("SAT 中间50%", "SAT middle 50%", li.sLo ? li.sLo + "–" + li.sHi : null);
+    add("ACT 中间50%", "ACT middle 50%", (li.a25 && li.a75) ? li.a25 + "–" + li.a75 : null);
+    add("毕业率", "Graduation rate", li.gr != null ? pct(li.gr) : null);
+    add("本科生规模", "Undergrad size", li.size != null ? fmtN(li.size) : null);
+  } else if (level === "grad") {
+    add("热门详解", "Featured programs", li.fp != null ? li.fp + " 个" : null, li.fp != null ? String(li.fp) : null);
+    add("全部项目", "All programs", li.ap != null ? li.ap + " 个" : null, li.ap != null ? String(li.ap) : null);
+    if (li.intl != null) add("国际研究生", "Intl grad students", fmtN(li.intl));
+    if (li.tot != null) add("研究生总数", "Grad students total", fmtN(li.tot));
+  } else if (region === "ca") {
+    add("分组", "Group", li.tier === "famous" ? "知名大学" : "其他大学", li.tier === "famous" ? "Leading universities" : "Other universities");
+    if (li.lang === "fr") add("授课语言", "Teaching language", "法语授课为主", "Mainly French-taught");
+    if (li.prov) add("所在省", "Province", li.prov);
+  } else if (region === "uk") {
+    add("分组", "Group", li.tier === "g5" ? "G5 顶尖名校" : (li.tier === "other" ? "其他大学" : "罗素集团"), li.tier === "g5" ? "G5" : (li.tier === "other" ? "Other universities" : "Russell Group"));
+    if (li.reg) add("地区", "Region", ukRegLabel(li.reg));
+  } else if (region === "au") {
+    add("分组", "Group", li.tier === "go8" ? "八大名校" : "其他大学", li.tier === "go8" ? "Group of Eight" : "Other universities");
+    if (li.st) add("所在州", "State", auStateLabel(li.st));
+  } else if (region === "eu") {
+    add("国家", "Country", euCountryLabel(li.country));
+    var es = (DATA.eu && DATA.eu.schools && DATA.eu.schools[slug]) || null;
+    if (es) add("授课语言", "Teaching language", pick(es.teach_lang_cn, es.teach_lang_en));
+  } else if (region === "jp") {
+    add("分组", "Group", jpGroupLabel(li.grp));
+    add("地区", "Region", jpRegionLabel(li.area));
+  }
+  var lvlCn = level === "ug" ? "本科" : "研究生", lvlEn = level === "ug" ? "Undergraduate" : "Graduate";
+  var placeCn, placeEn;
+  if (region === "eu") {
+    placeCn = euCountryInfo(li.country).zh; placeEn = euCountryInfo(li.country).en;
+  } else {
+    placeCn = REGION_ZH[region]; placeEn = REGION_EN[region];
+  }
+  var cityCn = li.city || "", cityEn = li.city || "";
+  if (region === "us" && li.st) { cityCn = li.city + ", " + li.st; cityEn = cityCn; }
+  return {
+    slug: slug, nameCn: li.cn, nameEn: li.en,
+    metaCn: placeCn + " · " + cityCn + " · " + lvlCn,
+    metaEn: placeEn + " · " + cityEn + " · " + lvlEn,
+    photoUrl: li.photoUrl || li.photo || null,
+    facts: facts
+  };
+}
+function openShareCard(region, level, slug) {
+  var modal = $("cardmodal");
+  if (!modal || !window.CM || !CM.ready) { cmToast(L("分享卡功能正在载入…", "Share card is loading…")); return; }
+  var school = cmCardFacts(region, level, slug);
+  if (!school) { cmToast(L("暂时无法生成分享卡", "Share card unavailable for this school")); return; }
+  modal.innerHTML = '<div class="cardmodal-box">' +
+    '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><b>' + L("选校分享卡", "Share card") + '</b><button class="cl-mini" data-act="card-close">' + L("关闭", "Close") + '</button></div>' +
+    '<div id="cardcanvas-wrap"><div class="loading">' + L("正在生成…", "Generating…") + '</div></div>' +
+    '<div class="cl-add"><input id="card-note" type="text" maxlength="40" placeholder="' + L("写一句你的目标（可选，会印在卡上）", "One line about your goal (optional, printed on the card)") + '" value="' + esc(CM.getNote(region, level, slug)) + '"></div>' +
+    '<div class="btn-pair"><button class="btn-dark" data-act="card-refresh" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("更新卡片", "Update card") + '</button>' +
+    '<button class="btn-dark" data-act="card-share">' + L("分享 / 保存图片", "Share / Save image") + '</button></div>' +
+    '<p class="small dim" style="margin:10px 0 0;">' + L("卡片在本机生成：带你的对照结论、截止倒计时与清单进度；不含任何费用数字。", "Generated on this device with your check result, deadline countdown and checklist progress — never any fee figures.") + '</p></div>';
+  modal.style.display = "";
+  CM.renderCard(region, level, slug, school).then(function (canvas) {
+    var w = $("cardcanvas-wrap");
+    if (w && canvas) { w.innerHTML = ""; w.appendChild(canvas); }
+  }).catch(function () {
+    var w = $("cardcanvas-wrap");
+    if (w) w.innerHTML = '<div class="notice">' + L("生成失败，请重试。", "Generation failed — please retry.") + '</div>';
+  });
+}
+function closeShareCard() {
+  var modal = $("cardmodal");
+  if (modal) { modal.style.display = "none"; modal.innerHTML = ""; }
+}
+
+/* ---------------- 「我的」页（覆盖主脚本同名函数） ---------------- */
+function widgetPreviewHtml() {
+  var w = CMX.widget;
+  var h = "";
+  if (!w || (!w.next && !(w.upcoming && w.upcoming.length))) {
+    h += '<div class="widget-prev"><div style="font-weight:700;">' + L("留学罗盘 · 截止倒计时", "CompassMate · Deadline countdown") + '</div>' +
+      '<div style="margin-top:6px;color:#B2C4DB;">' + esc(en() ? w && w.emptyTextEn || "Save a school to start your countdown" : w && w.emptyTextCn || "收藏学校，开启申请季倒计时") + '</div></div>';
+    return h;
+  }
+  var nx = w.next;
+  h += '<div style="display:flex;gap:12px;flex-wrap:wrap;">';
+  h += '<div class="widget-prev" style="flex:1 1 150px;"><div class="small wp-gold">' + L("最近的截止", "Nearest deadline") + '</div>' +
+    '<div style="font-weight:700;margin-top:2px;">' + esc(en() ? nx.nameEn : nx.nameCn) + '</div>' +
+    '<div class="wp-days' + (nx.days != null && nx.days <= 7 ? " wp-red" : "") + '">' + esc(cmCountdown(nx.days)) + '</div>' +
+    '<div class="small" style="color:#B2C4DB;">' + esc(en() ? nx.labelEn : nx.labelCn) + ' · ' + esc(nx.date || nx.month || "") + '</div></div>';
+  h += '<div class="widget-prev" style="flex:2 1 220px;"><div class="small wp-gold">' + L("接下来三个截止", "Next three deadlines") + '</div>';
+  (w.upcoming || []).forEach(function (e) {
+    h += '<div style="display:flex;justify-content:space-between;gap:10px;margin-top:8px;"><span>' + esc(en() ? e.nameEn : e.nameCn) + ' · ' + esc(en() ? e.labelEn : e.labelCn) + '</span><b class="' + (e.days != null && e.days <= 7 ? "wp-red" : "") + '">' + esc(cmCountdown(e.days)) + '</b></div>';
+  });
+  h += '</div></div>';
+  return h;
+}
+function meHtml() {
+  var h = '<div class="wrap"><div style="text-align:center;padding-top:22px;">' +
+    '<img src="assets/logo.webp" alt="" width="64" height="64" style="border-radius:14px;">' +
+    '<h2 class="serif" style="margin:8px 0 0;font-size:24px;">' + L("关于留学罗盘", "About CompassMate") + '</h2>' +
+    '<p class="dim" style="margin:4px 0;">CompassMate</p>' +
+    '<p style="margin:6px 0 0;">' + L("世界那么大，选校不迷路", "Follow your compass, find your campus.") + '</p>' +
+    '<p class="dim small" style="margin:0;">' + L("Follow your compass, find your campus.", "世界那么大，选校不迷路") + '</p></div>';
+  h += '<h2 class="sec-title">' + L("语言", "Language") + '</h2><div style="display:flex;">' + langToggleHtml() + '</div>';
+  h += '<h2 class="sec-title">' + L("桌面小组件", "Home-screen widget") + '</h2><div class="card" style="padding:16px;">' +
+    '<p style="margin:0 0 12px;">' + L("把「截止倒计时」小组件放到主屏幕，随时看最近的申请截止：长按主屏幕空白处 → 点左上角「+」→ 搜索「留学罗盘」→ 选择小号（最近一个截止）或中号（接下来三个）添加。下面是按你当前收藏生成的预览。", "Put the Deadline Countdown widget on your home screen: long-press an empty area → tap “+” → search “CompassMate” → add the small (nearest deadline) or medium (next three) size. Preview below uses your current saved schools.") + '</p>' +
+    widgetPreviewHtml() + '</div>';
+  h += '<h2 class="sec-title">' + L("本地数据", "On-device data") + '</h2><div class="card" style="padding:16px;">' +
+    '<p style="margin:0;">' + L("收藏、申请清单、测算结论与提醒设置只保存在这台设备上，不上传服务器，卸载 App 即删除。", "Saved schools, checklists, check results and reminder settings live only on this device — never uploaded; deleting the app removes them.") + '</p>' +
+    '<p class="small dim" style="margin:8px 0 12px;">' + L("当前：收藏 " + CMX.favCount + " 所 · 申请清单 " + CMX.checklistCount + " 份", "Currently: " + CMX.favCount + " saved schools · " + CMX.checklistCount + " checklists") + '</p>' +
+    '<button class="btn-fav" data-act="clearlocal">' + L("清空本地数据", "Clear on-device data") + '</button></div>';
+  h += '<h2 class="sec-title">' + L("数据更新", "Data updates") + '</h2><div class="card" style="padding:16px;"><p style="margin:0;">' + L("数据截至 2026 年 11 月 27 日。学校数据会随版本持续更新。", "Data as of 27 November 2026. School data keeps being updated.") + '</p></div>';
+  h += '<h2 class="sec-title">' + L("反馈", "Feedback") + '</h2><div class="card" style="padding:16px;"><p style="margin:0;">' + L("有意见或发现数据问题，可发邮件到 shulan@muse.ai。", "For comments or data issues, email shulan@muse.ai.") + '</p></div>';
+  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div>';
+  return h;
+}
+
+/* ---------------- 上架版新增交互（独立委托，不改主分发器） ---------------- */
+document.addEventListener("click", function (e) {
+  var el = e.target.closest ? e.target.closest("[data-act]") : null;
+  if (!el) return;
+  var act = el.getAttribute("data-act");
+  var region = el.getAttribute("data-region"), level = el.getAttribute("data-level"), slug = el.getAttribute("data-slug");
+  if (act === "remind") {
+    if (!window.CM || !CM.ready) return;
+    var on = el.getAttribute("aria-checked") !== "true";
+    CM.setReminder(region, level, slug, on);
+  } else if (act === "caladd") {
+    if (!window.CM || !CM.ready) return;
+    CM.addToCalendar(region, level, slug).then(function (r) {
+      if (r && r.ok) cmToast(r.via === "download" ? L("日历文件已生成，打开即可导入日历", "Calendar file generated — open it to import") : L("已调起日历面板", "Calendar sheet opened"));
+      else cmToast(L("这所学校暂无可加入日历的截止日期", "No deadlines to add for this school"));
+    });
+  } else if (act === "sharecard") {
+    openShareCard(region, level, slug);
+  } else if (act === "checklist") {
+    openChecklist(region, level, slug);
+  } else if (act === "clback") {
+    if (S.clFrom && S.clFrom.view) { S.view = S.clFrom.view; }
+    else { S.view = null; S.tab = (S.clFrom && S.clFrom.tab) || "saved"; }
+    S.clFrom = null;
+    window.scrollTo(0, 0);
+    render();
+  } else if (act === "cl-toggle" || act === "cl-up" || act === "cl-down" || act === "cl-del" || act === "cl-edit") {
+    if (!window.CM || !CM.ready) return;
+    var id = el.getAttribute("data-id");
+    if (act === "cl-toggle") CM.clToggle(region, level, slug, id);
+    else if (act === "cl-up") CM.clMove(region, level, slug, id, -1);
+    else if (act === "cl-down") CM.clMove(region, level, slug, id, 1);
+    else if (act === "cl-del") {
+      if (window.confirm(L("删除这一项？", "Delete this item?"))) CM.clRemove(region, level, slug, id); else return;
+    } else if (act === "cl-edit") {
+      var cur = CM.clItemText(region, level, slug, id);
+      var nt = window.prompt(L("修改条目", "Edit item"), cur || "");
+      if (nt !== null && nt.trim()) CM.clRename(region, level, slug, id, nt.trim()); else return;
+    }
+    render();
+  } else if (act === "cl-add") {
+    if (!window.CM || !CM.ready) return;
+    var inp = $("cl-new");
+    if (inp && inp.value.trim()) { CM.clAdd(region, level, slug, inp.value.trim()); render(); }
+  } else if (act === "card-close") {
+    closeShareCard();
+  } else if (act === "card-refresh") {
+    var noteInp = $("card-note");
+    if (noteInp && window.CM && CM.ready) CM.setNote(region, level, slug, noteInp.value);
+    openShareCard(region, level, slug);
+  } else if (act === "card-share") {
+    if (!window.CM || !CM.ready) return;
+    CM.shareCurrentCard().then(function (r) {
+      if (r && r.ok) { cmToast(r.via === "download" ? L("卡片图片已保存到下载", "Card image downloaded") : L("已调起分享面板", "Share sheet opened")); closeShareCard(); }
+      else cmToast(L("分享失败，请重试", "Sharing failed — please retry"));
+    });
+  } else if (act === "clearlocal") {
+    if (!window.CM || !CM.ready) return;
+    if (window.confirm(L("清空这台设备上的全部收藏、清单与提醒设置？此操作不可恢复。", "Clear all saved schools, checklists and reminder settings on this device? This cannot be undone."))) {
+      CM.clearAll().then(function () { cmToast(L("本地数据已清空", "On-device data cleared")); render(); });
+    }
+  }
+});
+document.addEventListener("keydown", function (e) {
+  if (e.key !== "Enter") return;
+  var t = e.target;
+  if (t && t.id === "cl-new") {
+    var v = S.view;
+    if (v && v.type === "checklist" && t.value.trim() && window.CM && CM.ready) {
+      CM.clAdd(v.region, v.level, v.slug, t.value.trim());
+      render();
+    }
+  }
+});

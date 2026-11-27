@@ -1,0 +1,330 @@
+"use strict";
+/* ================================================================
+ * 上架版桥接层（模块脚本）：把 src-native/ 的 9 个逻辑模块接上前端。
+ * - window.CM：cm-ui.js 与主脚本调用的同步/异步门面；
+ * - window.CMX：渲染层缓存（首页申请季卡 / 申请季中心 / 小组件预览）；
+ * - 前端层级 'ug'/'grad' ↔ 存储层级 'undergrad'/'grad' 在此转换。
+ * 宿主（Capacitor 壳）不在时各插件调用按模块既有语义降级，不抛错。
+ * ================================================================ */
+import * as storage from "./native/storage.js";
+import * as deadlines from "./native/deadlines.js";
+import * as season from "./native/app-season.js";
+import * as reminders from "./native/reminders.js";
+import * as checklist from "./native/checklist.js";
+import * as shareCard from "./native/share-card.js";
+import * as widgetBridge from "./native/widget-bridge.js";
+
+var F2S = { ug: "undergrad", grad: "grad" };
+var S2F = { undergrad: "ug", grad: "grad" };
+
+var CMX = window.CMX || (window.CMX = {
+  ready: false, favs: [], seasonRows: [], summary: { empty: true },
+  remindMsg: {}, widget: null, favCount: 0, checklistCount: 0
+});
+CMX.remindMsg = CMX.remindMsg || {};
+
+function lang() { return (window.S && S.lang === "en") ? "en" : "cn"; }
+function keyOf(region, level, slug) { return region + ":" + level + ":" + slug; }
+function sLevel(level) { return F2S[level] || level; }
+function schoolKeyOf(level, slug) { return storage.schoolKey(slug, sLevel(level)); }
+
+function lightOf(region, level, slug) {
+  return (typeof window.lightBySlug === "function") ? window.lightBySlug(region, level, slug) : null;
+}
+function dateText(e) {
+  if (!e) return "";
+  if (e.date) return e.date.replace(/-/g, "/");
+  if (e.month) return e.month.replace("-", "/");
+  return "";
+}
+function slimEvent(e) {
+  if (!e) return null;
+  return {
+    labelCn: e.labelCn, labelEn: e.labelEn,
+    date: e.date || null, month: e.month || null, monthOnly: !!e.monthOnly,
+    entryTerm: e.entryTerm || "", dateText: dateText(e),
+    days: deadlines.daysUntil(e)
+  };
+}
+function frontFav(f) {
+  return {
+    region: f.region, level: S2F[f.level] || f.level, slug: f.slug,
+    nameCn: f.nameCn, nameEn: f.nameEn, country: f.country
+  };
+}
+function favRecord(region, level, slug) {
+  var lvl = sLevel(level);
+  var favs = storage.getFavorites();
+  for (var i = 0; i < favs.length; i++) {
+    if (favs[i].slug === slug && favs[i].level === lvl) return favs[i];
+  }
+  var li = lightOf(region, level, slug);
+  if (!li) return { slug: slug, level: lvl, region: region, nameCn: slug, nameEn: slug };
+  return {
+    slug: slug, level: lvl, region: region,
+    country: li.country ? String(li.country).toUpperCase() : undefined,
+    nameCn: li.cn, nameEn: li.en
+  };
+}
+
+/* 模板附加标签：按学校类型命中 native-features-prep.md §2 的条件 */
+function extrasFor(region, level, slug, li) {
+  var extras = [];
+  if (region === "us" && level === "ug" && li && li.cat === "艺术院校") extras.push("art");
+  if (region === "uk" && level === "ug" && (slug === "uk-oxford" || slug === "uk-cambridge")) extras.push("oxbridge-med");
+  if (region === "jp" && level === "grad" && slug === "jp-kyoto") extras.push("aao");
+  return extras;
+}
+function metaFor(region, level, slug) {
+  var li = lightOf(region, level, slug);
+  return {
+    slug: slug, level: sLevel(level), region: region,
+    country: li && li.country ? String(li.country).toUpperCase() : undefined,
+    extras: extrasFor(region, level, slug, li)
+  };
+}
+
+/* ---------------- CMX 缓存重算 ---------------- */
+function recompute() {
+  var table = deadlines.getDeadlineTable();
+  var favs = storage.getFavorites();
+  /* 同步主脚本的会话收藏缓存（收藏钮状态、收藏数徽标都读它） */
+  if (window.S && S.favs) {
+    Object.keys(S.favs).forEach(function (k) { delete S.favs[k]; });
+    favs.forEach(function (f) {
+      S.favs[f.region + ":" + (S2F[f.level] || f.level) + ":" + f.slug] =
+        { region: f.region, level: S2F[f.level] || f.level, slug: f.slug, cn: f.nameCn, en: f.nameEn };
+    });
+  }
+  var sorted = season.sortFavoritesForSeason(favs, table);
+  CMX.seasonRows = sorted.map(function (r) {
+    var cl = storage.getChecklist(storage.schoolKey(r.favorite.slug, r.favorite.level));
+    return {
+      fav: frontFav(r.favorite),
+      next: slimEvent(r.nextEvent),
+      days: r.days,
+      progress: season.checklistProgress(cl)
+    };
+  });
+  var sum = season.seasonSummary(favs, storage.getAllChecklists(), table);
+  if (sum.empty) {
+    CMX.summary = { empty: true };
+  } else {
+    var nx = sum.nextEvent ? Object.assign(slimEvent(sum.nextEvent), { nameCn: sum.nextEvent.nameCn, nameEn: sum.nextEvent.nameEn }) : null;
+    CMX.summary = {
+      empty: false, nextEvent: nx, daysToNext: sum.daysToNext,
+      checklistDone: sum.checklistDone, checklistTotal: sum.checklistTotal
+    };
+  }
+  CMX.favs = favs.map(frontFav);
+  CMX.favCount = favs.length;
+  CMX.checklistCount = Object.keys(storage.getAllChecklists()).length;
+  try { CMX.widget = widgetBridge.currentWidgetPayload(table); } catch (e) { CMX.widget = null; }
+}
+
+/* ---------------- 分享卡最近一次渲染（供分享按钮复用） ---------------- */
+var lastCard = null;
+function personalFor(region, level, slug) {
+  var lvl = sLevel(level), key = storage.schoolKey(slug, lvl);
+  var nx = deadlines.nextEventFor(slug, lvl);
+  var cl = storage.getChecklist(key);
+  var prog = season.checklistProgress(cl);
+  return {
+    isFavorite: storage.isFavorite(slug, lvl),
+    assessment: storage.getAssessment(key),
+    daysToDeadline: nx ? deadlines.daysUntil(nx) : null,
+    checklist: prog && prog.total ? { done: prog.done, total: prog.total } : null,
+    note: storage.getNote(key)
+  };
+}
+
+/* ---------------- window.CM 门面 ---------------- */
+var CM = {
+  ready: false,
+
+  isFav: function (region, level, slug) { return storage.isFavorite(slug, sLevel(level)); },
+  checklistExists: function (region, level, slug) {
+    return !!storage.getChecklist(schoolKeyOf(level, slug));
+  },
+  addFavorite: function (region, level, slug) {
+    var li = lightOf(region, level, slug);
+    if (!li) return { ok: false };
+    storage.addFavorite({
+      slug: slug, level: sLevel(level), region: region,
+      country: li.country ? String(li.country).toUpperCase() : undefined,
+      nameCn: li.cn, nameEn: li.en
+    });
+    recompute();
+    widgetBridge.refreshWidget().catch(function () {});
+    return { ok: true, hasEvents: deadlines.eventsForSchool(slug, sLevel(level)).length > 0 };
+  },
+  removeFavorite: function (region, level, slug) {
+    var lvl = sLevel(level), key = storage.schoolKey(slug, lvl);
+    storage.removeFavorite(slug, lvl);
+    checklist.removeChecklistForSchool(slug, lvl); /* 连带删清单（UI 已二次确认） */
+    storage.setReminderEnabled(key, false);
+    reminders.cancelSchoolReminders(key).catch(function () {});
+    recompute();
+    widgetBridge.refreshWidget().catch(function () {});
+    return { ok: true };
+  },
+
+  nextEvent: function (region, level, slug) {
+    return slimEvent(deadlines.nextEventFor(slug, sLevel(level)));
+  },
+  reminderOn: function (region, level, slug) {
+    return storage.isReminderEnabled(schoolKeyOf(level, slug));
+  },
+  setReminder: async function (region, level, slug, on) {
+    var lvl = sLevel(level), key = storage.schoolKey(slug, lvl);
+    var uiKey = keyOf(region, level, slug);
+    var fav = favRecord(region, level, slug);
+    if (!on) {
+      storage.setReminderEnabled(key, false);
+      delete CMX.remindMsg[uiKey];
+      await reminders.cancelSchoolReminders(key).catch(function () {});
+      recompute();
+      if (window.render) render();
+      return { ok: true, scheduled: 0 };
+    }
+    storage.setReminderEnabled(key, true);
+    var res = null, err = null;
+    try { res = await reminders.scheduleSchoolReminders(fav, lang()); } catch (e) { err = e; }
+    if (err || !res) {
+      CMX.remindMsg[uiKey] = lang() === "en"
+        ? "Reminder setting saved; system notifications are unavailable in this environment."
+        : "提醒已开启并保存；当前环境无法注册系统通知。";
+    } else if (res.permissionDenied) {
+      storage.setReminderEnabled(key, false);
+      CMX.remindMsg[uiKey] = lang() === "en"
+        ? "Notification permission was denied — enable it in system Settings to receive reminders."
+        : "通知权限被拒绝，请在系统「设置」里允许通知后再开启。";
+    } else if (res.pluginMissing) {
+      CMX.remindMsg[uiKey] = lang() === "en"
+        ? "Reminder setting saved; it will take effect in the app shell."
+        : "提醒已开启并保存，将在 App 内生效。";
+    } else {
+      CMX.remindMsg[uiKey] = lang() === "en"
+        ? ("Scheduled " + res.scheduled + " reminder(s).")
+        : ("已安排 " + res.scheduled + " 条提醒。");
+    }
+    recompute();
+    if (window.render) render();
+    return res || { ok: false };
+  },
+  addToCalendar: function (region, level, slug) {
+    return reminders.addToCalendar(favRecord(region, level, slug));
+  },
+
+  ensureChecklist: function (region, level, slug) {
+    return checklist.getOrCreateChecklist(metaFor(region, level, slug));
+  },
+  getChecklistView: function (region, level, slug) {
+    var cl = checklist.getOrCreateChecklist(metaFor(region, level, slug));
+    var li = lightOf(region, level, slug);
+    var nx = deadlines.nextEventFor(slug, sLevel(level));
+    return {
+      nameCn: li ? li.cn : slug, nameEn: li ? li.en : slug,
+      checklist: cl, progress: season.checklistProgress(cl),
+      next: slimEvent(nx), days: nx ? deadlines.daysUntil(nx) : null
+    };
+  },
+  progressOrNull: function (region, level, slug) {
+    var cl = storage.getChecklist(schoolKeyOf(level, slug));
+    if (!cl) return null;
+    var p = season.checklistProgress(cl);
+    return p && p.total ? p : null;
+  },
+  clToggle: function (region, level, slug, id) { checklist.toggleItem(schoolKeyOf(level, slug), id); recompute(); },
+  clAdd: function (region, level, slug, text) { checklist.addItem(schoolKeyOf(level, slug), text); recompute(); },
+  clRename: function (region, level, slug, id, text) { checklist.renameItem(schoolKeyOf(level, slug), id, text); recompute(); },
+  clRemove: function (region, level, slug, id) { checklist.removeItem(schoolKeyOf(level, slug), id); recompute(); },
+  clMove: function (region, level, slug, id, delta) {
+    var key = schoolKeyOf(level, slug);
+    var cl = storage.getChecklist(key);
+    if (!cl) return;
+    var idx = cl.items.findIndex(function (it) { return it.id === id; });
+    if (idx < 0) return;
+    var to = Math.max(0, Math.min(cl.items.length - 1, idx + delta));
+    checklist.moveItem(key, id, to);
+    recompute();
+  },
+  clItemText: function (region, level, slug, id) {
+    var cl = storage.getChecklist(schoolKeyOf(level, slug));
+    if (!cl) return "";
+    var it = cl.items.find(function (x) { return x.id === id; });
+    return it ? it.text : "";
+  },
+
+  saveAssessment: function (region, level, slug, verdict, labelCn, labelEn) {
+    storage.setAssessment(schoolKeyOf(level, slug), { verdict: verdict, labelCn: labelCn, labelEn: labelEn });
+    recompute();
+  },
+  getNote: function (region, level, slug) { return storage.getNote(schoolKeyOf(level, slug)); },
+  setNote: function (region, level, slug, text) { storage.setNote(schoolKeyOf(level, slug), text); },
+
+  renderCard: async function (region, level, slug, school) {
+    var personal = personalFor(region, level, slug);
+    var canvas = await shareCard.renderShareCard(school, personal, { lang: lang() });
+    lastCard = { canvas: canvas, school: school, personal: personal };
+    return canvas;
+  },
+  shareCurrentCard: function () {
+    if (!lastCard) return Promise.resolve({ ok: false });
+    return shareCard.shareCardImage(lastCard.canvas, lastCard.school, lastCard.personal, { lang: lang() });
+  },
+
+  clearAll: async function () {
+    var favs = storage.getFavorites();
+    for (var i = 0; i < favs.length; i++) {
+      var key = storage.schoolKey(favs[i].slug, favs[i].level);
+      if (storage.isReminderEnabled(key)) {
+        await reminders.cancelSchoolReminders(key).catch(function () {});
+      }
+    }
+    storage.clearAllLocalData();
+    CMX.remindMsg = {};
+    recompute();
+    widgetBridge.refreshWidget().catch(function () {});
+    return { ok: true };
+  },
+
+  /* 验证/调试出口：本地走查脚本用它断言逻辑层记录 */
+  debug: {
+    storage: storage, deadlines: deadlines, season: season,
+    reminders: reminders, checklist: checklist, shareCard: shareCard,
+    widgetBridge: widgetBridge, recompute: recompute, personalFor: personalFor
+  }
+};
+window.CM = CM;
+
+/* ---------------- 初始化 ---------------- */
+async function init() {
+  try { await deadlines.loadDeadlineTable(""); } catch (e) { /* 表缺失时各功能区自然为空 */ }
+  recompute();
+  CM.ready = true;
+  CMX.ready = true;
+  if (window.render) render();
+  reminders.rescheduleAll(lang()).catch(function () {});
+  widgetBridge.refreshWidget().catch(function () {});
+  reminders.onAppResumeReschedule(function () {
+    reminders.rescheduleAll(lang()).catch(function () {});
+    widgetBridge.refreshWidget().catch(function () {});
+    recompute();
+    if (window.render) render();
+  }).catch(function () {});
+  reminders.onNotificationTap(function (extra) {
+    if (!extra || !extra.slug || !extra.level) return;
+    var favs = storage.getFavorites();
+    for (var i = 0; i < favs.length; i++) {
+      if (favs[i].slug === extra.slug && favs[i].level === extra.level) {
+        if (typeof window.openSchool === "function") {
+          openSchool(favs[i].region, S2F[favs[i].level] || favs[i].level, favs[i].slug);
+        }
+        return;
+      }
+    }
+  }).catch(function () {});
+  document.dispatchEvent(new CustomEvent("cmready"));
+}
+init();
