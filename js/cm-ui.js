@@ -316,7 +316,7 @@ function featureGuideHtml() {
     guideRowHtml(L("选校分享卡", "Share card"),
       L("在学校详情页点「生成分享卡」，学校照片与关键数字会做成一张图片，可保存下来或发给家人。", "Tap “Share card” on a school's detail page — its photo and key figures become one image you can save or send to family.")) +
     guideRowHtml(L("桌面小组件", "Home-screen widget"),
-      L("把最近的申请截止倒计时放到手机主屏幕。添加方法：长按主屏幕空白处 → 点「添加小组件」→ 选「留学罗盘 / CompassMate」。", "Puts your nearest deadline countdown on the home screen. To add: long-press an empty area of the home screen → tap “Add Widget” → choose “CompassMate”.")) +
+      L("把最近的申请截止倒计时放到手机主屏幕。需先收藏学校才有倒计时，没收藏时只显示提示文字。添加方法：长按主屏幕空白处 → 点「添加小组件」→ 选「留学罗盘 / CompassMate」。", "Puts your nearest deadline countdown on the home screen. Save a school first — without one it only shows a hint. To add: long-press an empty area of the home screen → tap “Add Widget” → choose “CompassMate”.")) +
     '</div>';
 }
 
@@ -351,7 +351,7 @@ function meHtml() {
   h += featureGuideHtml();
   h += '<h2 class="sec-title">' + L("语言", "Language") + '</h2><div style="display:flex;">' + langToggleHtml() + '</div>';
   h += '<h2 class="sec-title">' + L("桌面小组件", "Home-screen widget") + '</h2><div class="card" style="padding:16px;">' +
-    '<p style="margin:0 0 12px;">' + L("把「截止倒计时」小组件放到主屏幕，随时看最近的申请截止：长按主屏幕空白处 → 点左上角「+」→ 搜索「留学罗盘」→ 选择小号（最近一个截止）或中号（接下来三个）添加。下面是按你当前收藏生成的预览。", "Put the Deadline Countdown widget on your home screen: long-press an empty area → tap “+” → search “CompassMate” → add the small (nearest deadline) or medium (next three) size. Preview below uses your current saved schools.") + '</p>' +
+    '<p style="margin:0 0 12px;">' + L("把「截止倒计时」小组件放到主屏幕，随时看最近的申请截止：长按主屏幕空白处 → 点左上角「+」→ 搜索「留学罗盘」→ 选择小号（最近一个截止）或中号（接下来三个）添加。需先收藏学校才有倒计时，没收藏时组件只显示提示文字。下面是按你当前收藏生成的预览。", "Put the Deadline Countdown widget on your home screen: long-press an empty area → tap “+” → search “CompassMate” → add the small (nearest deadline) or medium (next three) size. Save a school first for a live countdown — without one the widget only shows a hint. Preview below uses your current saved schools.") + '</p>' +
     widgetPreviewHtml() + '</div>';
   h += '<h2 class="sec-title">' + L("本地数据", "On-device data") + '</h2><div class="card" style="padding:16px;">' +
     '<p style="margin:0;">' + L("收藏、申请清单、测算结论与提醒设置只保存在这台设备上，不上传服务器，卸载 App 即删除。", "Saved schools, checklists, check results and reminder settings live only on this device — never uploaded; deleting the app removes them.") + '</p>' +
