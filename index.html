@@ -14,6 +14,7 @@
         --text: #1d2735; --dim: #68707e; --border: #e3ddcf;
         --accent: #16283f; --fill: #16283f; --fill-text: #ffffff;
         --red: #b5342a; --gold: #a97f2c; --green: #2e7d4f;
+        --sel-bg: #c9a227; --sel-text: #16283f; --sel-tint: rgba(201,162,39,.16);
         --radius: 12px;
       }
       @media (prefers-color-scheme: dark) {
@@ -21,6 +22,7 @@
           --bg: #10151d; --surface: #1a2230; --surface2: #232e40;
           --text: #ece7db; --dim: #9aa3b2; --border: #2e3a4e;
           --accent: #d8c58f; --fill: #2a3c5a; --red: #e0786d; --gold: #c9a44f; --green: #7fc79b;
+          --sel-bg: #c9a227; --sel-text: #16283f; --sel-tint: rgba(201,162,39,.22);
         }
       }
       * { box-sizing: border-box; }
@@ -80,20 +82,25 @@
         font-size: 16px; font-weight: 700; min-height: 48px;
       }
       /* chips / switchers */
+      /* 统一选中态（构建 2 第三组·选中态醒目化）：全 App 所有单选/多选胶囊与
+         分段控件（.chip / .seg / .lang-toggle / .ccard）的选中态一律品牌金
+         ——金底（--sel-bg #c9a227）+ 深藏青字（--sel-text），深浅两主题同值、
+         对比约 6.1:1。旧样式用 --fill（深色主题仅比底色略亮的藏青），选中与
+         未选几乎看不出区别（Lan 2026-11-27 真机点名地区/学段/分类三处）。 */
       .chips { display: flex; flex-wrap: wrap; gap: 8px; }
       .chip {
         border: 1.5px solid var(--border); background: var(--surface); color: var(--text);
         border-radius: 999px; padding: 8px 16px; font-size: 15px; min-height: 40px;
         display: inline-flex; align-items: center; gap: 6px;
       }
-      .chip.on { background: var(--fill); color: var(--fill-text); border-color: var(--fill); font-weight: 700; }
+      .chip.on { background: var(--sel-bg); color: var(--sel-text); border-color: var(--sel-bg); font-weight: 700; }
       .chip .soon { font-size: 12px; color: var(--gold); font-weight: 700; }
-      .chip.on .soon { color: var(--gold); }
+      .chip.on .soon { color: var(--sel-text); }
       .switch-label { font-size: 13px; color: var(--dim); margin: 8px 0 6px; font-weight: 700; letter-spacing: .04em; }
       /* language toggle */
       .lang-toggle { display: inline-flex; align-items: center; gap: 4px; border: 2px solid var(--accent); background: var(--surface); border-radius: 999px; padding: 4px; }
       .lang-toggle button { border-radius: 999px; padding: 6px 20px; font-size: 16px; font-weight: 700; color: var(--dim); min-height: 40px; }
-      .lang-toggle button.on { background: var(--fill); color: var(--fill-text); }
+      .lang-toggle button.on { background: var(--sel-bg); color: var(--sel-text); }
       /* search bar (shared SearchBar) */
       .searchbar {
         display: flex; align-items: stretch; gap: 8px; border: 3px solid var(--accent);
@@ -170,7 +177,7 @@
       }
       .seg { display: flex; flex-wrap: wrap; gap: 8px; }
       .seg button { border: 1.5px solid var(--border); background: var(--surface); border-radius: 10px; padding: 9px 16px; font-size: 15px; min-height: 44px; }
-      .seg button.on { background: var(--fill); color: var(--fill-text); border-color: var(--fill); font-weight: 700; }
+      .seg button.on { background: var(--sel-bg); color: var(--sel-text); border-color: var(--sel-bg); font-weight: 700; }
       /* verdicts & bands */
       .v-met { color: var(--green); font-weight: 700; }
       .v-edge { color: var(--gold); font-weight: 700; }
@@ -185,8 +192,7 @@
         display: flex; justify-content: space-around;
       }
       .bottomnav button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0 7px; font-size: 12px; color: var(--dim); min-height: 56px; }
-      .bottomnav button.on { color: var(--accent); font-weight: 700; }
-      @media (prefers-color-scheme: dark) { .bottomnav button.on { color: var(--gold); } }
+      .bottomnav button.on { color: var(--gold); font-weight: 700; }
       .bottomnav svg { width: 23px; height: 23px; }
       .ai-note { border: 1px dashed var(--border); border-radius: var(--radius); padding: 14px 16px; color: var(--dim); font-size: 15px; background: var(--surface); margin: 18px 0; }
       .notice { background: var(--surface2); border-radius: var(--radius); padding: 14px 16px; font-size: 14px; }
@@ -211,7 +217,7 @@
       .country-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
       @media (min-width: 720px) { .country-grid { grid-template-columns: repeat(3, 1fr); } }
       .ccard { border: 1.5px solid var(--border); background: var(--surface); border-radius: var(--radius); padding: 12px 14px; text-align: left; width: 100%; }
-      .ccard.on { border: 2px solid var(--accent); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+      .ccard.on { border: 2px solid var(--sel-bg); background: var(--sel-tint); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
       .ccard .cn-name { font-family: "Noto Serif SC", "Songti SC", serif; font-size: 17px; font-weight: 700; display: block; }
       .ccard .cn-tag { font-size: 12px; color: var(--dim); display: block; margin-top: 3px; line-height: 1.45; }
       .ccard .sel { color: var(--red); font-size: 12px; font-weight: 700; margin-left: 8px; }
