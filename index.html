@@ -347,6 +347,7 @@ var S={
   q:{}, filt:{}, sort:{},
   gradTab:"school", disc:"all", majorQ:"", majorDone:false,
   calcPin:null, pinRegion:null, calcFrom:null,
+  thrPin:null, thrPinRegion:null,
   thrSys:{ca:"ib",uk:"alevel",au:"alevel"}, thrScore:{}, jpScore:null,
   euCountry:"de", euCalcSys:"gaokao", euCalcScore:null,
   est:null, estInput:{},
@@ -1398,7 +1399,7 @@ function regionDetailHtml(region,slug){
   if(li.lang==="fr") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("法语授课为主","Mainly French-taught")+'</span></p>';
   if(region==="uk"&&li.reg==="scotland") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("苏格兰 · 荣誉学位通常四年制","Scotland · 4-year honours degree")+'</span></p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("输入你的成绩，逐校对照各校官网公布的门槛。是对照门槛，不是录取概率。","Enter your score and compare it with each school's officially published threshold. A threshold check, not an admission probability.")+'</p><button class="btn-dark" data-act="gocalc">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
+  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("输入你的成绩，逐校对照各校官网公布的门槛。是对照门槛，不是录取概率。","Enter your score and compare it with each school's officially published threshold. A threshold check, not an admission probability.")+'</p><button class="btn-dark" data-act="thrfor" data-region="'+region+'" data-slug="'+slug+'">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
   
   /* overview */
   var ov="";
@@ -1464,7 +1465,7 @@ function euDetailHtml(slug){
   /* teaching language: prominent, right under the name */
   if(pick(s.teach_lang_cn,s.teach_lang_en)) h+='<div class="teachbox"><div class="tk">'+L("授课语言","TEACHING LANGUAGE")+'</div><div class="tv">'+esc(pick(s.teach_lang_cn,s.teach_lang_en))+'</div></div>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("该国有公布数值门槛的，输入你的高考百分比（爱尔兰可另输高中均分）逐校对照。是门槛对照，不是录取概率；欧洲多数学校按专业或逐份材料审核。","Where this country publishes a numeric threshold for Chinese applicants, enter your Gaokao percentage (or senior-high average for Ireland) to check it. A threshold check, not an admission probability — most European schools assess applications program by program or dossier by dossier.")+'</p><button class="btn-dark" data-act="gocalc">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
+  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("该国有公布数值门槛的，输入你的高考百分比（爱尔兰可另输高中均分）逐校对照。是门槛对照，不是录取概率；欧洲多数学校按专业或逐份材料审核。","Where this country publishes a numeric threshold for Chinese applicants, enter your Gaokao percentage (or senior-high average for Ireland) to check it. A threshold check, not an admission probability — most European schools assess applications program by program or dossier by dossier.")+'</p><button class="btn-dark" data-act="thrfor" data-region="eu" data-slug="'+slug+'">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
   
   if(pick(s.intl_cn,s.intl_en)) h+='<h2 class="sec-title">'+L("学校概况","Overview")+'</h2><div class="card" style="padding:6px 16px;">'+gradField(L("国际学生","International students"),pick(s.intl_cn,s.intl_en))+'</div>';
   /* majors：先攒成字符串，输出位置在截止/提醒与申请季之后（§25 板块顺序统一，与美国页一致） */
@@ -1523,7 +1524,7 @@ function jpDetailHtml(slug){
   h+=detailPhotoHtml(li);
   h+='<h1 class="serif" style="font-size:27px;margin:16px 0 2px;">'+esc(name)+'</h1><p class="dim" style="margin:0;">'+esc(sub)+' · '+esc(s.name_jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(s.group_key))+' · '+esc(jpRegionLabel(s.region_key))+'</p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的 EJU 门槛","Check this school's EJU bases")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("这所学校有学部公布了 EJU 数字口径的，输入你的 EJU 日语分数逐学部对照。是门槛对照，不是录取概率；校内考、面试与英语要求同样要满足。","Where this school's faculties publish a numeric EJU score basis, enter your EJU Japanese score to check them faculty by faculty. A threshold check, not an admission probability — the school's own exams, interviews and English requirements also apply.")+'</p><button class="btn-dark" data-act="gocalc">'+L("去测算页做 EJU 门槛对照","Go to the EJU Threshold Check")+'</button></div>';
+  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的 EJU 门槛","Check this school's EJU bases")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("这所学校有学部公布了 EJU 数字口径的，输入你的 EJU 日语分数逐学部对照。是门槛对照，不是录取概率；校内考、面试与英语要求同样要满足。","Where this school's faculties publish a numeric EJU score basis, enter your EJU Japanese score to check them faculty by faculty. A threshold check, not an admission probability — the school's own exams, interviews and English requirements also apply.")+'</p><button class="btn-dark" data-act="thrfor" data-region="jp" data-slug="'+slug+'">'+L("去测算页做 EJU 门槛对照","Go to the EJU Threshold Check")+'</button></div>';
   
   /* overview */
   var ov=gradField(L("建校","Founded"),s.founded?(en()?String(s.founded):s.founded+" 年"):"")+
@@ -1771,6 +1772,47 @@ function renderEstResults(){
   h+='<p class="small dim" style="margin-top:14px;">'+L("结果是估算，不是录取承诺；很多学校国际生录取率低于整体，算出的概率请往下打折看。艺术院校看作品集 / 试演、三所军校只招美国公民，不做概率测算（在结果末尾单独列出）。","Results are estimates, not admission promises; many schools admit international students at rates below their overall rate, so discount the figures. Arts schools (portfolio/audition) and the three federal academies (US citizens only) get no probability and are listed separately at the end.")+'</p>';
   zone.innerHTML=h;
 }
+/* §27 门槛对照来源校聚焦（Lan 2026-11-27 真机发现，规则与 §21 美国测算置顶同构）：
+   从学校详情页经 thrfor 进入时带入来源学校——对照页锁定该校地区（欧洲连国家一并
+   锁定、不再摆「先选国家」步），出结果时先展开来源学校的对照结论，其余学校按既有
+   判定档位收进共用展开条；从底部「测算」页签进入（nav）不带聚焦、保持全量流程。 */
+function thrPinActive(region){ return !!(S.thrPin&&S.thrPinRegion===region&&S.region===region&&S.level==="ug"); }
+var THRBAND_PREFIXES=["thrband:","euband:","jpband:"];
+function clearThrBands(){ Object.keys(S.expanded).forEach(function(k){ if(THRBAND_PREFIXES.some(function(p){return k.indexOf(p)===0;})) delete S.expanded[k]; }); }
+function clearThrPin(){ S.thrPin=null; S.thrPinRegion=null; }
+function thrPinNoticeHtml(region){
+  var li=lightBySlug(region,"ug",S.thrPin); if(!li) return "";
+  var where=(region==="eu"&&li.country)?euCountryLabel(li.country)+" · ":"";
+  return '<p class="notice" style="margin-bottom:12px;">'+L("你正在看的学校：","The school you were viewing: ")+esc(where)+esc(en()?li.en:li.cn)+L("（对照结果会先展开这所学校）"," (its result is expanded first)")+'<button class="btn-fav" style="margin-left:10px;" data-act="thrunpin">'+L("取消聚焦","Unfocus")+'</button></p>';
+}
+function thrPinHeadHtml(){
+  return '<h3 class="sub-title">'+L("你正在看的学校","The school you were viewing")+'</h3>';
+}
+/* §27 文本去重（Lan 2026-11-27 同轮追加）：对照结果集内逐字重复的 text/note
+   （如德国 10 校共用同一段通用规则与口径注记）只在结果区顶部展示一次，各校卡
+   不再重复挂；与共用文本不同的学校保留自己的文本在卡内。通用规则：取结果集
+   内出现 ≥2 次且为唯一众数的展示文本上提；并列众数不提（保守）。详情页不动。 */
+function commonTextOf(rows,get){
+  var freq={},best=null,bestN=0,tie=false;
+  rows.forEach(function(r){ var v=get(r); if(v) freq[v]=(freq[v]||0)+1; });
+  Object.keys(freq).forEach(function(k){ if(freq[k]>bestN){bestN=freq[k];best=k;tie=false;} else if(freq[k]===bestN){tie=true;} });
+  return (best&&bestN>=2&&!tie)?best:null;
+}
+function sharedBlockHtml(text,note,thrStyle){
+  if(!text&&!note) return "";
+  var h='<div class="card" style="padding:12px 16px;margin-bottom:14px;"><div style="font-weight:700;">'+L("通用规则与口径","Shared rules & basis")+' <span class="small dim" style="font-weight:400;">'+L("（各校相同，只列一次）","(identical for every school — shown once)")+'</span></div>';
+  if(thrStyle){
+    if(note) h+='<div class="small dim" style="margin-top:4px;">'+nl(note)+'</div>';
+    if(text) h+='<details class="thr-text"><summary>'+L("门槛原文","Original wording")+'</summary><div class="prose small">'+nl(text)+'</div></details>';
+  } else {
+    if(text) h+='<div class="prose small" style="margin-top:4px;">'+nl(text)+'</div>';
+    if(note) h+='<div class="small dim" style="margin-top:4px;">'+L("口径注记：","Basis note: ")+nl(note)+'</div>';
+  }
+  return h+'</div>';
+}
+function thrPinEmptyHtml(){
+  return '<div class="notice">'+L("这所学校没有对当前口径公布可对照的门槛行；下面是全部学校的对照结果（按档收起，点开看）。","This school publishes no threshold row for the current basis; the full results are below, collapsed by band.")+'</div>';
+}
 /* threshold compare */
 function thrVerdict(region,t,sys,score){
   var numericStatus=region==="ca"?"numeric":"range";
@@ -1800,18 +1842,39 @@ function runThreshold(region){
   });
   rows.sort(function(a,b){return rank[a.v]-rank[b.v]||((order[a.slug]==null?999:order[a.slug])-(order[b.slug]==null?999:order[b.slug]));});
   if(window.CM){ var seen={}; rows.forEach(function(r){ if(r.v!=="na"&&!seen[r.slug]){ seen[r.slug]=1; CM.saveAssessment(region,"ug",r.slug,r.v,{"met":"达到门槛","edge":"门槛边缘","below":"低于门槛"}[r.v],{"met":"Met","edge":"Edge","below":"Below"}[r.v]); } }); }
-  var h="";
+  /* §27 去重：结果集内共用的 text/note 上提到顶部共用块，卡内不再重复 */
+  var sharedText=commonTextOf(rows,function(r){return pick(r.t.text_cn,r.t.text_en);});
+  var sharedNote=commonTextOf(rows,function(r){return pick(r.t.note_cn,r.t.note_en);});
+  function thrCardHtml(r,showVerdict){
+    var li=lightBySlug(region,"ug",r.slug);
+    var note=pick(r.t.note_cn,r.t.note_en), text=pick(r.t.text_cn,r.t.text_en);
+    return '<div class="card" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="'+region+'" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
+      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"dim")+'">'+thrVerdictLabel(region,r.v)+'</span>':"")+
+      '<div style="font-size:15px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>'+
+      (note&&note!==sharedNote?'<div class="small dim">'+nl(note)+'</div>':"")+
+      (text&&text!==sharedText?'<details class="thr-text"><summary>'+L("门槛原文","Original wording")+'</summary><div class="prose small">'+nl(text)+'</div></details>':"")+'</div>';
+  }
+  /* §27 聚焦分流：来源校行先展开（带判定标签），其余按档收进共用展开条；
+     无聚焦时保持原全清单分组展开，一字不变。 */
+  var pinMode=thrPinActive(region);
+  var pinRows=pinMode?rows.filter(function(r){return r.slug===S.thrPin;}):[];
+  var rest=pinMode?rows.filter(function(r){return r.slug!==S.thrPin;}):rows;
+  var h=sharedBlockHtml(sharedText,sharedNote,true);
+  if(pinMode){
+    h+=thrPinHeadHtml();
+    if(pinRows.length) pinRows.forEach(function(r){ h+=thrCardHtml(r,true); });
+    else h+=thrPinEmptyHtml();
+  }
   ["met","edge","below","na"].forEach(function(v){
-    var grp=rows.filter(function(r){return r.v===v;});
+    var grp=rest.filter(function(r){return r.v===v;});
     if(!grp.length) return;
-    h+='<h3 class="sub-title" style="margin-top:20px;"><span class="'+(v==="met"?"v-met":v==="edge"?"v-edge":v==="below"?"v-below":"dim")+'">'+thrVerdictLabel(region,v)+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>';
-    grp.forEach(function(r){
-      var li=lightBySlug(region,"ug",r.slug);
-      h+='<div class="card" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="'+region+'" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
-        '<div style="font-size:15px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>'+
-        (pick(r.t.note_cn,r.t.note_en)?'<div class="small dim">'+nl(pick(r.t.note_cn,r.t.note_en))+'</div>':"")+
-        (pick(r.t.text_cn,r.t.text_en)?'<details class="thr-text"><summary>'+L("门槛原文","Original wording")+'</summary><div class="prose small">'+nl(pick(r.t.text_cn,r.t.text_en))+'</div></details>':"")+'</div>';
-    });
+    var cards=""; grp.forEach(function(r){ cards+=thrCardHtml(r,false); });
+    if(pinMode){
+      var bid="thrband:"+region+":"+v;
+      h+='<div style="margin-top:14px;">'+expandBarHtml(bid,thrVerdictLabel(region,v),L("共 "+grp.length+" 所",grp.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
+    } else {
+      h+='<h3 class="sub-title" style="margin-top:20px;"><span class="'+(v==="met"?"v-met":v==="edge"?"v-edge":v==="below"?"v-below":"dim")+'">'+thrVerdictLabel(region,v)+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>'+cards;
+    }
   });
   var note=region==="ca"
     ? L("这是把你的成绩与各校针对你所在课程体系公布的门槛对照，不是录取概率；达到最低门槛也不等于保证录取（热门专业实际录取常高于最低线）。「门槛边缘」指与最低门槛相差很小（IB 2 分内 / 普高 3 个百分点内 / A-Level 约一门差一级）。未对你的体系公布数值门槛的学校单列一组——不估算，也不拿本地高中均分顶替。","This compares your score with each school's published threshold for your curriculum system — not an admission probability; meeting the minimum does not guarantee admission (popular programs often admit above the minimum). “Edge” means very close to the minimum (within 2 IB points / 3 percentage points / about one A-Level grade). Schools that publish no figure for your system are listed separately — no estimates, and no local-high-school averages substituted.")
@@ -1826,21 +1889,26 @@ function euCalcHtml(){
   var country=S.euCountry, info=euCountryInfo(country);
   var hasNumeric=country==="de"||country==="nl"||country==="ie";
   var sys=country==="ie"?S.euCalcSys:"gaokao";
+  /* §27 聚焦模式：国家已由来源学校锁定，不再摆「先选国家」步，改一行上下文标注 */
+  var pinMode=thrPinActive("eu");
   var h='<h2 class="sec-title">'+L("门槛对照","Threshold Check")+'</h2>';
+  if(pinMode) h+=thrPinNoticeHtml("eu");
   h+='<div class="card" style="padding:16px;">';
-  h+='<p class="serif" style="font-size:18px;font-weight:700;margin:0;">'+L("1 · 先选国家","1 · Choose a country")+'</p>';
-  h+='<div class="chips" style="margin-top:12px;">'+EU_COUNTRIES.map(function(c){
-    return '<button class="chip'+(country===c.key?" on":"")+'" data-act="eucountry" data-country="'+c.key+'">'+L(c.zh,c.en)+'</button>';
-  }).join("")+'</div>';
+  if(!pinMode){
+    h+='<p class="serif" style="font-size:18px;font-weight:700;margin:0;">'+L("1 · 先选国家","1 · Choose a country")+'</p>';
+    h+='<div class="chips" style="margin-top:12px;">'+EU_COUNTRIES.map(function(c){
+      return '<button class="chip'+(country===c.key?" on":"")+'" data-act="eucountry" data-country="'+c.key+'">'+L(c.zh,c.en)+'</button>';
+    }).join("")+'</div>';
+  }
   if(hasNumeric){
     if(country==="ie"){
-      h+='<p class="serif" style="font-size:18px;font-weight:700;margin:18px 0 0;">'+L("2 · 选对照口径","2 · Choose the basis")+'</p>';
+      h+='<p class="serif" style="font-size:18px;font-weight:700;margin:'+(pinMode?"0":"18px 0 0")+';">'+(pinMode?L("选对照口径","Choose the basis"):L("2 · 选对照口径","2 · Choose the basis"))+'</p>';
       h+='<div class="seg syssel" style="margin-top:12px;" role="tablist">'+
         '<button data-act="eusys" data-sys="gaokao" class="'+(sys==="gaokao"?"on":"")+'">'+L("高考百分比","Gaokao %")+'</button>'+
         '<button data-act="eusys" data-sys="hsavg" class="'+(sys==="hsavg"?"on":"")+'">'+L("高中均分","High-school average")+'</button></div>';
       h+='<p class="small dim" style="margin-top:8px;">'+L("爱尔兰公布了两种不同口径：梅努斯公布的是高考百分比档，TCD 与 UCC 公布的是高中均分档。高中均分不是高考分数——你手里是哪个数，就选哪个口径。","Ireland publishes two different bases: Maynooth publishes Gaokao percentage bands, while TCD and UCC publish senior-high average bands. A high-school average is NOT a Gaokao score — pick the basis that matches the figure you have.")+'</p>';
     }
-    h+='<p class="serif" style="font-size:18px;font-weight:700;margin:18px 0 0;">'+(country==="ie"?L("3 · 输入你的成绩","3 · Enter your score"):L("2 · 输入你的成绩","2 · Enter your score"))+'</p>';
+    h+='<p class="serif" style="font-size:18px;font-weight:700;margin:'+((pinMode&&country!=="ie")?"0":"18px 0 0")+';">'+(pinMode?L("输入你的成绩","Enter your score"):country==="ie"?L("3 · 输入你的成绩","3 · Enter your score"):L("2 · 输入你的成绩","2 · Enter your score"))+'</p>';
     h+='<div class="field" style="margin-top:12px;"><label for="in-euthr">'+(sys==="hsavg"
       ? L("高中均分百分比（例如平均分 85 分、按百分制即 85）","Senior-high average as a percentage (e.g. 85 means an 85% average)")
       : L("高考总分占本省满分的百分比（例如总分 600、满分 750，即 80%）","Gaokao total as a percentage of your province's full marks (e.g. 600 out of 750 = 80%)"))+'</label>'+
@@ -1882,20 +1950,40 @@ function runEuThreshold(){
   rows.sort(function(a,b){return rank[a.v]-rank[b.v]||((order[a.slug]==null?999:order[a.slug])-(order[b.slug]==null?999:order[b.slug]));});
   if(window.CM){ var seen={}; rows.forEach(function(r){ if(r.v!=="na"&&!seen[r.slug]){ seen[r.slug]=1; CM.saveAssessment("eu","ug",r.slug,r.v,{"met":"达到门槛","edge":"门槛边缘","below":"低于门槛"}[r.v],{"met":"Met","edge":"Edge","below":"Below"}[r.v]); } }); }
   var labels={met:L("达到公布门槛","Meets the published threshold"),edge:L("门槛边缘","Borderline"),below:L("低于公布门槛","Below the published threshold"),na:L("无数值门槛（看原文）","No numeric threshold — published wording")};
-  var h="";
+  /* §27 去重：该国结果集内共用的 text/note 上提到顶部共用块，卡内不再重复 */
+  var sharedText=commonTextOf(rows,function(r){return pick(r.t.text_cn,r.t.text_en);});
+  var sharedNote=commonTextOf(rows,function(r){return pick(r.t.note_cn,r.t.note_en);});
+  function euCardHtml(r,showVerdict){
+    var li=lightBySlug("eu","ug",r.slug);
+    var text=pick(r.t.text_cn,r.t.text_en), note=pick(r.t.note_cn,r.t.note_en);
+    return '<div class="card" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="eu" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
+      '<span class="small dim"> '+esc(euCountryLabel(country))+'</span>'+
+      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"dim")+'">'+labels[r.v]+'</span>':"")+
+      (r.v==="na"?'<div style="margin-top:4px;"><span class="statuschip">'+esc(euStatusChip(r.t.status))+'</span></div>':"")+
+      (pick(r.t.label_cn,r.t.label_en)?'<div style="font-size:15px;margin-top:4px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>':"")+
+      (text&&text!==sharedText?'<div class="prose small" style="margin-top:4px;">'+nl(text)+'</div>':"")+
+      (note&&note!==sharedNote?'<div class="small dim" style="margin-top:4px;">'+L("口径注记：","Basis note: ")+nl(note)+'</div>':"")+'</div>';
+  }
+  /* §27 聚焦分流（同 runThreshold）：来源校先展开，其余按档收起 */
+  var pinMode=thrPinActive("eu");
+  var pinRows=pinMode?rows.filter(function(r){return r.slug===S.thrPin;}):[];
+  var rest=pinMode?rows.filter(function(r){return r.slug!==S.thrPin;}):rows;
+  var h=sharedBlockHtml(sharedText,sharedNote,false);
+  if(pinMode){
+    h+=thrPinHeadHtml();
+    if(pinRows.length) pinRows.forEach(function(r){ h+=euCardHtml(r,true); });
+    else h+=thrPinEmptyHtml();
+  }
   ["met","edge","below","na"].forEach(function(v){
-    var grp=rows.filter(function(r){return r.v===v;});
+    var grp=rest.filter(function(r){return r.v===v;});
     if(!grp.length) return;
-    h+='<h3 class="sub-title" style="margin-top:20px;"><span class="'+(v==="met"?"v-met":v==="edge"?"v-edge":v==="below"?"v-below":"dim")+'">'+labels[v]+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>';
-    grp.forEach(function(r){
-      var li=lightBySlug("eu","ug",r.slug);
-      h+='<div class="card" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="eu" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
-        '<span class="small dim"> '+esc(euCountryLabel(country))+'</span>'+
-        (r.v==="na"?'<div style="margin-top:4px;"><span class="statuschip">'+esc(euStatusChip(r.t.status))+'</span></div>':"")+
-        (pick(r.t.label_cn,r.t.label_en)?'<div style="font-size:15px;margin-top:4px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>':"")+
-        (pick(r.t.text_cn,r.t.text_en)?'<div class="prose small" style="margin-top:4px;">'+nl(pick(r.t.text_cn,r.t.text_en))+'</div>':"")+
-        (pick(r.t.note_cn,r.t.note_en)?'<div class="small dim" style="margin-top:4px;">'+L("口径注记：","Basis note: ")+nl(pick(r.t.note_cn,r.t.note_en))+'</div>':"")+'</div>';
-    });
+    var cards=""; grp.forEach(function(r){ cards+=euCardHtml(r,false); });
+    if(pinMode){
+      var bid="euband:"+v;
+      h+='<div style="margin-top:14px;">'+expandBarHtml(bid,labels[v],L("共 "+grp.length+" 所",grp.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
+    } else {
+      h+='<h3 class="sub-title" style="margin-top:20px;"><span class="'+(v==="met"?"v-met":v==="edge"?"v-edge":v==="below"?"v-below":"dim")+'">'+labels[v]+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>'+cards;
+    }
   });
   if(!rows.length) h='<div class="notice">'+L("该国暂无可对照的门槛行。","No threshold rows for this country yet.")+'</div>';
   zone.innerHTML=h;
@@ -1903,6 +1991,7 @@ function runEuThreshold(){
 /* ================= Japan EJU threshold check (mirrors main app compareJpThresholds) ================= */
 function jpCalcHtml(){
   var h='<h2 class="sec-title">'+L("EJU 门槛对照","EJU Threshold Check")+'</h2>';
+  if(thrPinActive("jp")) h+=thrPinNoticeHtml("jp");
   h+='<div class="card" style="padding:16px;">';
   h+='<p class="serif" style="font-size:18px;font-weight:700;margin:0;">'+L("输入你的 EJU 日语分数","Enter your EJU Japanese score")+'</p>';
   h+='<div class="field" style="margin-top:12px;"><label for="in-jpeju">'+L("EJU 日语科目总分，满分 450（读解、听解与记述 50 分合计）","EJU Japanese subject score, out of 450 (reading, listening and the 50-point writing section combined)")+'</label>'+
@@ -1933,20 +2022,40 @@ function runJpThreshold(){
   rows.sort(function(a,b){return rank[a.v]-rank[b.v]||((order[a.slug]==null?999:order[a.slug])-(order[b.slug]==null?999:order[b.slug]))||String(a.t.faculty_cn).localeCompare(String(b.t.faculty_cn));});
   if(window.CM){ var seen={}; rows.forEach(function(r){ if(r.v!=="na"&&!seen[r.slug]){ seen[r.slug]=1; CM.saveAssessment("jp","ug",r.slug,r.v,{"met":"达到门槛","edge":"门槛边缘","below":"低于门槛"}[r.v],{"met":"Met","edge":"Edge","below":"Below"}[r.v]); } }); }
   var labels={met:L("达到公布门槛","Meets the published basis"),edge:L("门槛边缘（15 分以内）","Borderline (within 15 points)"),below:L("低于公布门槛","Below the published basis"),na:L("无数值门槛（看原文）","No numeric basis — published wording")};
-  var h="";
+  /* §27 去重：结果集内共用的 text/note 上提到顶部共用块，卡内不再重复 */
+  var sharedText=commonTextOf(rows,function(r){return pick(r.t.text_cn,r.t.text_en);});
+  var sharedNote=commonTextOf(rows,function(r){return pick(r.t.note_cn,r.t.note_en);});
+  function jpCardHtml(r,showVerdict){
+    var li=lightBySlug("jp","ug",r.slug);
+    var text=pick(r.t.text_cn,r.t.text_en), note=pick(r.t.note_cn,r.t.note_en);
+    return '<div class="card" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="jp" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
+      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"dim")+'">'+labels[r.v]+'</span>':"")+
+      '<div style="font-size:15px;">'+esc(pick(r.t.faculty_cn,r.t.faculty_en)||L("全学部","All faculties"))+'<span class="small dim"> · '+(r.t.component==="japanese"?L("EJU 日语科目","EJU Japanese subject"):L("多科合计","Combined subjects"))+'</span></div>'+
+      (r.v==="na"?'<div style="margin-top:4px;"><span class="statuschip">'+esc(jpStatusChip(r.t.status))+'</span></div>':"")+
+      (pick(r.t.label_cn,r.t.label_en)?'<div style="font-size:15px;margin-top:4px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>':"")+
+      (text&&text!==sharedText?'<div class="prose small" style="margin-top:4px;">'+nl(text)+'</div>':"")+
+      (note&&note!==sharedNote?'<div class="small dim" style="margin-top:4px;">'+L("口径注记：","Basis note: ")+nl(note)+'</div>':"")+'</div>';
+  }
+  /* §27 聚焦分流（同 runThreshold）：来源校全部学部行先展开，其余按档收起 */
+  var pinMode=thrPinActive("jp");
+  var pinRows=pinMode?rows.filter(function(r){return r.slug===S.thrPin;}):[];
+  var rest=pinMode?rows.filter(function(r){return r.slug!==S.thrPin;}):rows;
+  var h=sharedBlockHtml(sharedText,sharedNote,false);
+  if(pinMode){
+    h+=thrPinHeadHtml();
+    if(pinRows.length) pinRows.forEach(function(r){ h+=jpCardHtml(r,true); });
+    else h+=thrPinEmptyHtml();
+  }
   ["met","edge","below","na"].forEach(function(v){
-    var grp=rows.filter(function(r){return r.v===v;});
+    var grp=rest.filter(function(r){return r.v===v;});
     if(!grp.length) return;
-    h+='<h3 class="sub-title" style="margin-top:20px;"><span class="'+(v==="met"?"v-met":v==="edge"?"v-edge":v==="below"?"v-below":"dim")+'">'+labels[v]+'</span> '+L("共 "+grp.length+" 条",grp.length+" rows")+'</h3>';
-    grp.forEach(function(r){
-      var li=lightBySlug("jp","ug",r.slug);
-      h+='<div class="card" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="jp" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
-        '<div style="font-size:15px;">'+esc(pick(r.t.faculty_cn,r.t.faculty_en)||L("全学部","All faculties"))+'<span class="small dim"> · '+(r.t.component==="japanese"?L("EJU 日语科目","EJU Japanese subject"):L("多科合计","Combined subjects"))+'</span></div>'+
-        (r.v==="na"?'<div style="margin-top:4px;"><span class="statuschip">'+esc(jpStatusChip(r.t.status))+'</span></div>':"")+
-        (pick(r.t.label_cn,r.t.label_en)?'<div style="font-size:15px;margin-top:4px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>':"")+
-        (pick(r.t.text_cn,r.t.text_en)?'<div class="prose small" style="margin-top:4px;">'+nl(pick(r.t.text_cn,r.t.text_en))+'</div>':"")+
-        (pick(r.t.note_cn,r.t.note_en)?'<div class="small dim" style="margin-top:4px;">'+L("口径注记：","Basis note: ")+nl(pick(r.t.note_cn,r.t.note_en))+'</div>':"")+'</div>';
-    });
+    var cards=""; grp.forEach(function(r){ cards+=jpCardHtml(r,false); });
+    if(pinMode){
+      var bid="jpband:"+v;
+      h+='<div style="margin-top:14px;">'+expandBarHtml(bid,labels[v],L("共 "+grp.length+" 条",grp.length+" rows"))+expBodyHtml(bid,cards)+'</div>';
+    } else {
+      h+='<h3 class="sub-title" style="margin-top:20px;"><span class="'+(v==="met"?"v-met":v==="edge"?"v-edge":v==="below"?"v-below":"dim")+'">'+labels[v]+'</span> '+L("共 "+grp.length+" 条",grp.length+" rows")+'</h3>'+cards;
+    }
   });
   if(!rows.length) h='<div class="notice">'+L("暂无可对照的门槛行。","No threshold rows yet.")+'</div>';
   zone.innerHTML=h;
@@ -2004,6 +2113,7 @@ function calcHtml(){
     var sysList=region==="ca"?[["ib","IB"],["cn",L("中国普高","Chinese senior high")],["alevel","A-Level"]]
       :[["alevel","A-Level"],["ib","IB"],["cn",L("中国普高","Chinese senior high")]];
     h+='<h2 class="sec-title">'+L("门槛对照","Threshold Check")+'</h2>';
+    if(thrPinActive(region)) h+=thrPinNoticeHtml(region);
     h+='<p class="disc-intro">'+(region==="ca"
       ? L("先选课程体系（IB / 中国普高 / A-Level），再输入你的成绩，逐校对照各校官网公布的门槛：达到往年区间 · 门槛边缘 · 低于最低要求，每条结果都连同口径注记一起显示。这是对照官方公布门槛，不是录取概率。","Pick a curriculum system (IB / Chinese senior high / A-Level), enter your score, and compare with each school's published threshold: Met · Edge · Below, each with its basis note. A threshold check, not an admission probability.")
       : region==="uk"
@@ -2097,10 +2207,10 @@ document.addEventListener("click",function(e){
   var el=e.target.closest?e.target.closest("[data-act]"):null;
   if(!el) return;
   var act=el.getAttribute("data-act");
-  if(act==="nav"){ S.view=null; S.calcFrom=null; S.tab=el.getAttribute("data-tab"); window.scrollTo(0,0); render(); }
+  if(act==="nav"){ S.view=null; S.calcFrom=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); window.scrollTo(0,0); render(); }
   else if(act==="lang"){ S.lang=el.getAttribute("data-lang"); render(); }
-  else if(act==="region"){ S.region=el.getAttribute("data-region"); S.est=null; noteLastVisit(); render(); }
-  else if(act==="level"){ S.level=el.getAttribute("data-level"); S.est=null; noteLastVisit(); render(); }
+  else if(act==="region"){ if(S.thrPinRegion&&el.getAttribute("data-region")!==S.thrPinRegion) clearThrPin(); S.region=el.getAttribute("data-region"); S.est=null; noteLastVisit(); render(); }
+  else if(act==="level"){ if(el.getAttribute("data-level")!=="ug") clearThrPin(); S.level=el.getAttribute("data-level"); S.est=null; noteLastVisit(); render(); }
   else if(act==="goregion"){ S.region=el.getAttribute("data-region"); S.view=null; S.tab="schools"; noteLastVisit(); window.scrollTo(0,0); render(); }
   else if(act==="lastvisit"){ var lv=lastVisit(); if(lv){ S.region=lv.region; S.level=lv.level; } S.view=null; S.tab="schools"; window.scrollTo(0,0); render(); }
   else if(act==="fav"){ toggleFav(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
@@ -2151,7 +2261,7 @@ document.addEventListener("click",function(e){
       return;
     }
     if(eerr) eerr.style.display="none";
-    S.euCalcScore=ev;
+    S.euCalcScore=ev; clearThrBands();
     loadData("eu").then(function(){ runEuThreshold(); var z=$("euthrzone"); if(z) z.scrollIntoView({behavior:"smooth",block:"start"}); });
   }
   else if(act==="jpgo"){
@@ -2161,12 +2271,29 @@ document.addEventListener("click",function(e){
       return;
     }
     if(jerr) jerr.style.display="none";
-    S.jpScore=jv;
+    S.jpScore=jv; clearThrBands();
     loadData("jp").then(function(){ runJpThreshold(); var z=$("jpzone"); if(z) z.scrollIntoView({behavior:"smooth",block:"start"}); });
   }
-  else if(act==="gocalc"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"home"}; S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
+  else if(act==="gocalc"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"home"}; clearThrPin(); S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
   else if(act==="calcfor"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"schools"}; S.calcPin=el.getAttribute("data-slug"); ESTBAND_IDS.forEach(function(k){ delete S.expanded[k]; }); S.region="us"; S.level="ug"; S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
   else if(act==="unpin"){ S.calcPin=null; if(S.tab==="calc"&&S.region==="us"&&S.level==="ug"){ render(); if(S.est) renderEstResults(); } else render(); }
+  /* §27 与 calcfor 同构：详情页「去测算页做门槛对照」带入来源学校；欧洲连国家一并锁定 */
+  else if(act==="thrfor"){
+    S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"schools"};
+    var trgn=el.getAttribute("data-region"), tsl=el.getAttribute("data-slug");
+    S.thrPin=tsl; S.thrPinRegion=trgn; clearThrBands();
+    S.region=trgn; S.level="ug";
+    if(trgn==="eu"){ var tli=lightBySlug("eu","ug",tsl); if(tli&&tli.country) S.euCountry=tli.country; }
+    S.view=null; S.tab="calc"; window.scrollTo(0,0); render();
+  }
+  else if(act==="thrunpin"){
+    clearThrPin(); clearThrBands(); render();
+    if(S.tab==="calc"&&S.level==="ug"){
+      if(S.region==="eu") loadData("eu").then(function(){ var c=S.euCountry; if(c==="fr"||c==="ch"||S.euCalcScore!=null) runEuThreshold(); });
+      else if(S.region==="jp") loadData("jp").then(function(){ if(S.jpScore!=null) runJpThreshold(); });
+      else if(S.region!=="us") loadData(S.region).then(function(){ if(S.thrScore[S.region+":"+S.thrSys[S.region]]!=null) runThreshold(S.region); });
+    }
+  }
   else if(act==="syssel"){ S.thrSys[S.region]=el.getAttribute("data-sys"); render(); }
   else if(act==="estgo"){
     var gv=function(id){var n=$(id); if(!n||n.value==="")return null; var v=parseFloat(n.value); return isNaN(v)?null:v;};
@@ -2190,7 +2317,7 @@ document.addEventListener("click",function(e){
       var n=$("in-thr"); score=n&&n.value!==""?parseFloat(n.value):null;
     }
     if(score==null||isNaN(score)){ var z0=$("thrzone"); if(z0) z0.innerHTML='<div class="notice">'+L("请先输入成绩。","Enter your score first.")+'</div>'; return; }
-    S.thrScore[region+":"+sys]=score;
+    S.thrScore[region+":"+sys]=score; clearThrBands();
     loadData(region).then(function(){ runThreshold(region); });
   }
 });
