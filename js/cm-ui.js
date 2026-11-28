@@ -321,9 +321,9 @@ function openShareCard(region, level, slug) {
     '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;"><b>' + L("选校分享卡", "Share card") + '</b><button class="cl-mini" data-act="card-close">' + L("关闭", "Close") + '</button></div>' +
     '<div id="cardcanvas-wrap"><div class="loading">' + L("正在生成…", "Generating…") + '</div></div>' +
     '<div class="cl-add"><input id="card-note" type="text" maxlength="' + ((window.CM && CM.debug && CM.debug.shareCard && CM.debug.shareCard.NOTE_MAX_CHARS) || 20) + '" placeholder="' + L("写一句你的目标（可选，会印在卡上）", "One line about your goal (optional, printed on the card)") + '" value="' + esc(CM.getNote(region, level, slug)) + '"></div>' +
-    '<p class="small dim" style="margin:6px 0 0;">' + L("最多 " + ((window.CM && CM.debug && CM.debug.shareCard && CM.debug.shareCard.NOTE_MAX_CHARS) || 20) + " 个字，会原样印在卡片上；卡上一行排不下更多，写长了会被截断。", "Up to " + ((window.CM && CM.debug && CM.debug.shareCard && CM.debug.shareCard.NOTE_MAX_CHARS) || 20) + " characters — printed on the card exactly as written; the card fits one line, so longer text gets cut off.") + '</p>' +
+    '<p class="small dim" style="margin:6px 0 0;">' + L("最多 " + ((window.CM && CM.debug && CM.debug.shareCard && CM.debug.shareCard.NOTE_MAX_CHARS) || 20) + " 个字，会原样印在卡片上；卡上一行排不下更多，写长了会被截断。改了文字不用先点「更新卡片」，点「分享 / 保存图片」时会按输入框里现在的文字重新生成。", "Up to " + ((window.CM && CM.debug && CM.debug.shareCard && CM.debug.shareCard.NOTE_MAX_CHARS) || 20) + " characters — printed on the card exactly as written; the card fits one line, so longer text gets cut off. No need to tap Update first — Share / Save regenerates the card with the text currently in the box.") + '</p>' +
     '<div class="btn-pair"><button class="btn-gold" data-act="card-refresh" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("更新卡片", "Update card") + '</button>' +
-    '<button class="btn-gold" data-act="card-share">' + L("分享 / 保存图片", "Share / Save image") + '</button></div>' +
+    '<button class="btn-gold" data-act="card-share" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("分享 / 保存图片", "Share / Save image") + '</button></div>' +
     '<p class="small dim" style="margin:10px 0 0;">' + L("卡片在本机生成：带你的对照结论、截止倒计时与清单进度；不含任何费用数字。", "Generated on this device with your check result, deadline countdown and checklist progress — never any fee figures.") + '</p></div>';
   modal.style.display = "";
   CM.renderCard(region, level, slug, school).then(function (canvas) {
@@ -337,6 +337,28 @@ function openShareCard(region, level, slug) {
 function closeShareCard() {
   var modal = $("cardmodal");
   if (modal) { modal.style.display = "none"; modal.innerHTML = ""; }
+}
+/* 分享/保存前先把输入框里当前的一句话落盘并重渲染，导出的图永远是
+ * 最新文字——用户改完字直接点分享即可，不必先点「更新卡片」。
+ * 重渲染同时刷新弹窗预览，预览与导出图保持一致。 */
+function shareLatestCard(region, level, slug) {
+  var finish = function () {
+    CM.shareCurrentCard().then(function (r) {
+      if (r && r.ok) { cmToast(r.via === "download" ? L("卡片图片已保存到下载", "Card image downloaded") : L("已调起分享面板", "Share sheet opened")); closeShareCard(); }
+      else cmToast(L("分享失败，请重试", "Sharing failed — please retry"));
+    });
+  };
+  var school = (region && slug) ? cmCardFacts(region, level, slug) : null;
+  if (!school) { finish(); return; }
+  var noteInp = $("card-note");
+  if (noteInp) CM.setNote(region, level, slug, noteInp.value);
+  CM.renderCard(region, level, slug, school).then(function (canvas) {
+    var w = $("cardcanvas-wrap");
+    if (w && canvas) { w.innerHTML = ""; w.appendChild(canvas); }
+    finish();
+  }).catch(function () {
+    cmToast(L("分享失败，请重试", "Sharing failed — please retry"));
+  });
 }
 
 /* ---------------- 「我的」页功能指南卡（构建 2 第二组：新功能自解释） ---------------- */
@@ -453,10 +475,7 @@ document.addEventListener("click", function (e) {
     cmToast(L("卡片已更新", "Card updated"));
   } else if (act === "card-share") {
     if (!window.CM || !CM.ready) return;
-    CM.shareCurrentCard().then(function (r) {
-      if (r && r.ok) { cmToast(r.via === "download" ? L("卡片图片已保存到下载", "Card image downloaded") : L("已调起分享面板", "Share sheet opened")); closeShareCard(); }
-      else cmToast(L("分享失败，请重试", "Sharing failed — please retry"));
-    });
+    shareLatestCard(region, level, slug);
   } else if (act === "clearlocal") {
     if (!window.CM || !CM.ready) return;
     if (window.confirm(L("清空这台设备上的全部收藏、清单与提醒设置？此操作不可恢复。", "Clear all saved schools, checklists and reminder settings on this device? This cannot be undone."))) {
