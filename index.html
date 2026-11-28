@@ -142,27 +142,41 @@
         flex: 0 0 auto; display: flex; align-items: center; gap: 6px; background: var(--red); color: #fff;
         border-radius: 12px; padding: 0 20px; font-size: 18px; font-weight: 700; min-height: 56px;
       }
-      /* expand bar (shared ListExpandBar) — 构建 2 第二组：金色描边 + 左侧金竖条 +
-         大箭头 + 条数，与普通深蓝按钮明确区分（Lan：原样太不显眼会被直觉划过，
-         而展开区恰是全 App 数据量最大的板块）。全 App 所有展开条统一此样式。 */
+      /* expand bar (shared ListExpandBar) — §24（Lan 2026-11-27 19:01 真机验收
+         第 6/8 条后亲定）：「把这个框内也像截止提醒那栏一样加个底色、另外
+         箭头做成横向的，粗长一些可以动的。现在太小不明显。」整框（条本身
+         ＋展开内容区）套用截止提醒卡 .remind-card 同款处理——边框 2px solid
+         var(--sel-bg) + 底 var(--sel-tint)，与提醒卡同源变量、不另起配色；
+         条与内容区相邻同框，展开时条下圆角收平、内容区无上边共用边线，
+         连成一个完整框。箭头换粗长横向 SVG（44×22：粗箭身 + 大箭头，
+         金色），紧跟条数文字之后；收起态横向轻推循环（exNudge 1.9s、
+         幅度 5px）暗示点开，展开后 SVG 旋转 90° 指向下方且横推停止
+         （动效只挂收起态）；prefers-reduced-motion 时完全静止。
+         旧式（白底 + 7px 左金条 + 30px ▾ 字形上下浮动 exBob）废止。
+         全 App 所有展开条统一此样式（expandBarHtml/expBodyHtml 一处实现）。 */
       .expandbar {
         width: 100%; display: flex; align-items: center; gap: 10px;
-        background: var(--surface); color: var(--text);
-        border: 1.5px solid var(--gold); border-left: 7px solid var(--gold);
+        background: var(--sel-tint); color: var(--text);
+        border: 2px solid var(--sel-bg);
         border-radius: var(--radius);
         padding: 14px 16px; font-size: 16px; font-weight: 700; min-height: 56px; text-align: left;
-        box-shadow: 0 2px 10px rgba(169,127,44,.20);
       }
       .expandbar:active { opacity: .9; }
+      .expandbar[aria-expanded="true"] { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
       .expandbar .exmain { min-width: 0; font-weight: 800; }
       .expandbar .cnt { font-weight: 700; font-size: 14px; color: var(--gold); white-space: nowrap; }
-      /* 箭头紧跟文字之后（不再置于条最右端）、加大至 30px（原 22px，清单
-         第 6 条复检，Lan 真机指太小）；收起时轻微上下浮动（3.2s 周期、两下
-         后停顿，尺度同第 18 条铃铛），展开翻转朝上且停浮；减动效静止。 */
-      .expandbar .exarrow { font-size: 30px; font-weight: 900; color: var(--gold); line-height: 1; flex: 0 0 auto; }
-      .expandbar[aria-expanded="false"] .exarrow { animation: exBob 3.2s ease-in-out infinite; }
-      @keyframes exBob { 0%, 100% { transform: translateY(0); } 8% { transform: translateY(3px); } 16% { transform: translateY(0); } 24% { transform: translateY(3px); } 32% { transform: translateY(0); } }
-      @media (prefers-reduced-motion: reduce) { .expandbar .exarrow { animation: none; } }
+      .expbody {
+        border: 2px solid var(--sel-bg); border-top: none;
+        background: var(--sel-tint);
+        border-radius: 0 0 var(--radius) var(--radius);
+        padding: 12px 14px;
+      }
+      .expandbar .exarrow { display: inline-flex; align-items: center; flex: 0 0 auto; color: var(--gold); line-height: 0; }
+      .expandbar .exarrow svg { display: block; transition: transform .25s ease; }
+      .expandbar[aria-expanded="true"] .exarrow svg { transform: rotate(90deg); }
+      .expandbar[aria-expanded="false"] .exarrow { animation: exNudge 1.9s ease-in-out infinite; }
+      @keyframes exNudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+      @media (prefers-reduced-motion: reduce) { .expandbar .exarrow { animation: none; } .expandbar .exarrow svg { transition: none; } }
       /* school cards */
       .cards { display: grid; grid-template-columns: 1fr; gap: 12px; }
       @media (min-width: 720px) { .cards { grid-template-columns: 1fr 1fr; } }
@@ -548,7 +562,7 @@ function favBtnHtml(region,level,slug){
 }
 function expandBarHtml(id,label,countText){
   var open=!!S.expanded[id];
-  return '<button class="expandbar" data-act="expand" data-id="'+id+'" data-label="'+esc(label)+'" data-cnt="'+esc(countText||"")+'" aria-expanded="'+open+'"><span class="exmain">'+(open?L("收起","Hide ")+label:L("展开","Show ")+label)+'</span><span class="cnt">'+esc(countText||"")+'</span><span class="exarrow">'+(open?"▴":"▾")+'</span></button>';
+  return '<button class="expandbar" data-act="expand" data-id="'+id+'" data-label="'+esc(label)+'" data-cnt="'+esc(countText||"")+'" aria-expanded="'+open+'"><span class="exmain">'+(open?L("收起","Hide ")+label:L("展开","Show ")+label)+'</span><span class="cnt">'+esc(countText||"")+'</span><span class="exarrow"><svg viewBox="0 0 48 24" width="44" height="22" aria-hidden="true" focusable="false"><rect x="2" y="9" width="31" height="6" rx="3" fill="currentColor"></rect><path d="M29 2 L46 12 L29 22 Z" fill="currentColor"></path></svg></span></button>';
 }
 function expBodyHtml(id,inner){
   return '<div class="expbody" data-exp="'+id+'" style="display:'+(S.expanded[id]?"":"none")+'">'+inner+'</div>';
@@ -2086,7 +2100,7 @@ document.addEventListener("click",function(e){
     var body=document.querySelector('[data-exp="'+id+'"]'); if(body) body.style.display=S.expanded[id]?"":"none";
     var lbl=el.querySelector(".exmain"); if(lbl) lbl.textContent=(S.expanded[id]?L("收起","Hide "):L("展开","Show "))+el.getAttribute("data-label");
     var cnt=el.querySelector(".cnt"); if(cnt) cnt.textContent=(el.getAttribute("data-cnt")||"");
-    var arr=el.querySelector(".exarrow"); if(arr) arr.textContent=S.expanded[id]?"▴":"▾";
+    /* §24：箭头是 SVG、无字形可换；展开方向由 CSS 按 aria-expanded 旋转 90° 驱动，此处不再动 .exarrow 内容。 */
     el.setAttribute("aria-expanded",String(!!S.expanded[id]));
   }
   else if(act==="catgo"){ S.filt["us:ug"]=el.getAttribute("data-cat"); S.tab="schools"; S.view=null; window.scrollTo(0,0); render(); }
