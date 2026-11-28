@@ -38,6 +38,18 @@ const PHOTO_H = 470;
 const FOOTER_LINE_Y = 1312;
 const BLOCK_BOTTOM = 1292;
 
+/* 「写一句你的目标」字数上限（清单第 16 条，2026-11-27）：卡面一句话行
+ * 34px、可用宽 = CARD_W − MARGIN×2 − 64（区块左右内距）= 888px。
+ * 2026-11-27 以无头 Chromium + 本文件 measureCardText 实测（与卡面同一
+ * FONT_STACK）：中文全角字 34px/字、中文引号包裹「 」共 83px，
+ * 纯中文 23 字 = 865px 恰好排得下、24 字 = 899px 超宽；英文最宽字 W
+ * 28 字、普通英文 52 字——约束在中文侧。取 N=20（实测上限 23 减 3 字
+ * 平台字宽余量，iOS PingFang 与 Chromium 的 Noto Sans CJK 全角同为
+ * 1em，余量覆盖混排差异），保证 20 字内中英混排都不截断。 */
+export const NOTE_FONT_PX = 34;
+export const NOTE_MAX_CHARS = 20;
+export const NOTE_LINE_BUDGET = CARD_W - MARGIN * 2 - 64; /* 888 */
+
 /* ---------------- 纯逻辑（可单测） ---------------- */
 
 const FEE_LABEL_RE = /学费|总费用|费用|tuition|fee|cost/i;
@@ -170,6 +182,15 @@ function wrapText(ctx, text, maxWidth, maxLines) {
 }
 
 /** 在 maxWidth 内逐级缩字号，返回实际使用的 px。 */
+/* 一句话行的渲染截断保护（清单第 16 条）：存量超长一句话（旧版 40 字
+ * 上限时期写入、或其它入口写入）渲染时按 NOTE_LINE_BUDGET 单行截断并
+ * 加省略号，绝不溢出区块、不压其它行。输入侧上限是 NOTE_MAX_CHARS，
+ * 本函数是第二道保险。 */
+export function truncateNoteForCard(ctx, wrappedNote) {
+  ctx.font = font(NOTE_FONT_PX);
+  const lines = wrapText(ctx, String(wrappedNote ?? ''), NOTE_LINE_BUDGET, 1);
+  return lines[0] ?? '';
+}
 function fitFontPx(ctx, text, maxWidth, startPx, minPx, weight = 400) {
   let px = startPx;
   ctx.font = font(px, weight);
@@ -403,10 +424,9 @@ export async function renderShareCard(school, personal, opts = {}) {
       by += 58;
     }
     if (block.note) {
-      ctx.font = font(34);
+      ctx.font = font(NOTE_FONT_PX);
       ctx.fillStyle = COLORS.white;
-      const noteLines = wrapText(ctx, block.note, maxTextW - 64, 1);
-      ctx.fillText(noteLines[0] ?? '', MARGIN + 32, by + 2);
+      ctx.fillText(truncateNoteForCard(ctx, block.note), MARGIN + 32, by + 2);
     }
   }
 
