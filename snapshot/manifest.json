@@ -1,6 +1,6 @@
 {
   "app": "compassmate",
-  "snapshotVersion": "2026-11-27.3",
+  "snapshotVersion": "2026-11-27.4",
   "generatedAt": "2026-11-27",
   "source": "production mei-guo-ben-ke-liu-xue (showcase v4 base + Osaka colleges_text patched from production)",
   "dataDir": "data/",

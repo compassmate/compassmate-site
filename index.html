@@ -357,15 +357,28 @@ function L(zh,enT){return en()?enT:zh;}
 function pick(cn,enV){return en()?(enV||cn||""):(cn||"");}
 /* school-name matching rule (same as main app) */
 function stripApos(s){return String(s||"").replace(/['\u2018\u2019]/g,"");}
-function nameMatches(nameCn,nameEn,rawQ){
+function nameMatches(nameCn,nameEn,rawQ,aliases){
   var q=stripApos(String(rawQ||"").trim()); if(!q) return true;
-  var cn=stripApos(nameCn), enn=stripApos(nameEn);
-  if(/[^\x00-\x7F]/.test(q)){var ql=q.toLowerCase();return cn.indexOf(q)!==-1||enn.toLowerCase().indexOf(ql)!==-1;}
-  var q2=q.toLowerCase();
-  if(cn.toLowerCase().indexOf(q2)!==-1) return true;
-  var name=enn.toLowerCase(), idx=name.indexOf(q2);
-  while(idx!==-1){ if(idx===0||/[^a-z]/.test(name.charAt(idx-1))) return true; idx=name.indexOf(q2,idx+1); }
+  var cn=stripApos(nameCn), enn=stripApos(nameEn), hit=false;
+  if(/[^\x00-\x7F]/.test(q)){var ql=q.toLowerCase(); hit=(cn.indexOf(q)!==-1||enn.toLowerCase().indexOf(ql)!==-1);}
+  else{
+    var q2=q.toLowerCase();
+    if(cn.toLowerCase().indexOf(q2)!==-1) hit=true;
+    else{ var name=enn.toLowerCase(), idx=name.indexOf(q2);
+      while(idx!==-1){ if(idx===0||/[^a-z]/.test(name.charAt(idx-1))){hit=true;break;} idx=name.indexOf(q2,idx+1); } }
+  }
+  if(hit) return true;
+  /* §26 搜索别名（Lan 2026-11-27 批准）：只用于学校搜索命中，不显示、
+     不改校名规则本身；别名与校名同规——中文包含、英文/拉丁词首。
+     数据来自 scripts/school-aliases.json 经 build-aliases.py 合并的 al 字段；
+     专业/项目搜索（majorMatches 三参调用）不传别名，不受影响。 */
+  if(aliases){ for(var i=0;i<aliases.length;i++){ if(aliasMatches(aliases[i],q)) return true; } }
   return false;
+}
+function aliasMatches(alias,q){
+  var a=stripApos(alias); if(!a) return false;
+  if(/[^\x00-\x7F]/.test(a)) return nameMatches(a,"",q);
+  return nameMatches("",a,q);
 }
 /* major/program-name matching: same rule applied to program names (server-side rule in main app) */
 function majorMatches(nameCn,nameEn,rawQ){return nameMatches(nameCn||"",nameEn||"",rawQ);}
@@ -931,7 +944,7 @@ function countLineHtml(n){
 function renderListZone(){
   var zone=$("listzone"); if(!zone) return;
   var qk=S.region+":ug", q=(S.q[qk]||"").trim();
-  var list=lightList(S.region,"ug").filter(function(li){return nameMatches(li.cn,li.en,q);});
+  var list=lightList(S.region,"ug").filter(function(li){return nameMatches(li.cn,li.en,q,li.al);});
   if(S.region==="us"){
     var cat=S.filt["us:ug"]||"全部";
     if(cat!=="全部") list=list.filter(function(u){return (u.cats||"").split(",").indexOf(cat)!==-1;});
@@ -1022,7 +1035,7 @@ function renderGradList(){
   var qk=S.region+":grad", q=(S.q[qk]||"").trim();
   var list=lightList(S.region,"grad");
   if(S.region==="eu") list=list.filter(function(li){return li.country===S.euCountry;});
-  list=list.filter(function(li){return nameMatches(li.cn,li.en,q);});
+  list=list.filter(function(li){return nameMatches(li.cn,li.en,q,li.al);});
   var h='<p class="dim" style="margin:14px 0 10px;">'+L("共 "+list.length+" 所学校，点学校卡片进详情页。",list.length+" schools — tap a card for details.")+'</p>';
   if(!list.length) h+='<div class="notice">'+L("没有找到符合条件的学校，换个关键词试试。","No schools match — try a different keyword.")+'</div>';
   else { h+='<div class="cards">'; list.forEach(function(li){h+=gradSchoolCardHtml(li);}); h+='</div>'; }
