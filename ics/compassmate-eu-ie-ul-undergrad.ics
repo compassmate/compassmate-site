@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-ie-ul-undergrad-非 EU 本科申请开放至 7 月初（early July，文件只给月份口径）-2027-09@compassmate.app
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:利默里克大学 非 EU 本科申请开放至 7 月初（early July，文件只给月份口径）截止
+DESCRIPTION:2027 年 9 月入学
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:利默里克大学 非 EU 本科申请开放至 7 月初（early July，文件只给月份口径）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

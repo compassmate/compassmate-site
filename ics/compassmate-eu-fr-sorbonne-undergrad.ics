@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-fr-sorbonne-undergrad-理学院 L1 经 Campus France 申请窗口截止（与国家 DAP 日历 12 月 15 日不一致，文件明示以 Études en France 平台当年日历为准）-2027-01-15@compassmate.app
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:索邦大学 理学院 L1 经 Campus France 申请窗口截止（与国家 DAP 日历 12 月 15 日不一致，文件明示以 Études en France 平台当年日历为准）截止
+DESCRIPTION:2027 年入学季
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:索邦大学 理学院 L1 经 Campus France 申请窗口截止（与国家 DAP 日历 12 月 15 日不一致，文件明示以 Études en France 平台当年日历为准）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

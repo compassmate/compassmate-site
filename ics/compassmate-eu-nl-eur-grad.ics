@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-nl-eur-grad-限额项目滚动录取、录满即关，最迟截止（实际关闭常远早于此日）-2027-05-15@compassmate.app
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:鹿特丹伊拉斯姆斯大学 限额项目滚动录取、录满即关，最迟截止（实际关闭常远早于此日）截止
+DESCRIPTION:2027–2028 学年（9 月入学） · 10 月 1 日开放
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:鹿特丹伊拉斯姆斯大学 限额项目滚动录取、录满即关，最迟截止（实际关闭常远早于此日）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR
