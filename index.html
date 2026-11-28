@@ -81,15 +81,18 @@
         background: var(--fill); color: var(--fill-text); border-radius: 12px; padding: 10px 22px;
         font-size: 16px; font-weight: 700; min-height: 48px;
       }
-      /* 特殊功能钮统一品牌金（§28，Lan 2026-11-27 真机点名）：凡「功能」类点击钮
-         （生成分享卡/申请清单/去测算/去对照/加入日历/更新卡片/分享保存/打开申请季
-         中心等）一律用与截止提醒卡同源的品牌金——金底（--sel-bg）+ 深藏青字
-         （--sel-text），深浅两主题同值、与选中态胶囊同色系。几何与 .btn-dark
-         完全一致（12px 圆角 / 10px 22px 内边距 / 16px 700 / min-height 48px），
-         换色不位移。返回钮（.btn-back 黑标）与表单提交钮（.btn-red）不在此列。 */
+      /* 特殊功能钮统一品牌金（§28 立规、§29 修订，Lan 2026-11-27 真机点名）：
+         凡「功能」类点击钮（生成分享卡/申请清单/去测算/去对照/加入日历/更新卡片/
+         分享保存/打开申请季中心等）一律共用本样式。§28 初版为实心金底，Lan 看过
+         真机后不满意，§29 改为与「完整专业名单」展开条 .expandbar 完全一样的处理
+         ——浅金底（--sel-tint）+ 2px 金边（--sel-bg）+ 正文色字（--text），与提醒
+         卡、展开条同一套视觉语言。几何与 .btn-dark 一致（12px 圆角 / 10px 22px
+         内边距 / 16px 700 / min-height 48px）；全局 box-sizing: border-box，2px
+         边框计入盒内，.btn-pair 双钮等宽与总高不位移。返回钮（.btn-back 黑标）、
+         表单提交钮（.btn-red）与选中态胶囊的实心金不在此列。 */
       .btn-gold {
         display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-        background: var(--sel-bg); color: var(--sel-text); border-radius: 12px; padding: 10px 22px;
+        background: var(--sel-tint); color: var(--text); border: 2px solid var(--sel-bg); border-radius: 12px; padding: 10px 22px;
         font-size: 16px; font-weight: 700; min-height: 48px;
       }
       .btn-gold:active { opacity: .88; }
