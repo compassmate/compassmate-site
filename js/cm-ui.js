@@ -92,7 +92,7 @@ function seasonCardHtml() {
         L("申请清单总进度 " + s.checklistDone + "/" + s.checklistTotal, "Checklists overall: " + s.checklistDone + "/" + s.checklistTotal) + '</div>' +
         pbarHtml(s.checklistDone, s.checklistTotal) + '</div>';
     }
-    h += '<div style="margin-top:12px;"><button class="btn-dark" data-act="nav" data-tab="saved">' + L("打开申请季中心", "Open Application Season Center") + '</button></div>';
+    h += '<div style="margin-top:12px;"><button class="btn-gold" data-act="nav" data-tab="saved">' + L("打开申请季中心", "Open Application Season Center") + '</button></div>';
   }
   /* 第 17 条：小组件提示跟着申请季卡走，引导态与倒计时态都显示 */
   return h + widgetHintHtml() + '</div>';
@@ -140,7 +140,7 @@ function remindRowsHtml(region, level, slug) {
     h += '<div class="remind-card"><div class="remind-row"><div><div class="remind-title">' + bellSvg + L("截止提醒", "Deadline reminders") + '</div>' +
       '<div class="small dim">' + subText + '</div></div>' +
       '<button class="switch' + (on ? " on" : "") + '" role="switch" aria-checked="' + on + '" data-act="remind" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '" aria-label="' + L("截止提醒开关", "Deadline reminder toggle") + '"><span class="knob"></span></button></div></div>';
-    h += '<div style="margin-top:8px;"><button class="btn-fav" data-act="caladd" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '"><svg class="cal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>' + L("加入日历", "Add to calendar") + '</button>' +
+    h += '<div style="margin-top:8px;"><button class="btn-gold" data-act="caladd" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '"><svg class="cal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>' + L("加入日历", "Add to calendar") + '</button>' +
       '<div class="small dim" style="margin-top:6px;">' + L("点一下生成日历文件，打开后这所学校的截止日期就进你的手机日历。", "Creates a calendar file — open it and this school's deadlines land in your phone calendar.") + '</div></div>';
     var msg = CMX.remindMsg[key];
     if (msg) h += '<p class="small" style="margin:8px 0 0;color:var(--gold);">' + esc(msg) + '</p>';
@@ -159,8 +159,8 @@ function seasonToolsHtml(region, level, slug, opts) {
   var h = '<h2 class="sec-title">' + L("申请季", "Application Season") + '</h2><div class="card" style="padding:6px 16px 16px;">';
   if (!(opts && opts.remindPlaced)) h += remindRowsHtml(region, level, slug);
   h += '<p class="small dim" style="margin:12px 0 0;">' + L("把这所学校放进你的申请季：做一张能发给家人的学校卡片，或建一份逐项打勾的申请清单。", "Put this school into your application season: make a school card you can send to family, or build an application checklist you tick off item by item.") + '</p>';
-  h += '<div class="btn-pair"><button class="btn-dark" data-act="sharecard" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("生成分享卡", "Share card") + '</button>' +
-    '<button class="btn-dark" data-act="checklist" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' +
+  h += '<div class="btn-pair"><button class="btn-gold" data-act="sharecard" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("生成分享卡", "Share card") + '</button>' +
+    '<button class="btn-gold" data-act="checklist" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' +
     (prog ? L("申请清单 · ", "Checklist · ") + prog.done + "/" + prog.total : L("＋ 申请清单", "+ Checklist")) + '</button></div>';
   h += '<p class="small dim" style="margin:8px 0 0;">' + L("分享卡：学校照片与关键数字做成一张图片，可保存或分享。申请清单：按这所学校自动生成待办，点开后逐项勾选，进度同步到收藏页。", "Share card: the school's photo and key figures on one image — save or share it. Checklist: a to-do list generated for this school; open it, tick items off, and progress syncs to the Saved page.") + '</p>';
   return h + '</div>';
@@ -196,7 +196,7 @@ function savedHtml() {
     } else {
       h += '<div class="small dim" style="margin-top:10px;">' + L("尚未生成申请清单", "No checklist yet") + '</div>';
     }
-    h += '<div class="btn-pair"><button class="btn-dark" data-act="checklist" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '">' + L("打开申请清单", "Open checklist") + '</button></div>';
+    h += '<div class="btn-pair"><button class="btn-gold" data-act="checklist" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '">' + L("打开申请清单", "Open checklist") + '</button></div>';
     h += '</div>';
   });
   h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div>';
@@ -251,7 +251,7 @@ function checklistHtml(region, level, slug) {
       '<button class="cl-mini" data-act="cl-del"' + attrs + ' data-id="' + esc(it.id) + '">' + L("删", "Del") + '</button></div>';
   });
   h += '</div>';
-  h += '<div class="cl-add"><input id="cl-new" type="text" enterkeyhint="done" placeholder="' + L("添加一项…", "Add an item…") + '"><button class="btn-dark" data-act="cl-add"' + attrs + '>' + L("添加", "Add") + '</button></div>';
+  h += '<div class="cl-add"><input id="cl-new" type="text" enterkeyhint="done" placeholder="' + L("添加一项…", "Add an item…") + '"><button class="btn-gold" data-act="cl-add"' + attrs + '>' + L("添加", "Add") + '</button></div>';
   h += '<p class="small dim" style="margin-top:10px;">' + L("清单按学校类型自动生成默认项，你可以自由勾选、增删、改名和排序；改动只保存在这台设备上。", "Default items are generated from the school type; check, add, rename and reorder freely — changes stay on this device.") + '</p>';
   return h + backBottom + '</div>';
 }
@@ -322,8 +322,8 @@ function openShareCard(region, level, slug) {
     '<div id="cardcanvas-wrap"><div class="loading">' + L("正在生成…", "Generating…") + '</div></div>' +
     '<div class="cl-add"><input id="card-note" type="text" maxlength="' + ((window.CM && CM.debug && CM.debug.shareCard && CM.debug.shareCard.NOTE_MAX_CHARS) || 20) + '" placeholder="' + L("写一句你的目标（可选，会印在卡上）", "One line about your goal (optional, printed on the card)") + '" value="' + esc(CM.getNote(region, level, slug)) + '"></div>' +
     '<p class="small dim" style="margin:6px 0 0;">' + L("最多 " + ((window.CM && CM.debug && CM.debug.shareCard && CM.debug.shareCard.NOTE_MAX_CHARS) || 20) + " 个字，会原样印在卡片上；卡上一行排不下更多，写长了会被截断。", "Up to " + ((window.CM && CM.debug && CM.debug.shareCard && CM.debug.shareCard.NOTE_MAX_CHARS) || 20) + " characters — printed on the card exactly as written; the card fits one line, so longer text gets cut off.") + '</p>' +
-    '<div class="btn-pair"><button class="btn-dark" data-act="card-refresh" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("更新卡片", "Update card") + '</button>' +
-    '<button class="btn-dark" data-act="card-share">' + L("分享 / 保存图片", "Share / Save image") + '</button></div>' +
+    '<div class="btn-pair"><button class="btn-gold" data-act="card-refresh" data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '">' + L("更新卡片", "Update card") + '</button>' +
+    '<button class="btn-gold" data-act="card-share">' + L("分享 / 保存图片", "Share / Save image") + '</button></div>' +
     '<p class="small dim" style="margin:10px 0 0;">' + L("卡片在本机生成：带你的对照结论、截止倒计时与清单进度；不含任何费用数字。", "Generated on this device with your check result, deadline countdown and checklist progress — never any fee figures.") + '</p></div>';
   modal.style.display = "";
   CM.renderCard(region, level, slug, school).then(function (canvas) {

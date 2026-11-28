@@ -81,6 +81,18 @@
         background: var(--fill); color: var(--fill-text); border-radius: 12px; padding: 10px 22px;
         font-size: 16px; font-weight: 700; min-height: 48px;
       }
+      /* 特殊功能钮统一品牌金（§28，Lan 2026-11-27 真机点名）：凡「功能」类点击钮
+         （生成分享卡/申请清单/去测算/去对照/加入日历/更新卡片/分享保存/打开申请季
+         中心等）一律用与截止提醒卡同源的品牌金——金底（--sel-bg）+ 深藏青字
+         （--sel-text），深浅两主题同值、与选中态胶囊同色系。几何与 .btn-dark
+         完全一致（12px 圆角 / 10px 22px 内边距 / 16px 700 / min-height 48px），
+         换色不位移。返回钮（.btn-back 黑标）与表单提交钮（.btn-red）不在此列。 */
+      .btn-gold {
+        display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+        background: var(--sel-bg); color: var(--sel-text); border-radius: 12px; padding: 10px 22px;
+        font-size: 16px; font-weight: 700; min-height: 48px;
+      }
+      .btn-gold:active { opacity: .88; }
       /* chips / switchers */
       /* 统一选中态（构建 2 第三组·选中态醒目化）：全 App 所有单选/多选胶囊与
          分段控件（.chip / .seg / .lang-toggle / .ccard）的选中态一律品牌金
@@ -1282,7 +1294,7 @@ function usDetailHtml(slug){
   h+='<h1 class="serif" style="font-size:27px;margin:16px 0 2px;">'+esc(name)+'</h1><p class="dim" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+", "+esc(li.st)+' · '+L(li.cat,US_CAT_EN[li.cat]||li.cat)+'</p>';
   if(pick(d.introCn,d.introEn)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(d.introCn,d.introEn))+'</div>';
   /* chances shortcut */
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("测算这所学校的录取概率","Estimate your chances for this school")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("读 IB 的填预估分（满分 45），也可填 GPA / SAT / ACT / A-Level。点「开始测算」后，"+li.cn+"会单独置顶在结果最上面，显示它的分档和概率区间，下面才是 222 所的完整列表（估算，不是录取承诺）。","Studying for the IB? Enter your predicted score (out of 45) — or GPA / SAT / ACT / A-Level. After you estimate, "+li.en+" will be pinned at the top of the results with its tier and chance range, above the full list for all 222 schools (an estimate, not a guarantee of admission).")+'</p><button class="btn-dark" data-act="calcfor" data-slug="'+slug+'">'+L("去测算（结果置顶这所学校）","Estimate — pin this school on top")+'</button></div>';
+  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("测算这所学校的录取概率","Estimate your chances for this school")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("读 IB 的填预估分（满分 45），也可填 GPA / SAT / ACT / A-Level。点「开始测算」后，"+li.cn+"会单独置顶在结果最上面，显示它的分档和概率区间，下面才是 222 所的完整列表（估算，不是录取承诺）。","Studying for the IB? Enter your predicted score (out of 45) — or GPA / SAT / ACT / A-Level. After you estimate, "+li.en+" will be pinned at the top of the results with its tier and chance range, above the full list for all 222 schools (an estimate, not a guarantee of admission).")+'</p><button class="btn-gold" data-act="calcfor" data-slug="'+slug+'">'+L("去测算（结果置顶这所学校）","Estimate — pin this school on top")+'</button></div>';
   
   /* stats */
   var satTxt=li.sLo?li.sLo+"–"+li.sHi:L("暂无","No data");
@@ -1399,7 +1411,7 @@ function regionDetailHtml(region,slug){
   if(li.lang==="fr") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("法语授课为主","Mainly French-taught")+'</span></p>';
   if(region==="uk"&&li.reg==="scotland") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("苏格兰 · 荣誉学位通常四年制","Scotland · 4-year honours degree")+'</span></p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("输入你的成绩，逐校对照各校官网公布的门槛。是对照门槛，不是录取概率。","Enter your score and compare it with each school's officially published threshold. A threshold check, not an admission probability.")+'</p><button class="btn-dark" data-act="thrfor" data-region="'+region+'" data-slug="'+slug+'">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
+  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("输入你的成绩，逐校对照各校官网公布的门槛。是对照门槛，不是录取概率。","Enter your score and compare it with each school's officially published threshold. A threshold check, not an admission probability.")+'</p><button class="btn-gold" data-act="thrfor" data-region="'+region+'" data-slug="'+slug+'">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
   
   /* overview */
   var ov="";
@@ -1465,7 +1477,7 @@ function euDetailHtml(slug){
   /* teaching language: prominent, right under the name */
   if(pick(s.teach_lang_cn,s.teach_lang_en)) h+='<div class="teachbox"><div class="tk">'+L("授课语言","TEACHING LANGUAGE")+'</div><div class="tv">'+esc(pick(s.teach_lang_cn,s.teach_lang_en))+'</div></div>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("该国有公布数值门槛的，输入你的高考百分比（爱尔兰可另输高中均分）逐校对照。是门槛对照，不是录取概率；欧洲多数学校按专业或逐份材料审核。","Where this country publishes a numeric threshold for Chinese applicants, enter your Gaokao percentage (or senior-high average for Ireland) to check it. A threshold check, not an admission probability — most European schools assess applications program by program or dossier by dossier.")+'</p><button class="btn-dark" data-act="thrfor" data-region="eu" data-slug="'+slug+'">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
+  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("该国有公布数值门槛的，输入你的高考百分比（爱尔兰可另输高中均分）逐校对照。是门槛对照，不是录取概率；欧洲多数学校按专业或逐份材料审核。","Where this country publishes a numeric threshold for Chinese applicants, enter your Gaokao percentage (or senior-high average for Ireland) to check it. A threshold check, not an admission probability — most European schools assess applications program by program or dossier by dossier.")+'</p><button class="btn-gold" data-act="thrfor" data-region="eu" data-slug="'+slug+'">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
   
   if(pick(s.intl_cn,s.intl_en)) h+='<h2 class="sec-title">'+L("学校概况","Overview")+'</h2><div class="card" style="padding:6px 16px;">'+gradField(L("国际学生","International students"),pick(s.intl_cn,s.intl_en))+'</div>';
   /* majors：先攒成字符串，输出位置在截止/提醒与申请季之后（§25 板块顺序统一，与美国页一致） */
@@ -1524,7 +1536,7 @@ function jpDetailHtml(slug){
   h+=detailPhotoHtml(li);
   h+='<h1 class="serif" style="font-size:27px;margin:16px 0 2px;">'+esc(name)+'</h1><p class="dim" style="margin:0;">'+esc(sub)+' · '+esc(s.name_jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(s.group_key))+' · '+esc(jpRegionLabel(s.region_key))+'</p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的 EJU 门槛","Check this school's EJU bases")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("这所学校有学部公布了 EJU 数字口径的，输入你的 EJU 日语分数逐学部对照。是门槛对照，不是录取概率；校内考、面试与英语要求同样要满足。","Where this school's faculties publish a numeric EJU score basis, enter your EJU Japanese score to check them faculty by faculty. A threshold check, not an admission probability — the school's own exams, interviews and English requirements also apply.")+'</p><button class="btn-dark" data-act="thrfor" data-region="jp" data-slug="'+slug+'">'+L("去测算页做 EJU 门槛对照","Go to the EJU Threshold Check")+'</button></div>';
+  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的 EJU 门槛","Check this school's EJU bases")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("这所学校有学部公布了 EJU 数字口径的，输入你的 EJU 日语分数逐学部对照。是门槛对照，不是录取概率；校内考、面试与英语要求同样要满足。","Where this school's faculties publish a numeric EJU score basis, enter your EJU Japanese score to check them faculty by faculty. A threshold check, not an admission probability — the school's own exams, interviews and English requirements also apply.")+'</p><button class="btn-gold" data-act="thrfor" data-region="jp" data-slug="'+slug+'">'+L("去测算页做 EJU 门槛对照","Go to the EJU Threshold Check")+'</button></div>';
   
   /* overview */
   var ov=gradField(L("建校","Founded"),s.founded?(en()?String(s.founded):s.founded+" 年"):"")+
