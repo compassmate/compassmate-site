@@ -218,6 +218,14 @@
       table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
       table.data th { text-align: left; color: var(--dim); font-weight: 500; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--border); }
       table.data td { padding: 8px 8px 8px 0; border-bottom: 1px solid var(--border); }
+      /* §30 近五年组合图（原生 SVG，与正式版 ComposedChart 同口径同色） */
+      .fy-chart { margin: 4px 0 14px; }
+      .fy-chart svg { display: block; width: 100%; height: auto; }
+      .fy-grid { stroke: var(--border); stroke-width: 1; stroke-dasharray: 3 3; }
+      .fy-axis { fill: var(--dim); font-size: 10px; }
+      .fy-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 6px; font-size: 13px; color: var(--text); }
+      .fy-legend .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+      .fy-legend .sw.line { height: 3px; border-radius: 2px; vertical-align: 3px; }
       /* grouped lists */
       .grp-name { font-size: 14px; font-weight: 700; color: var(--dim); margin: 14px 0 4px; }
       .item-line { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px dashed var(--border); font-size: 15px; width: 100%; text-align: left; }
@@ -1288,6 +1296,79 @@ function fillAllPrograms(region,slug){
 "use strict";
 /* ================= US undergrad detail ================= */
 function statCell(k,v){return '<div class="cell"><div class="k">'+esc(k)+'</div><div class="v tnum">'+esc(v)+'</div></div>';}
+/* §30 近五年组合图（原生 SVG 手绘，与正式版 ComposedChart 同口径同色）：
+ * 柱=州外学费（左轴美元，#a97f2c）、线=录取率（右轴%，#b5342a）、线=国际生占比
+ * （右轴%，#3e7cb1，占比=国际生人数/在校总数，与表格同算法）；缺失年份断点
+ * 连线（connectNulls 等同），整项无数据的系列整条不画。 */
+function fiveYearChartHtml(d){
+  var hist=d.hist||[];
+  if(!hist.length) return "";
+  var intlByYear={}; ((d.intl||{}).y||[]).forEach(function(y){intlByYear[y[0]]=y;});
+  var rows=hist.map(function(y){
+    var iy=intlByYear[y[0]];
+    return { year:y[0],
+      rate:(y[1]==null?null:Math.round(y[1]*1000)/10),
+      tut:(y[3]==null?null:y[3]),
+      intl:(iy&&iy[2]?Math.round(iy[1]/iy[2]*1000)/10:null) };
+  });
+  var hasTut=rows.some(function(r){return r.tut!=null;});
+  var hasRate=rows.some(function(r){return r.rate!=null;});
+  var hasIntl=rows.some(function(r){return r.intl!=null;});
+  if(!hasTut&&!hasRate&&!hasIntl) return "";
+  var W=640,H=300,ML=54,MR=42,MT=10,MB=26,PW=W-ML-MR,PH=H-MT-MB;
+  var maxTut=0,maxPct=0;
+  rows.forEach(function(r){
+    if(r.tut!=null&&r.tut>maxTut)maxTut=r.tut;
+    if(r.rate!=null&&r.rate>maxPct)maxPct=r.rate;
+    if(r.intl!=null&&r.intl>maxPct)maxPct=r.intl;
+  });
+  var topTut=Math.max(10000,Math.ceil(maxTut/10000)*10000);
+  var topPct=Math.max(10,Math.ceil(maxPct/10)*10);
+  var n=rows.length, step=n>1?PW/(n-1):0;
+  function X(i){return n>1?ML+step*i:ML+PW/2;}
+  function YT(v){return MT+PH-(v/topTut)*PH;}
+  function YP(v){return MT+PH-(v/topPct)*PH;}
+  function c1(v){return Math.round(v*10)/10;}
+  var s='<div class="fy-chart"><svg class="fy-svg" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(L("近五年数据图","Five-year data chart"))+'">';
+  for(var g=0;g<=4;g++){
+    var gy=MT+PH-(PH*g/4);
+    s+='<line class="fy-grid" x1="'+ML+'" y1="'+c1(gy)+'" x2="'+(W-MR)+'" y2="'+c1(gy)+'"/>';
+    if(hasTut) s+='<text class="fy-axis" x="'+(ML-6)+'" y="'+c1(gy+3)+'" text-anchor="end">$'+Math.round(topTut*g/4/1000)+'k</text>';
+    s+='<text class="fy-axis" x="'+(W-MR+6)+'" y="'+c1(gy+3)+'">'+(topPct*g/4)+'%</text>';
+  }
+  rows.forEach(function(r,i){
+    s+='<text class="fy-axis" x="'+c1(X(i))+'" y="'+(H-8)+'" text-anchor="middle">'+r.year+'</text>';
+  });
+  if(hasTut){
+    var bw=n>1?Math.min(46,step*0.52):46;
+    s+='<g data-series="tuition" fill="#a97f2c">';
+    rows.forEach(function(r,i){
+      if(r.tut==null)return;
+      var y=YT(r.tut);
+      s+='<rect x="'+c1(X(i)-bw/2)+'" y="'+c1(y)+'" width="'+c1(bw)+'" height="'+c1(MT+PH-y)+'" rx="3"/>';
+    });
+    s+='</g>';
+  }
+  function line(key,field,color){
+    var pts=[],dots="";
+    rows.forEach(function(r,i){
+      if(r[field]==null)return;
+      var x=X(i),y=YP(r[field]);
+      pts.push(c1(x)+","+c1(y));
+      dots+='<circle cx="'+c1(x)+'" cy="'+c1(y)+'" r="3" fill="'+color+'"/>';
+    });
+    if(!pts.length)return "";
+    return '<g data-series="'+key+'">'+(pts.length>1?'<polyline points="'+pts.join(" ")+'" fill="none" stroke="'+color+'" stroke-width="2"/>':"")+dots+'</g>';
+  }
+  if(hasRate) s+=line("rate","rate","#b5342a");
+  if(hasIntl) s+=line("intl","intl","#3e7cb1");
+  s+='</svg><div class="fy-legend">';
+  if(hasTut) s+='<span><span class="sw" style="background:#a97f2c"></span>'+L("州外学费","Out-of-state tuition")+'</span>';
+  if(hasRate) s+='<span><span class="sw line" style="background:#b5342a"></span>'+L("录取率","Admission rate")+'</span>';
+  if(hasIntl) s+='<span><span class="sw line" style="background:#3e7cb1"></span>'+L("国际生占比","Intl. share")+'</span>';
+  s+='</div></div>';
+  return s;
+}
 function usDetailHtml(slug){
   var li=lightBySlug("us","ug",slug), d=(DATA.us||{})[slug];
   if(!li||!d) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
@@ -1345,7 +1426,7 @@ function usDetailHtml(slug){
   /* five-year data */
   if(d.hist&&d.hist.length){
     var intlByYear={}; (d.intl.y||[]).forEach(function(y){intlByYear[y[0]]=y;});
-    h+='<h2 class="sec-title">'+L("近五年数据（2019–2023）","Five-Year Data (2019–2023)")+'</h2><div style="overflow-x:auto;"><table class="data"><tr><th>'+L("年份","Year")+'</th><th>'+L("录取率","Admission rate")+'</th><th>'+L("学费（州内）","Tuition (in-state)")+'</th><th>'+L("学费（州外）","Tuition (out-of-state)")+'</th><th>'+L("国际生人数","Intl students")+'</th><th>'+L("国际生占比","Intl share")+'</th></tr>';
+    h+='<h2 class="sec-title">'+L("近五年数据（2019–2023）","Five-Year Data (2019–2023)")+'</h2>'+fiveYearChartHtml(d)+'<div style="overflow-x:auto;"><table class="data"><tr><th>'+L("年份","Year")+'</th><th>'+L("录取率","Admission rate")+'</th><th>'+L("学费（州内）","Tuition (in-state)")+'</th><th>'+L("学费（州外）","Tuition (out-of-state)")+'</th><th>'+L("国际生人数","Intl students")+'</th><th>'+L("国际生占比","Intl share")+'</th></tr>';
     d.hist.forEach(function(y){
       var iy=intlByYear[y[0]];
       h+='<tr><td class="tnum">'+y[0]+'</td><td class="tnum">'+pct(y[1])+'</td><td class="tnum">'+money(y[2])+'</td><td class="tnum">'+money(y[3])+'</td><td class="tnum">'+(iy?fmtN(iy[1]):"—")+'</td><td class="tnum">'+(iy&&iy[2]?(Math.round(iy[1]/iy[2]*1000)/10)+"%":"—")+'</td></tr>';
