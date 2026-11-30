@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:indiana-university-indianapolis-undergrad-Priority II-2027-06-01@compassmate.app
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:印第安纳大学印第安纳波利斯分校 Priority II截止
+DESCRIPTION:2027 秋季入学 · 6月1日为秋季入学优先截止（官网School of Science等页面公布）
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:印第安纳大学印第安纳波利斯分校 Priority II截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR
