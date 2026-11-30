@@ -3,16 +3,16 @@ VERSION:2.0
 PRODID:-//CompassMate//Deadline//CN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:eu-fr-sciencespo-grad-国际程序最终截止（分批出结果，提交档见源文件）-2027-02-21@compassmate.app
-DTSTAMP:20261128T000000Z
+UID:eu-fr-sciencespo-grad-国际程序最终截止（分批出结果）-2027-02-21@compassmate.app
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:巴黎政治大学 国际程序最终截止（分批出结果，提交档见源文件）截止
+SUMMARY:巴黎政治大学 国际程序最终截止（分批出结果）截止
 DESCRIPTION:2027 年秋季入学
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:巴黎政治大学 国际程序最终截止（分批出结果，提交档见源文件）截止提醒
+DESCRIPTION:巴黎政治大学 国际程序最终截止（分批出结果）截止提醒
 END:VALARM
 END:VEVENT
 END:VCALENDAR

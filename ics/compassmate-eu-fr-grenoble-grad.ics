@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-fr-grenoble-grad-Études en France 通道申请截止-2027-03-30@compassmate.app
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:格勒诺布尔阿尔卑斯大学 Études en France 通道申请截止截止
+DESCRIPTION:2027 年入学 · Ensimag 官方国际招生页（relint.imag.fr）：申请平台 2027 年 1 月开放，走 Études en France 流程者须在 2027 年 3 月 30 日前提交；项目官网本身仍只写「4 月底」
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:格勒诺布尔阿尔卑斯大学 Études en France 通道申请截止截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR
