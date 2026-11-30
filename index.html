@@ -8,6 +8,8 @@
     <title>留学罗盘</title>
     <style>
       @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&display=swap');
+      /* 分享卡定版字体（霞鹜文楷，与正式版同一 CDN 源）：仅 canvas 出卡时经 document.fonts.load 按字触发分片加载，页面其余版式不用此字体；离线时出卡走字体栈兜底。 */
+      @import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1/style.css');
       :root {
         color-scheme: light dark;
         --bg: #faf8f3; --surface: #ffffff; --surface2: #f1ede3;
