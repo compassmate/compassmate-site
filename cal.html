@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>留学罗盘 CompassMate · 加入日历</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; color: #1c2733; line-height: 1.75; background: #fdfcf9; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  p { margin-top: 4px; }
+  .sub { color: #66707c; margin-top: 0; }
+  a.btn { display: inline-block; margin-top: 20px; padding: 14px 36px; background: #c9a227; color: #fff; font-size: 18px; font-weight: 600; text-decoration: none; border-radius: 12px; }
+  a.btn:active { background: #b08d1e; }
+</style>
+</head>
+<body>
+
+<h1>加入日历</h1>
+<p class="sub">留学罗盘 CompassMate</p>
+
+<div id="ok" hidden>
+  <p>日历文件正在打开。在弹出的界面里点「添加」，即可把这所学校的全部申请截止存进手机日历。</p>
+  <p>添加完成后，点左上角的 ✕ 即可返回留学罗盘。</p>
+  <p>如果日历界面没有自动弹出，点下面的按钮打开：</p>
+  <a class="btn" id="openBtn" href="#">打开日历文件</a>
+</div>
+
+<div id="bad" hidden>
+  <p>链接不完整，请回到留学罗盘 App 里重新点『加入日历』。</p>
+</div>
+
+<script>
+(function () {
+  var f = new URLSearchParams(window.location.search).get("f") || "";
+  // 白名单校验：只允许小写字母、数字、连字符，杜绝路径穿越与外链跳转
+  if (/^[a-z0-9]+(-[a-z0-9]+)*$/.test(f) && f.length <= 100) {
+    var url = "ics/" + f + ".ics";
+    document.getElementById("openBtn").href = url;
+    document.getElementById("ok").hidden = false;
+    window.location.replace(url);
+  } else {
+    document.getElementById("bad").hidden = false;
+  }
+})();
+</script>
+
+</body>
+</html>
