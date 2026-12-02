@@ -163,6 +163,7 @@ var CM = {
     storage.removeFavorite(slug, lvl);
     checklist.removeChecklistForSchool(slug, lvl); /* 连带删清单（UI 已二次确认） */
     storage.setReminderEnabled(key, false);
+    reminders.clearReminderFired(key);
     reminders.cancelSchoolReminders(key).catch(function () {});
     recompute();
     widgetBridge.refreshWidget().catch(function () {});
@@ -182,6 +183,7 @@ var CM = {
     if (!on) {
       storage.setReminderEnabled(key, false);
       delete CMX.remindMsg[uiKey];
+      reminders.clearReminderFired(key);
       await reminders.cancelSchoolReminders(key).catch(function () {});
       recompute();
       if (window.render) render();

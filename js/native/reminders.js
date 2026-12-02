@@ -12,7 +12,14 @@
  * 将来若换原生插件（如 @ebarooni/capacitor-calendar），只替换 addToCalendar 函数体。
  */
 import { getPlugin } from './plugins.js';
-import { schoolKey, getFavorites, isReminderEnabled } from './storage.js';
+import {
+  schoolKey,
+  getFavorites,
+  isReminderEnabled,
+  getReminderFired,
+  setReminderFired,
+  clearReminderFiredForSchool,
+} from './storage.js';
 import { eventsForSchool, effectiveDate, daysUntil, getDeadlineTable } from './deadlines.js';
 
 export const REMIND_LEAD_DAYS = 7;
@@ -27,6 +34,16 @@ export function notificationIdFor(key, event) {
     h = Math.imul(h, 0x01000193);
   }
   return (h >>> 0) % 2147483647;
+}
+
+/** 事件的「自然」触发时刻：截止日 −7 天的当地 09:00（不做临期补弹平移）。 */
+export function naturalFireDate(event) {
+  const d = effectiveDate(event);
+  if (!d) return null;
+  const fire = new Date(d);
+  fire.setDate(fire.getDate() - REMIND_LEAD_DAYS);
+  fire.setHours(REMIND_HOUR, 0, 0, 0);
+  return fire;
 }
 
 /** 提醒触发时刻：截止日 −7 天的当地 09:00。若该时刻已过但截止未到（临期才开开关），
@@ -99,8 +116,17 @@ export async function cancelSchoolReminders(key) {
   return mine.length;
 }
 
+/** 用户明确关掉某校提醒（或取消收藏）时调用：连同「已安排」记录一并清，
+ *  之后重新开启时临期事件可再补弹一次（与「今天内会提醒你」的界面口径一致）。 */
+export function clearReminderFired(key) {
+  clearReminderFiredForSchool(key);
+}
+
 /**
  * 为一所学校（重新）注册提醒：先清旧的，再按当前截止表注册。
+ * 防重复弹：每个事件的提醒只安排一次——已安排过的事件记入 reminder-fired 表；
+ * 自然触发时刻已过的事件若已在表中（说明到点已发出或已补弹过），重排时跳过，
+ * 避免每次回前台都再弹一次。事件日期变了通知 ID 随之而变，仍会重新安排。
  * 返回 { scheduled, permissionDenied?, pluginMissing? }。
  */
 export async function scheduleSchoolReminders(fav, lang = 'cn', events = getDeadlineTable()) {
@@ -109,9 +135,35 @@ export async function scheduleSchoolReminders(fav, lang = 'cn', events = getDead
   if (!perm.ok) return { scheduled: 0, ...perm };
   const ln = await getPlugin('LocalNotifications');
   await cancelSchoolReminders(key);
-  const notifications = eventsForSchool(fav.slug, fav.level, events)
-    .map((e) => buildNotification(key, fav, e, lang))
-    .filter(Boolean);
+  const now = new Date();
+  const fired = getReminderFired();
+  let firedChanged = false;
+  // 顺手清掉截止已过 2 天以上的旧记录（自然触发时刻 = 截止 −7 天，故阈值为 9 天前），保持表小。
+  // 注意窗口内的事件自然触发时刻最多在 7 天前，阈值必须大于 7 天，否则会误删正在生效的记录。
+  const pruneBefore = now.getTime() - 9 * 86400000;
+  for (const id of Object.keys(fired)) {
+    const t = Date.parse(fired[id]?.f ?? '');
+    if (!Number.isNaN(t) && t < pruneBefore) {
+      delete fired[id];
+      firedChanged = true;
+    }
+  }
+  const notifications = [];
+  for (const e of eventsForSchool(fav.slug, fav.level, events)) {
+    const notif = buildNotification(key, fav, e, lang, now);
+    if (!notif) continue;
+    const natural = naturalFireDate(e);
+    const naturalISO = natural ? natural.toISOString() : '';
+    if (natural && natural <= now && fired[notif.id]?.f === naturalISO) {
+      continue; // 已安排并到点发出过（或已补弹过）：不再重复弹
+    }
+    if (fired[notif.id]?.f !== naturalISO || fired[notif.id]?.k !== key) {
+      fired[notif.id] = { f: naturalISO, k: key };
+      firedChanged = true;
+    }
+    notifications.push(notif);
+  }
+  if (firedChanged) setReminderFired(fired);
   if (notifications.length) {
     await ln.schedule({ notifications });
   }

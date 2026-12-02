@@ -33,6 +33,7 @@ const KEYS = {
   assessments: 'assessments',
   notes: 'notes',
   reminderPrefs: 'reminder-prefs',
+  reminderFired: 'reminder-fired',
 };
 
 function backend() {
@@ -153,6 +154,32 @@ export function setReminderEnabled(key, enabled) {
   const all = read(KEYS.reminderPrefs, {});
   all[key] = { enabled: Boolean(enabled) };
   write(KEYS.reminderPrefs, all);
+}
+
+/* ---------------- 提醒已安排记录（防重复弹） ---------------- */
+
+/**
+ * 已安排过提醒的事件：{ [notificationId]: { f: 自然触发时刻 ISO, k: schoolKey } }。
+ * 回前台/快照更新重排时据此跳过已安排过的事件，避免临期事件每次回前台都补弹一次。
+ */
+export function getReminderFired() {
+  return read(KEYS.reminderFired, {});
+}
+
+export function setReminderFired(map) {
+  write(KEYS.reminderFired, map);
+}
+
+export function clearReminderFiredForSchool(key) {
+  const all = read(KEYS.reminderFired, {});
+  let changed = false;
+  for (const id of Object.keys(all)) {
+    if (all[id]?.k === key) {
+      delete all[id];
+      changed = true;
+    }
+  }
+  if (changed) write(KEYS.reminderFired, all);
 }
 
 /* ---------------- 杂项 ---------------- */
