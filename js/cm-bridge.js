@@ -302,6 +302,7 @@ window.CM = CM;
 
 /* ---------------- 初始化 ---------------- */
 async function init() {
+  try { await storage.initStorage(); } catch (e) { /* 存储对账失败不挡启动：localStorage 垫底仍可用 */ }
   try { await deadlines.loadDeadlineTable(""); } catch (e) { /* 表缺失时各功能区自然为空 */ }
   recompute();
   CM.ready = true;

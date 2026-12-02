@@ -3,9 +3,13 @@
  *
  * 口径（packaging-plan / privacy-policy 快照版）：无账号、无后端；
  * 收藏、清单、测算结论、提醒开关、一句话全部只存设备本地，卸载即删，不回传。
- * 存储介质：localStorage（键前缀 cm:，值 JSON，带 schema 版本号）。
- * 如后续要换 @capacitor/preferences，只改本文件的 read/write 两个函数即可，
- * 上层模块一律通过这里的 API 读写，不直接碰 localStorage。
+ * 存储介质（2026-12-01 迁移）：以 @capacitor/preferences（原生存储）为准——
+ * 它不随网页域名（节点）变化，用户换节点打开 App 时收藏/清单还在；
+ * localStorage 只作同源备份与迁移来源。上层 API 保持同步：数据常驻内存，
+ * 启动时先用 localStorage 同步垫底，再由 initStorage() 异步与 Preferences
+ * 对账（Preferences 有值以它为准；只有 localStorage 有的键一次性搬上去）。
+ * 插件不可用（浏览器预览/测试）时自动退回纯 localStorage，与旧行为一致。
+ * 键前缀 cm:，值 JSON，带 schema 版本号。上层一律通过这里的 API 读写。
  *
  * 数据结构：
  *   favorites:     Favorite[]                       收藏（本科/研究生分开收藏）
@@ -36,28 +40,124 @@ const KEYS = {
   reminderFired: 'reminder-fired',
 };
 
+/* 内存镜像：所有同步读写的落点。启动先由 localStorage 垫底，
+ * initStorage() 再与 Preferences（为准的存储）对账。 */
+const memory = new Map();
+const dirty = new Set(); // 对账完成前被写/清过的键：对账时以内存为准
+let prefsPromise = null;
+let hydrated = false;
+
 function backend() {
   // 延迟取，便于测试注入替身、也避免模块加载期就依赖浏览器环境
   return globalThis.localStorage ?? null;
 }
 
-function read(key, fallback) {
+function lsReadRaw(key) {
   try {
-    const raw = backend()?.getItem(PREFIX + key);
-    if (!raw) return fallback;
-    const parsed = JSON.parse(raw);
-    return parsed ?? fallback;
+    return backend()?.getItem(PREFIX + key) ?? null;
   } catch {
-    return fallback;
+    return null;
   }
 }
 
+function prefs() {
+  // 只认原生桥注入的插件对象（App 实际运行形态）。不走 ESM 兜底：其 web 代理
+  // 对象带 then 陷阱，被 Promise 当作 thenable 时会抛未实现异常（Node 测试实测）。
+  // 无桥（浏览器预览/测试）→ 返回 null，全程纯 localStorage。
+  if (!prefsPromise) {
+    prefsPromise = Promise.resolve(globalThis.Capacitor?.Plugins?.Preferences ?? null);
+  }
+  return prefsPromise;
+}
+
+function clone(value) {
+  return value === undefined ? value : JSON.parse(JSON.stringify(value));
+}
+
+function read(key, fallback) {
+  if (!memory.has(key)) {
+    const raw = lsReadRaw(key);
+    if (raw == null) return fallback;
+    try {
+      const parsed = JSON.parse(raw);
+      if (parsed == null) return fallback;
+      memory.set(key, parsed);
+    } catch {
+      return fallback;
+    }
+  }
+  const v = memory.get(key);
+  return v === undefined ? fallback : clone(v);
+}
+
 function write(key, value) {
+  memory.set(key, clone(value));
+  if (!hydrated) dirty.add(key);
   try {
     backend()?.setItem(PREFIX + key, JSON.stringify(value));
   } catch {
     /* 存储满/无痕模式：静默失败，上层状态以内存为准，不让 App 崩 */
   }
+  // 写穿到 Preferences（为准的存储）；失败静默，localStorage 备份仍在。
+  prefs()
+    .then((p) => {
+      if (!p?.set) return;
+      return p.set({ key: PREFIX + key, value: JSON.stringify(value) });
+    })
+    .catch(() => {});
+}
+
+/**
+ * 启动对账（cm-bridge init 里 await 一次）：把 Preferences 的数据载入内存。
+ * - Preferences 有该键且启动窗口内未被写过 → 以 Preferences 为准；
+ * - 只有 localStorage 有 → 一次性搬运到 Preferences（老用户换节点不丢数据的前提）；
+ * - 启动窗口内已写/清过的键 → 以内存为准并回写/删除 Preferences。
+ * 无插件时直接返回 false，全程纯 localStorage（旧行为）。
+ */
+export async function initStorage() {
+  if (hydrated) return true;
+  const p = await prefs();
+  if (!p?.get) {
+    hydrated = true;
+    return false;
+  }
+  for (const key of Object.values(KEYS)) {
+    try {
+      if (dirty.has(key)) {
+        if (memory.has(key)) {
+          await p.set({ key: PREFIX + key, value: JSON.stringify(memory.get(key)) }).catch(() => {});
+        } else {
+          await p.remove({ key: PREFIX + key }).catch(() => {});
+        }
+        continue;
+      }
+      const { value } = await p.get({ key: PREFIX + key });
+      if (value != null) {
+        try {
+          memory.set(key, JSON.parse(value));
+        } catch {
+          /* 坏值忽略，保留 localStorage 垫底 */
+        }
+      } else {
+        const raw = lsReadRaw(key);
+        if (raw != null) {
+          if (!memory.has(key)) {
+            try {
+              memory.set(key, JSON.parse(raw));
+            } catch {
+              /* 垫底失败则跳过该键 */
+              continue;
+            }
+          }
+          await p.set({ key: PREFIX + key, value: raw }).catch(() => {});
+        }
+      }
+    } catch {
+      /* 单键对账失败不挡其他键与启动 */
+    }
+  }
+  hydrated = true;
+  return true;
 }
 
 export function schoolKey(slug, level) {
@@ -191,10 +291,18 @@ export function storageSchemaVersion() {
 /** 清空全部本地数据（「我的」页的重置入口用；隐私口径：数据只在本机，删了即净）。 */
 export function clearAllLocalData() {
   for (const key of Object.values(KEYS)) {
+    memory.delete(key);
+    if (!hydrated) dirty.add(key); // 对账时按内存为准删 Preferences，防复活
     try {
       backend()?.removeItem(PREFIX + key);
     } catch {
       /* 忽略 */
     }
+    prefs()
+      .then((p) => {
+        if (!p?.remove) return;
+        return p.remove({ key: PREFIX + key });
+      })
+      .catch(() => {});
   }
 }
