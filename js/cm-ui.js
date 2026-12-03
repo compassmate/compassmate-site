@@ -68,34 +68,57 @@ function widgetHintHtml() {
   return '<p class="small dim widget-hint" style="margin:10px 0 0;">' + L("这张倒计时也能放到手机桌面：需先收藏学校才有倒计时；长按主屏幕空白处 → 点「+」→ 搜索「留学罗盘」→ 添加「截止倒计时」小组件。", "This countdown can also live on your home screen: save a school first for a live countdown; long-press an empty area of the home screen → tap “+” → search “CompassMate” → add the Deadline Countdown widget.") + '</p>';
 }
 
-/* ---------------- 首页「我的申请季」卡 ---------------- */
+/* ---------------- 首页「我的申请季」卡 ----------------
+ * 呈现（设计移植第一批，2026-12-03 按正式版首页卡定版）：.neu-card 浮雕
+ * 面＋圆角 24px＋半圆水印（圆盘右半融进卡右缘、opacity .36、进页淡入）；
+ * 标题文楷 20px；截止块按正式版分行——小标签 → 校名文楷 18px 独占行 →
+ * 标签·日期行 → 倒计时行（整段天数一个 .neu-window 数字窗，临期朱红）。
+ * 内容口径不动：空态文案、本版独有的清单进度（改 .neu-groove 凹槽＋金
+ * 填充）与小组件提示都在；「打开申请季中心」仍为 .btn-gold 功能钮
+ * （本版 §28 统一口径，verify §28 按此断言）。 */
+/* 倒计时行：整段天数装一个数字窗，文字层保持「还有 X 天」整串连续
+   （verify §2 按整串断言，不逐字拆窗）；≤1 天（中文）/≤0 天走粗体整句。 */
+function homeCountdownHtml(days) {
+  if (days === null || days === undefined) return "";
+  if (days <= 0 || (!en() && days === 1)) {
+    return '<div style="margin-top:16px;font-size:16px;"><b class="' + (days <= 7 ? "mech-urgent" : "") + '">' + esc(cmCountdown(days)) + '</b></div>';
+  }
+  var win = '<span class="neu-window mech-digit' + (days <= 7 ? " mech-urgent" : "") + '" style="font-size:30px;vertical-align:middle;">' + days + '</span>';
+  var inner = en()
+    ? win + ' ' + (days === 1 ? "day left" : "days left")
+    : "还有 " + win + " 天";
+  return '<div style="margin-top:16px;font-size:16px;">' + inner + '</div>';
+}
 function seasonCardHtml() {
   if (!window.CMX || !CMX.ready) return "";
   var s = CMX.summary;
-  var h = '<div class="card season-card">';
-  h += '<h2 class="serif" style="font-size:18px;margin:0 0 6px;">' + L("我的申请季", "My Application Season") + '</h2>';
+  var h = '<div class="neu-card season-card">';
+  h += '<img class="season-halfmark halfmark-fade" src="assets/medallion-card.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">';
+  h += '<div style="position:relative;">';
+  h += '<h2 class="font-brush" style="font-size:20px;letter-spacing:.04em;margin:0;">' + L("我的申请季", "My Application Season") + '</h2>';
   if (s.empty) {
-    h += '<p class="small dim" style="margin:0 0 12px;">' + L("收藏你心仪的学校后，这里会显示最近的申请截止倒计时和申请清单进度，桌面小组件也会同步。", "Save schools you like and this card will show your nearest deadline countdown and checklist progress — the home-screen widget syncs too.") + '</p>' +
-      '<button class="btn-dark" data-act="nav" data-tab="schools">' + L("去选校", "Browse schools") + '</button>';
+    h += '<p class="small dim" style="margin:6px 0 0;line-height:1.65;">' + L("收藏你心仪的学校后，这里会显示最近的申请截止倒计时和申请清单进度，桌面小组件也会同步。", "Save schools you like and this card will show your nearest deadline countdown and checklist progress — the home-screen widget syncs too.") + '</p>' +
+      '<button class="neu-key font-brush" data-act="nav" data-tab="schools" style="margin-top:12px;min-height:44px;border-radius:16px;padding:0 20px;letter-spacing:.05em;">' + L("去选校", "Browse schools") + '</button>';
   } else {
     if (s.nextEvent) {
       var nx = s.nextEvent;
-      h += '<div class="small dim">' + L("最近的截止", "Nearest deadline") + '</div>' +
-        '<div style="font-weight:700;font-size:17px;">' + esc(en() ? nx.nameEn : nx.nameCn) + ' · ' + esc(en() ? nx.labelEn : nx.labelCn) + '</div>' +
-        '<div class="season-big' + (s.daysToNext != null && s.daysToNext <= 7 ? " days-red" : "") + '">' + esc(cmCountdown(s.daysToNext)) + '</div>' +
-        '<div class="small dim">' + esc(nx.dateText) + (nx.entryTerm ? ' · ' + esc(nx.entryTerm) : "") + '</div>';
+      h += '<div style="margin-top:12px;font-size:12px;line-height:16px;letter-spacing:.08em;color:var(--dim);">' + L("最近的截止", "Nearest deadline") + '</div>' +
+        '<div class="font-brush" style="margin-top:6px;font-size:18px;line-height:1.35;letter-spacing:.04em;">' + esc(en() ? nx.nameEn : nx.nameCn) + '</div>' +
+        '<div style="margin-top:4px;font-size:16px;">' + esc(en() ? nx.labelEn : nx.labelCn) + ' · ' + esc(nx.dateText) + (nx.entryTerm ? ' · ' + esc(nx.entryTerm) : "") + '</div>' +
+        homeCountdownHtml(s.daysToNext);
     } else {
-      h += '<p class="small dim" style="margin:0;">' + L("收藏的学校暂无未过期的结构化截止日期。", "None of your saved schools has an upcoming structured deadline on record.") + '</p>';
+      h += '<p class="small dim" style="margin:8px 0 0;">' + L("收藏的学校暂无未过期的结构化截止日期。", "None of your saved schools has an upcoming structured deadline on record.") + '</p>';
     }
     if (s.checklistTotal > 0) {
+      var pctv = s.checklistTotal > 0 ? Math.round(s.checklistDone / s.checklistTotal * 100) : 0;
       h += '<div style="margin-top:12px;"><div class="small dim" style="margin-bottom:6px;">' +
         L("申请清单总进度 " + s.checklistDone + "/" + s.checklistTotal, "Checklists overall: " + s.checklistDone + "/" + s.checklistTotal) + '</div>' +
-        pbarHtml(s.checklistDone, s.checklistTotal) + '</div>';
+        '<div class="neu-groove season-prog"><span style="width:' + pctv + '%"></span></div></div>';
     }
-    h += '<div style="margin-top:12px;"><button class="btn-gold" data-act="nav" data-tab="saved">' + L("打开申请季中心", "Open Application Season Center") + '</button></div>';
+    h += '<div style="margin-top:24px;"><button class="btn-gold font-brush" data-act="nav" data-tab="saved" style="letter-spacing:.05em;">' + L("打开申请季中心", "Open Application Season Center") + '</button></div>';
   }
   /* 第 17 条：小组件提示跟着申请季卡走，引导态与倒计时态都显示 */
-  return h + widgetHintHtml() + '</div>';
+  return h + widgetHintHtml() + '</div></div>';
 }
 
 /* 开启态的具体提醒时间（清单第 18 条）：与 reminders.reminderFireDate

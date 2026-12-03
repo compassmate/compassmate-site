@@ -18,6 +18,16 @@
         --red: #b5342a; --gold: #a97f2c; --green: #2e7d4f;
         --sel-bg: #c9a227; --sel-text: #16283f; --sel-tint: rgba(201,162,39,.16);
         --radius: 12px;
+        /* 浅浮雕地基变量（设计移植第一批，2026-12-03；取值与正式版
+           theme.css 逐值一致）：面族同色同材、只靠柔双阴影分层。
+           浅色配方＝正式版 .season-light 作用域定版值（页面实际渲染值）；
+           深色配方＝正式版 :root 深色块的面分级与影值。 */
+        --neu-base: #e7e9ee; --neu-panel-base: #e7e9ee; --neu-card-base: #e7e9ee; --neu-key-base: #e7e9ee;
+        --neu-shadow-dark: rgba(141,152,172,.22); --neu-shadow-light: rgba(255,255,255,.85);
+        --neu-highlight: rgba(255,255,255,.9);
+        --neu-inset-dark: rgba(141,152,172,.26); --neu-inset-light: rgba(255,255,255,.75);
+        --neu-nav-shadow: rgba(110,122,145,.35); --neu-nav-shadow-soft: rgba(110,122,145,.18);
+        --font-brush: "LXGW WenKai", "Noto Serif SC", "Songti SC", "STKaiti", "Kaiti SC", serif;
       }
       @media (prefers-color-scheme: dark) {
         :root {
@@ -25,6 +35,11 @@
           --text: #ece7db; --dim: #9aa3b2; --border: #2e3a4e;
           --accent: #d8c58f; --fill: #2a3c5a; --red: #e0786d; --gold: #c9a44f; --green: #7fc79b;
           --sel-bg: #c9a227; --sel-text: #16283f; --sel-tint: rgba(201,162,39,.22);
+          --neu-base: #26334a; --neu-panel-base: #2a3a58; --neu-card-base: #2f4062; --neu-key-base: #35496e;
+          --neu-shadow-dark: rgba(6,10,18,.62); --neu-shadow-light: rgba(255,255,255,.22);
+          --neu-highlight: rgba(255,255,255,.3);
+          --neu-inset-dark: rgba(6,10,18,.68); --neu-inset-light: rgba(255,255,255,.14);
+          --neu-nav-shadow: rgba(3,6,11,.55); --neu-nav-shadow-soft: rgba(3,6,11,.4);
         }
       }
       * { box-sizing: border-box; }
@@ -62,12 +77,24 @@
       .rowline:last-child { border-bottom: none; }
       .rowline .rl { flex: 0 0 92px; color: var(--dim); font-size: 14px; padding-top: 1px; }
       .rowline .rv { flex: 1; min-width: 0; overflow-wrap: break-word; }
+      /* 黑色浮雕返回键（设计移植第一批，2026-12-03；正式版 .backkey 定版）：
+         键面 --fill 极轻上下渐变显起伏＋右下深投影＋左上白色晕影＋顶部高光
+         内线＋底部内暗影；几何 ×0.75（字 12px/行高 18px、内边距 7.5px 15px、
+         间隔 4.5px、丸高 33px），文字只「← 返回」。background-color 兜底
+         --fill：渐变是 background-image，计算 backgroundColor 仍为实心填充
+         （verify §10 深色检查按此验「实心填充」）。 */
       .btn-back {
-        display: inline-flex; align-items: center; gap: 6px; border-radius: 999px;
-        background: var(--fill); color: var(--fill-text); padding: 10px 20px;
-        font-size: 16px; font-weight: 700; box-shadow: 0 1px 3px rgba(0,0,0,.2); min-height: 44px;
+        display: inline-flex; align-items: center; gap: 4.5px; border-radius: 999px;
+        background-color: var(--fill);
+        background-image: linear-gradient(180deg, color-mix(in srgb, var(--fill) 86%, white) 0%, var(--fill) 52%, color-mix(in srgb, var(--fill) 84%, black) 100%);
+        color: var(--fill-text); padding: 7.5px 15px;
+        font-size: 12px; line-height: 18px; font-weight: 700; min-height: 33px;
+        box-shadow: 4px 4px 11px rgba(35,40,51,.38), -3px -3px 8px rgba(255,255,255,.5), inset 0 1px 0 rgba(255,255,255,.3), inset 0 -1.5px 4px rgba(0,0,0,.4);
       }
-      .btn-back:active { opacity: .88; }
+      .btn-back:active { transform: translateY(1px); }
+      @media (prefers-color-scheme: dark) {
+        .btn-back { box-shadow: 4px 4px 11px rgba(0,0,0,.5), -3px -3px 8px rgba(255,255,255,.14), inset 0 1px 0 rgba(255,255,255,.3), inset 0 -1.5px 4px rgba(0,0,0,.4); }
+      }
       .btn-fav {
         border: 1px solid var(--border); background: var(--surface); border-radius: 10px;
         padding: 8px 16px; font-size: 14px; min-height: 44px;
@@ -91,13 +118,23 @@
          卡、展开条同一套视觉语言。几何与 .btn-dark 一致（12px 圆角 / 10px 22px
          内边距 / 16px 700 / min-height 48px）；全局 box-sizing: border-box，2px
          边框计入盒内，.btn-pair 双钮等宽与总高不位移。返回钮（.btn-back 黑标）、
-         表单提交钮（.btn-red）与选中态胶囊的实心金不在此列。 */
+         表单提交钮（.btn-red）与选中态胶囊的实心金不在此列。
+         【2026-12-03 设计移植第一批】：§29 浅金底版已被正式版现行定版取代，
+         以下 .btn-gold 规则为准（灰浮雕键面＋金边，见其上方新注）。 */
+      /* 特殊功能钮（设计移植第一批，2026-12-03 改正式版现行定版）：§29 的
+         浅金底版废止——与正式版 .btn-gold 逐值一致：金边（--sel-bg）保留，
+         内填换灰浮雕键面（--neu-key-base＋双向柔影＋顶部高光线），文字正文
+         色。与展开条 .expandbar/.expbody 同批同款（verify §29 逐值对账）。
+         几何（12px 圆角 / 10px 22px / 16px 700 / min-height 48px）沿用本版
+         既有规格。深色几何在下方深色覆盖块里与 .neu-key 同步放大。 */
       .btn-gold {
         display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-        background: var(--sel-tint); color: var(--text); border: 2px solid var(--sel-bg); border-radius: 12px; padding: 10px 22px;
+        background: var(--neu-key-base); color: var(--text); border: 2px solid var(--sel-bg); border-radius: 12px; padding: 10px 22px;
         font-size: 16px; font-weight: 700; min-height: 48px;
+        box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        transition: box-shadow .22s cubic-bezier(.34,1.56,.64,1), transform .22s cubic-bezier(.34,1.56,.64,1);
       }
-      .btn-gold:active { opacity: .88; }
+      .btn-gold:active { transform: translateY(1px); }
       /* chips / switchers */
       /* 统一选中态（构建 2 第三组·选中态醒目化）：全 App 所有单选/多选胶囊与
          分段控件（.chip / .seg / .lang-toggle / .ccard）的选中态一律品牌金
@@ -125,40 +162,81 @@
       /* 学段整行二选一开关（levelSegHtml）：.seg 的全宽变体，与胶囊组一眼区分 */
       .seg.levelseg button { flex: 1 1 0; text-align: center; }
       /* 首页国家板块卡片（countryBoardHtml） */
-      .region-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .region-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
       @media (min-width: 720px) { .region-grid { grid-template-columns: repeat(3, 1fr); } }
-      .rcard { border: 1.5px solid var(--border); background: var(--surface); border-radius: var(--radius); padding: 16px 14px; text-align: left; width: 100%; }
-      .rcard .rg-name { font-family: "Noto Serif SC", "Songti SC", serif; font-size: 20px; font-weight: 700; display: block; }
-      .rcard .rg-last { color: var(--red); font-size: 12px; font-weight: 700; margin-left: 8px; }
-      .rcard .rg-sub { font-size: 13px; color: var(--dim); display: block; margin-top: 4px; line-height: 1.5; }
-      .rcard .rg-arrow { color: var(--gold); font-weight: 800; }
-      /* 首页「继续上次」直达条（continueLastHtml）：金边淡金底，一眼是可点入口 */
-      .lv-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; border: 1.5px solid var(--sel-bg); background: var(--sel-tint); color: var(--text); border-radius: var(--radius); padding: 12px 14px; text-align: left; }
-      .lv-bar .lv-t { font-weight: 800; font-size: 16px; display: block; }
-      .lv-bar .lv-s { font-size: 13px; color: var(--dim); display: block; margin-top: 2px; }
-      .lv-bar .lv-arrow { color: var(--gold); font-weight: 800; font-size: 20px; flex: 0 0 auto; }
-      /* language toggle */
-      .lang-toggle { display: inline-flex; align-items: center; gap: 4px; border: 2px solid var(--accent); background: var(--surface); border-radius: 999px; padding: 4px; }
+      /* 国家卡（设计移植第一批，2026-12-03 改正式版 CountryBoard 定版）：
+         .neu-card 同款浮雕面（卡面＋双向柔影＋顶部高光线、无边框）、圆角
+         24px；名文楷 18px（宽屏 20px），另一语言名为 14px 次级行，计数
+         14px 粗，「上次看过」为 --gold 金底白字小丸徽标、卡右上角。 */
+      .rcard { position: relative; background: var(--neu-card-base); color: var(--text); border-radius: 24px; padding: 16px; text-align: left; width: 100%;
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      .rcard .rg-name { font-family: var(--font-brush); font-weight: 400; letter-spacing: .04em; font-size: 18px; line-height: 1.3; display: block; }
+      @media (min-width: 720px) { .rcard .rg-name { font-size: 20px; } }
+      .rcard .rg-subname { font-size: 14px; color: var(--dim); display: block; margin-top: 2px; }
+      .rcard .rg-count { font-size: 14px; font-weight: 700; display: block; margin-top: 8px; }
+      .rcard .rg-sub { font-size: 12px; color: var(--dim); display: block; margin-top: 2px; line-height: 1.5; }
+      .rcard .rg-last { position: absolute; top: 10px; right: 10px; background: var(--gold); color: #fff; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 8px; }
+      /* 首页「继续上次」直达条（continueLastHtml）（设计移植第一批，
+         2026-12-03 改正式版 ContinueLastBar 定版）：全宽浮雕键——键面＋双向
+         柔影＋顶部高光线，圆角 16px；标题文楷，箭头金色（--sel-bg）。 */
+      .lv-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; background: var(--neu-key-base); color: var(--text); border-radius: 16px; padding: 12px 16px; text-align: left;
+        box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        transition: box-shadow .22s cubic-bezier(.34,1.56,.64,1), transform .22s cubic-bezier(.34,1.56,.64,1); }
+      .lv-bar:active { transform: translateY(1px); }
+      .lv-bar .lv-t { font-family: var(--font-brush); font-weight: 400; letter-spacing: .03em; font-size: 16px; display: block; }
+      .lv-bar .lv-s { font-size: 14px; color: var(--dim); display: block; margin-top: 2px; }
+      .lv-bar .lv-arrow { color: var(--sel-bg); font-weight: 800; font-size: 20px; flex: 0 0 auto; }
+      /* language toggle（设计移植第一批，2026-12-03 改正式版 LangToggle
+         定版，Lan 2026-11-29 拍板全 App 一起换）：轨道是刻进材料面的凹槽
+         （同材 --neu-base＋柔内阴影），选中项是凸起的浮雕键，未选中是槽内
+         平字、次级色——选中态靠凹凸分，不再用金底（国家/学段/分类的实心金
+         选中是另一套标准，不在此列）。 */
+      .lang-toggle { display: inline-flex; align-items: center; gap: 4px; background: var(--neu-base); border-radius: 999px; padding: 4px;
+        box-shadow: inset 4px 4px 10px var(--neu-inset-dark), inset -4px -4px 10px var(--neu-inset-light); }
       .lang-toggle button { border-radius: 999px; padding: 6px 20px; font-size: 16px; font-weight: 700; color: var(--dim); min-height: 40px; }
-      .lang-toggle button.on { background: var(--sel-bg); color: var(--sel-text); }
-      /* search bar (shared SearchBar) */
+      .lang-toggle button.on { background: var(--neu-key-base); color: var(--text);
+        box-shadow: 4px 4px 12px var(--neu-shadow-dark), -4px -4px 12px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        transition: box-shadow .22s cubic-bezier(.34,1.56,.64,1), transform .22s cubic-bezier(.34,1.56,.64,1); }
+      .lang-toggle button.on:active { transform: translateY(1px); }
+      /* search bar (shared SearchBar)（设计移植第一批，2026-12-03 改正式版
+         定版）：粗边框深灰 #4A5058（与周围浅灰层相融、不用近黑）、左侧放大
+         镜、输入文楷；右钮不再是红色大钮——改与其它钮同材的浮雕键（.neu-key
+         表面，见下方 .searchbar .go 的合成），钮内放大镜与「搜索」字拿掉，
+         居中放黑白浮雕圆盘做成立体旋转小球（.search-ball），无障碍名仍为
+         「搜索」。聚焦边 --red 与正式版现状一致（Lan 待裁项、两版同值）。 */
       .searchbar {
-        display: flex; align-items: stretch; gap: 8px; border: 3px solid var(--accent);
-        background: var(--surface); border-radius: 16px; padding: 8px;
+        display: flex; align-items: stretch; gap: 8px; border: 3px solid #4A5058;
+        background: var(--surface); border-radius: 16px; padding: 8px 16px 8px 8px;
         box-shadow: 0 4px 20px rgba(22,40,63,.18);
       }
       .searchbar:focus-within { border-color: var(--red); }
       .searchbar .mag { display: flex; align-items: center; padding-left: 8px; color: var(--accent); flex: 0 0 auto; }
       .searchbar input {
         flex: 1; min-width: 0; border: none; background: transparent; color: var(--text);
-        font-size: 18px; font-weight: 500; outline: none; min-height: 56px; padding: 0 4px;
+        font-family: var(--font-brush); font-size: 18px; font-weight: 500; outline: none; min-height: 56px; padding: 0 8px 0 4px;
+        text-overflow: ellipsis;
       }
       .searchbar input::placeholder { color: var(--dim); }
-      .searchbar .clear { flex: 0 0 auto; color: var(--dim); text-decoration: underline; text-underline-offset: 2px; padding: 0 8px; font-size: 15px; }
+      .searchbar .clear { flex: 0 0 auto; align-self: center; color: var(--dim); text-decoration: underline; text-underline-offset: 2px; padding: 0 8px; font-size: 15px; }
       .searchbar .go {
-        flex: 0 0 auto; display: flex; align-items: center; gap: 6px; background: var(--red); color: #fff;
-        border-radius: 12px; padding: 0 20px; font-size: 18px; font-weight: 700; min-height: 56px;
+        flex: 0 0 auto; width: 102px; display: flex; align-items: center; justify-content: center;
+        background: var(--neu-key-base); color: var(--text);
+        border-radius: 12px; padding: 0 20px; min-height: 56px;
+        box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        transition: box-shadow .22s cubic-bezier(.34,1.56,.64,1), transform .22s cubic-bezier(.34,1.56,.64,1);
       }
+      .searchbar .go:active { transform: translateY(1px); }
+      /* 搜索钮立体旋转小球（正式版 .search-ball 同款）：面挂圆盘图 rotateY
+         自转，上罩固定球面高光/暗影，读成立体球在转。减动效时不转。 */
+      .search-ball { position: relative; width: 36px; height: 36px; border-radius: 50%; perspective: 220px; flex: none; }
+      .search-ball-face { position: absolute; inset: 0; border-radius: 50%; overflow: hidden; animation: search-ball-spin 6s linear infinite; will-change: transform; }
+      .search-ball-face img { width: 100%; height: 100%; display: block; transform: scale(1.03); }
+      .search-ball-shade { position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+        background: radial-gradient(circle at 32% 26%, rgba(255,255,255,.55) 0%, rgba(255,255,255,.14) 38%, rgba(255,255,255,0) 58%),
+                    radial-gradient(circle at 74% 84%, rgba(24,30,48,.34) 0%, rgba(24,30,48,0) 55%);
+        box-shadow: inset 0 -5px 8px rgba(24,30,48,.3), inset 0 3px 5px rgba(255,255,255,.5), inset 0 0 0 1px rgba(24,30,48,.07); }
+      @keyframes search-ball-spin { from { transform: rotateY(0deg); } to { transform: rotateY(360deg); } }
+      @media (prefers-reduced-motion: reduce) { .search-ball-face { animation: none; } }
       /* expand bar (shared ListExpandBar) — §24（Lan 2026-11-27 19:01 真机验收
          第 6/8 条后亲定）：「把这个框内也像截止提醒那栏一样加个底色、另外
          箭头做成横向的，粗长一些可以动的。现在太小不明显。」整框（条本身
@@ -170,21 +248,29 @@
          幅度 5px）暗示点开，展开后 SVG 旋转 90° 指向下方且横推停止
          （动效只挂收起态）；prefers-reduced-motion 时完全静止。
          旧式（白底 + 7px 左金条 + 30px ▾ 字形上下浮动 exBob）废止。
-         全 App 所有展开条统一此样式（expandBarHtml/expBodyHtml 一处实现）。 */
+         全 App 所有展开条统一此样式（expandBarHtml/expBodyHtml 一处实现）。
+         【2026-12-03 设计移植第一批】：底色部分已被正式版定版取代——金边
+         保留、内填换灰浮雕（见下方 .expandbar 规则新注），结构与箭头不动。 */
+      /* 展开条表面（设计移植第一批，2026-12-03）：与 .btn-gold 同批改正式版
+         定版——金边保留，内填由浅金底换灰浮雕：条本体键面（--neu-key-base
+         ＋键影），展开内容区卡面（--neu-card-base＋卡影），与正式版
+         ListExpandBar/.expand-panel 同系。结构、箭头与动效不动。 */
       .expandbar {
         width: 100%; display: flex; align-items: center; gap: 10px;
-        background: var(--sel-tint); color: var(--text);
+        background: var(--neu-key-base); color: var(--text);
         border: 2px solid var(--sel-bg);
         border-radius: var(--radius);
+        box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
         padding: 14px 16px; font-size: 16px; font-weight: 700; min-height: 56px; text-align: left;
       }
-      .expandbar:active { opacity: .9; }
+      .expandbar:active { transform: translateY(1px); }
       .expandbar[aria-expanded="true"] { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
       .expandbar .exmain { min-width: 0; font-weight: 800; }
       .expandbar .cnt { font-weight: 700; font-size: 14px; color: var(--gold); white-space: nowrap; }
       .expbody {
         border: 2px solid var(--sel-bg); border-top: none;
-        background: var(--sel-tint);
+        background: var(--neu-card-base);
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
         border-radius: 0 0 var(--radius) var(--radius);
         padding: 12px 14px;
       }
@@ -252,16 +338,29 @@
       .v-below { color: var(--red); font-weight: 700; }
       .band { display: inline-block; border-radius: 6px; padding: 1px 9px; font-size: 13px; font-weight: 700; color: #fff; }
       .band-reach { background: var(--red); } .band-match { background: var(--gold); } .band-safety { background: var(--green); }
-      /* bottom nav */
+      /* bottom nav（设计移植第一批，2026-12-03 改正式版 .neu-nav 定版）：
+         栏面与卡面同材，靠顶部两道向上柔影与页面分开、不用描边线；选中
+         页签是栏内固定 66px 宽的凸起小键（.nav-pill.on，圆角 20px），未选
+         为平面次级灰。深色按正式版改中性炭灰（栏 #2F3237、键 #3B3E43、
+         字 #F2F3F5）。栏内底部安全区内边距保留（本版运行环境需要）。 */
       .bottomnav {
         position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
-        background: var(--surface); border-top: 1px solid var(--border);
+        background: var(--neu-card-base);
+        box-shadow: 0 -10px 30px var(--neu-nav-shadow), 0 -2px 8px var(--neu-nav-shadow-soft);
+        padding: 6px 6px 0;
         padding-bottom: env(safe-area-inset-bottom);
         display: flex; justify-content: space-around;
       }
-      .bottomnav button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0 7px; font-size: 12px; color: var(--dim); min-height: 56px; }
-      .bottomnav button.on { color: var(--gold); font-weight: 700; }
-      .bottomnav svg { width: 23px; height: 23px; }
+      .bottomnav button { flex: 1; display: flex; justify-content: center; padding: 0; min-height: 56px; }
+      .bottomnav .nav-pill { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 66px; border-radius: 20px; padding: 5px 0; font-size: 12px; color: var(--dim); white-space: nowrap; }
+      .bottomnav .nav-pill.on { background: var(--neu-key-base); color: var(--text); font-weight: 700;
+        box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      .bottomnav svg { width: 24px; height: 24px; }
+      @media (prefers-color-scheme: dark) {
+        .bottomnav { background: #2f3237; }
+        .bottomnav .nav-pill.on { background: #3b3e43; color: #f2f3f5;
+          box-shadow: 6px 7px 20px rgba(0,0,0,.55), -5px -6px 18px rgba(255,255,255,.13), inset 0 1px 0 rgba(255,255,255,.22); }
+      }
       .ai-note { border: 1px dashed var(--border); border-radius: var(--radius); padding: 14px 16px; color: var(--dim); font-size: 15px; background: var(--surface); margin: 18px 0; }
       .notice { background: var(--surface2); border-radius: var(--radius); padding: 14px 16px; font-size: 14px; }
       .statgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
@@ -300,7 +399,13 @@
       @media (min-width: 720px) { .fw-grid { grid-template-columns: 1fr 1fr; } }
     
       /* ---------- store edition: application-season features ---------- */
-      .season-card { padding:16px; margin-top:16px; border:1px solid var(--gold); }
+      /* 首页申请季卡（设计移植第一批，2026-12-03）：改 .neu-card 浮雕面
+         （markup 挂 neu-card 类）、圆角 24px；半圆水印由 .season-halfmark
+         定位（圆盘右半融进卡右缘、opacity .36、.halfmark-fade 淡入）。 */
+      .season-card { padding: 16px; margin-top: 20px; border-radius: 24px; position: relative; overflow: hidden; }
+      .season-halfmark { position: absolute; top: 50%; right: 0; height: 99.5%; max-width: none; transform: translate(49.66%, -50%); opacity: .36; pointer-events: none; user-select: none; }
+      .season-prog { height: 8px; border-radius: 99px; }
+      .season-prog > span { display: block; height: 100%; background: var(--sel-bg); border-radius: 99px; }
       .season-big { font-size:30px; font-weight:900; line-height:1.15; }
       .days-red { color: var(--red); }
       .pbar { height:8px; border-radius:99px; background: var(--surface2); overflow:hidden; }
@@ -340,6 +445,107 @@
       .widget-prev .wp-gold { color:#E2C06A; }
       .widget-prev .wp-days { font-size:34px; font-weight:900; line-height:1.1; }
       .widget-prev .wp-red { color:#F0937E; }
+
+      /* ================= 浅浮雕地基（设计移植第一批，2026-12-03） =================
+         与正式版 theme.css 同名同值，一处共用实现，各页移植时只挂类、不另
+         写影值。面一律平色、不靠边框分层：凸起＝左上近白高光影＋右下冷灰
+         影，凹陷＝对应的柔和内阴影；过渡 150–300ms 带轻微过冲的弹簧感。 */
+      .font-brush { font-family: var(--font-brush); font-weight: 400; }
+      .neu-panel { background: var(--neu-panel-base); box-shadow: inset 0 1px 0 var(--neu-highlight); }
+      .neu-card { background: var(--neu-card-base); color: var(--text);
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      .neu-key { background: var(--neu-key-base); color: var(--text);
+        box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        transition: box-shadow .22s cubic-bezier(.34,1.56,.64,1), transform .22s cubic-bezier(.34,1.56,.64,1); }
+      .neu-key:active { transform: translateY(1px); }
+      .neu-key-pressed { box-shadow: inset 5px 5px 12px var(--neu-inset-dark), inset -5px -5px 12px var(--neu-inset-light); transform: translateY(1px); }
+      /* 深一档实体键（名单行「完整资料」专用）：键面灰二度 #C6CAD3。 */
+      .neu-key-deep { background: #c6cad3; color: var(--text);
+        box-shadow: 5px 5px 16px rgba(120,130,150,.38), -5px -5px 16px rgba(255,255,255,.85), inset 0 1px 0 rgba(255,255,255,.65), inset 0 -2px 4px rgba(120,130,150,.22);
+        transition: box-shadow .22s cubic-bezier(.34,1.56,.64,1), transform .22s cubic-bezier(.34,1.56,.64,1); }
+      .neu-key-deep:active { transform: translateY(1px); }
+      .neu-chip { background: var(--neu-key-base); color: var(--text);
+        box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      .neu-lamp { background: var(--border); }
+      .neu-lamp-on { background: var(--sel-bg); box-shadow: 0 0 6px 2px rgba(201,162,39,.45), 0 0 12px 3px rgba(201,162,39,.18); }
+      .neu-switch-track { background: var(--neu-card-base);
+        box-shadow: inset 4px 4px 10px var(--neu-inset-dark), inset -4px -4px 10px var(--neu-inset-light); }
+      .neu-switch-knob { background: var(--neu-key-base);
+        box-shadow: 3px 3px 8px var(--neu-shadow-dark), -2px -2px 6px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        transition: transform .28s cubic-bezier(.34,1.56,.64,1); }
+      .neu-window { background: var(--neu-card-base);
+        box-shadow: inset 3px 3px 8px var(--neu-inset-dark), inset -3px -3px 8px var(--neu-inset-light); }
+      .neu-groove { background: var(--neu-card-base);
+        box-shadow: inset 2px 2px 6px var(--neu-inset-dark), inset -2px -2px 6px var(--neu-inset-light); }
+      /* 平框（纯信息提示专用）：同色平填＋一圈素框线、无影，不与钮同形。 */
+      .plain-frame { background: var(--neu-card-base); color: var(--text); border: 1.5px solid color-mix(in srgb, var(--dim) 55%, transparent); box-shadow: none; }
+      /* 深灰框（聚焦横幅/置顶卡）：灰浮雕面＋#4A5058 边（与搜索框边同值）。 */
+      .focus-frame { border: 2px solid #4a5058; }
+      /* 金边灰浮雕框：内填与 .neu-card 同系，金边由调用处/类自身保留。 */
+      .gold-relief { background: var(--neu-card-base);
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 展开条展开后的内容区（与展开条本体同款：金边＋灰浮雕面）。 */
+      .expand-panel { border: 2px solid var(--sel-bg); background: var(--neu-card-base);
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        border-radius: var(--radius); padding: 14px 16px; }
+      /* 倒计时整段数字窗（首页申请季卡）：一个窗装整个天数（保文字层整串
+         不断，verify §2 按「还有 10 天」整串断言）；临期 ≤7 天数字朱红。 */
+      .mech-digit { display: inline-block; height: 1.5em; min-width: 0.92em; padding: 0 .12em; overflow: hidden; border-radius: 6px; text-align: center; line-height: 1.5em; font-weight: 700; }
+      .mech-urgent { color: #e2552d; }
+      /* 首页申请季卡半圆水印淡入：每次进首页从全透明淡入到 .36，3s 一遍。 */
+      @keyframes halfmark-fade-in { from { opacity: 0; } to { opacity: .36; } }
+      .halfmark-fade { animation: halfmark-fade-in 3s ease-out 1 both; }
+      @media (prefers-reduced-motion: reduce) { .halfmark-fade { animation: none; } .neu-key, .neu-switch-knob { transition: none; } }
+
+      /* 首页作用域（正式版 .season-light 的本版对应物）：整页钉浅色浮雕
+         配方——页底三度灰 #b5bac5、面族 #e7e9ee，系统深色下也不变深
+         （正式版首页同此）。作用域内 --surface/--text/--dim 等一并钉浅。 */
+      .home-relief {
+        --bg: #b5bac5; --surface: #f2f4f8; --surface2: #e0e4ec;
+        --text: #1e222b; --dim: #646b76; --border: #cfd5df;
+        --accent: #232833; --fill: #232833; --gold: #a97f2c;
+        --neu-base: #e7e9ee; --neu-panel-base: #e7e9ee; --neu-card-base: #e7e9ee; --neu-key-base: #e7e9ee;
+        --neu-shadow-dark: rgba(141,152,172,.22); --neu-shadow-light: rgba(255,255,255,.85);
+        --neu-highlight: rgba(255,255,255,.9);
+        --neu-inset-dark: rgba(141,152,172,.26); --neu-inset-light: rgba(255,255,255,.75);
+        background: #b5bac5; color: var(--text);
+        /* 全出血：负边距吃掉 body 的安全区/导航预留内边距，让三度灰页底
+           从物理顶边一直铺到导航之下，页面本体再用内边距让回内容。 */
+        margin-top: calc(-1 * env(safe-area-inset-top));
+        margin-bottom: calc(-76px - env(safe-area-inset-bottom));
+        padding-top: env(safe-area-inset-top);
+        padding-bottom: calc(110px + env(safe-area-inset-bottom));
+        min-height: 100vh;
+      }
+      .home-relief .logo-rule { background: linear-gradient(90deg, rgba(30,34,43,.45) 0%, rgba(30,34,43,.08) 100%); }
+      /* 首页标题区（正式版定版逐值）：圆盘 61px（≥720px 为 75px），全灰
+         衬线标题——实色段 #4A5058＋末字竖向灰渐变，副题同色实字。 */
+      .masthead { display: flex; align-items: center; gap: 16px; padding-top: 24px; }
+      .masthead-medallion { width: 61px; height: 61px; flex: none; }
+      @media (min-width: 720px) { .masthead { gap: 20px; } .masthead-medallion { width: 75px; height: 75px; } }
+      .home-serif-cjk { font-family: "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "SimSun", serif; }
+      .home-serif-lat { font-family: "Noto Serif", "Songti SC", "Noto Serif CJK SC", serif; }
+      .home-title-cn { font-size: 44px; line-height: 1.15; letter-spacing: .03em; font-weight: 700; margin: 0; }
+      .home-title-en { font-size: 34px; line-height: 1.15; letter-spacing: 0; font-weight: 700; margin: 0; }
+      .home-sub-cn { font-size: 17px; line-height: 1.3; letter-spacing: .01em; font-weight: 700; color: #4A5058; margin: 4px 0 0; }
+      .home-sub-en { font-size: 13px; line-height: 1.3; letter-spacing: 0; font-weight: 700; color: #4A5058; margin: 4px 0 0; }
+      .home-title-gray { color: #4A5058; text-shadow: 0 1px 0 rgba(255,255,255,.35), 0 3px 9px rgba(30,35,45,.15); }
+      .home-title-graygrad { background-image: linear-gradient(180deg, #33383F 0%, #4A5058 38%, #767D87 68%, #B4BAC2 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      .home-sec-title { font-family: var(--font-brush); font-weight: 400; font-size: 20px; letter-spacing: .04em; margin: 32px 0 0; }
+
+      /* 深色专用几何覆盖（正式版同款）：只放大深色下的阴影几何，浅色不动。
+         .home-relief 作用域内由作用域变量钉回浅色配方，呈现不受影响。 */
+      @media (prefers-color-scheme: dark) {
+        .neu-card, .gold-relief, .expand-panel { box-shadow: 8px 10px 28px var(--neu-shadow-dark), -6px -8px 24px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+        .neu-key, .btn-gold { box-shadow: 6px 7px 20px var(--neu-shadow-dark), -5px -6px 18px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+        .neu-key-pressed { box-shadow: inset 6px 6px 14px var(--neu-inset-dark), inset -6px -6px 14px var(--neu-inset-light); }
+        .neu-switch-track { box-shadow: inset 5px 5px 12px var(--neu-inset-dark), inset -5px -5px 12px var(--neu-inset-light); }
+        .neu-switch-knob { background: linear-gradient(180deg, #3d5280 0%, var(--neu-key-base) 100%); box-shadow: 4px 5px 12px var(--neu-shadow-dark), -2px -3px 8px var(--neu-shadow-light), inset 0 1px 0 rgba(255,255,255,.35); }
+        .neu-window { box-shadow: inset 0 6px 10px rgba(3,6,11,.55), inset 3px 3px 8px var(--neu-inset-dark), inset -3px -3px 8px var(--neu-inset-light), inset 0 -1px 0 rgba(255,255,255,.22); }
+        .lang-toggle { box-shadow: inset 5px 5px 12px var(--neu-inset-dark), inset -5px -5px 12px var(--neu-inset-light); }
+        .lang-toggle button.on { box-shadow: 5px 6px 16px var(--neu-shadow-dark), -4px -5px 14px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+        .searchbar { box-shadow: 0 4px 20px rgba(0,0,0,.45); }
+      }
 </style>
   </head>
   <body>
@@ -603,7 +809,9 @@ function searchBarHtml(id,value,placeholder){
   return '<div class="searchbar"><span class="mag">'+magSvg(28)+'</span>'+
     '<input id="'+id+'" type="search" enterkeyhint="search" value="'+esc(value)+'" placeholder="'+esc(placeholder)+'" aria-label="'+esc(placeholder)+'">'+
     (value?'<button class="clear" data-act="clearq" data-for="'+id+'">'+L("清空","Clear")+'</button>':"")+
-    '<button class="go" data-act="searchgo" data-for="'+id+'">'+magSvg(20)+L("搜索","Search")+'</button></div>';
+    /* 右钮（设计移植第一批，2026-12-03）：浮雕键＋黑白圆盘旋转小球，
+       无障碍名仍为「搜索」，data-act 不变。 */
+    '<button class="go" data-act="searchgo" data-for="'+id+'" aria-label="'+L("搜索","Search")+'"><span class="search-ball" aria-hidden="true"><span class="search-ball-face"><img src="assets/medallion-card.webp" alt=""></span><span class="search-ball-shade"></span></span></button></div>';
 }
 function backBtnHtml(label){
   return '<button class="btn-back" data-act="back" aria-label="'+esc(label||L("返回","Back"))+'">← '+L("返回","Back")+'</button>';
@@ -696,17 +904,19 @@ function groupListHtml(groups,opts){
 <script>
 "use strict";
 /* ================= navigation ================= */
+/* 导航图标（设计移植第一批，2026-12-03 换正式版定版路径）：24px/1.8
+   描边线描，选校为校舍建筑（旧放大镜与搜索同形、已换）。键与文字不变。 */
 var NAVS=[
-  {key:"home",zh:"首页",en:"Home",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>'},
-  {key:"schools",zh:"选校",en:"Schools",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>'},
-  {key:"calc",zh:"测算",en:"Chances",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h2m3 0h2m3 0h.01M8 15h2m3 0h2m3 0h.01M8 19h2m3 0h2"/></svg>'},
-  {key:"saved",zh:"收藏",en:"Saved",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 14.6 9l6 .8-4.4 4.1 1.1 5.9L12 17l-5.3 2.8 1.1-5.9L3.4 9.8l6-.8z"/></svg>'},
-  {key:"me",zh:"我的",en:"Profile",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-3.6 4.5-5.5 8-5.5s6.5 1.9 8 5.5"/></svg>'}
+  {key:"home",zh:"首页",en:"Home",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M9.5 20v-5h5v5"/></svg>'},
+  {key:"schools",zh:"选校",en:"Schools",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5.5L20 9v12"/><path d="M2.5 21h19"/><path d="M10 21v-4.5h4V21"/><path d="M12 7.5h.01"/></svg>'},
+  {key:"calc",zh:"测算",en:"Chances",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7.5h7"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg>'},
+  {key:"saved",zh:"收藏",en:"Saved",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8l2.5 5.1 5.6.8-4 4 1 5.6-5.1-2.7-5.1 2.7 1-5.6-4-4 5.6-.8z"/></svg>'},
+  {key:"me",zh:"我的",en:"Profile",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.9 4.2-5.8 7.5-5.8s6.1 1.9 7.5 5.8"/></svg>'}
 ];
 function renderNav(){
   var h="";
   NAVS.forEach(function(n){
-    h+='<button data-act="nav" data-tab="'+n.key+'" class="'+(S.tab===n.key&&!S.view?"on":"")+'" aria-label="'+L(n.zh,n.en)+'">'+n.svg+'<span>'+L(n.zh,n.en)+'</span></button>';
+    h+='<button data-act="nav" data-tab="'+n.key+'" aria-label="'+L(n.zh,n.en)+'"><span class="nav-pill'+(S.tab===n.key&&!S.view?" on":"")+'">'+n.svg+'<span>'+L(n.zh,n.en)+'</span></span></button>';
   });
   $("bottomnav").innerHTML=h;
 }
@@ -766,23 +976,28 @@ function regionSchoolCount(region){
 /* 首页「继续上次」一条：无历史记录时不渲染 */
 function continueLastHtml(){
   var lv=lastVisit(); if(!lv) return "";
-  return '<button class="lv-bar" data-act="lastvisit" style="margin-top:14px;">'+
+  return '<button class="lv-bar" data-act="lastvisit" style="margin-top:20px;">'+
     '<span><span class="lv-t">'+L("继续上次：","Continue: ")+L(REGION_ZH[lv.region],REGION_EN[lv.region])+" · "+(lv.level==="ug"?L("本科","Undergraduate"):L("研究生","Graduate"))+'</span>'+
     '<span class="lv-s">'+L("点这里直接回到上次看的选校页，不用重新选国家。","Jump straight back to the school list you last viewed — no need to pick a country again.")+'</span></span>'+
     '<span class="lv-arrow" aria-hidden="true">→</span></button>';
 }
-/* 首页国家板块：六个国家大卡片，点卡片进该国选校页 */
+/* 首页国家板块：六个国家大卡片，点卡片进该国选校页。
+   呈现（设计移植第一批，2026-12-03）按正式版 CountryBoard：浮雕卡、
+   名文楷＋另一语言名次级行＋计数粗行＋金丸「上次看过」徽标；标题与
+   说明行文案沿用本版 §22 定版（verify §22 按此断言），只换呈现。 */
 function countryBoardHtml(){
   var lv=lastVisit();
-  var h='<h2 class="sec-title">'+L("先选国家","Start with a country")+'</h2>';
-  h+='<p class="small dim" style="margin:0 0 12px;">'+L("点一个国家，进入这个国家的选校页；进去之后在选校、测算页顶部也能随时换国家，不用回首页。","Tap a country to open its school pages. You can also switch countries at the top of the Schools and Chances pages — no need to come back here.")+'</p>';
+  var h='<h2 class="home-sec-title">'+L("先选国家","Start with a country")+'</h2>';
+  h+='<p class="small dim" style="margin:8px 0 12px;">'+L("点一个国家，进入这个国家的选校页；进去之后在选校、测算页顶部也能随时换国家，不用回首页。","Tap a country to open its school pages. You can also switch countries at the top of the Schools and Chances pages — no need to come back here.")+'</p>';
   h+='<div class="region-grid">';
   REGIONS.forEach(function(r){
     var n=regionSchoolCount(r.key);
-    h+='<button class="rcard" data-act="goregion" data-region="'+r.key+'">'+
-      '<span class="rg-name">'+L(r.zh,r.en)+(lv&&lv.region===r.key?'<span class="rg-last">'+L("上次看过","Last viewed")+'</span>':"")+'</span>'+
-      '<span class="rg-sub">'+L("共 "+n+" 所学校",n+" schools")+'</span>'+
-      '<span class="rg-sub">'+L("本科 · 研究生都有","Undergraduate & graduate")+' <span class="rg-arrow">→</span></span>'+
+    h+='<button class="rcard" data-act="goregion" data-region="'+r.key+'" aria-label="'+(en()?("Open "+r.en+": "+n+" schools in total, undergraduate and graduate"):("打开"+r.zh+"：共 "+n+" 所学校，本科与研究生"))+'">'+
+      (lv&&lv.region===r.key?'<span class="rg-last">'+L("上次看过","Last viewed")+'</span>':"")+
+      '<span class="rg-name">'+L(r.zh,r.en)+'</span>'+
+      '<span class="rg-subname">'+(en()?r.zh:r.en)+'</span>'+
+      '<span class="rg-count">'+L("共 "+n+" 所学校",n+" schools in total")+'</span>'+
+      '<span class="rg-sub">'+L("本科 · 研究生都有","Undergraduate & graduate")+'</span>'+
       '</button>';
   });
   return h+'</div>';
@@ -794,24 +1009,29 @@ function langToggleHtml(){
 }
 /* ================= home ================= */
 function homeHtml(){
-  var h='<div class="wrap">';
-  h+='<div style="display:flex;justify-content:flex-end;padding-top:8px;">'+langToggleHtml()+'</div>';
-  h+='<div style="text-align:center;padding:2px 0 2px;">'+
-     '<img src="assets/logo.webp" alt="'+L("留学罗盘标志","CompassMate logo")+'" width="64" height="64" style="border-radius:14px;">'+
-     '<h1 class="serif logo-title" style="font-size:34px;margin:6px 0 0;font-weight:900;">'+L("留学罗盘","CompassMate")+'</h1>'+
-     '<p style="margin:5px 0 1px;font-size:16px;">'+L("世界那么大，选校不迷路","Follow your compass, find your campus.")+'</p>'+
-     '<p class="dim" style="margin:0;font-size:14px;">'+L("CompassMate","留学罗盘")+'</p>'+
-     '<div class="logo-rule" style="margin:10px auto 2px;max-width:420px;"></div></div>';
-  /* §22 首页结构（Lan 拍板）：字头（不动）→ 我的申请季卡 → 继续上次 →
-     六个国家板块。地区内容（分类速览/热门学校/测算预告/欧洲国家概况/
-     日本框架说明）不再堆在首页：浏览与测算都从选校、测算页进入；
-     日本框架说明移到日本本科选校页顶部（jpFrameworkHtml），欧洲国家
-     概况在选校页筛到单个国家时出现在名单上方。 */
+  /* 首页（设计移植第一批，2026-12-03 按正式版 HomePage 定版重排呈现）：
+     整页挂 .home-relief 浅浮雕作用域（三度灰页底全出血）；字头改左对齐
+     圆盘＋全灰衬线标题（末字灰渐变）、细线转单色墨晕、语言切换移到细线
+     下方左对齐。板块顺序与 §22 定版一致：字头 → 我的申请季卡 → 继续
+     上次 → 国家板块 → 最近更新（改 .plain-frame 平框，页脚重复日期行
+     随之去掉——正式版首页无此行）。功能与数据口径不动。 */
+  var h='<div class="home-relief"><div class="wrap">';
+  h+='<div class="masthead">'+
+     '<img class="masthead-medallion" src="assets/medallion-masthead.webp" alt="" fetchpriority="high" decoding="sync">'+
+     '<div style="min-width:0;">'+
+     (en()
+       ? '<h1 class="home-serif-lat home-title-en"><span class="home-title-gray">CompassMat</span><span class="home-title-graygrad">e</span></h1><p class="home-serif-lat home-sub-en">Follow your compass, find your campus.</p>'
+       : '<h1 class="home-serif-cjk home-title-cn"><span class="home-title-gray">留学罗</span><span class="home-title-graygrad">盘</span></h1><p class="home-serif-cjk home-sub-cn">世界那么大，选校不迷路</p>')+
+     '</div></div>';
+  h+='<div class="logo-rule" style="margin-top:16px;" aria-hidden="true"></div>';
+  h+='<div style="margin-top:16px;">'+langToggleHtml()+'</div>';
   h+=seasonCardHtml();
   h+=continueLastHtml();
   h+=countryBoardHtml();
-  h+='<h2 class="sec-title">'+L("最近更新","Latest update")+'</h2><div class="card" style="padding:16px;"><p style="margin:0;">'+L("数据截至 2026 年 11 月 27 日","Data as of 27 November 2026")+'</p></div>';
-  h+='<div class="footer-note">'+L("数据截至 2026 年 11 月 27 日","Data as of 27 November 2026")+'</div></div>';
+  h+='<section class="plain-frame" style="margin-top:24px;border-radius:14px;padding:10px 12px;">'+
+     '<h2 class="font-brush" style="font-size:16px;letter-spacing:.04em;margin:0;">'+L("最近更新","Latest update")+'</h2>'+
+     '<div style="margin-top:4px;font-size:13px;color:var(--dim);">'+L("数据截至 2026 年 11 月 27 日 · 数据每年更新","Data as of 27 November 2026 · Data is updated annually")+'</div></section>';
+  h+='</div></div>';
   return h;
 }
 /* ============ 日本框架说明（§22 起移到日本本科选校页顶部，内容与原首页一致） ============ */
