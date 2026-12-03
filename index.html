@@ -108,11 +108,21 @@
       }
       .btn-fav:active { transform: translateY(1px); }
       .btn-fav.on { font-weight: 700; }
+      /* 表单提交钮（类名沿用 .btn-red，全 App 仅测算/对照四处提交使用）：
+         【2026-12-03 设计移植第四批】红底版废止，改正式版现行定版——
+         .neu-key-deep 深档浮雕键面（灰二度 #c6cad3＋深键影）＋文楷＋
+         正文色字（正式版提交钮 ChanceForm/各对照页同款，Lan 2026-11-29
+         改定「表单提交钮改浮雕钮」）。几何对齐正式版：圆角 12px、
+         min-height 48px、字 16px；类名不动（verify §28 注释仍以
+         .btn-red 指称表单提交钮）。 */
       .btn-red {
         display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-        background: var(--red); color: #fff; border-radius: 12px; padding: 10px 22px;
-        font-size: 17px; font-weight: 700; min-height: 52px;
+        background: #c6cad3; color: var(--text); border: none; border-radius: 12px; padding: 10px 22px;
+        font-size: 16px; font-weight: 700; min-height: 48px; font-family: var(--font-brush);
+        box-shadow: 5px 5px 16px rgba(120,130,150,.38), -5px -5px 16px rgba(255,255,255,.85), inset 0 1px 0 rgba(255,255,255,.65), inset 0 -2px 4px rgba(120,130,150,.22);
+        transition: box-shadow .22s cubic-bezier(.34,1.56,.64,1), transform .22s cubic-bezier(.34,1.56,.64,1);
       }
+      .btn-red:active { transform: translateY(1px); }
       .btn-dark {
         display: inline-flex; align-items: center; justify-content: center; gap: 6px;
         background: var(--fill); color: var(--fill-text); border-radius: 12px; padding: 10px 22px;
@@ -342,11 +352,22 @@
       .seg button { border: 1.5px solid var(--border); background: var(--surface); border-radius: 10px; padding: 9px 16px; font-size: 15px; min-height: 44px; }
       .seg button.on { background: var(--sel-bg); color: var(--sel-text); border-color: var(--sel-bg); font-weight: 700; }
       /* verdicts & bands */
-      .v-met { color: var(--green); font-weight: 700; }
-      .v-edge { color: var(--gold); font-weight: 700; }
-      .v-below { color: var(--red); font-weight: 700; }
-      .band { display: inline-block; border-radius: 6px; padding: 1px 9px; font-size: 13px; font-weight: 700; color: #fff; }
-      .band-reach { background: var(--red); } .band-match { background: var(--gold); } .band-safety { background: var(--green); }
+      /* 判定 chip（2026-12-03 设计移植第四批，改正式版现行定版）：原为
+         彩色文字（达到绿字/边缘金字/低于红字），正式版为实心胶囊 chip
+         ——达到＝深色填充（--fill 底＋--fill-text 字）、门槛边缘＝金底
+         白字、低于门槛＝红底白字（判断红保留）、未公布＝描边灰字。
+         丸形、12–13px 粗体；对照结果卡内与置顶卡内同款。分组标题不再
+         挂此类（标题改素字＋计数，见各 run 函数）。 */
+      .v-met, .v-edge, .v-below, .v-na { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 700; white-space: nowrap; vertical-align: middle; }
+      .v-met { background: var(--fill); color: var(--fill-text); }
+      .v-edge { background: var(--gold); color: #fff; }
+      .v-below { background: var(--red); color: #fff; }
+      .v-na { border: 1.5px solid var(--border); color: var(--dim); }
+      /* 分档胶囊（2026-12-03 设计移植第四批，改正式版 BAND_STYLE 定版）：
+         丸形（rounded-full、10px/2px 内边距、12px 粗体）；冲刺红底废止
+         ——冲刺/匹配同为金底白字，保底绿底（--green 与正式版 #2f7d4f 同值）。 */
+      .band { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 700; color: #fff; }
+      .band-reach { background: var(--gold); } .band-match { background: var(--gold); } .band-safety { background: var(--green); }
       /* bottom nav（设计移植第一批，2026-12-03 改正式版 .neu-nav 定版）：
          栏面与卡面同材，靠顶部两道向上柔影与页面分开、不用描边线；选中
          页签是栏内固定 66px 宽的凸起小键（.nav-pill.on，圆角 20px），未选
@@ -690,6 +711,47 @@
       .phd-note { background: var(--neu-card-base); border: 2px solid var(--sel-bg); border-radius: 12px;
         box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
         padding: 16px 20px; font-size: 16px; }
+
+      /* ---------- 设计移植第四批（2026-12-03）：测算与门槛对照页 ----------
+         整页挂 .relief-scope.calc-scope（render 的 calcWrap，与详情页同
+         口径钉浅、深色不变深）。正式版工具页表单为 .neu-panel（圆角
+         28）＋.neu-window 凹槽输入＋.neu-key-deep 提交钮（提交钮已在
+         .btn-red 处改定版）；结果卡为 .neu-card（圆角 12）。本作用域
+         只补与前批作用域规则的差分，不动数据与逻辑。 */
+      /* 标题字体：与详情作用域同——板块/小标题换文楷（.sec-title 的
+         2px --accent 下边线为本版既有规格，保留）。 */
+      .calc-scope .sec-title { font-family: var(--font-brush); }
+      .calc-scope .sub-title { font-family: var(--font-brush); }
+      /* 结果卡/共用块卡：.relief-scope .card 的 28px 圆角是选校页欧洲
+         概况卡口径；测算/对照结果卡按正式版行卡回 12px 圆角（面仍为
+         第二批定的 .neu-card 浮雕面）。 */
+      .calc-scope .card { border-radius: var(--radius); }
+      /* 表单面板：正式版 ChanceForm/对照表单为 .neu-panel 衬底面（面板
+         面＋顶部高光内线、无边框）圆角 28px——四个表单容器（美测算/
+         加英澳对照/欧对照/日对照）挂 .form-panel 换此面，内边距仍由
+         各卡 inline 规格决定。面板内首个选择器组取消 20px 上距。 */
+      .calc-scope .form-panel { background: var(--neu-panel-base); border: none; border-radius: 28px;
+        box-shadow: inset 0 1px 0 var(--neu-highlight); }
+      .calc-scope .form-panel .selgroup { margin-top: 0; margin-bottom: 14px; }
+      /* 输入凹槽：正式版输入/下拉一律 .neu-window（同材凹槽＋柔内阴影、
+         无边框）圆角 12px、字 16px；标签 500（正式版 labelCls 同）。 */
+      .calc-scope .field label { font-weight: 500; }
+      .calc-scope .field input[type="number"], .calc-scope .field input[type="text"], .calc-scope .field select {
+        background: var(--neu-card-base); border: none; border-radius: var(--radius); font-size: 16px;
+        box-shadow: inset 3px 3px 8px var(--neu-inset-dark), inset -3px -3px 8px var(--neu-inset-light);
+      }
+      /* 提示块：作用域内 .notice 换 .neu-panel 衬底面（空成绩提示、研究
+         生说明、聚焦落空提示同面）；共用文本块（sharedBlockHtml）挂
+         .shared-panel 同面——正式版 SharedRowTexts 为 .neu-panel 圆角 12。 */
+      .calc-scope .notice { background: var(--neu-panel-base); border: none;
+        box-shadow: inset 0 1px 0 var(--neu-highlight); }
+      .calc-scope .shared-panel { background: var(--neu-panel-base);
+        box-shadow: inset 0 1px 0 var(--neu-highlight); }
+      /* 置顶卡深灰框：正式版置顶卡/聚焦横幅为灰浮雕面＋#4A5058 边
+         （.gold-relief＋.focus-frame）；本版置顶行卡（测算 prog-row／
+         对照 .card）本体即卡，只补同值深灰边作框，DOM 结构不动
+         （verify §21/§27 按 :scope > .prog-row／.card 定位置顶卡）。 */
+      .calc-scope .pin-card { border: 2px solid #4a5058; }
 </style>
   </head>
   <body>
@@ -2213,49 +2275,41 @@ function estimateChances(inp){
 }
 function bandLabel(b){return b==="冲刺"?L("冲刺","Reach"):b==="匹配"?L("匹配","Match"):L("保底","Safety");}
 function bandClass(b){return b==="冲刺"?"band-reach":b==="匹配"?"band-match":"band-safety";}
-function estRowHtml(r){
+function estRowHtml(r,pin){
   var name=en()?r.en:r.cn;
   var right=r.band?'<span class="band '+bandClass(r.band)+'">'+bandLabel(r.band)+'</span> <b class="tnum">'+Math.round(r.lo*100)+"%–"+Math.round(r.hi*100)+"%</b>":"";
   var sig=r.signals.length?'<div class="small dim" style="margin-top:4px;">'+r.signals.map(esc).join("；")+'</div>':"";
   if(r.na) sig='<div class="small dim" style="margin-top:4px;">'+esc(r.na)+'</div>'+sig;
-  return '<button class="prog-row" data-act="school" data-region="us" data-level="ug" data-slug="'+r.slug+'"><span style="display:flex;justify-content:space-between;gap:10px;align-items:center;"><span style="font-weight:700;">'+esc(name)+' <span class="small dim" style="font-weight:400;">'+L(r.cat,US_CAT_EN[r.cat]||r.cat)+' · '+L("录取率 ","rate ")+pct(r.ar)+'</span></span><span style="flex:0 0 auto;">'+right+'</span></span>'+sig+'</button>';
+  return '<button class="prog-row'+(pin?" pin-card":"")+'" data-act="school" data-region="us" data-level="ug" data-slug="'+r.slug+'"><span style="display:flex;justify-content:space-between;gap:10px;align-items:center;"><span style="font-weight:700;">'+esc(name)+' <span class="small dim" style="font-weight:400;">'+L(r.cat,US_CAT_EN[r.cat]||r.cat)+' · '+L("录取率 ","rate ")+pct(r.ar)+'</span></span><span style="flex:0 0 auto;">'+right+'</span></span>'+sig+'</button>';
 }
 var ESTBAND_IDS=["estband:reach","estband:match","estband:safety","estband:na"];
 function renderEstResults(){
   var zone=$("estzone"); if(!zone||!S.est) return;
   if(window.CM) S.est.results.forEach(function(r){ if(r.band) CM.saveAssessment("us","ug",r.slug,{"冲刺":"reach","匹配":"match","保底":"safety"}[r.band],r.band,{"冲刺":"Reach","匹配":"Match","保底":"Safety"}[r.band]); });
   var res=S.est.results, h="";
-  if(S.est.gpaSource) h+='<p class="notice" style="margin-bottom:12px;">'+esc(S.est.gpaSource)+'</p>';
+  if(S.est.gpaSource) h+='<p class="small dim" style="margin-bottom:12px;">'+esc(S.est.gpaSource)+'</p>';
   var pin=S.calcPin?res.filter(function(r){return r.slug===S.calcPin;}):[];
   var rest=res.filter(function(r){return r.slug!==S.calcPin;});
   if(pin.length){
     var pli=lightBySlug("us","ug",S.calcPin);
-    h+='<h3 class="sub-title">'+L("你正在看的学校","The school you were viewing")+'<button class="btn-fav" style="margin-left:10px;" data-act="unpin">'+L("取消置顶","Unpin")+'</button></h3>'+estRowHtml(pin[0]);
+    h+='<h3 class="sub-title">'+L("你正在看的学校","The school you were viewing")+'<button class="btn-fav" style="margin-left:10px;" data-act="unpin">'+L("取消置顶","Unpin")+'</button></h3>'+estRowHtml(pin[0],true);
   }
-  /* 置顶模式（从详情页进入）：其余学校与当前分数下每次都相同，整表展开只会挡住下方
-     板块——按档收进共用展开条（§21），条上数字 = 点开后实际卡片数（置顶校已扣除）；
-     无置顶（底部页签进入）时保持全清单展开，与改前一致。 */
-  var pinMode=pin.length>0;
+  /* 结果按档折叠（§21 原为入口分流：置顶收起、页签展开；2026-12-03
+     设计移植第四批按正式版 2026-11-29 定版改全折叠——两种入口其余
+     学校一律按档收进共用展开条，条上数字 = 点开后实际卡片数（置顶
+     校已扣除）；置顶校仍单独展开在最上方。verify §21 页签断言已同步。 */
   var bandKey={"冲刺":"reach","匹配":"match","保底":"safety"};
   ["冲刺","匹配","保底"].forEach(function(b){
     var rows=rest.filter(function(r){return r.band===b;});
     if(!rows.length) return;
     var cards=""; rows.forEach(function(r){cards+=estRowHtml(r);});
-    if(pinMode){
-      var bid="estband:"+bandKey[b];
-      h+='<div style="margin-top:14px;">'+expandBarHtml(bid,bandLabel(b)+L("学校"," schools"),L("共 "+rows.length+" 所",rows.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
-    } else {
-      h+='<h3 class="sub-title" style="margin-top:20px;"><span class="band '+bandClass(b)+'">'+bandLabel(b)+'</span> '+L("共 "+rows.length+" 所",rows.length+" schools")+'</h3>'+cards;
-    }
+    var bid="estband:"+bandKey[b];
+    h+='<div style="margin-top:14px;">'+expandBarHtml(bid,bandLabel(b)+L("学校"," schools"),L("共 "+rows.length+" 所",rows.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
   });
   var nas=rest.filter(function(r){return !r.band;});
   if(nas.length){
     var naCards=""; nas.forEach(function(r){naCards+=estRowHtml(r);});
-    if(pinMode){
-      h+='<div style="margin-top:14px;">'+expandBarHtml("estband:na",L("不做概率测算的学校","Schools with no estimate"),L("共 "+nas.length+" 所",nas.length+" schools"))+expBodyHtml("estband:na",naCards)+'</div>';
-    } else {
-      h+='<h3 class="sub-title" style="margin-top:20px;">'+L("不做概率测算","No probability estimate")+'</h3>'+naCards;
-    }
+    h+='<div style="margin-top:14px;">'+expandBarHtml("estband:na",L("不做概率测算的学校","Schools with no estimate"),L("共 "+nas.length+" 所",nas.length+" schools"))+expBodyHtml("estband:na",naCards)+'</div>';
   }
   h+='<p class="small dim" style="margin-top:14px;">'+L("结果是估算，不是录取承诺；很多学校国际生录取率低于整体，算出的概率请往下打折看。艺术院校看作品集 / 试演、三所军校只招美国公民，不做概率测算（在结果末尾单独列出）。","Results are estimates, not admission promises; many schools admit international students at rates below their overall rate, so discount the figures. Arts schools (portfolio/audition) and the three federal academies (US citizens only) get no probability and are listed separately at the end.")+'</p>';
   zone.innerHTML=h;
@@ -2271,7 +2325,7 @@ function clearThrPin(){ S.thrPin=null; S.thrPinRegion=null; }
 function thrPinNoticeHtml(region){
   var li=lightBySlug(region,"ug",S.thrPin); if(!li) return "";
   var where=(region==="eu"&&li.country)?euCountryLabel(li.country)+" · ":"";
-  return '<p class="notice" style="margin-bottom:12px;">'+L("你正在看的学校：","The school you were viewing: ")+esc(where)+esc(en()?li.en:li.cn)+L("（对照结果会先展开这所学校）"," (its result is expanded first)")+'<button class="btn-fav" style="margin-left:10px;" data-act="thrunpin">'+L("取消聚焦","Unfocus")+'</button></p>';
+  return '<div class="gold-relief focus-frame" style="border-radius:var(--radius);padding:12px 16px;margin-bottom:12px;">'+L("你正在看的学校：","The school you were viewing: ")+esc(where)+esc(en()?li.en:li.cn)+L("（对照结果会先展开这所学校）"," (its result is expanded first)")+'<button class="btn-fav" style="margin-left:10px;" data-act="thrunpin">'+L("取消聚焦","Unfocus")+'</button></div>';
 }
 function thrPinHeadHtml(){
   return '<h3 class="sub-title">'+L("你正在看的学校","The school you were viewing")+'</h3>';
@@ -2288,7 +2342,7 @@ function commonTextOf(rows,get){
 }
 function sharedBlockHtml(text,note,thrStyle){
   if(!text&&!note) return "";
-  var h='<div class="card" style="padding:12px 16px;margin-bottom:14px;"><div style="font-weight:700;">'+L("通用规则与口径","Shared rules & basis")+' <span class="small dim" style="font-weight:400;">'+L("（各校相同，只列一次）","(identical for every school — shown once)")+'</span></div>';
+  var h='<div class="card shared-panel" style="padding:12px 16px;margin-bottom:14px;"><div style="font-weight:700;">'+L("通用规则与口径","Shared rules & basis")+' <span class="small dim" style="font-weight:400;">'+L("（各校相同，只列一次）","(identical for every school — shown once)")+'</span></div>';
   if(thrStyle){
     if(note) h+='<div class="small dim" style="margin-top:4px;">'+nl(note)+'</div>';
     if(text) h+='<details class="thr-text"><summary>'+L("门槛原文","Original wording")+'</summary><div class="prose small">'+nl(text)+'</div></details>';
@@ -2336,8 +2390,8 @@ function runThreshold(region){
   function thrCardHtml(r,showVerdict){
     var li=lightBySlug(region,"ug",r.slug);
     var note=pick(r.t.note_cn,r.t.note_en), text=pick(r.t.text_cn,r.t.text_en);
-    return '<div class="card" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="'+region+'" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
-      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"dim")+'">'+thrVerdictLabel(region,r.v)+'</span>':"")+
+    return '<div class="card'+(showVerdict?" pin-card":"")+'" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="'+region+'" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
+      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"v-na")+'">'+thrVerdictLabel(region,r.v)+'</span>':"")+
       '<div style="font-size:15px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>'+
       (note&&note!==sharedNote?'<div class="small dim">'+nl(note)+'</div>':"")+
       (text&&text!==sharedText?'<details class="thr-text"><summary>'+L("门槛原文","Original wording")+'</summary><div class="prose small">'+nl(text)+'</div></details>':"")+'</div>';
@@ -2361,7 +2415,7 @@ function runThreshold(region){
       var bid="thrband:"+region+":"+v;
       h+='<div style="margin-top:14px;">'+expandBarHtml(bid,thrVerdictLabel(region,v),L("共 "+grp.length+" 所",grp.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
     } else {
-      h+='<h3 class="sub-title" style="margin-top:20px;"><span class="'+(v==="met"?"v-met":v==="edge"?"v-edge":v==="below"?"v-below":"dim")+'">'+thrVerdictLabel(region,v)+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>'+cards;
+      h+='<h3 class="sub-title" style="margin-top:20px;"><span>'+thrVerdictLabel(region,v)+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>'+cards;
     }
   });
   var note=region==="ca"
@@ -2381,7 +2435,7 @@ function euCalcHtml(){
   var pinMode=thrPinActive("eu");
   var h='<h2 class="sec-title">'+L("门槛对照","Threshold Check")+'</h2>';
   if(pinMode) h+=thrPinNoticeHtml("eu");
-  h+='<div class="card" style="padding:16px;">';
+  h+='<div class="card form-panel" style="padding:16px;">';
   if(!pinMode){
     h+='<p class="serif" style="font-size:18px;font-weight:700;margin:0;">'+L("1 · 先选国家","1 · Choose a country")+'</p>';
     h+='<div class="chips" style="margin-top:12px;">'+EU_COUNTRIES.map(function(c){
@@ -2401,7 +2455,7 @@ function euCalcHtml(){
       ? L("高中均分百分比（例如平均分 85 分、按百分制即 85）","Senior-high average as a percentage (e.g. 85 means an 85% average)")
       : L("高考总分占本省满分的百分比（例如总分 600、满分 750，即 80%）","Gaokao total as a percentage of your province's full marks (e.g. 600 out of 750 = 80%)"))+'</label>'+
       '<input type="number" id="in-euthr" min="0" max="100" step="0.5" inputmode="decimal" value="'+(S.euCalcScore!=null?S.euCalcScore:"")+'"></div>';
-    h+='<p class="small" id="euerr" style="color:var(--red);display:none;"></p>';
+    h+='<p class="small" id="euerr" style="color:var(--gold);display:none;"></p>';
     h+='<button class="btn-red" data-act="euthrgo" style="width:100%;">'+L("对照"+info.zh+" "+info.count+" 所大学","Check against the "+info.count+" universities in "+info.en)+'</button>';
   } else {
     h+='<p style="margin:14px 0 0;">'+(country==="fr"
@@ -2444,9 +2498,9 @@ function runEuThreshold(){
   function euCardHtml(r,showVerdict){
     var li=lightBySlug("eu","ug",r.slug);
     var text=pick(r.t.text_cn,r.t.text_en), note=pick(r.t.note_cn,r.t.note_en);
-    return '<div class="card" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="eu" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
+    return '<div class="card'+(showVerdict?" pin-card":"")+'" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="eu" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
       '<span class="small dim"> '+esc(euCountryLabel(country))+'</span>'+
-      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"dim")+'">'+labels[r.v]+'</span>':"")+
+      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"v-na")+'">'+labels[r.v]+'</span>':"")+
       (r.v==="na"?'<div style="margin-top:4px;"><span class="statuschip">'+esc(euStatusChip(r.t.status))+'</span></div>':"")+
       (pick(r.t.label_cn,r.t.label_en)?'<div style="font-size:15px;margin-top:4px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>':"")+
       (text&&text!==sharedText?'<div class="prose small" style="margin-top:4px;">'+nl(text)+'</div>':"")+
@@ -2470,7 +2524,7 @@ function runEuThreshold(){
       var bid="euband:"+v;
       h+='<div style="margin-top:14px;">'+expandBarHtml(bid,labels[v],L("共 "+grp.length+" 所",grp.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
     } else {
-      h+='<h3 class="sub-title" style="margin-top:20px;"><span class="'+(v==="met"?"v-met":v==="edge"?"v-edge":v==="below"?"v-below":"dim")+'">'+labels[v]+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>'+cards;
+      h+='<h3 class="sub-title" style="margin-top:20px;"><span>'+labels[v]+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>'+cards;
     }
   });
   if(!rows.length) h='<div class="notice">'+L("该国暂无可对照的门槛行。","No threshold rows for this country yet.")+'</div>';
@@ -2480,11 +2534,11 @@ function runEuThreshold(){
 function jpCalcHtml(){
   var h='<h2 class="sec-title">'+L("EJU 门槛对照","EJU Threshold Check")+'</h2>';
   if(thrPinActive("jp")) h+=thrPinNoticeHtml("jp");
-  h+='<div class="card" style="padding:16px;">';
+  h+='<div class="card form-panel" style="padding:16px;">';
   h+='<p class="serif" style="font-size:18px;font-weight:700;margin:0;">'+L("输入你的 EJU 日语分数","Enter your EJU Japanese score")+'</p>';
   h+='<div class="field" style="margin-top:12px;"><label for="in-jpeju">'+L("EJU 日语科目总分，满分 450（读解、听解与记述 50 分合计）","EJU Japanese subject score, out of 450 (reading, listening and the 50-point writing section combined)")+'</label>'+
     '<input type="number" id="in-jpeju" min="0" max="450" step="1" inputmode="numeric" value="'+(S.jpScore!=null?S.jpScore:"")+'"></div>';
-  h+='<p class="small" id="jperr" style="color:var(--red);display:none;"></p>';
+  h+='<p class="small" id="jperr" style="color:var(--gold);display:none;"></p>';
   h+='<button class="btn-red" data-act="jpgo" style="width:100%;">'+L("对照 26 所大学的公布口径","Check against the 26 universities' published bases")+'</button>';
   h+='<p class="small dim" style="margin-top:12px;">'+L("这是把你的分数与各校针对留学生公布的学部级 EJU 口径对照，不是录取概率。「门槛边缘」指低于公布线 15 分以内。多数公布口径还要求理科或综合科目、各校校内考或面试，以及英语成绩（常见 TOEFL）——EJU 日语分数只是其中一项，完整要求见各校学校页。","This compares your score with the faculty-level EJU bases published for international applicants — it is not an admission probability. “Borderline” means within 15 points below the published line. Most published bases also require science or comprehensive-studies subjects, the university's own exams or interviews, and an English score (often TOEFL) — the EJU Japanese score is only one part; see each school page for the full requirements.")+'</p>';
   h+='</div><div id="jpzone" style="margin-top:16px;"></div>';
@@ -2516,8 +2570,8 @@ function runJpThreshold(){
   function jpCardHtml(r,showVerdict){
     var li=lightBySlug("jp","ug",r.slug);
     var text=pick(r.t.text_cn,r.t.text_en), note=pick(r.t.note_cn,r.t.note_en);
-    return '<div class="card" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="jp" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
-      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"dim")+'">'+labels[r.v]+'</span>':"")+
+    return '<div class="card'+(showVerdict?" pin-card":"")+'" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="jp" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
+      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"v-na")+'">'+labels[r.v]+'</span>':"")+
       '<div style="font-size:15px;">'+esc(pick(r.t.faculty_cn,r.t.faculty_en)||L("全学部","All faculties"))+'<span class="small dim"> · '+(r.t.component==="japanese"?L("EJU 日语科目","EJU Japanese subject"):L("多科合计","Combined subjects"))+'</span></div>'+
       (r.v==="na"?'<div style="margin-top:4px;"><span class="statuschip">'+esc(jpStatusChip(r.t.status))+'</span></div>':"")+
       (pick(r.t.label_cn,r.t.label_en)?'<div style="font-size:15px;margin-top:4px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>':"")+
@@ -2542,7 +2596,7 @@ function runJpThreshold(){
       var bid="jpband:"+v;
       h+='<div style="margin-top:14px;">'+expandBarHtml(bid,labels[v],L("共 "+grp.length+" 条",grp.length+" rows"))+expBodyHtml(bid,cards)+'</div>';
     } else {
-      h+='<h3 class="sub-title" style="margin-top:20px;"><span class="'+(v==="met"?"v-met":v==="edge"?"v-edge":v==="below"?"v-below":"dim")+'">'+labels[v]+'</span> '+L("共 "+grp.length+" 条",grp.length+" rows")+'</h3>'+cards;
+      h+='<h3 class="sub-title" style="margin-top:20px;"><span>'+labels[v]+'</span> '+L("共 "+grp.length+" 条",grp.length+" rows")+'</h3>'+cards;
     }
   });
   if(!rows.length) h='<div class="notice">'+L("暂无可对照的门槛行。","No threshold rows yet.")+'</div>';
@@ -2581,9 +2635,9 @@ function calcHtml(){
   if(S.region==="us"){
     var pinLi=S.calcPin?lightBySlug("us","ug",S.calcPin):null;
     h+='<h2 class="sec-title">'+L("录取概率测算","Admission Chances")+'</h2>';
-    if(pinLi) h+='<p class="notice" style="margin-bottom:12px;">'+L("你正在看的学校："+pinLi.cn+"（测算结果会置顶显示）","The school you were viewing: "+pinLi.en+" (pinned at the top of the results)")+'<button class="btn-fav" style="margin-left:10px;" data-act="unpin">'+L("取消置顶","Unpin")+'</button></p>';
+    if(pinLi) h+='<div class="gold-relief focus-frame" style="border-radius:var(--radius);padding:12px 16px;margin-bottom:12px;">'+L("你正在看的学校："+pinLi.cn+"（测算结果会置顶显示）","The school you were viewing: "+pinLi.en+" (pinned at the top of the results)")+'<button class="btn-fav" style="margin-left:10px;" data-act="unpin">'+L("取消置顶","Unpin")+'</button></div>';
     h+='<p class="disc-intro">'+L("填任意一项或多项：GPA（4.0 制）、SAT、ACT、IB 预估分、A-Level 等级。结果是估算，不是录取承诺。","Fill in any one or more: GPA (4.0 scale), SAT, ACT, IB predicted score, A-Level grades. An estimate, not a guarantee of admission.")+'</p>';
-    h+='<div class="card" style="padding:16px;">'+
+    h+='<div class="card form-panel" style="padding:16px;">'+
       '<div class="field"><label for="in-gpa">GPA <span class="hint">'+L("（4.0 制，可空）","(4.0 scale, optional)")+'</span></label><input type="number" id="in-gpa" min="0" max="4.3" step="0.01" inputmode="decimal"></div>'+
       '<div class="field"><label for="in-sat">SAT <span class="hint">'+L("（400–1600，可空）","(400–1600, optional)")+'</span></label><input type="number" id="in-sat" min="400" max="1600" step="10" inputmode="numeric"></div>'+
       '<div class="field"><label for="in-act">ACT <span class="hint">'+L("（1–36，可空）","(1–36, optional)")+'</span></label><input type="number" id="in-act" min="1" max="36" step="1" inputmode="numeric"></div>'+
@@ -2591,7 +2645,7 @@ function calcHtml(){
       '<div class="field"><label>A-Level '+L("等级","grades")+' <span class="hint">'+L("（最多 4 门，可空）","(up to 4, optional)")+'</span></label><div style="display:flex;gap:8px;">'+
       [0,1,2,3].map(function(i){return '<select id="in-al'+i+'" aria-label="A-Level '+(i+1)+'"><option value="">'+L("不填","—")+'</option>'+["A*","A","B","C","D","E"].map(function(g){return '<option value="'+g+'">'+g+'</option>';}).join("")+'</select>';}).join("")+
       '</div></div>'+
-      '<p class="small" id="esterr" style="color:var(--red);display:none;"></p>'+
+      '<p class="small" id="esterr" style="color:var(--gold);display:none;"></p>'+
       '<button class="btn-red" data-act="estgo" style="width:100%;">'+L("开始测算","Estimate my chances")+'</button></div>'+
       '<div id="estzone" style="margin-top:16px;"></div>';
   } else if(S.region==="jp"){
@@ -2607,8 +2661,11 @@ function calcHtml(){
       : region==="uk"
       ? L("先选课程体系（A-Level / IB / 中国普高），再输入你的成绩，逐校对照各校官网公布的学校层面典型区间：达到典型区间 · 门槛边缘 · 低于典型要求，每条结果都连同门槛原文与口径注记一起显示。英国按课程录取，具体要求以课程页为准。这是对照官方公布门槛，不是录取概率。","Pick a curriculum system (A-Level / IB / Chinese senior high), enter your score, and compare with each school's published typical range: Met · Edge · Below, each with the original wording and basis note. UK admission is by course. A threshold check, not an admission probability.")
       : L("先选课程体系（A-Level / IB / 中国普高），再输入你的成绩，逐校对照各校官网公布的学校层面数值：达到典型区间 · 门槛边缘 · 低于典型要求，每条结果都连同门槛原文一起显示。澳洲按课程录取、各校计分口径不同，具体要求以课程页为准。这是对照官方公布门槛，不是录取概率。","Pick a curriculum system (A-Level / IB / Chinese senior high), enter your score, and compare with each school's published figures: Met · Edge · Below, each with the original wording. Australian admission is by course and bases differ. A threshold check, not an admission probability."))+'</p>';
+    /* 设计移植第四批：体系选择段移进表单面板内（正式版对照表单结构
+       ——体系选择与成绩输入同在一个 .neu-panel 内）；选择器本体与
+       data-act 不动。 */
+    h+='<div class="card form-panel" style="padding:16px;margin-top:14px;">';
     h+='<div class="selgroup">'+grpLabelHtml("课程体系","Curriculum system")+'<div class="seg syssel" role="tablist">'+sysList.map(function(x){return '<button data-act="syssel" data-sys="'+x[0]+'" class="'+(sys===x[0]?"on":"")+'">'+x[1]+'</button>';}).join("")+'</div></div>';
-    h+='<div class="card" style="padding:16px;margin-top:14px;">';
     if(sys==="ib") h+='<div class="field"><label for="in-thr">IB '+L("总分","total score")+' <span class="hint">(0–45)</span></label><input type="number" id="in-thr" min="0" max="45" step="1" inputmode="numeric"></div>';
     else if(sys==="cn") h+='<div class="field"><label for="in-thr">'+(region==="ca"?L("中国普高均分（百分比）","Chinese senior-high average (%)"):L("高考总分占满分的百分比","Gaokao score as % of the full mark"))+' <span class="hint">(0–100)</span></label><input type="number" id="in-thr" min="0" max="100" step="0.5" inputmode="decimal"></div>';
     else if(region==="au") h+='<div class="field"><label for="in-thr">'+L("A-Level 总点数（把各科点数相加；各校分制不同，见每行标注）","A-Level total points (add up your subjects' points on the scale your target schools use)")+' <span class="hint">(0–18)</span></label><input type="number" id="in-thr" min="0" max="18" step="1" inputmode="numeric"></div>';
@@ -2633,6 +2690,9 @@ function gradCardHtmlFor(region,li){
    整页挂 .relief-scope.detail-scope 浅浮雕作用域（与首页/选校页同一
    钉浅口径、正式版详情页 .season-light 同构），清单页不在此列。 */
 function detailWrap(html){ return '<div class="relief-scope detail-scope">'+html+'</div>'; }
+/* 测算/对照页外层作用域（设计移植第四批，2026-12-03）：整页挂
+   .relief-scope.calc-scope 浅浮雕作用域（与选校/详情页同一钉浅口径）。 */
+function calcWrap(html){ return '<div class="relief-scope calc-scope">'+html+'</div>'; }
 var viewToken=0;
 function render(){
   renderNav();
@@ -2665,7 +2725,7 @@ function render(){
     }
   }
   else if(S.tab==="calc"){
-    app.innerHTML=calcHtml();
+    app.innerHTML=calcWrap(calcHtml());
     if(S.region==="eu"&&S.level==="ug"){
       loadData("eu").then(function(){
         var c=S.euCountry;
