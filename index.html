@@ -499,8 +499,11 @@
 
       /* 首页作用域（正式版 .season-light 的本版对应物）：整页钉浅色浮雕
          配方——页底三度灰 #b5bac5、面族 #e7e9ee，系统深色下也不变深
-         （正式版首页同此）。作用域内 --surface/--text/--dim 等一并钉浅。 */
-      .home-relief {
+         （正式版首页同此）。作用域内 --surface/--text/--dim 等一并钉浅。
+         【2026-12-03 设计移植第二批】：选校浏览页（含研究生三区）共用
+         同一块作用域、类名 .relief-scope——正式版选校页同在 .season-light
+         作用域内，口径一致；全出血几何两页共用，下方各页专属规则分开。 */
+      .home-relief, .relief-scope {
         --bg: #b5bac5; --surface: #f2f4f8; --surface2: #e0e4ec;
         --text: #1e222b; --dim: #646b76; --border: #cfd5df;
         --accent: #232833; --fill: #232833; --gold: #a97f2c;
@@ -546,6 +549,60 @@
         .lang-toggle button.on { box-shadow: 5px 6px 16px var(--neu-shadow-dark), -4px -5px 14px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
         .searchbar { box-shadow: 0 4px 20px rgba(0,0,0,.45); }
       }
+
+      /* ================= 选校浏览页＋研究生区（设计移植第二批，2026-12-03） =================
+         页底作用域 .relief-scope 与 .home-relief 共用同一块（见上定义处
+         选择器组），选校页整页（含研究生三区）套用——与正式版选校页
+         .season-light 作用域同构（同页亦钉浅色配方、两模式同值）。
+         以下为本批移植的共用件新面：一处共用实现，其他页同类件（收藏页
+         学校卡、测算结果项目行等）随之同面、不另起规格。取值逐项读正式
+         版 theme.css/App.tsx 实际样式。选中态实心金（.chip.on /
+         .seg button.on）是另一套既定标准，本批不动。 */
+      /* 学校名单卡：改 .neu-card 同款浮雕面——卡面 --neu-card-base＋
+         卡影＋顶部高光线、无边框；圆角 24px，与 .rcard/申请季卡同族。 */
+      .scard { background: var(--neu-card-base); border: none; border-radius: 24px;
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      .scard:active { background: var(--neu-card-base); }
+      /* 美国卡三数：去米色小框——正式版同行为无框纯文字、数值在上
+         （18px 粗）、标签在下（12px 次级）、居中；flex 倒序实现，
+         DOM 顺序不动。 */
+      .stats .st { background: transparent; border-radius: 0; padding: 4px 2px 0; display: flex; flex-direction: column-reverse; text-align: center; }
+      .stats .st .k { font-size: 12px; }
+      .stats .st .v { font-size: 18px; }
+      /* 收藏星：由平字星改为小型浮雕键（键面＋小键影＋顶高光），
+         .on 仍金星。 */
+      .fav-star { background: var(--neu-key-base); border-radius: 12px; margin: 0 0 6px 10px;
+        box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 筛选胶囊未选态：改 .neu-chip 同款小浮雕面（键面＋小双影＋顶
+         高光），边框转透明保几何不变；选中 .on 实心金不动。 */
+      .chip { background: var(--neu-key-base); border-color: transparent;
+        box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 分段钮未选态（研究生入口三段/学段/课程体系等共用）：改浮雕
+         键面（键影＋顶高光），圆角 12px；选中 .on 实心金不动。 */
+      .seg button { background: var(--neu-key-base); border-color: transparent; border-radius: 12px;
+        box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 研究生计数胶囊：改 .neu-chip 同款浮雕面（正式版研究生行同款：
+         圆丸、14px、键面小双影）。 */
+      .capsule { background: var(--neu-key-base); font-size: 14px; padding: 4px 12px;
+        box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 项目行：改 .neu-card 同款浮雕面，圆角 28px、内边距 16px
+         （正式版 GradProgramCard 逐值）。 */
+      .prog-row { background: var(--neu-card-base); border: none; border-radius: 28px; padding: 16px;
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      .prog-row:active { background: var(--neu-card-base); }
+      /* 项目行徽章：金标改实心金底白字（正式版 HotBadge/PhdBadge 逐
+         值：--gold 底、白字、700）；行内普通 .tag 字号微升对齐。 */
+      .prog-row .tag { font-size: 13px; padding: 3px 11px; }
+      .prog-row .tag.gold { background: var(--gold); color: #fff; border-color: transparent; }
+      /* 日本框架说明框：改 .neu-panel 同款衬底面（面板面＋顶部高光
+         内线、无边框），圆角 28px、内边距 20px/16px（正式版
+         JpFrameworkBox 逐值）。 */
+      .fw-box { background: var(--neu-panel-base); border: none; border-radius: 28px; padding: 20px 16px;
+        box-shadow: inset 0 1px 0 var(--neu-highlight); }
+      /* 欧洲国家概况卡（选校页内唯一的 .card）：作用域内改浮雕卡面、
+         圆角 28px 与正式版面板同值；作用域外 .card 不动。 */
+      .relief-scope .card { background: var(--neu-card-base); border: none; border-radius: 28px;
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
 </style>
   </head>
   <body>
@@ -1133,9 +1190,9 @@ function gradSchoolCardHtml(li){
 }
 /* ================= schools tab ================= */
 function schoolsHtml(){
-  var h='<div class="wrap"><div style="padding-top:16px;">'+pageSwitchersHtml()+'</div>';
+  var h='<div class="relief-scope"><div class="wrap"><div style="padding-top:16px;">'+pageSwitchersHtml()+'</div>';
   if(!regionAvailable(S.region,S.level)){
-    h+='<div class="notice" style="margin-top:18px;text-align:center;padding:30px 16px;">'+L("即将上线，敬请期待","Coming soon — stay tuned.")+'</div></div>';
+    h+='<div class="notice" style="margin-top:18px;text-align:center;padding:30px 16px;">'+L("即将上线，敬请期待","Coming soon — stay tuned.")+'</div></div></div>';
     return h;
   }
   if(S.region==="jp"&&S.level==="ug"){
@@ -1146,7 +1203,7 @@ function schoolsHtml(){
       '<button data-act="gradtab" data-gtab="school" class="'+(S.gradTab==="school"?"on":"")+'">'+L("按学校找","By School")+'</button>'+
       '<button data-act="gradtab" data-gtab="major" class="'+(S.gradTab==="major"?"on":"")+'">'+L("按专业找","By Major")+'</button>'+
       '<button data-act="gradtab" data-gtab="featured" class="'+(S.gradTab==="featured"?"on":"")+'">'+L("热门项目推荐","Featured Programs")+'</button></div></div>';
-    h+='<div id="gradzone"></div></div>';
+    h+='<div id="gradzone"></div></div></div>';
     return h;
   }
   var qk=S.region+":ug", q=S.q[qk]||"";
@@ -1154,7 +1211,7 @@ function schoolsHtml(){
     S.region==="us"?L("输入学校名，如：哈佛 / Harvard","School name, e.g. Harvard")
     :L("输入学校名","School name"))+'</div>';
   h+=filterRowHtml();
-  h+='<div id="listzone"></div></div>';
+  h+='<div id="listzone"></div></div></div>';
   return h;
 }
 function filterRowHtml(){
