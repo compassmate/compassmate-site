@@ -95,11 +95,19 @@
       @media (prefers-color-scheme: dark) {
         .btn-back { box-shadow: 4px 4px 11px rgba(0,0,0,.5), -3px -3px 8px rgba(255,255,255,.14), inset 0 1px 0 rgba(255,255,255,.3), inset 0 -1.5px 4px rgba(0,0,0,.4); }
       }
+      /* 收藏钮（设计移植第三批，2026-12-03 改正式版详情页定版）：正式版
+         详情页收藏钮为 .neu-key 浮雕键（键面＋双向柔影＋顶部高光线）＋
+         文楷＋丸形（加版式 rounded-full；美版式 rounded-xl，同族取值取
+         丸形与地区版统一）；已收藏态只加粗、不再金字金边（正式版同）。
+         程序详情页的「学校：」入口钮同用此类、同面。 */
       .btn-fav {
-        border: 1px solid var(--border); background: var(--surface); border-radius: 10px;
-        padding: 8px 16px; font-size: 14px; min-height: 44px;
+        background: var(--neu-key-base); color: var(--text); border: none; border-radius: 999px;
+        padding: 8px 16px; font-size: 14px; font-family: var(--font-brush); min-height: 40px;
+        box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        transition: box-shadow .22s cubic-bezier(.34,1.56,.64,1), transform .22s cubic-bezier(.34,1.56,.64,1);
       }
-      .btn-fav.on { border-color: var(--gold); color: var(--gold); font-weight: 700; }
+      .btn-fav:active { transform: translateY(1px); }
+      .btn-fav.on { font-weight: 700; }
       .btn-red {
         display: inline-flex; align-items: center; justify-content: center; gap: 6px;
         background: var(--red); color: #fff; border-radius: 12px; padding: 10px 22px;
@@ -285,7 +293,8 @@
       @media (min-width: 720px) { .cards { grid-template-columns: 1fr 1fr; } }
       .scard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; text-align: left; width: 100%; display: block; }
       .scard:active { background: var(--surface2); }
-      .detail-photo { display: block; width: 100%; height: 224px; object-fit: cover; border-radius: var(--radius); margin-top: 16px; }
+      /* 详情主图（设计移植第三批，2026-12-03）：圆角改正式版详情页定版 24px；高度 224/288 与正式版 h-56/md:h-72 本就一致。 */
+      .detail-photo { display: block; width: 100%; height: 224px; object-fit: cover; border-radius: 24px; margin-top: 16px; }
       @media (min-width: 768px) { .detail-photo { height: 288px; } }
       .photo-credit { margin: 6px 0 0; text-align: right; font-size: 12px; color: var(--dim); }
       .scard h3 { margin: 0 0 2px; font-size: 18px; }
@@ -376,8 +385,12 @@
       .disc-intro { font-size: 14px; color: var(--dim); margin: 6px 0 12px; }
       details.thr-text { margin-top: 8px; border-left: 4px solid var(--gold); padding-left: 10px; }
       details.thr-text summary { color: var(--gold); font-size: 15px; font-weight: 800; padding: 6px 0; cursor: pointer; }
-      /* teaching-language box (Europe school pages) */
-      .teachbox { border: 2px solid var(--accent); border-radius: var(--radius); background: var(--surface); padding: 12px 16px; margin-top: 14px; }
+      /* teaching-language box (Europe school pages)（设计移植第三批，
+         2026-12-03 改正式版定版）：正式版授课语言框为 .neu-panel 衬底面
+         （面板面＋顶部高光内线、无边框）圆角 28px、内边距 12px/16px；
+         日本研究生「研究生（非学位）制度」框同用此类、同面。 */
+      .teachbox { background: var(--neu-panel-base); border: none; border-radius: 28px; padding: 12px 16px; margin-top: 14px;
+        box-shadow: inset 0 1px 0 var(--neu-highlight); }
       .teachbox .tk { font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--dim); }
       .teachbox .tv { margin-top: 4px; font-weight: 500; white-space: pre-wrap; overflow-wrap: break-word; }
       /* Europe country picker */
@@ -416,8 +429,14 @@
       .switch.on .knob { left:24px; background: var(--fill-text); border-color: var(--fill-text); }
       .remind-row { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 0 2px; }
       /* 截止提醒醒目卡（清单第 18 条）：金边＋浅金底，复用选中态强调语言；
-         铃铛未开启时短促晃两下后停顿（4.5s 一周期），开启即停，减动效不晃。 */
-      .remind-card { border:2px solid var(--sel-bg); background:var(--sel-tint); border-radius:14px; padding:12px 14px; margin:12px 0 4px; }
+         铃铛未开启时短促晃两下后停顿（4.5s 一周期），开启即停，减动效不晃。
+         【2026-12-03 设计移植第三批】：面改正式版现行定版 .gold-relief
+         ——金边（--sel-bg 2px）保留，内填由浅金底换灰浮雕卡面（--neu-card
+         -base＋卡影＋顶部高光线），圆角与内边距按正式版 RemindRows
+         （var(--radius)=12px、12px/16px）。§18 断言只验金边/金字标题/
+         铃铛/日历图标，面值不在断言内；标题金字 800 与铃铛动效不动。 */
+      .remind-card { border:2px solid var(--sel-bg); background:var(--neu-card-base); border-radius:12px; padding:12px 16px; margin:12px 0 4px;
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
       .remind-card .remind-row { padding:0; }
       .remind-title { display:flex; align-items:center; gap:8px; font-size:17px; font-weight:800; color:var(--sel-bg); margin-bottom:2px; }
       .remind-bell { width:20px; height:20px; flex:none; transform-origin:top center; }
@@ -603,6 +622,74 @@
          圆角 28px 与正式版面板同值；作用域外 .card 不动。 */
       .relief-scope .card { background: var(--neu-card-base); border: none; border-radius: 28px;
         box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+
+      /* ================= 学校详情页（设计移植第三批，2026-12-03） =================
+         详情页整页挂 .relief-scope.detail-scope（render() 在详情视图外层
+         包裹，与正式版详情页 .season-light 作用域同构：钉浅色配方、深色
+         下不变深）。以下为详情页专属新面，取值逐项读正式版 App.tsx 详情
+         页（DetailView / CaDetailView / GradSchoolView / GradProgramView）
+         与 season-ui.tsx（RemindRows / SeasonToolsCard）实际样式。
+         与正式版的结构差异（本批不处理、维持商店版现状）：正式版顶部为
+         吸顶栏、底部为固定居中返回栏，商店版仍为页内顶部行＋页末普通
+         返回钮（双返回齐备，verify 计数断言按此）；正式版 Section 是
+         「标题在面板内」，商店版为标题在外＋内容卡在下，本批以面板面
+         对齐视觉层级、不动 DOM 结构。 */
+      /* 校名：正式版 font-brush 30px 900（text-3xl font-black）；副行
+         14px（text-sm）。简介 .prose 字号不动——§16 按现行 15px 渲染验
+         五行，改字号会动行数断言，正式版 16px 口径差异留注于此。 */
+      .dname { font-family: var(--font-brush); font-weight: 900; font-size: 30px; line-height: 1.25; letter-spacing: .02em; margin: 16px 0 2px; }
+      .dsub { font-size: 14px; }
+      /* 板块标题：正式版 Section 标题 font-brush 20px 700（下边 2px
+         --accent 与本版 .sec-title 既有规格一致，只换字体族）；小标题
+         同为 font-brush 16px 700；测算/对照入口卡内的 serif 标题同换。 */
+      .detail-scope .sec-title { font-family: var(--font-brush); }
+      .detail-scope .sub-title { font-family: var(--font-brush); }
+      .detail-scope h2.serif { font-family: var(--font-brush); font-weight: 700; }
+      /* 详情页内容卡：改 .neu-panel 衬底面（面板面＋顶部高光内线、无边
+         框）圆角 28px——正式版 Section/字段卡/申请季卡均为 neu-panel；
+         选校页 .relief-scope .card 的 neu-card 面不变（两页口径不同，
+         以 .detail-scope 后置同分规则覆盖）。内边距仍由各卡 inline 规格
+         决定，不在此改。 */
+      .detail-scope .card { background: var(--neu-panel-base); border: none; border-radius: 28px;
+        box-shadow: inset 0 1px 0 var(--neu-highlight); }
+      /* 美国本科概况数字：正式版为 neu-panel 圆角 28、内边距 20px 的
+         2/4 列网格，格内数值 18px 粗在上、标签 12px 次级在下（DOM 顺序
+         标签在前，用 column-reverse 倒序实现，与第二批 .stats 同法）；
+         收入注记行在正式版位于面板内全宽行，本批已随 markup 并入网格。 */
+      .detail-scope .statgrid { background: var(--neu-panel-base); border-radius: 28px;
+        box-shadow: inset 0 1px 0 var(--neu-highlight); padding: 20px; gap: 12px; }
+      .detail-scope .statgrid .cell { background: transparent; border: none; border-radius: 0;
+        padding: 4px 8px; display: flex; flex-direction: column-reverse; }
+      .detail-scope .statgrid .cell .v { font-size: 18px; margin-top: 0; }
+      /* 标签行：正式版 Row 为标签 96px（w-24）500 次级色、无分隔线、
+         行距由板块 12px 节奏承担；窄屏标签在上、值在下（flex-col）。
+         本版 .rowline 既有虚线分隔在作用域内取消，标签宽对齐 96px。 */
+      .detail-scope .rowline { border-bottom: none; padding: 6px 0; }
+      .detail-scope .rowline .rl { flex: 0 0 96px; font-size: 15px; font-weight: 500; }
+      @media (max-width: 639px) {
+        .detail-scope .rowline { flex-direction: column; gap: 2px; }
+        .detail-scope .rowline .rl { flex: none; }
+      }
+      /* 名单分组名与名单行：正式版分组名为 font-brush 16px 700 正文色，
+         名单行为 14px 纯文字行、无虚线分隔（展开面板内）。详情页 .tag
+         （行外标签）维持本版既有金字金边描边口径，与第二批 .prog-row
+         行内金标（实心金底白字）是两套口径，不互改。 */
+      .detail-scope .grp-name { font-family: var(--font-brush); font-size: 16px; color: var(--text); }
+      .detail-scope .item-line { border-bottom: none; padding: 4px 0; font-size: 14px; }
+      /* 美国研究生最新年三格数字卡（正式版 GradSchoolView 定版）：
+         neu-panel 圆角 28、内边距 16、三列等分、数值 24px 900 居中、
+         标签 14px 次级。 */
+      .grad-latest { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 2px 0 14px; }
+      .grad-latest .gl-cell { background: var(--neu-panel-base); border-radius: 28px; padding: 16px;
+        box-shadow: inset 0 1px 0 var(--neu-highlight); text-align: center; }
+      .grad-latest .gl-v { font-size: 24px; font-weight: 900; line-height: 1.2; }
+      .grad-latest .gl-k { font-size: 14px; color: var(--dim); margin-top: 4px; }
+      /* 研究生项目详情「硕博连读」提示：正式版为 .gold-relief 金边浮雕
+         面板（圆角 var(--radius)=12px、内边距 20px）；本版原 .notice
+         素面改此面，金边与卡影同提醒卡一族。 */
+      .phd-note { background: var(--neu-card-base); border: 2px solid var(--sel-bg); border-radius: 12px;
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        padding: 16px 20px; font-size: 16px; }
 </style>
   </head>
   <body>
@@ -1493,12 +1580,12 @@ function programDetailHtml(region,code){
   if(!p) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这个项目。","Program not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var li=lightBySlug(region,"grad",p.slug);
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;padding-top:16px;">'+backBtnHtml(L("返回项目列表","Back to programs"))+'</div>';
-  h+='<h1 class="serif" style="font-size:26px;margin:16px 0 2px;">'+esc(en()?(p.nameEn||p.nameCn):(p.nameCn||p.nameEn))+'</h1>';
-  h+='<p class="dim" style="margin:0 0 4px;">'+esc(en()?(p.nameCn||""):p.nameEn)+'</p>';
+  h+='<h1 class="dname">'+esc(en()?(p.nameEn||p.nameCn):(p.nameCn||p.nameEn))+'</h1>';
+  h+='<p class="dim dsub" style="margin:0 0 4px;">'+esc(en()?(p.nameCn||""):p.nameEn)+'</p>';
   h+='<p style="margin:6px 0;">'+(p.feat?'<span class="tag gold">'+L("热门","Featured")+'</span>':"")+'<span class="tag">'+esc(discLabel(p.disc))+'</span>'+(p.type?'<span class="tag">'+esc(typeShort(pick(p.type,p.typeEn)))+'</span>':"")+'</p>';
   if(li) h+='<p style="margin:8px 0;"><button class="btn-fav" data-act="school" data-region="'+region+'" data-level="grad" data-slug="'+p.slug+'">'+L("学校：","School: ")+esc(en()?li.en:li.cn)+' ›</button></p>';
   else if(EXTRA_SCHOOL_NAMES[p.slug]) h+='<p style="margin:8px 0;"><span class="btn-fav">'+L("学校：","School: ")+esc(en()?EXTRA_SCHOOL_NAMES[p.slug].en:EXTRA_SCHOOL_NAMES[p.slug].cn)+'</span></p>';
-  if(p.phd) h+='<div class="notice" style="margin:12px 0;">'+L("这个项目没有可单独申请的终端硕士：硕士学位只是攻读博士过程中的一站，或研究型硕士只面向已在读的博士生。想单独读硕士的，请看没有这条提示的项目。","This program has no separately applicable terminal master's: the master's is earned en route to the PhD, or the research master's is only for enrolled PhD students. For a standalone master's, look at programs without this note.")+'</div>';
+  if(p.phd) h+='<div class="notice phd-note" style="margin:12px 0;">'+L("这个项目没有可单独申请的终端硕士：硕士学位只是攻读博士过程中的一站，或研究型硕士只面向已在读的博士生。想单独读硕士的，请看没有这条提示的项目。","This program has no separately applicable terminal master's: the master's is earned en route to the PhD, or the research master's is only for enrolled PhD students. For a standalone master's, look at programs without this note.")+'</div>';
   h+='<h2 class="sec-title">'+L("项目概况","Program overview")+'</h2><div class="card" style="padding:6px 16px;">'+
     gradField(L("学位","Degree"),p.degree)+
     ((pick(p.type,p.typeEn)&&pick(p.type,p.typeEn).length>42)?gradField(L("项目类型","Program type"),pick(p.type,p.typeEn)):"")+
@@ -1530,9 +1617,20 @@ function gradSchoolDetailHtml(region,slug){
   var name=li?(en()?li.en:li.cn):slug, sub=li?(en()?li.cn:li.en):"";
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml(region,"grad",slug)+'</div>';
   h+=detailPhotoHtml(li);
-  h+='<h1 class="serif" style="font-size:27px;margin:16px 0 2px;">'+esc(name)+'</h1><p class="dim" style="margin:0;">'+esc(sub)+'</p>';
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+'</p>';
   /* overview */
   h+='<h2 class="sec-title">'+L("研究生概况","Graduate overview")+'</h2>';
+  /* 最新年三格数字卡（设计移植第三批，2026-12-03 补正式版
+     GradSchoolView 定版件）：取 enroll 末年（在读/国际/占比），
+     下方五年全表保留不动。 */
+  if(region==="us"&&gs.enroll&&gs.enroll.length){
+    var ly=gs.enroll[gs.enroll.length-1];
+    h+='<div class="grad-latest">'+
+      '<div class="gl-cell"><div class="gl-v tnum">'+fmtN(ly[1])+'</div><div class="gl-k">'+L("研究生在读（"+ly[0]+"）","Grad students ("+ly[0]+")")+'</div></div>'+
+      '<div class="gl-cell"><div class="gl-v tnum">'+fmtN(ly[2])+'</div><div class="gl-k">'+L("国际研究生","International grad students")+'</div></div>'+
+      '<div class="gl-cell"><div class="gl-v tnum">'+(ly[1]?(Math.round(ly[2]/ly[1]*1000)/10)+"%":"—")+'</div><div class="gl-k">'+L("国际生占比","International share")+'</div></div>'+
+      '</div>';
+  }
   if(region==="us"){
     if(gs.enroll&&gs.enroll.length){
       h+='<h3 class="sub-title">'+L("近五年研究生在读（IPEDS）","Graduate enrollment, 2019–2023 (IPEDS)")+'</h3><div style="overflow-x:auto;"><table class="data"><tr><th>'+L("年份","Year")+'</th><th>'+L("研究生在读","Graduate enrollment")+'</th><th>'+L("国际研究生","International")+'</th><th>'+L("国际占比","Intl share")+'</th></tr>';
@@ -1672,7 +1770,7 @@ function usDetailHtml(slug){
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回大学列表","Back to the school list"))+favBtnHtml("us","ug",slug)+'</div>';
   h+=detailPhotoHtml(li);
-  h+='<h1 class="serif" style="font-size:27px;margin:16px 0 2px;">'+esc(name)+'</h1><p class="dim" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+", "+esc(li.st)+' · '+L(li.cat,US_CAT_EN[li.cat]||li.cat)+'</p>';
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+", "+esc(li.st)+' · '+L(li.cat,US_CAT_EN[li.cat]||li.cat)+'</p>';
   if(pick(d.introCn,d.introEn)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(d.introCn,d.introEn))+'</div>';
   /* chances shortcut */
   h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("测算这所学校的录取概率","Estimate your chances for this school")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("读 IB 的填预估分（满分 45），也可填 GPA / SAT / ACT / A-Level。点「开始测算」后，"+li.cn+"会单独置顶在结果最上面，显示它的分档和概率区间，下面才是 222 所的完整列表（估算，不是录取承诺）。","Studying for the IB? Enter your predicted score (out of 45) — or GPA / SAT / ACT / A-Level. After you estimate, "+li.en+" will be pinned at the top of the results with its tier and chance range, above the full list for all 222 schools (an estimate, not a guarantee of admission).")+'</p><button class="btn-gold" data-act="calcfor" data-slug="'+slug+'">'+L("去测算（结果置顶这所学校）","Estimate — pin this school on top")+'</button></div>';
@@ -1689,8 +1787,10 @@ function usDetailHtml(slug){
     statCell(L("学费（州外）","Tuition (out-of-state)"),money(li.tout))+
     statCell(L("年总费用（州外口径·含食宿）","Total annual cost (out-of-state, incl. room & board)"),money(li.cost))+
     statCell(L("平均净价","Average net price"),money(li.net))+
+    /* 收入注记（设计移植第三批，2026-12-03）：正式版此行在概况数字
+       面板内作全宽尾行（12px 次级），本版随之并入网格内。 */
+    (li.earn?'<p class="dim" style="grid-column:1/-1;font-size:12px;margin:2px 2px 0;">'+L("毕业 10 年收入中位数 "+money(li.earn)+"（全校口径，含研究生，仅供感受就业水平）。","Median earnings 10 years after entry: "+money(li.earn)+" (whole-university figure, including graduate students — a sense of employment outcomes only).")+'</p>':"")+
     '</div>';
-  if(li.earn) h+='<p class="small dim">'+L("毕业 10 年收入中位数 "+money(li.earn)+"（全校口径，含研究生，仅供感受就业水平）。","Median earnings 10 years after entry: "+money(li.earn)+" (whole-university figure, including graduate students — a sense of employment outcomes only).")+'</p>';
   if(li.cat==="艺术院校") h+='<div class="notice" style="margin-top:10px;">'+L("艺术院校的录取核心是试镜或作品集：上方录取率与标化分数来自教育部全校统计，只作背景参考，不能按综合大学的标准判断难易。准备时请把主要精力放在试镜曲目/作品集上，并到官网核对当年的曲目、作品集规格与提交方式。","Arts schools are decided by audition or portfolio: the admission rate and test scores above are whole-university federal statistics, background only. Focus on your audition pieces / portfolio, and check the school's site for this year's requirements.")+'</div>';
   /* application requirements */
   var testVal=li.sLo?L("SAT 中间50% "+satTxt+(li.a25&&li.a75?"；ACT 中间50% "+actTxt:"")+"。这是已录取学生的分数区间，不是最低分线。","SAT middle 50% "+satTxt+(li.a25&&li.a75?"; ACT middle 50% "+actTxt:"")+". This is the score range of admitted students, not a minimum cutoff."):L("该校未公布可用的 SAT/ACT 中间 50%。","No usable SAT/ACT middle 50% published by this school.");
@@ -1787,7 +1887,7 @@ function regionDetailHtml(region,slug){
   var cur=region==="ca"?L("加元 CAD","CAD"):region==="uk"?L("英镑 GBP","GBP"):L("澳元 AUD","AUD");
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml(region,"ug",slug)+'</div>';
   h+=detailPhotoHtml(li);
-  h+='<h1 class="serif" style="font-size:27px;margin:16px 0 2px;">'+esc(name)+'</h1><p class="dim" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+(li.prov?" · "+esc(li.prov):li.reg?" · "+esc(ukRegLabel(li.reg)):"")+'</p>';
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+(li.prov?" · "+esc(li.prov):li.reg?" · "+esc(ukRegLabel(li.reg)):"")+'</p>';
   if(li.lang==="fr") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("法语授课为主","Mainly French-taught")+'</span></p>';
   if(region==="uk"&&li.reg==="scotland") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("苏格兰 · 荣誉学位通常四年制","Scotland · 4-year honours degree")+'</span></p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
@@ -1852,7 +1952,7 @@ function euDetailHtml(slug){
   var cur=s.country==="ch"?L("瑞郎 CHF","CHF"):L("欧元 EUR","EUR");
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml("eu","ug",slug)+'</div>';
   h+=detailPhotoHtml(li);
-  h+='<h1 class="serif" style="font-size:27px;margin:16px 0 2px;">'+esc(name)+'</h1><p class="dim" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+' · '+euCountryLabel(s.country)+'</p>';
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+' · '+euCountryLabel(s.country)+'</p>';
   /* teaching language: prominent, right under the name */
   if(pick(s.teach_lang_cn,s.teach_lang_en)) h+='<div class="teachbox"><div class="tk">'+L("授课语言","TEACHING LANGUAGE")+'</div><div class="tv">'+esc(pick(s.teach_lang_cn,s.teach_lang_en))+'</div></div>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
@@ -1912,7 +2012,7 @@ function jpDetailHtml(slug){
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml("jp","ug",slug)+'</div>';
   h+=detailPhotoHtml(li);
-  h+='<h1 class="serif" style="font-size:27px;margin:16px 0 2px;">'+esc(name)+'</h1><p class="dim" style="margin:0;">'+esc(sub)+' · '+esc(s.name_jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(s.group_key))+' · '+esc(jpRegionLabel(s.region_key))+'</p>';
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(s.name_jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(s.group_key))+' · '+esc(jpRegionLabel(s.region_key))+'</p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
   h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的 EJU 门槛","Check this school's EJU bases")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("这所学校有学部公布了 EJU 数字口径的，输入你的 EJU 日语分数逐学部对照。是门槛对照，不是录取概率；校内考、面试与英语要求同样要满足。","Where this school's faculties publish a numeric EJU score basis, enter your EJU Japanese score to check them faculty by faculty. A threshold check, not an admission probability — the school's own exams, interviews and English requirements also apply.")+'</p><button class="btn-gold" data-act="thrfor" data-region="jp" data-slug="'+slug+'">'+L("去测算页做 EJU 门槛对照","Go to the EJU Threshold Check")+'</button></div>';
   
@@ -1980,7 +2080,7 @@ function jpGradSchoolHtml(slug){
   var name=li?(en()?li.en:li.cn):slug, sub=li?(en()?li.cn:li.en):"";
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml("jp","grad",slug)+'</div>';
   h+=detailPhotoHtml(li);
-  h+='<h1 class="serif" style="font-size:27px;margin:16px 0 2px;">'+esc(name)+'</h1><p class="dim" style="margin:0;">'+esc(sub)+(li?' · '+esc(li.jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(li.grp))+' · '+esc(jpRegionLabel(li.area)):"")+'</p>';
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+(li?' · '+esc(li.jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(li.grp))+' · '+esc(jpRegionLabel(li.area)):"")+'</p>';
   if(pick(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究科名单","Graduate schools")+'</h2>'+structuredHtml(pick(gs.colleges_text,gs.colleges_text_en));
   
   h+=seasonToolsHtml("jp","grad",slug);
@@ -2529,6 +2629,10 @@ function gradCardHtmlFor(region,li){
 }
 /* meHtml 见 js/cm-ui.js */
 /* ================= render & events ================= */
+/* 详情视图外层作用域（设计移植第三批，2026-12-03）：学校/项目详情页
+   整页挂 .relief-scope.detail-scope 浅浮雕作用域（与首页/选校页同一
+   钉浅口径、正式版详情页 .season-light 同构），清单页不在此列。 */
+function detailWrap(html){ return '<div class="relief-scope detail-scope">'+html+'</div>'; }
 var viewToken=0;
 function render(){
   renderNav();
@@ -2538,17 +2642,17 @@ function render(){
     app.innerHTML='<div class="loading">'+L("加载中…","Loading…")+'</div>';
     if(v.type==="checklist"){ app.innerHTML=checklistHtml(v.region,v.level,v.slug); return; }
     if(v.type==="program"){
-      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=programDetailHtml(v.region,v.code); });
+      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(programDetailHtml(v.region,v.code)); });
     } else if(v.level==="grad"){
-      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=(v.region==="jp"?jpGradSchoolHtml(v.slug):gradSchoolDetailHtml(v.region,v.slug)); fillAllPrograms(v.region,v.slug); });
+      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(v.region==="jp"?jpGradSchoolHtml(v.slug):gradSchoolDetailHtml(v.region,v.slug)); fillAllPrograms(v.region,v.slug); });
     } else if(v.region==="us"){
-      loadData("us").then(function(){ if(tok!==viewToken)return; app.innerHTML=usDetailHtml(v.slug); });
+      loadData("us").then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(usDetailHtml(v.slug)); });
     } else if(v.region==="eu"){
-      loadData("eu").then(function(){ if(tok!==viewToken)return; app.innerHTML=euDetailHtml(v.slug); });
+      loadData("eu").then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(euDetailHtml(v.slug)); });
     } else if(v.region==="jp"){
-      loadData("jp").then(function(){ if(tok!==viewToken)return; app.innerHTML=jpDetailHtml(v.slug); });
+      loadData("jp").then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(jpDetailHtml(v.slug)); });
     } else {
-      loadData(v.region).then(function(){ if(tok!==viewToken)return; app.innerHTML=regionDetailHtml(v.region,v.slug); });
+      loadData(v.region).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(regionDetailHtml(v.region,v.slug)); });
     }
     return;
   }
