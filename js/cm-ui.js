@@ -97,7 +97,7 @@ function seasonCardHtml() {
   h += '<div style="position:relative;">';
   h += '<h2 class="font-brush" style="font-size:20px;letter-spacing:.04em;margin:0;">' + L("我的申请季", "My Application Season") + '</h2>';
   if (s.empty) {
-    h += '<p class="small dim" style="margin:6px 0 0;line-height:1.65;">' + L("收藏你心仪的学校后，这里会显示最近的申请截止倒计时和申请清单进度，桌面小组件也会同步。", "Save schools you like and this card will show your nearest deadline countdown and checklist progress — the home-screen widget syncs too.") + '</p>' +
+    h += '<p class="small dim" style="margin:6px 0 0;line-height:1.65;">' + L("收藏你心仪的学校后，这里会显示最近的申请截止倒计时，桌面小组件也会同步。", "Save schools you like and this card will show your nearest deadline countdown — the home-screen widget syncs too.") + '</p>' +
       '<button class="neu-key font-brush" data-act="nav" data-tab="schools" style="margin-top:12px;min-height:44px;border-radius:16px;padding:0 20px;letter-spacing:.05em;">' + L("去选校", "Browse schools") + '</button>';
   } else {
     if (s.nextEvent) {
@@ -109,12 +109,10 @@ function seasonCardHtml() {
     } else {
       h += '<p class="small dim" style="margin:8px 0 0;">' + L("收藏的学校暂无未过期的结构化截止日期。", "None of your saved schools has an upcoming structured deadline on record.") + '</p>';
     }
-    if (s.checklistTotal > 0) {
-      var pctv = s.checklistTotal > 0 ? Math.round(s.checklistDone / s.checklistTotal * 100) : 0;
-      h += '<div style="margin-top:12px;"><div class="small dim" style="margin-bottom:6px;">' +
-        L("申请清单总进度 " + s.checklistDone + "/" + s.checklistTotal, "Checklists overall: " + s.checklistDone + "/" + s.checklistTotal) + '</div>' +
-        '<div class="neu-groove season-prog"><span style="width:' + pctv + '%"></span></div></div>';
-    }
+    /* 申请清单总进度行与横条已删（2026-12-03 补齐 Lan 2026-11-29 定版：
+       正式版当时已删、商店版漏改，本次同删）：卡面只留最近截止倒计时
+       与「打开申请季中心」钮；每校自己的清单进度在申请季中心照旧，
+       清单数据与 summary 计算（checklistTotal/Done）一律不动。 */
     h += '<div style="margin-top:24px;"><button class="btn-gold font-brush" data-act="nav" data-tab="saved" style="letter-spacing:.05em;">' + L("打开申请季中心", "Open Application Season Center") + '</button></div>';
   }
   /* 第 17 条：小组件提示跟着申请季卡走，引导态与倒计时态都显示 */
