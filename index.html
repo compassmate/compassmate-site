@@ -365,8 +365,21 @@ function loadData(name){
   return loadData.p[name];
 }
 /* ================= state ================= */
+/* 界面语言初始解析（Lan 2026-12-03 拍板：英文用户一进页面就必须是英文）：
+   已保存的用户选择 → 系统语言（navigator.language 以 zh 开头为中文，其余为英文）
+   → 兜底英文。已保存选择与原生存储层同一键 cm:ui-lang（storage.js 的 uiLang，
+   值 JSON 字符串），此处首屏同步只能读 localStorage 垫底值；Preferences（为准）
+   水合后由 cm-bridge 按权威值再校正一次（换节点等垫底为空的场合）。 */
+function resolveInitialLang(){
+  try{
+    var saved=JSON.parse(localStorage.getItem("cm:ui-lang")||"null");
+    if(saved==="zh"||saved==="en") return saved;
+  }catch(e){}
+  var nav=(navigator.language||"").toLowerCase();
+  return nav.indexOf("zh")===0?"zh":"en";
+}
 var S={
-  lang:"zh", region:"us", level:"ug", tab:"home",
+  lang:resolveInitialLang(), region:"us", level:"ug", tab:"home",
   view:null, /* {type:'school',region,level,slug} | {type:'program',region,code} */
   favs:{},
   q:{}, filt:{}, sort:{},
@@ -713,6 +726,13 @@ function lastVisit(){
 }
 function noteLastVisit(){
   try{ localStorage.setItem(LV_KEY,JSON.stringify({region:S.region,level:S.level})); }catch(e){}
+}
+/* 界面语言选择落盘：先同步写 localStorage 垫底（cm:ui-lang，与存储层同键同格式，
+   下次冷启动首屏即可读到），桥已就绪时再经 CM 走存储层写穿 Preferences（为准，
+   换节点不丢）；桥未就绪时垫底值会在其 initStorage 对账时被一次性搬上去。 */
+function saveUiLang(l){
+  try{ localStorage.setItem("cm:ui-lang",JSON.stringify(l)); }catch(e){}
+  if(window.CM&&CM.setUiLang) CM.setUiLang(l);
 }
 /* 选择器组标题（§22 统一规格：15px / 800 / 正文色），选校与测算页各组共用 */
 function grpLabelHtml(zh,enT){ return '<div class="grp-label">'+L(zh,enT)+'</div>'; }
@@ -2299,7 +2319,7 @@ document.addEventListener("click",function(e){
   if(!el) return;
   var act=el.getAttribute("data-act");
   if(act==="nav"){ S.view=null; S.calcFrom=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); window.scrollTo(0,0); render(); }
-  else if(act==="lang"){ S.lang=el.getAttribute("data-lang"); render(); }
+  else if(act==="lang"){ S.lang=el.getAttribute("data-lang"); saveUiLang(S.lang); render(); }
   else if(act==="region"){ if(S.thrPinRegion&&el.getAttribute("data-region")!==S.thrPinRegion) clearThrPin(); S.region=el.getAttribute("data-region"); S.est=null; noteLastVisit(); render(); }
   else if(act==="level"){ if(el.getAttribute("data-level")!=="ug") clearThrPin(); S.level=el.getAttribute("data-level"); S.est=null; noteLastVisit(); render(); }
   else if(act==="goregion"){ S.region=el.getAttribute("data-region"); S.view=null; S.tab="schools"; noteLastVisit(); window.scrollTo(0,0); render(); }

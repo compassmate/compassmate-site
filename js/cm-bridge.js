@@ -142,6 +142,10 @@ function personalFor(region, level, slug) {
 var CM = {
   ready: false,
 
+  /* 界面语言：前端切换时经此走存储层落盘（Preferences 为准）；init 水合后亦据此校正 */
+  getUiLang: function () { return storage.getUiLang(); },
+  setUiLang: function (l) { storage.setUiLang(l); },
+
   isFav: function (region, level, slug) { return storage.isFavorite(slug, sLevel(level)); },
   checklistExists: function (region, level, slug) {
     return !!storage.getChecklist(schoolKeyOf(level, slug));
@@ -303,6 +307,13 @@ window.CM = CM;
 /* ---------------- 初始化 ---------------- */
 async function init() {
   try { await storage.initStorage(); } catch (e) { /* 存储对账失败不挡启动：localStorage 垫底仍可用 */ }
+  /* 语言校正：Preferences 权威的已保存选择与首屏同步解析不一致时按已保存选择
+   * 校正（典型场合：换节点后 localStorage 垫底为空、首屏按系统语言渲染，而用户
+   * 早先明确选过另一种语言）。无已保存选择则不动——首屏的系统语言解析即最终结果。 */
+  try {
+    var savedLang = storage.getUiLang();
+    if (savedLang && window.S && S.lang !== savedLang) S.lang = savedLang;
+  } catch (e) { /* 校正失败不挡启动：首屏语言仍可用 */ }
   try { await deadlines.loadDeadlineTable(""); } catch (e) { /* 表缺失时各功能区自然为空 */ }
   recompute();
   CM.ready = true;

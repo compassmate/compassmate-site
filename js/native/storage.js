@@ -17,6 +17,8 @@
  *   assessments:   { [schoolKey]: Assessment }      门槛对照/录取测算结论
  *   notes:         { [schoolKey]: string }          分享卡上的一句话（用户自填）
  *   reminderPrefs: { [schoolKey]: { enabled } }     截止提醒开关（校级总开关）
+ *   uiLang:        'zh' | 'en'                      界面语言的用户明确选择（没选过则无此键，
+ *                                                   前端按系统语言解析，见 frontend 的 resolveInitialLang）
  *
  *   schoolKey = `${slug}|${level}`，level ∈ 'undergrad' | 'grad'
  *   Favorite   = { slug, level, region, country?, nameCn, nameEn, addedAt }
@@ -38,6 +40,7 @@ const KEYS = {
   notes: 'notes',
   reminderPrefs: 'reminder-prefs',
   reminderFired: 'reminder-fired',
+  uiLang: 'ui-lang',
 };
 
 /* 内存镜像：所有同步读写的落点。启动先由 localStorage 垫底，
@@ -280,6 +283,19 @@ export function clearReminderFiredForSchool(key) {
     }
   }
   if (changed) write(KEYS.reminderFired, all);
+}
+
+/* ---------------- 界面语言 ---------------- */
+
+/** 用户明确选过的界面语言；没选过返回 null（前端此时按系统语言解析）。 */
+export function getUiLang() {
+  const v = read(KEYS.uiLang, null);
+  return v === 'zh' || v === 'en' ? v : null;
+}
+
+export function setUiLang(lang) {
+  if (lang !== 'zh' && lang !== 'en') return;
+  write(KEYS.uiLang, lang);
 }
 
 /* ---------------- 杂项 ---------------- */
