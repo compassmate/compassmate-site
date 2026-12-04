@@ -449,12 +449,14 @@
          （markup 挂 neu-card 类）、圆角 24px；半圆水印由 .season-halfmark
          定位（圆盘右半融进卡右缘、opacity .36、.halfmark-fade 淡入）。 */
       .season-card { padding: 16px; margin-top: 20px; border-radius: 24px; position: relative; overflow: hidden; }
-      /* 半球淡出放慢（Lan 2026-12-03 追加）：改前无 mask、融边全靠素材
-         自带 rim 明暗、很短距离就淡没；加横向长渐变 mask——自图左缘起
-         32% 图宽的长距离缓升到不透明，球体主体段保持完整、只在左 rim
-         一带长距离渐隐。球的大小/位置/opacity 不动。 */
+      /* 半球淡出（Lan 2026-12-03 两轮）：首轮加 32% 图宽长渐变 mask 放慢
+         淡出，Lan 真机反馈整球发白、浮雕轮廓糊——第二轮改以原始态（无
+         遮罩素材直出）为基准：渐隐只许作用在最外圈 rim 窄带，mask 斜坡
+         收窄到图宽 0–6%（3% 处已恢复 .78、6% 全不透明），rim 以内星芒/
+         箭头/地图浮雕一律全不透明直出，清晰度与颜色深度与原始态一致；
+         淡出与清晰度不可兼得时优先清晰度。球大小/位置/opacity 不动。 */
       .season-halfmark { position: absolute; top: 50%; right: 0; height: 99.5%; max-width: none; transform: translate(49.66%, -50%); opacity: .36; pointer-events: none; user-select: none;
-        -webkit-mask-image: linear-gradient(to right, rgb(0 0 0 / 0) 0%, rgb(0 0 0 / 1) 32%); mask-image: linear-gradient(to right, rgb(0 0 0 / 0) 0%, rgb(0 0 0 / 1) 32%); }
+        -webkit-mask-image: linear-gradient(to right, rgb(0 0 0 / 0) 0%, rgb(0 0 0 / .78) 3%, rgb(0 0 0 / 1) 6%); mask-image: linear-gradient(to right, rgb(0 0 0 / 0) 0%, rgb(0 0 0 / .78) 3%, rgb(0 0 0 / 1) 6%); }
       .season-prog { height: 8px; border-radius: 99px; }
       .season-prog > span { display: block; height: 100%; background: var(--sel-bg); border-radius: 99px; }
       .season-big { font-size:30px; font-weight:900; line-height:1.15; }
