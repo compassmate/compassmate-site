@@ -68,30 +68,57 @@ function widgetHintHtml() {
   return '<p class="small dim widget-hint" style="margin:10px 0 0;">' + L("这张倒计时也能放到手机桌面：需先收藏学校才有倒计时；长按主屏幕空白处 → 点「+」→ 搜索「留学罗盘」→ 添加「截止倒计时」小组件。", "This countdown can also live on your home screen: save a school first for a live countdown; long-press an empty area of the home screen → tap “+” → search “CompassMate” → add the Deadline Countdown widget.") + '</p>';
 }
 
-/* 机械数字窗（定稿 MechCountdown 逐字移植，2026-12-03 定稿纠正轮）：
- * 每位数字一个 .neu-window 窗、窗内 0–9 长条按 transform 定位（时长按
- * 位数：个位 550ms/十位 850ms/百位 1150ms）；天数变化时播落定动画
- * （mech-drop、逐位延迟 0.09s）；≤7 天朱红。整段以 role="img"＋
- * aria-label 给出完整倒计时句（窗内长条数字不进无障碍朗读）。 */
-var mechSeen = {};
+/* 机械数字窗（定稿 MechCountdown 逐字移植，2026-12-03 定稿纠正轮；
+ * 掉落语义 2026-12-03 夜按底档再校）：每位数字一个 .neu-window 窗、
+ * 窗内 0–9 长条按 transform 定位（时长按位数：个位 550ms/十位
+ * 850ms/百位 1150ms）；挂载掉落（mech-drop-fall）只在挂载时播一
+ * 遍、逐位延迟 0.09s——本版以顶层视图（页签或打开的视图）为挂载
+ * 界：同一视图内首次出现该 rollKey 才掉，筛选/天数/提醒开关引起
+ * 的重渲染不再掉（定稿同口径：变化只走长条滚动）；≤7 天朱红。
+ * 整段以 role="img"＋aria-label 给出完整倒计时句（窗内长条数字
+ * 不进无障碍朗读）。 */
+var mechDropped = {};
+var mechViewKey = null;
+var mechRenderHooked = false;
+function mechViewKeyNow() {
+  if (typeof S === "undefined" || !S) return "";
+  if (S.view) return "v:" + (S.view.type || "") + ":" + (S.view.region || "") + ":" + (S.view.slug || S.view.code || "");
+  return "t:" + (S.tab || "");
+}
+/* 挂载界靠 render() 追踪：每次渲染前先对视图键——切到没有倒计时的
+ * 页面（选校/测算）时也要把键推过去，否则离开再回来会被误判成
+ * 「同视图未挂载过」。首次调用 mechCountdownHtml 时懒装。 */
+function mechHookRender() {
+  if (mechRenderHooked || typeof window.render !== "function") return;
+  mechRenderHooked = true;
+  var origRender = window.render;
+  window.render = function () {
+    var vk = mechViewKeyNow();
+    if (vk !== mechViewKey) { mechViewKey = vk; mechDropped = {}; }
+    return origRender.apply(this, arguments);
+  };
+}
 function mechCountdownHtml(days, rollKey, opts) {
   var urgent = !opts || opts.urgent !== false;
   var str = String(days);
   var width = days >= 100 ? 3 : 2;
   while (str.length < width) str = "0" + str;
-  var drop = mechSeen[rollKey] !== days;
-  mechSeen[rollKey] = days;
+  mechHookRender();
+  var vk = mechViewKeyNow();
+  if (vk !== mechViewKey) { mechViewKey = vk; mechDropped = {}; }
+  var drop = !mechDropped[rollKey];
+  mechDropped[rollKey] = true;
   var wins = "";
   for (var i = 0; i < str.length; i++) {
     var d = +str[i];
     var place = str.length - 1 - i;
     var dur = place === 0 ? 550 : place === 1 ? 850 : 1150;
-    wins += '<span class="neu-window' + (drop ? " mech-drop" : "") + '" style="display:inline-block;height:1.5em;width:0.92em;border-radius:6px;overflow:hidden;text-align:center;' + (drop ? "animation-delay:" + (i * 0.09) + "s;" : "") + '">' +
+    wins += '<span class="neu-window' + (drop ? " mech-drop" : "") + '" style="display:inline-block;height:1.5em;width:0.92em;border-radius:6px;overflow:hidden;text-align:center;' + (drop ? "--mech-drop-delay:" + (i * 0.09) + "s;" : "") + '">' +
       '<span class="mech-reel" style="display:flex;flex-direction:column;transform:translateY(-' + (d * 1.5) + 'em);transition-duration:' + dur + 'ms;">' +
       [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(function (n) { return '<span class="tnum" style="display:block;height:1.5em;line-height:1.5em;">' + n + '</span>'; }).join("") +
       '</span></span>';
   }
-  return '<span role="img" aria-label="' + esc(cmCountdown(days)) + '" class="' + (urgent && days <= 7 ? "mech-urgent" : "") + '" style="display:inline-flex;align-items:center;gap:4px;font-weight:700;font-size:30px;line-height:1;vertical-align:middle;">' + wins + '</span>';
+  return '<span role="img" aria-label="' + esc(cmCountdown(days)) + '" class="' + (urgent && days <= 7 ? "mech-urgent" : "") + '" style="display:inline-flex;align-items:center;gap:4px;font-weight:700;font-size:30px;line-height:1;vertical-align:-0.28em;">' + wins + '</span>';
 }
 /* 日期行（定稿 centerDateText 逐值）：年月日；只有月份时到月。 */
 var CM_EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -563,7 +590,7 @@ function widgetCountdownHtml(days, large) {
     return esc(cmCountdown(days));
   }
   var digits = String(days).split("").map(function (d) {
-    return '<span class="neu-window wp-digit">' + d + '</span>';
+    return '<span class="neu-window wp-digit tnum">' + d + '</span>';
   }).join("");
   return '<span class="wp-count' + (days <= 7 ? " mech-urgent" : "") + '" style="font-size:' + (large ? 24 : 15) + 'px;gap:' + (large ? 6 : 4) + 'px;">' +
     (en() ? "" : '<span>还有</span>') + digits +

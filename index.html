@@ -449,7 +449,12 @@
          （markup 挂 neu-card 类）、圆角 24px；半圆水印由 .season-halfmark
          定位（圆盘右半融进卡右缘、opacity .36、.halfmark-fade 淡入）。 */
       .season-card { padding: 16px; margin-top: 20px; border-radius: 24px; position: relative; overflow: hidden; }
-      .season-halfmark { position: absolute; top: 50%; right: 0; height: 99.5%; max-width: none; transform: translate(49.66%, -50%); opacity: .36; pointer-events: none; user-select: none; }
+      /* 半球淡出放慢（Lan 2026-12-03 追加）：改前无 mask、融边全靠素材
+         自带 rim 明暗、很短距离就淡没；加横向长渐变 mask——自图左缘起
+         32% 图宽的长距离缓升到不透明，球体主体段保持完整、只在左 rim
+         一带长距离渐隐。球的大小/位置/opacity 不动。 */
+      .season-halfmark { position: absolute; top: 50%; right: 0; height: 99.5%; max-width: none; transform: translate(49.66%, -50%); opacity: .36; pointer-events: none; user-select: none;
+        -webkit-mask-image: linear-gradient(to right, rgb(0 0 0 / 0) 0%, rgb(0 0 0 / 1) 32%); mask-image: linear-gradient(to right, rgb(0 0 0 / 0) 0%, rgb(0 0 0 / 1) 32%); }
       .season-prog { height: 8px; border-radius: 99px; }
       .season-prog > span { display: block; height: 100%; background: var(--sel-bg); border-radius: 99px; }
       .season-big { font-size:30px; font-weight:900; line-height:1.15; }
@@ -682,14 +687,18 @@
       .expand-panel { border: 2px solid var(--sel-bg); background: var(--neu-card-base);
         box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
         border-radius: var(--radius); padding: 14px 16px; }
-      /* 机械数字窗（定稿 MechCountdown 逐值，2026-12-03 定稿纠正轮）：
-         每位数字一个 .neu-window 窗、窗内 0–9 长条靠 transform 定位；
-         首次挂载播落定动画（mech-drop .72s、逐位延迟），滚动时长按位
-         数（个位 550ms/十位 850ms/百位 1150ms，由 JS 内联）；≤7 天数字
-         朱红（.mech-urgent）。旧「整段一窗」.mech-digit 与定稿不符、废止。 */
-      .mech-reel { transition-property: transform; transition-timing-function: cubic-bezier(.22,.8,.3,1); }
-      @keyframes mech-drop { 0% { transform: translateY(-14px); } 55% { transform: translateY(2px); } 78% { transform: translateY(-1px); } 100% { transform: translateY(0); } }
-      .mech-drop { animation: mech-drop .72s cubic-bezier(.22,.8,.3,1) both; }
+      /* 机械数字窗（定稿 MechCountdown 逐值，2026-12-03 定稿纠正轮；
+         掉落关键帧 2026-12-03 夜按底档 9f841dc theme.css 原文再校——
+         纠正轮的 -14px 近似关键帧与 (.22,.8,.3,1) 缓动作废）：每位数字
+         一个 .neu-window 窗、窗内 0–9 长条靠 transform 定位；长条过渡
+         为定稿过冲缓动 (0.3,1.45,0.4,1)，滚动时长按位数（个位 550ms/
+         十位 850ms/百位 1150ms，由 JS 内联）；挂载掉落 mech-drop-fall：
+         整块窗牌从 -1.7em、opacity 0 掉入、落地回弹两下站稳，单牌
+         .72s、按位错开 .09s（--mech-drop-delay），只挂载播一遍；≤7 天
+         数字朱红（.mech-urgent）。 */
+      .mech-reel { transition-property: transform; transition-timing-function: cubic-bezier(.3,1.45,.4,1); will-change: transform; }
+      @keyframes mech-drop-fall { 0% { transform: translateY(-1.7em); opacity: 0; } 12% { opacity: 1; } 52% { transform: translateY(0); } 68% { transform: translateY(-.34em); } 82% { transform: translateY(0); } 91% { transform: translateY(-.12em); } 100% { transform: translateY(0); opacity: 1; } }
+      .mech-drop { animation: mech-drop-fall .72s cubic-bezier(.3,.6,.35,1) 1 both; animation-delay: var(--mech-drop-delay, 0s); will-change: transform, opacity; }
       .mech-urgent { color: #e2552d; }
       @media (prefers-reduced-motion: reduce) {
         .mech-drop { animation: none; }
