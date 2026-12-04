@@ -147,6 +147,33 @@ var CM = {
   setUiLang: function (l) { storage.setUiLang(l); },
 
   isFav: function (region, level, slug) { return storage.isFavorite(slug, sLevel(level)); },
+  /* 对比清单（2026-12-03 定稿纠正轮，名单行三键行）：切换加入状态；
+     对比页本体由对比功能轮补建。 */
+  isCompare: function (region, level, slug) { return storage.isInCompare(slug, sLevel(level)); },
+  /* 对比切换（2026-12-03 对比功能轮，按定稿 9f841dc 的 App.toggleCompare
+     口径补齐）：已选则移除；未选时先查地区锁——本科对比名单非空且地区
+     不同 = 跨地区混选，拦下并回 {ok:false, reason:"region"}（前端据此弹
+     提示丸）；同地区满 3 所静默不加（{ok:false, reason:"full"}，定稿同
+     口径）。地区锁与上限只作用于本科名单（定稿对比只有本科）；研究生
+     条目不参与、照旧切换。存储层 toggleCompare 本身口径不动。 */
+  toggleCompare: function (region, level, slug) {
+    var lvl = sLevel(level);
+    var list = storage.getCompareList();
+    var has = list.some(function (c) { return c.slug === slug && c.level === lvl; });
+    if (has) {
+      storage.toggleCompare({ slug: slug, level: lvl, region: region });
+      return { ok: true, added: false };
+    }
+    if (lvl === "undergrad") {
+      var ug = list.filter(function (c) { return c.level === "undergrad"; });
+      if (ug.length && ug[0].region && ug[0].region !== region) return { ok: false, reason: "region" };
+      if (ug.length >= 3) return { ok: false, reason: "full" };
+    }
+    storage.toggleCompare({ slug: slug, level: lvl, region: region });
+    return { ok: true, added: true };
+  },
+  compareList: function () { return storage.getCompareList(); },
+  clearCompare: function () { return storage.clearCompareList(); },
   checklistExists: function (region, level, slug) {
     return !!storage.getChecklist(schoolKeyOf(level, slug));
   },

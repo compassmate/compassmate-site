@@ -17,6 +17,9 @@
  *   assessments:   { [schoolKey]: Assessment }      门槛对照/录取测算结论
  *   notes:         { [schoolKey]: string }          分享卡上的一句话（用户自填）
  *   reminderPrefs: { [schoolKey]: { enabled } }     截止提醒开关（校级总开关）
+ *   compare:       CompareEntry[]                   对比清单（名单行「对比」键加入的学校，
+ *                                                   2026-12-03 定稿纠正轮随三键行补入；
+ *                                                   对比页本体由对比功能轮补建）
  *   uiLang:        'zh' | 'en'                      界面语言的用户明确选择（没选过则无此键，
  *                                                   前端按系统语言解析，见 frontend 的 resolveInitialLang）
  *
@@ -40,6 +43,7 @@ const KEYS = {
   notes: 'notes',
   reminderPrefs: 'reminder-prefs',
   reminderFired: 'reminder-fired',
+  compare: 'compare',
   uiLang: 'ui-lang',
 };
 
@@ -195,6 +199,38 @@ export function removeFavorite(slug, level) {
   const next = getFavorites().filter((f) => !(f.slug === slug && f.level === level));
   write(KEYS.favorites, next);
   return next;
+}
+
+/* ---------------- 对比清单（2026-12-03 定稿纠正轮） ----------------
+ * CompareEntry = { slug, level, region }，level 与收藏同口径
+ * （'undergrad' | 'grad'）。名单行三键行的「对比」键切换加入状态；
+ * 对比页本体已由 2026-12-03 对比功能轮补建（frontend 的 compare 视图），
+ * 本层只负责名单的本地持久化；地区锁与 3 所上限在桥层（cm-bridge）
+ * 按定稿口径拦截，本层 toggle 口径不变。 */
+
+export function getCompareList() {
+  return read(KEYS.compare, []);
+}
+
+export function isInCompare(slug, level) {
+  return getCompareList().some((c) => c.slug === slug && c.level === level);
+}
+
+export function toggleCompare(entry) {
+  const list = getCompareList();
+  const has = list.some((c) => c.slug === entry.slug && c.level === entry.level);
+  const next = has
+    ? list.filter((c) => !(c.slug === entry.slug && c.level === entry.level))
+    : [...list, { slug: entry.slug, level: entry.level, region: entry.region, addedAt: Date.now() }];
+  write(KEYS.compare, next);
+  return next;
+}
+
+/** 清空对比清单（2026-12-03 对比功能轮）：对比页「清空对比」钮用——
+ * 定稿 CompareView onClear 口径（清空并关页），关页由前端层处理。 */
+export function clearCompareList() {
+  write(KEYS.compare, []);
+  return [];
 }
 
 /* ---------------- 申请清单 ---------------- */

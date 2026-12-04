@@ -154,20 +154,20 @@
       }
       .btn-gold:active { transform: translateY(1px); }
       /* chips / switchers */
-      /* 统一选中态（构建 2 第三组·选中态醒目化）：全 App 所有单选/多选胶囊与
-         分段控件（.chip / .seg / .lang-toggle / .ccard）的选中态一律品牌金
-         ——金底（--sel-bg #c9a227）+ 深藏青字（--sel-text），深浅两主题同值、
-         对比约 6.1:1。旧样式用 --fill（深色主题仅比底色略亮的藏青），选中与
-         未选几乎看不出区别（Lan 2026-11-27 真机点名地区/学段/分类三处）。 */
+      /* 统一选中态【2026-12-03 定稿纠正轮改定】：选择器（国家/学段/分类/
+         地区等）选中态一律按定稿底档 9f841dc——浮雕键＋右上角小金点
+         （.sel-dot），分段控件为凹槽轨道＋凸起键。2026-11-27 的实心金
+         选中（金底＋深藏青字）从未进入定稿、正式废止，全文件不得再出现
+         实心金选中规则。 */
       .chips { display: flex; flex-wrap: wrap; gap: 8px; }
       .chip {
         border: 1.5px solid var(--border); background: var(--surface); color: var(--text);
         border-radius: 999px; padding: 8px 16px; font-size: 15px; min-height: 40px;
-        display: inline-flex; align-items: center; gap: 6px;
+        display: inline-flex; align-items: center; gap: 6px; position: relative;
       }
-      .chip.on { background: var(--sel-bg); color: var(--sel-text); border-color: var(--sel-bg); font-weight: 700; }
+      .chip.on { background: var(--neu-key-base); color: var(--text); border-color: transparent; font-weight: 700;
+        box-shadow: inset 5px 5px 12px var(--neu-inset-dark), inset -5px -5px 12px var(--neu-inset-light); transform: translateY(1px); }
       .chip .soon { font-size: 12px; color: var(--gold); font-weight: 700; }
-      .chip.on .soon { color: var(--sel-text); }
       .switch-label { font-size: 13px; color: var(--dim); margin: 8px 0 6px; font-weight: 700; letter-spacing: .04em; }
       /* 导航改版（§22）：选择器组标题与分组间距——旧 .switch-label 字小色暗、
          三组胶囊混成一片（Lan 真机清单第 15 条）；新组标题 15px/800/正文色，
@@ -273,6 +273,11 @@
          定版——金边保留，内填由浅金底换灰浮雕：条本体键面（--neu-key-base
          ＋键影），展开内容区卡面（--neu-card-base＋卡影），与正式版
          ListExpandBar/.expand-panel 同系。结构、箭头与动效不动。 */
+      /* 展开条右端圆盘球键（定稿纠正轮 A24）：102×56、圆角 12、深档键
+         面（.neu-key-deep 挂类）、内嵌圆盘球居中；靠条右端（margin-left
+         auto），箭头与条数文字的相邻关系（§24）不变。 */
+      .expandbar .exball { margin-left: auto; width: 102px; height: 56px; border-radius: 12px; flex: none;
+        display: flex; align-items: center; justify-content: center; }
       .expandbar {
         width: 100%; display: flex; align-items: center; gap: 10px;
         background: var(--neu-key-base); color: var(--text);
@@ -348,9 +353,13 @@
         width: 100%; border: 1.5px solid var(--border); border-radius: 10px; background: var(--surface);
         color: var(--text); font-size: 17px; padding: 10px 12px; min-height: 48px;
       }
-      .seg { display: flex; flex-wrap: wrap; gap: 8px; }
-      .seg button { border: 1.5px solid var(--border); background: var(--surface); border-radius: 10px; padding: 9px 16px; font-size: 15px; min-height: 44px; }
-      .seg button.on { background: var(--sel-bg); color: var(--sel-text); border-color: var(--sel-bg); font-weight: 700; }
+      /* 分段控件基础层【2026-12-03 定稿纠正轮】：与浮雕作用域同口径——
+         凹槽轨道＋凸起键（定稿 .lang-toggle 同套），实心金废止。 */
+      .seg { display: flex; flex-wrap: wrap; gap: 4px; background: var(--neu-base); border-radius: 999px; padding: 4px;
+        box-shadow: inset 4px 4px 10px var(--neu-inset-dark), inset -4px -4px 10px var(--neu-inset-light); }
+      .seg button { border: none; background: transparent; color: var(--dim); border-radius: 999px; padding: 9px 16px; font-size: 15px; min-height: 44px; }
+      .seg button.on { background: var(--neu-key-base); color: var(--text); font-weight: 700;
+        box-shadow: 4px 4px 12px var(--neu-shadow-dark), -4px -4px 12px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
       /* verdicts & bands */
       /* 判定 chip（2026-12-03 设计移植第四批，改正式版现行定版）：原为
          彩色文字（达到绿字/边缘金字/低于红字），正式版为实心胶囊 chip
@@ -444,10 +453,13 @@
       .days-red { color: var(--red); }
       .pbar { height:8px; border-radius:99px; background: var(--surface2); overflow:hidden; }
       .pbar > span { display:block; height:100%; background: var(--gold); border-radius:99px; }
-      .switch { position:relative; width:52px; height:30px; border-radius:99px; background: var(--surface2); border:1px solid var(--border); flex:0 0 auto; padding:0; min-height:30px; }
-      .switch .knob { position:absolute; top:2px; left:2px; width:24px; height:24px; border-radius:50%; background: var(--surface); border:1px solid var(--border); transition:left .15s ease; }
-      .switch.on { background: var(--fill); border-color: var(--fill); }
-      .switch.on .knob { left:24px; background: var(--fill-text); border-color: var(--fill-text); }
+      /* 开关（定稿 RemindRows 逐值，2026-12-03 定稿纠正轮复核）：56×32；
+         关＝--surface2 面＋1px 边、钮 --surface；开＝金轨（--sel-bg）、
+         钮 --fill。本版旧开态（深轨＋浅钮）与定稿相反，已改回。 */
+      .switch { position:relative; width:56px; height:32px; border-radius:99px; background: var(--surface2); border:1px solid var(--border); flex:0 0 auto; padding:0; min-height:32px; }
+      .switch .knob { position:absolute; top:4px; left:4px; width:24px; height:24px; border-radius:50%; background: var(--surface); border:1px solid var(--border); transition:left .15s ease; }
+      .switch.on { background: var(--sel-bg); border-color: var(--sel-bg); }
+      .switch.on .knob { left:28px; background: var(--fill); border-color: var(--fill); }
       .remind-row { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:10px 0 2px; }
       /* 截止提醒醒目卡（清单第 18 条）：金边＋浅金底，复用选中态强调语言；
          铃铛未开启时短促晃两下后停顿（4.5s 一周期），开启即停，减动效不晃。
@@ -459,7 +471,9 @@
       .remind-card { border:2px solid var(--sel-bg); background:var(--neu-card-base); border-radius:12px; padding:12px 16px; margin:12px 0 4px;
         box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
       .remind-card .remind-row { padding:0; }
-      .remind-title { display:flex; align-items:center; gap:8px; font-size:17px; font-weight:800; color:var(--sel-bg); margin-bottom:2px; }
+      /* 标题（定稿 RemindRows 逐值，2026-12-03 定稿纠正轮复核）：正文色
+         16px/700＋铃铛；第三批的金字 800 与定稿不符，已改回。 */
+      .remind-title { display:flex; align-items:center; gap:8px; font-size:16px; font-weight:700; color:var(--text); margin-bottom:2px; }
       .remind-bell { width:20px; height:20px; flex:none; transform-origin:top center; }
       .remind-bell.wiggle { animation:bellWiggle 4.5s ease-in-out infinite; }
       @keyframes bellWiggle { 0%,100% { transform:rotate(0deg); } 2% { transform:rotate(14deg); } 4% { transform:rotate(-11deg); } 6% { transform:rotate(7deg); } 8% { transform:rotate(-4deg); } 10% { transform:rotate(0deg); } }
@@ -476,6 +490,32 @@
       .cl-mini { flex:0 0 auto; font-size:13px; color: var(--dim); border:1px solid var(--border); border-radius:8px; padding:2px 8px; min-height:28px; }
       .cl-add { display:flex; gap:8px; margin-top:12px; }
       .cl-add input { flex:1; font:inherit; padding:8px 10px; border:1.5px solid var(--border); border-radius:10px; background: var(--surface); color: var(--text); }
+      /* 申请季中心/清单页（定稿纠正轮 C2/C5/C7）：.season-scope 钉浅色
+         浮雕配方（与 .relief-scope 同源）；中心页＝一张 .neu-panel 衬底
+         （圆角 28、左右 8px）＋筛选网格＋.neu-card 学校卡；进度＝凹槽
+         轨道＋金填充；清单页勾选改定稿圆形凹槽钮（选中黑碟白勾）、
+         小键改浮雕方键、添加行改凹槽输入＋素浮雕键。 */
+      .season-panel { margin-top: 20px; border-radius: 28px; padding: 16px 8px; }
+      .season-filter { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 0 8px; }
+      .season-filter .fkey { position: relative; display: flex; align-items: center; justify-content: center;
+        min-height: 42px; border-radius: 16px; padding: 8px 4px; font-size: 16px; letter-spacing: .08em; }
+      .season-card { margin-top: 16px; border-radius: 24px; padding: 20px 16px; }
+      .prog-groove { margin-top: 8px; height: 10px; border-radius: 999px; overflow: hidden; }
+      .prog-groove > div { height: 100%; background: var(--sel-bg); border-radius: 999px; }
+      .season-scope .card { background: var(--neu-card-base); border: none; border-radius: 24px;
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      .season-scope .cl-items { background: var(--neu-panel-base); border-radius: 28px;
+        box-shadow: inset 0 1px 0 var(--neu-highlight); }
+      .season-scope .cl-row { align-items: center; }
+      .season-scope .cl-check { width: 28px; height: 36px; flex-basis: 28px; border-radius: 999px; border: none; background: var(--neu-card-base);
+        box-shadow: inset 2px 2px 6px var(--neu-inset-dark), inset -2px -2px 6px var(--neu-inset-light); }
+      .season-scope .cl-check.on { background: var(--fill); color: var(--fill-text);
+        box-shadow: 3px 3px 8px var(--neu-shadow-dark), -2px -2px 6px var(--neu-shadow-light), inset 0 1px 0 rgba(255,255,255,.25); }
+      .season-scope .cl-mini { background: var(--neu-key-base); border: none; border-radius: 10px; color: var(--text);
+        box-shadow: 3px 3px 8px var(--neu-shadow-dark), -2px -2px 6px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      .season-scope .cl-add input { background: var(--neu-card-base); border: none; border-radius: 12px;
+        box-shadow: inset 2px 2px 6px var(--neu-inset-dark), inset -2px -2px 6px var(--neu-inset-light); }
+      .season-scope .cl-row { border-bottom-color: var(--border); }
       #cmtoast { position:fixed; left:50%; bottom:calc(96px + env(safe-area-inset-bottom)); transform:translateX(-50%) translateY(20px); background: var(--fill); color: var(--fill-text); padding:10px 18px; border-radius:99px; font-size:14px; opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease; z-index:80; max-width:88vw; text-align:center; }
       #cmtoast.show { opacity:1; transform:translateX(-50%) translateY(0); }
       #cardmodal { position:fixed; inset:0; background:rgba(8,14,24,.72); z-index:70; overflow-y:auto; padding:calc(22px + env(safe-area-inset-top)) 14px calc(30px + env(safe-area-inset-bottom)); }
@@ -491,6 +531,9 @@
          写影值。面一律平色、不靠边框分层：凸起＝左上近白高光影＋右下冷灰
          影，凹陷＝对应的柔和内阴影；过渡 150–300ms 带轻微过冲的弹簧感。 */
       .font-brush { font-family: var(--font-brush); font-weight: 400; }
+      /* .neu-panel（定稿 theme.css 逐值）：浅色下 --neu-panel-elevation
+         为零影——面板靠与页底的明度差分层、只留顶部高光内线（第一批原
+         值即此；纠正轮一度误加外影、已按底档原文改回）。 */
       .neu-panel { background: var(--neu-panel-base); box-shadow: inset 0 1px 0 var(--neu-highlight); }
       .neu-card { background: var(--neu-card-base); color: var(--text);
         box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
@@ -508,6 +551,10 @@
         box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
       .neu-lamp { background: var(--border); }
       .neu-lamp-on { background: var(--sel-bg); box-shadow: 0 0 6px 2px rgba(201,162,39,.45), 0 0 12px 3px rgba(201,162,39,.18); }
+      /* 开关轨道/数字窗/凹槽/语言轨道（定稿 theme.css 逐值复核，2026-12-03
+         定稿纠正轮）：一律与底面同材（卡面/基面）＋柔内阴影成槽——定稿
+         无独立凹槽色变量，靠内影成槽（纠正轮初稿误引不存在的变量名、
+         已按底档原文改回）。 */
       .neu-switch-track { background: var(--neu-card-base);
         box-shadow: inset 4px 4px 10px var(--neu-inset-dark), inset -4px -4px 10px var(--neu-inset-light); }
       .neu-switch-knob { background: var(--neu-key-base);
@@ -517,6 +564,19 @@
         box-shadow: inset 3px 3px 8px var(--neu-inset-dark), inset -3px -3px 8px var(--neu-inset-light); }
       .neu-groove { background: var(--neu-card-base);
         box-shadow: inset 2px 2px 6px var(--neu-inset-dark), inset -2px -2px 6px var(--neu-inset-light); }
+      /* 凹槽轨道分段控件（定稿 .lang-toggle 逐值）：语言切换/学段/课程
+         体系共用——轨道与页同材＋内影成槽、选中为凸起浮雕键、未选为
+         槽内平字次级色。【2026-12-03 定稿纠正轮补齐】 */
+      .lang-toggle { background: var(--neu-base);
+        box-shadow: inset 4px 4px 10px var(--neu-inset-dark), inset -4px -4px 10px var(--neu-inset-light); }
+      .lang-toggle-btn { color: var(--dim); }
+      .lang-toggle-btn-on { background: var(--neu-key-base); color: var(--text);
+        box-shadow: 4px 4px 12px var(--neu-shadow-dark), -4px -4px 12px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 选中金点（定稿选择器选中态标记）：浮雕键右上角小金点＋辉光，
+         挂在 .on 的选择器键内（相对定位由各键自身保证）。 */
+      .sel-dot { position: absolute; top: 7px; right: 9px; width: 7px; height: 7px; border-radius: 999px;
+        background: var(--sel-bg); box-shadow: 0 0 6px 2px rgba(201,162,39,.45); pointer-events: none; }
+      .chip .sel-dot { top: 5px; right: 7px; width: 6px; height: 6px; }
       /* 平框（纯信息提示专用）：同色平填＋一圈素框线、无影，不与钮同形。 */
       .plain-frame { background: var(--neu-card-base); color: var(--text); border: 1.5px solid color-mix(in srgb, var(--dim) 55%, transparent); box-shadow: none; }
       /* 深灰框（聚焦横幅/置顶卡）：灰浮雕面＋#4A5058 边（与搜索框边同值）。 */
@@ -528,10 +588,19 @@
       .expand-panel { border: 2px solid var(--sel-bg); background: var(--neu-card-base);
         box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
         border-radius: var(--radius); padding: 14px 16px; }
-      /* 倒计时整段数字窗（首页申请季卡）：一个窗装整个天数（保文字层整串
-         不断，verify §2 按「还有 10 天」整串断言）；临期 ≤7 天数字朱红。 */
-      .mech-digit { display: inline-block; height: 1.5em; min-width: 0.92em; padding: 0 .12em; overflow: hidden; border-radius: 6px; text-align: center; line-height: 1.5em; font-weight: 700; }
+      /* 机械数字窗（定稿 MechCountdown 逐值，2026-12-03 定稿纠正轮）：
+         每位数字一个 .neu-window 窗、窗内 0–9 长条靠 transform 定位；
+         首次挂载播落定动画（mech-drop .72s、逐位延迟），滚动时长按位
+         数（个位 550ms/十位 850ms/百位 1150ms，由 JS 内联）；≤7 天数字
+         朱红（.mech-urgent）。旧「整段一窗」.mech-digit 与定稿不符、废止。 */
+      .mech-reel { transition-property: transform; transition-timing-function: cubic-bezier(.22,.8,.3,1); }
+      @keyframes mech-drop { 0% { transform: translateY(-14px); } 55% { transform: translateY(2px); } 78% { transform: translateY(-1px); } 100% { transform: translateY(0); } }
+      .mech-drop { animation: mech-drop .72s cubic-bezier(.22,.8,.3,1) both; }
       .mech-urgent { color: #e2552d; }
+      @media (prefers-reduced-motion: reduce) {
+        .mech-drop { animation: none; }
+        .mech-reel { transition: none; }
+      }
       /* 首页申请季卡半圆水印淡入：每次进首页从全透明淡入到 .36，3s 一遍。 */
       @keyframes halfmark-fade-in { from { opacity: 0; } to { opacity: .36; } }
       .halfmark-fade { animation: halfmark-fade-in 3s ease-out 1 both; }
@@ -543,7 +612,7 @@
          【2026-12-03 设计移植第二批】：选校浏览页（含研究生三区）共用
          同一块作用域、类名 .relief-scope——正式版选校页同在 .season-light
          作用域内，口径一致；全出血几何两页共用，下方各页专属规则分开。 */
-      .home-relief, .relief-scope {
+      .home-relief, .relief-scope, .season-scope {
         --bg: #b5bac5; --surface: #f2f4f8; --surface2: #e0e4ec;
         --text: #1e222b; --dim: #646b76; --border: #cfd5df;
         --accent: #232833; --fill: #232833; --gold: #a97f2c;
@@ -596,8 +665,9 @@
          .season-light 作用域同构（同页亦钉浅色配方、两模式同值）。
          以下为本批移植的共用件新面：一处共用实现，其他页同类件（收藏页
          学校卡、测算结果项目行等）随之同面、不另起规格。取值逐项读正式
-         版 theme.css/App.tsx 实际样式。选中态实心金（.chip.on /
-         .seg button.on）是另一套既定标准，本批不动。 */
+         版 theme.css/App.tsx 实际样式。【2026-12-03 定稿纠正轮注：本批
+         当时保留的「选中态实心金」系误判——定稿选中态为浮雕键＋金点，
+         本轮已按定稿全面纠正，见下方纠正轮规则。】 */
       /* 学校名单卡：改 .neu-card 同款浮雕面——卡面 --neu-card-base＋
          卡影＋顶部高光线、无边框；圆角 24px，与 .rcard/申请季卡同族。 */
       .scard { background: var(--neu-card-base); border: none; border-radius: 24px;
@@ -614,13 +684,80 @@
       .fav-star { background: var(--neu-key-base); border-radius: 12px; margin: 0 0 6px 10px;
         box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
       /* 筛选胶囊未选态：改 .neu-chip 同款小浮雕面（键面＋小双影＋顶
-         高光），边框转透明保几何不变；选中 .on 实心金不动。 */
-      .chip { background: var(--neu-key-base); border-color: transparent;
+         高光），边框转透明保几何不变。
+         【2026-12-03 定稿纠正轮】选中态废除实心金（第二批误改）：定稿
+         为浮雕键压印态（.neu-key-pressed 内影＋下沉 1px）＋右上角金点
+         （.sel-dot，JS 在 .on 时挂入）。 */
+      .chip { background: var(--neu-key-base); border-color: transparent; position: relative;
         box-shadow: 3px 3px 8px var(--neu-shadow-dark), -3px -3px 8px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
-      /* 分段钮未选态（研究生入口三段/学段/课程体系等共用）：改浮雕
-         键面（键影＋顶高光），圆角 12px；选中 .on 实心金不动。 */
-      .seg button { background: var(--neu-key-base); border-color: transparent; border-radius: 12px;
+      .chip.on { background: var(--neu-key-base); border-color: transparent; color: var(--text); font-weight: 700;
+        box-shadow: inset 5px 5px 12px var(--neu-inset-dark), inset -5px -5px 12px var(--neu-inset-light); transform: translateY(1px); }
+      /* 分段控件（学段/课程体系共用）：【2026-12-03 定稿纠正轮】改定稿
+         凹槽轨道＋凸起键——轨道 .lang-toggle 同值（凹槽面＋内影、圆丸、
+         内边距 4px、键距 4px）；未选为槽内平字次级色、无影；选中为凸起
+         浮雕键（.lang-toggle-btn-on 同值）。废除第二批浮雕键面平铺与
+         实心金选中。 */
+      .seg { background: var(--neu-base); border: none; border-radius: 999px; padding: 4px; gap: 4px;
+        box-shadow: inset 4px 4px 10px var(--neu-inset-dark), inset -4px -4px 10px var(--neu-inset-light); }
+      .seg button { background: transparent; border: none; border-radius: 999px; color: var(--dim);
+        box-shadow: none; min-height: 44px; padding: 9px 12px; flex: 1 1 0; }
+      .seg button.on { background: var(--neu-key-base); color: var(--text); font-weight: 700;
+        box-shadow: 4px 4px 12px var(--neu-shadow-dark), -4px -4px 12px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 排序 select（定稿 SchoolsPage 逐值）：浮雕键面 select——键面＋
+         键影、圆角 12px、最小高 44px、14px 字、刷体字族由 .font-brush
+         挂类承担。【2026-12-03 定稿纠正轮】 */
+      .sortsel { background: var(--neu-key-base); color: var(--text); border: none; border-radius: 12px;
+        min-height: 44px; padding: 0 12px; font-size: 14px;
         box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 名单面板行（定稿 SchoolCard/CaSchoolCard 等逐值，2026-12-03 定稿
+         纠正轮）：名单为一张 .neu-panel 内的行列——行间顶分隔线、首行
+         无线、行内边距 16px 上下；头部整行可点（56px 圆角 14 缩略图＋
+         校名行＋副行）；数值行居中（18px 粗在上、12px 次级标签在下）；
+         三键行（收藏/对比/完整资料）由 .neu-key/.neu-key-deep 挂类。 */
+      .list-panel { border-radius: 28px; padding: 4px 16px; margin-top: 16px; }
+      .srow { border-top: 1px solid var(--border); padding: 16px 0; }
+      .srow:first-child { border-top: none; }
+      .srow-head { display: flex; align-items: flex-start; gap: 12px; width: 100%; text-align: left;
+        background: none; border: none; padding: 0; cursor: pointer; color: var(--text); }
+      .srow-thumb { width: 56px; height: 56px; border-radius: 14px; object-fit: cover; flex: none; }
+      .srow-name { font-size: 18px; line-height: 1.3; }
+      .srow-cat { flex: none; font-size: 12px; color: var(--dim); padding-top: 4px; }
+      .srow-sub { font-size: 12px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; }
+      .srow-stats { display: grid; gap: 8px; text-align: center; margin-top: 12px; }
+      .srow-stats .v { font-size: 18px; font-weight: 700; line-height: 1.25; }
+      .srow-stats .l { font-size: 12px; color: var(--dim); margin-top: 2px; }
+      .srow-keys { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+      .srow-keys button { flex: 1 1 0; border: none; border-radius: 12px; font-size: 14px; min-height: 44px; cursor: pointer; position: relative; }
+      /* 搜索＋筛选大面板（定稿逐值）：圆角 28、内边距 16/20；组间以顶
+         分隔线＋16px 上距分开（首组无）。 */
+      .search-panel { border-radius: 28px; padding: 16px; margin-top: 16px; }
+      @media (min-width: 768px) { .search-panel { padding: 20px; } }
+      /* 定稿面板内筛选组：每组一律上距 20px＋顶分隔线＋16px 上距（与搜
+         索框及其余组分开），组内标题沿用 .grp-label。 */
+      .selgroup2 { margin-top: 20px; border-top: 1px solid var(--border); padding-top: 16px; }
+      .search-panel .chip { font-size: 14px; min-height: 44px; }
+      /* 国家切换（定稿 RegionSwitch 逐值）：3 列网格、键圆角 16px、
+         最小高 42px、16px 刷体、字距 .08em。 */
+      .region-keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .region-keys .chip { border-radius: 16px; min-height: 42px; justify-content: center; font-size: 16px; letter-spacing: .08em; padding: 8px 4px; }
+      /* 选校页标题与引言（定稿各地区页逐值）：刷体 30px 标题＋14px
+         次级引言（计数与构成在引言里，不再单独一行计数）。 */
+      .page-h1 { font-size: 30px; line-height: 1.25; margin: 20px 0 0; }
+      .page-intro { font-size: 14px; color: var(--dim); margin-top: 4px; line-height: 1.55; }
+      .list-note { margin-top: 32px; font-size: 12px; color: var(--dim); line-height: 1.65; }
+      /* 研究生入口三张大卡（定稿 GradHome 逐值）：.neu-card 圆角 24、
+         内边距 20；标题行右端「点击进入」深档键。 */
+      .grad-entry-card { display: block; width: 100%; text-align: left; border: none; border-radius: 24px;
+        padding: 20px; margin-top: 12px; cursor: pointer; color: var(--text); }
+      /* 研究生按学校找名单行（定稿 GradSchoolsView 逐值）：行整行按钮、
+         右侧数据块（总数 16px 粗右对齐＋年份·国际生 14px 次级）。 */
+      .grow-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; width: 100%;
+        text-align: left; background: none; border: none; border-top: 1px solid var(--border);
+        padding: 16px 0; cursor: pointer; color: var(--text); }
+      .grow-row:first-child { border-top: none; }
+      .grow-stats { flex: none; text-align: right; }
+      .grow-stats .v { font-size: 16px; font-weight: 700; }
+      .grow-stats .l { font-size: 14px; color: var(--dim); margin-top: 2px; }
       /* 研究生计数胶囊：改 .neu-chip 同款浮雕面（正式版研究生行同款：
          圆丸、14px、键面小双影）。 */
       .capsule { background: var(--neu-key-base); font-size: 14px; padding: 4px 12px;
@@ -634,15 +771,16 @@
          值：--gold 底、白字、700）；行内普通 .tag 字号微升对齐。 */
       .prog-row .tag { font-size: 13px; padding: 3px 11px; }
       .prog-row .tag.gold { background: var(--gold); color: #fff; border-color: transparent; }
-      /* 日本框架说明框：改 .neu-panel 同款衬底面（面板面＋顶部高光
-         内线、无边框），圆角 28px、内边距 20px/16px（正式版
-         JpFrameworkBox 逐值）。 */
+      /* 日本框架说明框：改 .neu-panel 同款衬底面，圆角 28px、内边距
+         20px/16px（正式版 JpFrameworkBox 逐值；面板影值 2026-12-03
+         定稿纠正轮随 .neu-panel 一并对齐定稿）。 */
       .fw-box { background: var(--neu-panel-base); border: none; border-radius: 28px; padding: 20px 16px;
         box-shadow: inset 0 1px 0 var(--neu-highlight); }
-      /* 欧洲国家概况卡（选校页内唯一的 .card）：作用域内改浮雕卡面、
-         圆角 28px 与正式版面板同值；作用域外 .card 不动。 */
-      .relief-scope .card { background: var(--neu-card-base); border: none; border-radius: 28px;
-        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 欧洲国家概况卡（选校页内唯一的 .card）：【2026-12-03 定稿纠正
+         轮 A23】定稿 EuCountryOverview 为 .neu-panel 面——改面板面
+         （浅色零外影、只留高光内线）、圆角 28px；作用域外 .card 不动。 */
+      .relief-scope .card { background: var(--neu-panel-base); border: none; border-radius: 28px;
+        box-shadow: inset 0 1px 0 var(--neu-highlight); }
 
       /* ================= 学校详情页（设计移植第三批，2026-12-03） =================
          详情页整页挂 .relief-scope.detail-scope（render() 在详情视图外层
@@ -752,6 +890,33 @@
          对照 .card）本体即卡，只补同值深灰边作框，DOM 结构不动
          （verify §21/§27 按 :scope > .prog-row／.card 定位置顶卡）。 */
       .calc-scope .pin-card { border: 2px solid #4a5058; }
+      /* ================= 学校对比（2026-12-03 对比功能轮） =================
+         定稿 CompareView 逐值：全屏浮板（fixed、四边留白 12px、圆角 28、
+         板外投影、板内自滚）挂 .relief-scope 浅浮雕作用域（定稿
+         .season-light 的本版对应物）；浮板几何在此复位作用域的全出血
+         边距。对比表＝.neu-card 圆角 28、横向可滚、无行间细线（行靠
+         12px 内边距留白分）；底部固定居中返回栏（与详情页同枚
+         .btn-back，栏内不叠安全区，与定稿口径一致）。 */
+      .cmp-board { position: fixed; inset: 12px; z-index: 60; overflow-y: auto;
+        border-radius: 28px; box-shadow: 0 18px 50px rgba(20,28,45,.35);
+        margin: 0; padding: 0; min-height: 0; }
+      .cmp-inner { max-width: 896px; margin: 0 auto; padding: 0 16px 112px; }
+      .cmp-title { font-size: 24px; letter-spacing: .04em; margin: 12px 0 0; width: fit-content; }
+      .cmp-table { width: 100%; min-width: 540px; border-collapse: collapse; font-size: 14px; }
+      .cmp-bottombar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 61;
+        display: flex; justify-content: center; padding: 17.5px 16px; pointer-events: none; }
+      .cmp-bottombar .btn-back { pointer-events: auto; }
+      /* 对比悬浮条＋跨地区提示丸（定稿同位：底部导航上方居中，提示丸在
+         悬浮条上方、约 2.6 秒自动消失）；容器本身不挡点按，只有钮可点。 */
+      #cmpbar { position: fixed; left: 0; right: 0; z-index: 55;
+        bottom: calc(88px + env(safe-area-inset-bottom));
+        display: none; flex-direction: column; align-items: center; gap: 8px;
+        padding: 0 16px; pointer-events: none; }
+      #cmpbar.show { display: flex; }
+      #cmpnotice { background: var(--fill); color: var(--fill-text); border-radius: 999px;
+        padding: 8px 20px; font-size: 14px; font-weight: 500; text-align: center;
+        box-shadow: 0 8px 24px rgba(20,28,45,.3); max-width: 92vw; margin: 0; }
+      #cmpgobar { pointer-events: auto; box-shadow: 0 8px 24px rgba(20,28,45,.3); }
 </style>
   </head>
   <body>
@@ -759,6 +924,7 @@
     <nav class="bottomnav" id="bottomnav" aria-label="主导航"></nav>
     <div id="cardmodal" style="display:none"></div>
     <div id="cmtoast" role="status" aria-live="polite"></div>
+    <div id="cmpbar"><p id="cmpnotice" role="status" style="display:none"></p><button id="cmpgobar" class="btn-gold" data-act="cmpopen" style="display:none;border-radius:999px;padding:8px 24px;font-weight:500;"></button></div>
 <script>
 "use strict";
 /* ================= helpers ================= */
@@ -797,6 +963,7 @@ var S={
   q:{}, filt:{}, sort:{},
   gradTab:"school", disc:"all", majorQ:"", majorDone:false,
   calcPin:null, pinRegion:null, calcFrom:null,
+  compareFrom:null, compareReturn:false,
   thrPin:null, thrPinRegion:null,
   thrSys:{ca:"ib",uk:"alevel",au:"alevel"}, thrScore:{}, jpScore:null,
   euCountry:"de", euCalcSys:"gaokao", euCalcScore:null,
@@ -833,13 +1000,14 @@ function aliasMatches(alias,q){
 }
 /* major/program-name matching: same rule applied to program names (server-side rule in main app) */
 function majorMatches(nameCn,nameEn,rawQ){return nameMatches(nameCn||"",nameEn||"",rawQ);}
+/* 地区顺序与定稿底档 REGIONS 一致（美/加/英/欧/日/澳，2026-12-03 定稿纠正轮对齐） */
 var REGIONS=[
   {key:"us",zh:"美国",en:"United States"},
   {key:"ca",zh:"加拿大",en:"Canada"},
   {key:"uk",zh:"英国",en:"United Kingdom"},
-  {key:"au",zh:"澳大利亚",en:"Australia"},
   {key:"eu",zh:"欧洲",en:"Europe"},
-  {key:"jp",zh:"日本",en:"Japan"}
+  {key:"jp",zh:"日本",en:"Japan"},
+  {key:"au",zh:"澳大利亚",en:"Australia"}
 ];
 /* Japan: groups & regions (same labels as main app) */
 var JP_GROUPS=[
@@ -1011,6 +1179,153 @@ function favKey(region,level,slug){return region+":"+level+":"+slug;}
 function isFav(region,level,slug){return !!S.favs[favKey(region,level,slug)];}
 /* toggleFav 见 js/cm-ui.js（收藏走本地持久化 storage） */
 function magSvg(sz){return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>';}
+/* 名单行短值提炼（定稿底档 App.tsx 同名函数逐字移植，2026-12-03 定稿
+   纠正轮）：名单行只许短值——从各校现行字段原文提炼主学费金额与授课
+   语言/英语授课短标签，不编新数据、不改口径；长文只在详情页。 */
+var AMT_RE = /(?:£|€|¥|A\$|AU\$|CAD\s?\$|C\$|\$)\s?\d[\d,]*(?:\.\d+)?|\d[\d,]*(?:\.\d+)?\s?瑞郎/g;
+function findAmounts(t){
+  var out=[]; AMT_RE.lastIndex=0; var m;
+  while((m=AMT_RE.exec(t))){
+    var end=AMT_RE.lastIndex; var text=m[0];
+    var rest=t.slice(end,end+26);
+    var r=rest.match(/^\s?[-–—~～〜]\s?(?:£|€|¥|A\$|AU\$|\$)?\s?\d[\d,]*(?:\.\d+)?/)||rest.match(/^\s+to\s+(?:£|€|¥|A\$|\$)\s?\d[\d,]*(?:\.\d+)?/)||rest.match(/^\s?或\s?(?:£|€|¥|A\$|AU\$|\$)?\s?\d[\d,]*(?:\.\d+)?/);
+    var ar=rest.match(/^\s?→\s?((?:£|€|¥|A\$|AU\$|\$)\s?\d[\d,]*(?:\.\d+)?)/);
+    if(ar){ text=ar[1]; end+=ar[0].length; AMT_RE.lastIndex=end; }
+    if(r){ text+=r[0]; end+=r[0].length; AMT_RE.lastIndex=end; }
+    var after=t.slice(end,end+20);
+    var period="";
+    var pm=after.match(/^[^，。；;、）)]{0,10}?((?:\/|／)\s?(?:年|学期|月|session)|per year|per annum|per semester|per session|每年|每学年)/);
+    if(pm) period=pm[1];
+    out.push({ text:text.trim(), period:period, isRange:/[-–—~～〜]|\sto\s/.test(text),
+      before:t.slice(Math.max(0,m.index-48),m.index), beforeW:t.slice(Math.max(0,m.index-120),m.index),
+      before30:t.slice(Math.max(0,m.index-30),m.index), after:after });
+  }
+  return out;
+}
+var NONFEE_RE = /入学金|申请费|学期费|学期贡献金|学期杂费|社会贡献金|学生会费|行政费|设施费|施設費|施設設備費|教育充実費|教育充实费|杂费|组合费|医疗保险|医疗险|保险|Capitation|College fee|Commencement fee|application fee|semester fee|contribution/i;
+var GOVERNOR_RE = /过渡价|諸会費|诸会费|入学金|在籍基本料|在籍料|施設設備費|教育充実費|教育充实费|学生会费|互助组合费|行政费|申请费|学期费|学期贡献金|学期杂费|社会贡献金/;
+var FEEWORD_RE = /学费|授業料|tuition/i;
+function yearLastOf(a){
+  var re=/(20\d{2})[-–\/](?:20)?\d{2}/g; var mm,last=null;
+  while((mm=re.exec(a.before))) last=+mm[1];
+  return last;
+}
+function strictYearOf(a){
+  var mm=a.before30.match(/(20\d{2})[-–\/](?:20)?\d{2}\s?(?:学年|年度)?\s?(?:口径)?为\s?$/);
+  return mm?+mm[1]:null;
+}
+function shortTuitionText(raw,en){
+  var t=(raw||"").replace(/\s+/g," ").trim();
+  if(!t) return "";
+  var amounts=findAmounts(t);
+  var byCourse=en?"By course":"按课程公布";
+  if(amounts.length===0){
+    if(/学费：无|不收学费|不收取学费|does not charge tuition/i.test(t)) return en?"None":"无";
+    if(/按学院公布/.test(t)||/by college|per college/i.test(t)) return en?"By college":"按学院公布";
+    if(/按课程|逐课程|逐课|逐页公布|per course|by course/i.test(t)) return byCourse;
+    if(/未公布|not published/i.test(t)) return en?"Not published":"未公布";
+    return en?"See profile":"见详情页";
+  }
+  if(/未公布（(全校统一|统一区间|按课程)/.test(t)||/^未公布（官网按课程/.test(t)) return byCourse;
+  var first=amounts[0];
+  var head=t.slice(0,first?t.indexOf(first.text)+2:40);
+  if(/学费：无|不收学费|不收取学费/.test(head)||/does not charge tuition|no tuition fees? (?:are )?charged/i.test(head)) return en?"None":"无";
+  var cands=amounts.filter(function(a){
+    var govTail=a.before.slice(-14);
+    if(GOVERNOR_RE.test(govTail)&&!/合计/.test(a.before)) return false;
+    if(/College fee|学院费/.test(a.before)) return false;
+    if(NONFEE_RE.test(a.before.slice(-20))&&!FEEWORD_RE.test(a.before)&&!/合计/.test(a.before)) return false;
+    if(/押金|deposit/i.test(a.after.slice(0,10))) return false;
+    if(/Levy|Capitation/i.test(a.after.slice(0,14))) return false;
+    if(a.period&&/月/.test(a.period)) return false;
+    if(/\/门|／门|\/学分|／学分|per course|per credit/i.test(a.after.slice(0,8))) return false;
+    if(/每\s?\d*\s?学分|每门|per credit|per course/i.test(a.before.slice(-16))) return false;
+    if(/小计/.test(a.before.slice(-16))) return false;
+    return true;
+  });
+  var nonDom=cands.filter(function(a){ return !/本国\/欧盟生|EU\/EEA 学生|欧盟生\s?$/.test(a.before.slice(-16)); });
+  if(nonDom.length) cands=nonDom;
+  if(cands.length===0) cands=amounts;
+  var pick=null;
+  pick=cands.find(function(a){ return /标准档|standard (rate|tier)/i.test(a.before); })||null;
+  if(!pick) pick=cands.find(function(a){ return strictYearOf(a)===2026; })||null;
+  if(!pick) pick=cands.find(function(a){ return /非\s?EEA|非欧盟|非\s?EU|外国学生|留学生学费|non-EU|non-EEA/i.test(a.beforeW||a.before)&&!/滑动定价/.test(a.before); })||null;
+  if(!pick&&en) pick=cands.find(function(a){ return yearLastOf(a)===2026&&/年|per year/.test(a.period); })||null;
+  if(!pick){
+    var sr=cands.filter(function(a){ return a.isRange&&/区间|大致|样本年费|典型区间/.test(a.before); });
+    if(sr.length) pick=sr.reduce(function(x,y){ return (yearLastOf(y)??0)>(yearLastOf(x)??0)?y:x; },sr[0]);
+  }
+  if(!pick) pick=cands.find(function(a){ return a.isRange&&/学费|授業料|合计|tuition/i.test(a.before); })||null;
+  if(!pick) pick=cands.find(function(a){ return /平均估算|平均年学费/.test(a.before); })||null;
+  if(!pick) pick=cands.find(function(a){ return /年|per year/.test(a.period)&&!/总成本|成本合计|生活费|总花费/.test(a.before); })||null;
+  if(!pick) pick=cands.find(function(a){ return a.period; })||null;
+  if(!pick) pick=cands[0]||null;
+  if(!pick) return en?"See profile":"见详情页";
+  var per="";
+  if(pick.period){
+    per=/年|per year/.test(pick.period)?(en?"/year":"/年"):/学期|semester/.test(pick.period)?(en?"/semester":"/学期"):/session/.test(pick.period)?(en?"/session":"/学期"):"";
+  }
+  if(!per){
+    var tail=pick.before.slice(-10);
+    if(/每学期/.test(tail)) per=en?"/semester":"/学期";
+    else if(/年学费|每学年|每年|学年/.test(tail)) per=en?"/year":"/年";
+  }
+  var basis="";
+  var bm=pick.after.match(/^（(20\d{2}) 年度起/);
+  if(bm) basis=en?" (from "+bm[1]+")":"（"+bm[1]+" 年度起）";
+  return pick.text.replace(/\s+/g,"")+per+basis;
+}
+function euLangTagText(raw,en){
+  var t=(raw||"").replace(/\s+/g," ");
+  var seg=t.split(/硕士[：:]|Master/i)[0]||"";
+  var L={ de:en?"German":"德语", deLed:en?"Mainly German":"德语为主",
+    fr:en?"French":"法语", frLed:en?"Mainly French":"法语为主",
+    enT:en?"English":"英语", enLed:en?"Mainly English":"英语为主",
+    deEn:en?"German/English":"德英双语",
+    nlEn:en?"Dutch-led · English programmes":"荷语为主·有英语项目",
+    enProgs:en?"English programmes available":"有英语项目",
+    frEnTracks:en?"French/English tracks":"法英双轨",
+    frEnCampus:en?"French/English by campus":"法语/英语（分校区）",
+    deEnTracks:en?"German/English tracks":"德英双轨" };
+  if(/因校区而异|by campus/i.test(seg)) return L.frEnCampus;
+  if((/法语轨道/.test(seg)&&/英语轨道/.test(seg))||(/English Track/i.test(seg)&&/法语/.test(seg))||(/French track/i.test(seg)&&/English track/i.test(seg))) return L.frEnTracks;
+  if(/可全英文就读（亦有德语轨道）/.test(seg)||(/German track/i.test(seg)&&/entirely in English/i.test(seg))) return L.deEnTracks;
+  if(/多数为德语授课或德英双语|German or (German-)?English bilingual/i.test(seg)) return L.deEn;
+  if(/全部.{0,8}德语授课|全部以德语授课|所有本科.{0,12}德语|all .*taught in German/i.test(seg)) return L.de;
+  if(/多数为英语授课|绝大多数为.*英语授课|mostly English|mostly taught in English/i.test(seg)) return L.enLed;
+  if(/以德语授课为主|主要授课语言为德语|主要以德语授课|taught mainly in German|mainly in German/i.test(seg)) return L.deLed;
+  if(/以法语授课为主|主体为法语授课|mainly in French/i.test(seg)) return L.frLed;
+  if(/^本科：法语授课|^本科：以法语授课/.test(seg)) return /例外|exception/i.test(seg)?L.frLed:L.fr;
+  if(/以法语授课/.test(seg)) return /例外/.test(seg)?L.frLed:L.fr;
+  if(/以德语授课/.test(seg)&&seg.length<70) return L.de;
+  var tot=seg.match(/共\s?(\d+)\s?个(?:本科)?项目|(\d+)\s?个本科项目中|of\s?(\d+)\s?bachelor/i);
+  var engN=seg.match(/(\d+)\s?个(?:为)?英语授课项目|(\d+)\s?个为英语授课|英语授课\s?(\d+)\s?个|全英语授课\s?(\d+)\s?个/);
+  if(tot&&engN){
+    var T=+(tot[1]||tot[2]||tot[3]||""); var E=+(engN[1]||engN[2]||engN[3]||engN[4]||"");
+    if(T&&E) return E>=T/2?L.enLed:L.nlEn;
+  }
+  if(/仅\s?\d+\s?个英语授课项目|其余.{0,12}荷兰语|only \d+ English-taught/i.test(seg)) return L.nlEn;
+  if(/全英语授课|全英文授课|entirely in English|fully taught in English/i.test(seg)&&!/仅|极少|少数|only|few/i.test(seg)) return L.enT;
+  if(/本科：英语授课/.test(seg)&&seg.length<80) return L.enT;
+  if(/taught in English/i.test(seg)&&seg.length<90) return L.enT;
+  if(/taught in French/i.test(seg)&&seg.length<90) return L.fr;
+  if(/英语授课|English-taught/i.test(seg)) return L.enProgs;
+  return en?"See profile":"见详情页";
+}
+function jpEngTagText(raw,en){
+  var t=(raw||"").replace(/\s+/g," ").trim();
+  if(!t) return "";
+  var L={ bi:en?"Bilingual JP/EN":"日英双语", full:en?"Full-English programmes":"有全英语项目",
+    some:en?"English programmes available":"有英语项目", noFull:en?"No full-English programme":"无全英语项目",
+    none:en?"No English-taught programme":"无英语项目" };
+  if(/日英双语|bilingual university|bilingual education/i.test(t)) return L.bi;
+  if(/无全英语|没有全英语|没有 English-only|无全英文/.test(t)&&!/唯一的英语学位项目|English-based/.test(t)) return L.noFull;
+  if(/无英语授课本科项目|无英语授课项目|no English-taught/i.test(t)) return L.none;
+  if(/授课：全英语|全英语授课|全英文授课|全部课程以英语授课|全课程英语授课|taught entirely in English/i.test(t)) return L.full;
+  if(/英语授课|English/.test(t)) return L.some;
+  return L.some;
+}
+
 function searchBarHtml(id,value,placeholder){
   return '<div class="searchbar"><span class="mag">'+magSvg(28)+'</span>'+
     '<input id="'+id+'" type="search" enterkeyhint="search" value="'+esc(value)+'" placeholder="'+esc(placeholder)+'" aria-label="'+esc(placeholder)+'">'+
@@ -1028,7 +1343,10 @@ function favBtnHtml(region,level,slug){
 }
 function expandBarHtml(id,label,countText){
   var open=!!S.expanded[id];
-  return '<button class="expandbar" data-act="expand" data-id="'+id+'" data-label="'+esc(label)+'" data-cnt="'+esc(countText||"")+'" aria-expanded="'+open+'"><span class="exmain">'+(open?L("收起","Hide ")+label:L("展开","Show ")+label)+'</span><span class="cnt">'+esc(countText||"")+'</span><span class="exarrow"><svg viewBox="0 0 48 24" width="44" height="22" aria-hidden="true" focusable="false"><rect x="2" y="9" width="31" height="6" rx="3" fill="currentColor"></rect><path d="M29 2 L46 12 L29 22 Z" fill="currentColor"></path></svg></span></button>';
+  /* 右端圆盘球键（定稿 ListExpandBar 逐值，2026-12-03 定稿纠正轮 A24）：
+     条右端 102×56 深档键、内嵌 36px 旋转圆盘球。箭头仍紧跟条数文字
+     （§24 本版既定口径），球键在其后靠右。 */
+  return '<button class="expandbar" data-act="expand" data-id="'+id+'" data-label="'+esc(label)+'" data-cnt="'+esc(countText||"")+'" aria-expanded="'+open+'"><span class="exmain">'+(open?L("收起","Hide ")+label:L("展开","Show ")+label)+'</span><span class="cnt">'+esc(countText||"")+'</span><span class="exarrow"><svg viewBox="0 0 48 24" width="44" height="22" aria-hidden="true" focusable="false"><rect x="2" y="9" width="31" height="6" rx="3" fill="currentColor"></rect><path d="M29 2 L46 12 L29 22 Z" fill="currentColor"></path></svg></span><span class="exball neu-key-deep" aria-hidden="true"><span class="search-ball"><span class="search-ball-face"><img src="assets/medallion-card.webp" alt=""></span><span class="search-ball-shade"></span></span></span></button>';
 }
 function expBodyHtml(id,inner){
   return '<div class="expbody" data-exp="'+id+'" style="display:'+(S.expanded[id]?"":"none")+'">'+inner+'</div>';
@@ -1152,20 +1470,25 @@ function saveUiLang(l){
 }
 /* 选择器组标题（§22 统一规格：15px / 800 / 正文色），选校与测算页各组共用 */
 function grpLabelHtml(zh,enT){ return '<div class="grp-label">'+L(zh,enT)+'</div>'; }
-/* 紧凑国家切换：选校页与测算页共用这一处实现，不用回首页即可换国家 */
+/* 国家切换：选校页与测算页共用这一处实现，不用回首页即可换国家。
+   【2026-12-03 定稿纠正轮 A1】改定稿 RegionSwitch 浮雕版：3 列网格键
+   （圆角 16px、最小高 42px、刷体 16px、字距 .08em），选中＝压印浮雕
+   键＋右上角金点（.sel-dot）；废止紧凑胶囊＋实心金。 */
 function regionSwitchHtml(){
-  var h='<div class="selgroup">'+grpLabelHtml("国家","Country")+'<div class="chips sm">';
+  var h='<div class="selgroup">'+grpLabelHtml("国家","Country")+'<div class="region-keys" role="group" aria-label="'+L("国家","Country")+'">';
   REGIONS.forEach(function(r){
-    h+='<button class="chip'+(S.region===r.key?" on":"")+'" data-act="region" data-region="'+r.key+'" aria-pressed="'+(S.region===r.key)+'">'+L(r.zh,r.en)+'</button>';
+    var on=S.region===r.key;
+    h+='<button class="chip font-brush'+(on?" on":"")+'" data-act="region" data-region="'+r.key+'" aria-pressed="'+on+'">'+L(r.zh,r.en)+(on?'<span class="sel-dot" aria-hidden="true"></span>':'')+'</button>';
   });
   return h+'</div></div>';
 }
-/* 学段整行二选一横条开关：与胶囊组一眼区分 */
+/* 学段二选一【2026-12-03 定稿纠正轮 A2】：改定稿 LevelSeg——凹槽轨道
+   （.seg 规则承担）＋凸起浮雕键，刷体 16px、两键等分。 */
 function levelSegHtml(){
   return '<div class="selgroup">'+grpLabelHtml("学段","Level")+
     '<div class="seg levelseg" role="group" aria-label="'+L("学段","Level")+'">'+
-    '<button data-act="level" data-level="ug" class="'+(S.level==="ug"?"on":"")+'" aria-pressed="'+(S.level==="ug")+'">'+L("本科","Undergraduate")+'</button>'+
-    '<button data-act="level" data-level="grad" class="'+(S.level==="grad"?"on":"")+'" aria-pressed="'+(S.level==="grad")+'">'+L("研究生","Graduate")+'</button>'+
+    '<button data-act="level" data-level="ug" class="font-brush'+(S.level==="ug"?" on":"")+'" style="font-size:16px;" aria-pressed="'+(S.level==="ug")+'">'+L("本科","Undergraduate")+'</button>'+
+    '<button data-act="level" data-level="grad" class="font-brush'+(S.level==="grad"?" on":"")+'" style="font-size:16px;" aria-pressed="'+(S.level==="grad")+'">'+L("研究生","Graduate")+'</button>'+
     '</div></div>';
 }
 /* 选校页与测算页顶部的选择器区：两页共用这一处组装 */
@@ -1264,8 +1587,10 @@ function jpFrameworkHtml(){
 /* 欧洲国家概况（§22 起在选校页筛到单个国家时出现在名单上方，内容与原首页一致） */
 function euCountryOverviewHtml(){
   var c=euCountryInfo(S.euCountry);
-  function blk(t,v){return '<h3 class="sub-title">'+t+'</h3><div class="prose">'+nl(v)+'</div>';}
-  return '<h2 class="sec-title">'+L("国家概况 · ","About studying in ")+L(c.zh,c.en)+'</h2><div class="card" style="padding:6px 16px 14px;">'+
+  /* 定稿 EuCountryOverview 逐值（纠正轮 A23）：标题与四块都在同一张
+     .neu-panel 内（作用域内 .card 已改面板面），块题刷体 16px、正文 14px。 */
+  function blk(t,v){return '<div style="margin-top:16px;"><h3 class="font-brush" style="font-size:16px;font-weight:700;margin:0;">'+t+'</h3><div style="font-size:14px;line-height:1.6;margin-top:4px;">'+nl(v)+'</div></div>';}
+  return '<div class="card" style="padding:20px 16px;margin-bottom:24px;"><h2 class="font-brush" style="font-size:20px;margin:0;">'+L("国家概况 · ","About studying in ")+L(c.zh,c.en)+'</h2>'+
     blk(L("学制与授课","System & teaching"),pick(c.sysCn,c.sysEn))+
     blk(L("申请通道","Application route"),pick(c.appCn,c.appEn))+
     blk(L("学费框架","Fees framework"),pick(c.feeCn,c.feeEn))+
@@ -1285,43 +1610,236 @@ function favStarHtml(region,level,slug){
   var on=isFav(region,level,slug);
   return '<button class="fav-star'+(on?" on":"")+'" data-act="fav" data-region="'+region+'" data-level="'+level+'" data-slug="'+esc(slug)+'" aria-label="'+(on?L("取消收藏","Remove from Saved"):L("收藏","Save"))+'">'+(on?"★":"☆")+'</button>';
 }
-function ugCardHtml(u){
-  if(S.region==="us"){
-    return '<div class="scard" data-act="school" data-region="us" data-level="ug" data-slug="'+u.s+'">'+favStarHtml("us","ug",u.s)+nameBlock(u,"us","ug")+
-      '<p class="small dim" style="margin:0 0 4px;">'+esc(u.city)+", "+esc(u.st)+' · '+L(u.cat,US_CAT_EN[u.cat]||u.cat)+'</p>'+
-      '<div class="stats">'+
-      '<div class="st"><div class="k">'+L("录取率","Admission rate")+'</div><div class="v tnum">'+pct(u.ar)+'</div></div>'+
-      '<div class="st"><div class="k">SAT '+L("中间50%","middle 50%")+'</div><div class="v tnum">'+(u.sLo?u.sLo+"–"+u.sHi:L("暂无","No data"))+'</div></div>'+
-      '<div class="st"><div class="k">'+L("学费/年（州外）","Tuition/yr (out-of-state)")+'</div><div class="v tnum">'+money(u.tout)+'</div></div>'+
-      '</div></div>';
-  }
-  var li=u;
-  if(S.region==="jp"){
-    var teachJ=pick(li.teachCn,li.teachEn);
-    return '<div class="scard" data-act="school" data-region="jp" data-level="ug" data-slug="'+li.s+'">'+favStarHtml("jp","ug",li.s)+nameBlock(li,"jp","ug")+
-      '<p class="small dim" style="margin:0 0 6px;">'+esc(li.jp)+' · '+esc(li.city)+' · '+esc(jpRegionLabel(li.area))+' · '+esc(jpGroupLabel(li.grp))+'</p>'+
-      '<p class="small dim" style="margin:0;">'+L("学费（官网原文口径，带年份与层级）","Tuition (as published, with its year & level basis)")+'</p>'+
-      '<p class="small" style="margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">'+esc(pick(li.tuiCn,li.tuiEn))+'</p>'+
-      (teachJ?'<p class="small dim" style="margin:0;">'+L("英语授课项目","English-taught programmes")+'</p><p class="small" style="margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">'+esc(teachJ)+'</p>':"")+'</div>';
-  }
-  if(S.region==="eu"){
-    var teach=pick(li.teachCn,li.teachEn);
-    return '<div class="scard" data-act="school" data-region="eu" data-level="ug" data-slug="'+li.s+'">'+favStarHtml("eu","ug",li.s)+nameBlock(li,"eu","ug")+
-      '<p class="small dim" style="margin:0 0 6px;">'+esc(li.city)+' · '+euCountryLabel(li.country)+'</p>'+
-      '<p class="small dim" style="margin:0;">'+L("学费（官网原文口径）","Tuition (as published, with its basis)")+'</p>'+
-      '<p class="small" style="margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">'+esc(pick(li.tuiCn,li.tuiEn))+'</p>'+
-      (teach?'<p class="small dim" style="margin:0;">'+L("授课语言","Teaching language")+'</p><p class="small" style="margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">'+esc(teach)+'</p>':"")+'</div>';
-  }
-  var place=li.city+(li.prov?" · "+li.prov:li.reg?" · "+ukRegLabel(li.reg):"");
-  var tierTxt=S.region==="ca"?(li.tier==="famous"?L("知名大学","Well-known"):L("其他大学","Other"))
-    :S.region==="uk"?(li.tier==="g5"?L("顶尖名校（G5）","Top (G5)"):li.tier==="russell"?L("罗素集团","Russell Group"):L("其他大学","Other"))
-    :(li.tier==="go8"?L("八大名校","Group of Eight"):L("其他大学","Other"));
-  var intro=pick(li.introCn,li.introEn);
-  return '<div class="scard" data-act="school" data-region="'+S.region+'" data-level="ug" data-slug="'+li.s+'">'+favStarHtml(S.region,"ug",li.s)+nameBlock(li,S.region,"ug")+
-    '<p class="small dim" style="margin:0 0 6px;">'+esc(place)+' · '+tierTxt+(li.lang==="fr"?' · '+L("法语授课为主","Mainly French-taught"):"")+'</p>'+
-    '<p class="small" style="margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;">'+esc(intro)+'</p>'+
-    '<p class="small dim" style="margin:0;">'+esc(pick(li.tuiCn,li.tuiEn))+'</p></div>';
+/* 带金点的胶囊钮（定稿 chip() 同构）：选中＝压印浮雕＋右上金点。 */
+function chipBtn(act,attrs,label,on){
+  return '<button class="chip'+(on?" on":"")+'" data-act="'+act+'" '+attrs+(on?' aria-pressed="true"':'')+'>'+label+(on?'<span class="sel-dot" aria-hidden="true"></span>':'')+'</button>';
 }
+function isCompare(region,level,slug){ return !!(window.CM&&CM.isCompare&&CM.isCompare(region,level,slug)); }
+/* 名单行三键（定稿逐值，2026-12-03 定稿纠正轮＋Lan 拍板）：收藏（浮雕
+   键）/ 对比（浮雕键、已加入为压印态）/ 完整资料（深档键）。对比键点按
+   切换加入状态（CM.toggleCompare）；对比页本体由对比功能轮补建、随后
+   与本页同批上线（见断点文件纠正轮押后项）。 */
+function rowKeysHtml(region,slug){
+  var fav=isFav(region,"ug",slug), cmp=isCompare(region,"ug",slug);
+  return '<div class="srow-keys">'
+    +'<button class="neu-key font-brush" data-act="fav" data-region="'+region+'" data-level="ug" data-slug="'+esc(slug)+'" aria-label="'+(fav?L("取消收藏","Remove from Saved"):L("收藏","Save"))+'">'+(fav?L("★ 已收藏","★ Saved"):L("☆ 收藏","☆ Save"))+'</button>'
+    +'<button class="neu-key font-brush'+(cmp?" neu-key-pressed":"")+'" data-act="compare" data-region="'+region+'" data-level="ug" data-slug="'+esc(slug)+'" aria-pressed="'+cmp+'" aria-label="'+L("加入对比","Add to compare")+'">'+(cmp?L("✓ 对比中","✓ Comparing"):L("+ 对比","+ Compare"))+'</button>'
+    +'<button class="neu-key-deep font-brush" data-act="school" data-region="'+region+'" data-level="ug" data-slug="'+esc(slug)+'">'+L("完整资料 →","Full profile →")+'</button></div>';
+}
+/* ================= 学校对比页（2026-12-03 对比功能轮） =================
+   唯一标准＝正式版定稿 9f841dc 的 CompareView＋App 级对比状态口径：
+   对比按地区成套（选第一所锁地区、跨地区混选由桥层拦截并在此弹提示
+   丸）、最多 3 所（桥层）；字段按地区成套——只用该地区名单行/详情页
+   真实展示的字段与口径（学费短值与名单行同一 shortTuitionText），某
+   地区没有的字段整行不列、单校缺值显示「暂无 / No data」；下一申请
+   截止走 CM.nextEvent 本科口径（与详情页/申请季同一份截止数据，经桥
+   层 deadlines.nextEventFor），日期用本版 centerDateText 对应物
+   cmDateText（cm-ui.js）。研究生：定稿对比只有本科（三键行只在本科
+   名单行），storage 里的 grad 条目一律忽略（不计数、不锁地区、不进
+   表），不崩。 */
+function compareEntries(){
+  if(!(window.CM&&CM.compareList)) return [];
+  return (CM.compareList()||[]).filter(function(e){ return e&&e.level==="undergrad"&&e.slug; });
+}
+function cmpNone(){ return L("暂无","No data"); }
+function cmpTuition(li){ return shortTuitionText(pick(li.tuiCn,li.tuiEn),en())||cmpNone(); }
+function cmpDeadline(region,slug){
+  if(!(window.CM&&CM.nextEvent)) return cmpNone();
+  var nx=CM.nextEvent(region,"ug",slug);
+  if(!nx) return cmpNone();
+  var dt=(typeof cmDateText==="function")?cmDateText(nx):(nx.dateText||"");
+  return (en()?nx.labelEn:nx.labelCn)+" · "+dt;
+}
+function cmpTierLabel(region,li){
+  if(region==="ca") return li.tier==="famous"?L("知名大学","Leading Universities (U15)"):L("其他大学","Other Universities");
+  if(region==="uk") return li.tier==="g5"?L("顶尖名校（G5）","Top Universities (G5)"):li.tier==="russell"?L("罗素集团","Russell Group"):L("其他大学","Other Universities");
+  if(region==="au") return li.tier==="go8"?L("八大名校","Group of Eight"):L("其他大学","Other Universities");
+  return "";
+}
+/* 对比表字段（定稿 CompareView 各地区 defs 逐项）：返回 [标签, 每校值[]] */
+function compareFields(region,rows){
+  var F=[];
+  function add(label,get){ F.push([label,rows.map(get)]); }
+  if(region==="ca"){
+    add(L("所在地","Location"),function(li){ return li.city+", "+(li.prov||""); });
+    add(L("学校分组","Group"),function(li){ return cmpTierLabel("ca",li); });
+    add(L("授课语言","Teaching language"),function(li){ return li.lang==="fr"?L("法语授课","French-taught"):li.lang==="bilingual"?L("英法双语 · 可全英文就读","Bilingual · English stream available"):L("英语授课","English-taught"); });
+    add(L("国际生学费（加元 CAD）","International tuition (CAD)"),cmpTuition);
+    add(L("下一申请截止","Next application deadline"),function(li){ return cmpDeadline("ca",li.s); });
+  } else if(region==="uk"){
+    add(L("所在地","Location"),function(li){ return li.city+", "+ukRegLabel(li.reg); });
+    add(L("学校分组","Group"),function(li){ return cmpTierLabel("uk",li); });
+    add(L("国际生学费（英镑 GBP）","International tuition (GBP)"),cmpTuition);
+    add(L("下一申请截止","Next application deadline"),function(li){ return cmpDeadline("uk",li.s); });
+  } else if(region==="au"){
+    add(L("所在地","Location"),function(li){ return li.city; });
+    add(L("学校分组","Group"),function(li){ return cmpTierLabel("au",li); });
+    add(L("国际生学费（澳元 AUD）","International tuition (AUD)"),cmpTuition);
+    add(L("下一申请截止","Next application deadline"),function(li){ return cmpDeadline("au",li.s); });
+  } else if(region==="eu"){
+    add(L("所在国家","Country"),function(li){ return euCountryLabel(li.country); });
+    add(L("所在地","Location"),function(li){ return li.city; });
+    add(L("授课语言","Teaching language"),function(li){ return euLangTagText(pick(li.teachCn,li.teachEn),en())||cmpNone(); });
+    add(L("学费","Tuition"),cmpTuition);
+    add(L("下一申请截止","Next application deadline"),function(li){ return cmpDeadline("eu",li.s); });
+  } else if(region==="jp"){
+    add(L("所在地","Location"),function(li){ return li.city+" · "+jpRegionLabel(li.area); });
+    add(L("学校分组","Group"),function(li){ return jpGroupLabel(li.grp); });
+    /* 建校年份：本科轻索引无此字段，取日本详情数据（DATA.jp schools 的
+       founded，与日本详情页同源）；未加载到/无值显示暂无、不编造。 */
+    add(L("建校年份","Founded"),function(li){ var d=(DATA.jp&&DATA.jp.schools&&DATA.jp.schools[li.s])||null; return d&&d.founded?String(d.founded):cmpNone(); });
+    add(L("学费","Tuition"),cmpTuition);
+    add(L("英语授课","English-taught programmes"),function(li){ return jpEngTagText(pick(li.teachCn,li.teachEn),en())||cmpNone(); });
+    add(L("下一申请截止","Next application deadline"),function(li){ return cmpDeadline("jp",li.s); });
+  } else {
+    add(L("录取率","Admission rate"),function(li){ return rowPct(li.ar); });
+    add(L("学费/年（州外）","Tuition/yr (out-of-state)"),function(li){ return rowMoney(li.tout); });
+    add(L("年总费用（州外口径）","Total annual cost (out-of-state basis)"),function(li){ return rowMoney(li.cost); });
+    add(L("平均净价","Average net price"),function(li){ return rowMoney(li.net); });
+    add(L("SAT 中间50%","SAT middle 50%"),function(li){ return (li.sLo&&li.sHi)?li.sLo+"–"+li.sHi:cmpNone(); });
+    add(L("ACT 中间50%","ACT middle 50%"),function(li){ return (li.a25&&li.a75)?li.a25+"–"+li.a75:cmpNone(); });
+    add(L("本科生人数","Undergraduates"),function(li){ return li.size?Number(li.size).toLocaleString("en-US"):cmpNone(); });
+    add(L("毕业率","Graduation rate"),function(li){ return rowPct(li.gr); });
+    add(L("毕业10年收入中位数","Median earnings 10 years after entry"),function(li){ return rowMoney(li.earn); });
+    add(L("所在地","Location"),function(li){ return li.city+", "+li.st; });
+    add(L("性质","Type"),function(li){ return li.own===1?L("公立","Public"):L("私立","Private"); });
+  }
+  return F;
+}
+function compareHtml(){
+  var entries=compareEntries();
+  var region=entries.length?entries[0].region:"us";
+  var rows=entries.map(function(e){ return lightBySlug(e.region,"ug",e.slug); }).filter(Boolean);
+  var top='<div style="display:flex;align-items:center;gap:8px;padding-top:16px;">'
+    +'<button class="btn-back" data-act="cmpclose" aria-label="'+L("关闭对比","Close comparison")+'">← '+L("返回","Back")+'</button>'
+    +'<button class="neu-key font-brush" data-act="cmpclear" style="min-height:36px;border-radius:12px;padding:0 16px;font-size:14px;letter-spacing:.05em;" aria-label="'+L("清空对比","Clear comparison")+'">'+L("清空对比","Clear")+'</button></div>';
+  var bottom='<div class="cmp-bottombar"><button class="btn-back" data-act="cmpclose" aria-label="'+L("关闭对比","Close comparison")+'">← '+L("返回","Back")+'</button></div>';
+  var inner;
+  if(rows.length<2){
+    /* 空态（定稿靠悬浮条 ≥2 才进得来、本身无空态）：本版收藏页对比区与
+       程序化入口可能在 <2 所时打开，给友好提示＋返回，不崩不空屏。 */
+    inner=top+'<h2 class="font-brush cmp-title">'+L("学校对比","Compare Schools")+'</h2>'
+      +'<div class="neu-card" style="border-radius:28px;padding:20px 16px;margin-top:16px;"><p style="margin:0;line-height:1.65;">'+L("对比至少需要 2 所学校。在选校页的学校名单行点「+ 对比」加入学校（同一国家最多 3 所），选满 2 所后回到这里看对照表。","Comparing needs at least 2 schools. Tap “+ Compare” on school rows in the Schools list (up to 3 schools, within one country), then come back here for the side-by-side table.")+'</p></div>';
+  } else {
+    var fields=compareFields(region,rows);
+    var thead=rows.map(function(li){
+      return '<th style="padding:12px;text-align:left;"><button class="font-brush" data-act="cmpschool" data-region="'+region+'" data-level="ug" data-slug="'+esc(li.s)+'" style="font-size:16px;letter-spacing:.03em;background:none;border:none;padding:0;cursor:pointer;color:var(--text);text-align:left;" aria-label="'+L("打开"+li.cn+"详情","Open "+li.en+" details")+'">'+esc(en()?li.en:li.cn)+'</button></th>';
+    }).join("");
+    var tbody=fields.map(function(f){
+      return '<tr><td style="padding:12px;color:var(--dim);">'+esc(f[0])+'</td>'+f[1].map(function(v){ return '<td class="tnum" style="padding:12px;">'+esc(v)+'</td>'; }).join("")+'</tr>';
+    }).join("");
+    inner=top+'<h2 class="font-brush cmp-title">'+L("学校对比","Compare Schools")+'</h2>'
+      +'<div class="neu-card" style="border-radius:28px;padding:8px;margin-top:16px;overflow-x:auto;"><table class="cmp-table"><thead><tr><th style="padding:12px;text-align:left;font-weight:500;color:var(--dim);">'+L("项目","Item")+'</th>'+thead+'</tr></thead><tbody>'+tbody+'</tbody></table></div>';
+  }
+  return '<div class="cmp-board relief-scope"><div class="cmp-inner">'+inner+'</div>'+bottom+'</div>';
+}
+/* 对比页进入/退出（与 calcFrom 同构的保存恢复）：记住来时的视图或页签，
+   关闭时原样回去；从对比表点校名进详情时置 compareReturn，详情返回
+   重开对比页（定稿 compareReturnRef 口径）。 */
+function openCompare(){
+  if(S.view&&S.view.type==="compare") return;
+  S.compareFrom=S.view?{view:S.view}:{tab:S.tab||"schools"};
+  S.view={type:"compare"};
+  window.scrollTo(0,0); render();
+}
+function closeCompare(){
+  var cf=S.compareFrom; S.compareFrom=null;
+  if(cf&&cf.view&&cf.view.type!=="compare"){ S.view=cf.view; }
+  else { S.view=null; S.tab=(cf&&cf.tab)||"schools"; }
+  window.scrollTo(0,0); render();
+}
+/* 对比悬浮条＋跨地区提示丸（定稿 App 级浮层口径）：已选 ≥2 且不在对比
+   页/收藏页（收藏页内有对比区、不重复悬浮）时显示金钮；提示丸独立于
+   悬浮条、约 2.6 秒自动消失。 */
+var cmpNoticeTimer=null;
+function showCompareNotice(){
+  var n=$("cmpnotice"); if(!n) return;
+  n.textContent=L("只能对比同一个国家的学校——先去掉已选的学校，才能换国家对比。","You can only compare schools within one country — remove the current picks first to switch countries.");
+  n.style.display="";
+  if(cmpNoticeTimer) clearTimeout(cmpNoticeTimer);
+  cmpNoticeTimer=setTimeout(function(){ n.style.display="none"; renderCompareBar(); },2600);
+  renderCompareBar();
+}
+function renderCompareBar(){
+  var bar=$("cmpbar"); if(!bar) return;
+  var entries=compareEntries();
+  var inCompare=!!(S.view&&S.view.type==="compare");
+  var onSaved=(S.tab==="saved"&&!S.view);
+  var go=$("cmpgobar"), n=$("cmpnotice");
+  var showGo=entries.length>=2&&!inCompare&&!onSaved;
+  if(go){
+    go.style.display=showGo?"":"none";
+    if(showGo) go.textContent=L("对比这 "+entries.length+" 所学校","Compare these "+entries.length+" schools");
+  }
+  var noticeOn=!!(n&&n.style.display!=="none"&&n.textContent);
+  bar.classList.toggle("show",!!(showGo||noticeOn));
+}
+/* 名单行头部（定稿逐值）：56px 圆角 14 缩略图（无照片不占位）＋校名
+   （刷体 18px）与右端分类小字＋副行（另一语言名 · 地点，12px 次级、
+   单行截断）。整行头部为进详情按钮。 */
+function rowHeadHtml(li,region,catLabel,subText){
+  var main=en()?li.en:li.cn;
+  return '<button class="srow-head" data-act="school" data-region="'+region+'" data-level="ug" data-slug="'+esc(li.s)+'" aria-label="'+esc(main)+'">'
+    +(li.photoUrl?'<img class="srow-thumb" src="'+esc(li.photoUrl)+'" alt="" loading="lazy">':'')
+    +'<span style="flex:1;min-width:0;"><span style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><span class="srow-name font-brush">'+esc(main)+'</span>'+(catLabel?'<span class="srow-cat">'+esc(catLabel)+'</span>':'')+'</span>'
+    +'<span class="srow-sub" style="display:block;">'+esc(subText)+'</span></span></button>';
+}
+function rowStatsHtml(cells,cols){
+  return '<div class="srow-stats" style="grid-template-columns:repeat('+cols+',1fr);">'+cells.map(function(c){
+    return '<div><div class="v tnum">'+c[0]+'</div><div class="l">'+c[1]+'</div></div>';
+  }).join("")+'</div>';
+}
+function rowPct(r){ return r==null?L("暂无","No data"):(Math.round(r*1000)/10)+"%"; }
+function rowMoney(n){ return n==null?L("暂无","No data available"):"$"+Number(n).toLocaleString("en-US"); }
+/* 本科名单行（定稿 SchoolCard/CaSchoolCard/UkSchoolCard/AuSchoolCard/
+   JpSchoolCard/EuSchoolCard 逐值，2026-12-03 定稿纠正轮）：面板内行、
+   行间分隔线；数值只放短值（学费经 shortTuitionText 提炼、授课语言经
+   euLangTagText/jpEngTagText 提炼），长文只在详情页（A9/A14/A21）。 */
+function ugCardHtml(u){
+  var li=u, region=S.region, sub=en()?li.cn:li.en, teachRaw=pick(li.teachCn,li.teachEn);
+  if(region==="us"){
+    return '<article class="srow">'+rowHeadHtml(li,"us",L(li.cat,US_CAT_EN[li.cat]||li.cat),sub+" · "+li.city+", "+li.st+" · "+(li.own===1?L("公立","Public"):L("私立","Private")))
+      +rowStatsHtml([[rowPct(li.ar),L("录取率","Admission rate")],[rowMoney(li.tout),L("学费/年（州外）","Tuition/yr (out-of-state)")],[(li.sLo&&li.sHi)?li.sLo+"–"+li.sHi:L("暂无","No data"),L("SAT 中间50%","SAT middle 50%")]],3)
+      +rowKeysHtml("us",li.s)+'</article>';
+  }
+  if(region==="ca"){
+    var badge=li.lang==="fr"?'<span style="display:inline-flex;align-items:center;border-radius:999px;background:var(--gold);color:#fff;padding:4px 12px;font-size:12px;font-weight:700;">'+L("法语授课","French-taught")+'</span>'
+      :li.lang==="bilingual"?'<span style="display:inline-flex;align-items:center;border-radius:999px;background:var(--gold);color:#fff;padding:4px 12px;font-size:12px;font-weight:700;">'+L("英法双语 · 可全英文就读","Bilingual · English stream available")+'</span>':"";
+    return '<article class="srow">'+rowHeadHtml(li,"ca",li.tier==="famous"?L("知名大学","Leading Universities"):L("其他大学","Other Universities"),sub+" · "+li.city+"， "+(li.prov||""))
+      +rowStatsHtml([[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("国际生学费（加元 CAD）","International tuition (CAD)")]],1)
+      +(badge?'<div style="margin-top:8px;">'+badge+'</div>':"")
+      +rowKeysHtml("ca",li.s)+'</article>';
+  }
+  if(region==="uk"){
+    return '<article class="srow">'+rowHeadHtml(li,"uk",li.tier==="g5"?L("顶尖名校","Top Universities"):li.tier==="russell"?L("罗素集团","Russell Group"):L("其他大学","Other Universities"),sub+" · "+li.city+" · "+ukRegLabel(li.reg))
+      +rowStatsHtml([[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("国际生学费（英镑 GBP）","International tuition (GBP)")]],1)
+      +rowKeysHtml("uk",li.s)+'</article>';
+  }
+  if(region==="au"){
+    return '<article class="srow">'+rowHeadHtml(li,"au",li.tier==="go8"?L("八大名校","Group of Eight"):L("其他大学","Other Universities"),sub+" · "+li.city)
+      +rowStatsHtml([[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("国际生学费（澳元 AUD）","International tuition (AUD)")]],1)
+      +rowKeysHtml("au",li.s)+'</article>';
+  }
+  if(region==="jp"){
+    var engTag=teachRaw?jpEngTagText(teachRaw,en()):"";
+    var cellsJ=[[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("学费","Tuition")]];
+    if(engTag) cellsJ.push([esc(engTag),L("英语授课项目","English-taught programmes")]);
+    return '<article class="srow">'+rowHeadHtml(li,"jp",jpGroupLabel(li.grp),sub+" · "+(li.jp||"")+" · "+li.city+" · "+jpRegionLabel(li.area))
+      +rowStatsHtml(cellsJ,cellsJ.length)
+      +rowKeysHtml("jp",li.s)+'</article>';
+  }
+  /* eu */
+  var langTag=teachRaw?euLangTagText(teachRaw,en()):"";
+  var cellsE=[[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("学费","Tuition")]];
+  if(langTag) cellsE.push([esc(langTag),L("授课语言","Teaching language")]);
+  return '<article class="srow">'+rowHeadHtml(li,"eu",euCountryLabel(li.country),sub+" · "+li.city)
+    +rowStatsHtml(cellsE,cellsE.length)
+    +rowKeysHtml("eu",li.s)+'</article>';
+}
+/* 研究生按学校找名单行（定稿 GradSchoolsView 逐值，2026-12-03 定稿纠
+   正轮 A18）：面板内整行按钮、无收藏键；左校名＋副行、右数据块（在读
+   总数 16px 粗右对齐＋国际生占比 14px 次级——轻索引无年份字段，年份
+   略，见断点文件登记）、名下计数胶囊。 */
 function gradSchoolCardHtml(li){
   var place=li.city;
   if(S.region==="us"&&li.st) place+=" · "+li.st;
@@ -1332,77 +1850,156 @@ function gradSchoolCardHtml(li){
   var caps="";
   if(li.ap>0) caps='<span class="capsule">'+L("全部项目 ","")+'<b>'+li.ap+'</b>'+L(" 个 · 热门详解 "," programs in total · ")+'<b>'+(li.fp||0)+'</b>'+L(" 个"," featured in detail")+'</span>';
   else if(li.fp>0) caps='<span class="capsule">'+L("热门详解 ","Featured in detail ")+'<b>'+li.fp+'</b>'+(en()?"":" 个")+'</span>';
-  var extra="";
-  if(S.region==="us"&&li.tot!=null) extra='<p class="small dim" style="margin:6px 0 0;">'+L("研究生在读 ","Graduate enrollment ")+fmtN(li.tot)+(li.intl!=null?L(" · 国际研究生 "," · international ")+fmtN(li.intl):"")+'</p>';
-  return '<div class="scard" data-act="school" data-region="'+S.region+'" data-level="grad" data-slug="'+li.s+'">'+favStarHtml(S.region,"grad",li.s)+nameBlock(li,S.region,"grad")+
-    '<p class="small dim" style="margin:0;">'+esc(place)+'</p>'+(caps?'<div style="margin-top:8px;">'+caps+'</div>':"")+extra+'</div>';
+  var stats="";
+  if(S.region==="us"&&li.tot!=null){
+    stats='<span class="grow-stats"><span class="v tnum" style="display:block;">'+L("研究生在读 ","Grad students ")+fmtN(li.tot)+'</span>'
+      +(li.intl!=null?'<span class="l tnum" style="display:block;">'+L("国际生 ","Intl. ")+(li.tot?(li.intl/li.tot*100).toFixed(1):"—")+'%</span>':'')+'</span>';
+  }
+  var main=en()?li.en:li.cn, sub=en()?li.cn:li.en;
+  return '<button class="grow-row" data-act="school" data-region="'+S.region+'" data-level="grad" data-slug="'+esc(li.s)+'" aria-label="'+esc(main)+'">'
+    +'<span style="flex:1;min-width:0;"><span class="srow-name font-brush" style="display:block;">'+esc(main)+'</span>'
+    +'<span class="srow-sub" style="display:block;font-size:14px;">'+esc(sub)+' · '+esc(place)+'</span>'
+    +(caps?'<span style="display:block;margin-top:8px;">'+caps+'</span>':'')+'</span>'+stats+'</button>';
 }
 /* ================= schools tab ================= */
+/* 选校页标题与引言（定稿各地区页逐值，2026-12-03 定稿纠正轮 A15）：
+   计数与构成写进页首引言，名单上方不再单独一行计数。 */
+function schoolsTitleHtml(){
+  var r=REGIONS.find(function(x){return x.key===S.region;});
+  var t=S.region==="us"?L("选校","Schools"):L("选校 · "+r.zh,"Schools · "+r.en);
+  return '<h1 class="page-h1 font-brush">'+t+'</h1>';
+}
+function schoolsIntroHtml(){
+  var list=lightList(S.region,"ug"), n=list.length;
+  function cnt(fn){ return list.filter(fn).length; }
+  if(S.region==="us") return '<p class="page-intro">'+L("共 "+n+" 所学校，搜索、分类筛选与排序都在下面这张卡片里，点学校卡片进详情页。",n+" schools in total. Search, category filters and sorting are all in the card below — tap a school card to open its detail page.")+'</p>';
+  if(S.region==="ca") return '<p class="page-intro">'+L("共 "+n+" 所学校：知名大学（U15）"+cnt(function(li){return li.tier==="famous";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="famous";})+" 所，可按省份筛选，点学校卡片进详情页。",n+" universities in total: "+cnt(function(li){return li.tier==="famous";})+" Leading Universities (U15) and "+cnt(function(li){return li.tier!=="famous";})+" Other Universities, with a province filter. Tap a school card to open its detail page.")+'</p>';
+  if(S.region==="uk") return '<p class="page-intro">'+L("共 "+n+" 所学校：顶尖名校（G5）"+cnt(function(li){return li.tier==="g5";})+" 所、罗素集团 "+cnt(function(li){return li.tier==="russell";})+" 所、其他大学 "+cnt(function(li){return li.tier==="other";})+" 所，可按地区筛选，点学校卡片进详情页。",n+" universities in total: "+cnt(function(li){return li.tier==="g5";})+" Top Universities (G5), "+cnt(function(li){return li.tier==="russell";})+" Russell Group, and "+cnt(function(li){return li.tier==="other";})+" Other Universities, with a region filter. Tap a school card to open its detail page.")+'</p>';
+  if(S.region==="au") return '<p class="page-intro">'+L("共 "+n+" 所学校：八大名校 "+cnt(function(li){return li.tier==="go8";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="go8";})+" 所，可按州/领地筛选，点学校卡片进详情页。",n+" universities in total: "+cnt(function(li){return li.tier==="go8";})+" Group of Eight and "+cnt(function(li){return li.tier!=="go8";})+" Other Universities, with a state/territory filter. Tap a school card to open its detail page.")+'</p>';
+  if(S.region==="jp") return '<p class="page-intro">'+L("共 "+n+" 所学校：旧帝大 "+cnt(function(li){return li.grp==="imperial";})+"、其他国立大学 "+cnt(function(li){return li.grp==="national";})+"、私立名校 "+cnt(function(li){return li.grp==="private";})+"，可按分组与地区筛选，点学校卡片进详情页。",n+" universities in total — "+cnt(function(li){return li.grp==="imperial";})+" former imperial universities, "+cnt(function(li){return li.grp==="national";})+" other national universities, "+cnt(function(li){return li.grp==="private";})+" private universities — filterable by group and region. Tap a school card to open its detail page.")+'</p>';
+  var byC=function(k){ return cnt(function(li){return li.country===k;}); };
+  return '<p class="page-intro">'+L("共 "+n+" 所学校：德国 "+byC("de")+"、荷兰 "+byC("nl")+"、法国 "+byC("fr")+"、爱尔兰 "+byC("ie")+"、瑞士 "+byC("ch")+"，可按国家筛选，点学校卡片进详情页。",n+" universities in total — Germany "+byC("de")+", Netherlands "+byC("nl")+", France "+byC("fr")+", Ireland "+byC("ie")+", Switzerland "+byC("ch")+" — filterable by country. Tap a school card to open its detail page.")+'</p>';
+}
+/* 研究生入口三张大卡（定稿 GradHome 逐值，2026-12-03 定稿纠正轮 A17）：
+   .neu-card 大卡＋标题行右端「点击进入」深档键＋说明行；数字取本地区
+   当前实数。商店版三入口同页切换，当前入口卡呈压印态标示所在（定稿
+   为分页面、无此态，属同页结构适配，登记于断点文件）。 */
+function gradEntryCardsHtml(){
+  var tt=gradAllTotals(S.region);
+  var fl=lightList(S.region,"grad");
+  var fS=fl.filter(function(li){return (li.fp||0)>0;}).length;
+  var fT=fl.reduce(function(a,li){return a+(li.fp||0);},0);
+  var discN=(window.DISCIPLINES||[]).length||26;
+  var cards=[
+    {k:"school",t:L("按学校找学校","Find schools"),d:L("已收录研究生数据的 "+tt.schools+" 所学校、共 "+fmtN(tt.total)+" 个项目，按学校浏览，点学校名进学校页。",tt.schools+" schools with graduate data collected so far, "+fmtN(tt.total)+" programs in total — browse by school and tap a school name for its page.")},
+    {k:"major",t:L("按专业找项目","Find programs by major"),d:L("输入专业名，一次看全哪些学校开设这个专业——数据来自 "+tt.schools+" 所学校全部 "+fmtN(tt.total)+" 个研究生项目的完整名单。","Type a major name to see every school that offers it — data covers the full list of all "+fmtN(tt.total)+" graduate programs at "+tt.schools+" schools.")},
+    {k:"featured",t:L("热门项目详解","Featured programs in detail"),d:L(fS+" 所学校的 "+fmtN(fT)+" 个热门项目逐个详解：申请要求、语言门槛、学费与截止日期都按项目官网核对。",fmtN(fT)+" featured programs at "+fS+" schools, each in detail — requirements, language thresholds, tuition and deadlines, all checked against official program pages.")}
+  ];
+  return '<h2 class="font-brush" style="font-size:20px;margin:22px 0 0;">'+L("找研究生项目","Find graduate programs")+'</h2>'
+    +cards.map(function(c){
+      return '<button class="grad-entry-card neu-card'+(S.gradTab===c.k?" neu-key-pressed":"")+'" data-act="gradtab" data-gtab="'+c.k+'" aria-pressed="'+(S.gradTab===c.k)+'">'
+        +'<span style="display:flex;align-items:center;justify-content:space-between;gap:12px;"><span class="font-brush" style="font-size:20px;">'+c.t+'</span>'
+        +'<span class="neu-key-deep font-brush" style="display:inline-flex;align-items:center;min-height:44px;border-radius:12px;padding:0 20px;font-size:16px;">'+L("点击进入","Enter")+'</span></span>'
+        +'<span class="small dim" style="display:block;margin-top:8px;line-height:1.55;">'+c.d+'</span></button>';
+    }).join("");
+}
 function schoolsHtml(){
   var h='<div class="relief-scope"><div class="wrap"><div style="padding-top:16px;">'+pageSwitchersHtml()+'</div>';
   if(!regionAvailable(S.region,S.level)){
     h+='<div class="notice" style="margin-top:18px;text-align:center;padding:30px 16px;">'+L("即将上线，敬请期待","Coming soon — stay tuned.")+'</div></div></div>';
     return h;
   }
-  if(S.region==="jp"&&S.level==="ug"){
-    h+='<div style="margin-top:18px;">'+jpFrameworkHtml()+'</div>';
-  }
+  h+=schoolsTitleHtml();
   if(S.level==="grad"){
-    h+='<div class="selgroup">'+grpLabelHtml("研究生入口","Graduate entry points")+'<div class="seg" role="tablist">'+
-      '<button data-act="gradtab" data-gtab="school" class="'+(S.gradTab==="school"?"on":"")+'">'+L("按学校找","By School")+'</button>'+
-      '<button data-act="gradtab" data-gtab="major" class="'+(S.gradTab==="major"?"on":"")+'">'+L("按专业找","By Major")+'</button>'+
-      '<button data-act="gradtab" data-gtab="featured" class="'+(S.gradTab==="featured"?"on":"")+'">'+L("热门项目推荐","Featured Programs")+'</button></div></div>';
+    h+=gradEntryCardsHtml();
     h+='<div id="gradzone"></div></div></div>';
     return h;
   }
-  var qk=S.region+":ug", q=S.q[qk]||"";
-  h+='<div style="margin-top:16px;">'+searchBarHtml("q-"+qk,q,
-    S.region==="us"?L("输入学校名，如：哈佛 / Harvard","School name, e.g. Harvard")
-    :L("输入学校名","School name"))+'</div>';
-  h+=filterRowHtml();
+  h+=schoolsIntroHtml();
+  if(S.region==="jp"){
+    h+='<div style="margin-top:20px;">'+jpFrameworkHtml()+'</div>';
+  }
+  h+=searchPanelHtml();
   h+='<div id="listzone"></div></div></div>';
   return h;
 }
-function filterRowHtml(){
-  /* §22：分类胶囊组带组标题（加大加粗提亮的共用 grp-label），与国家/学段组拉开间距 */
-  var lab=S.region==="us"?["分类","Category"]
-    :S.region==="eu"?["国家","Country"]
-    :S.region==="jp"?["地区","Region"]
-    :S.region==="uk"?["地区","Region"]
-    :S.region==="ca"?["省份","Province"]
-    :["州 / 领地","State / Territory"];
-  var h='<div class="selgroup">'+grpLabelHtml(lab[0],lab[1]);
+/* 搜索实时提示行（定稿 SearchBox 逐值）：有词时报命中数、无词时给
+   输入指引；renderListZone 每次重算后同步刷新（#searchhint）。 */
+function searchHintText(count){
+  var q=(S.q[S.region+":ug"]||"").trim();
+  if(q) return L("找到 "+count+" 所符合「"+q+"」的学校，结果就在下方列表。","Found "+count+" schools matching “"+q+"” — see the list below.");
+  return L("输入中文或英文校名即可筛选下方列表。","Type a Chinese or English school name to filter the list below.");
+}
+/* 搜索＋筛选大面板（定稿各地区页逐值，2026-12-03 定稿纠正轮 A3/A5/
+   A6/A7/A20/A25）：一张 .neu-panel——「搜索学校」标题＋搜索框＋实时
+   提示行＋各筛选组（组间分隔线），排序为面板内浮雕面 select、定稿
+   3 选项、默认录取率序。加拿大补回板块（分类）组（A20）、日本补回
+   分组组、英/澳补回分类组（定稿同构）。 */
+function filterGroupHtml(labelCn,labelEn,chips){
+  return '<div class="selgroup2">'+grpLabelHtml(labelCn,labelEn)+'<div class="chips">'+chips+'</div></div>';
+}
+function areaChipsHtml(field,labelOf){
+  var vals=[], seen={};
+  lightList(S.region,"ug").forEach(function(li){var v=li[field]; if(v&&!seen[v]){seen[v]=1;vals.push(v);}});
+  if(S.region==="au"){ var ord=["nsw","vic","qld","wa","sa","act","tas"]; vals.sort(function(a,b){var ia=ord.indexOf(a),ib=ord.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);}); }
+  var cur=S.filt[S.region+":ug"]||"全部";
+  return chipBtn("filter",'data-kind="area" data-val="全部"',L("全部","All"),cur==="全部")
+    + vals.map(function(v){return chipBtn("filter",'data-kind="area" data-val="'+esc(v)+'"',esc(labelOf(v)),cur===v);}).join("");
+}
+function searchPanelHtml(){
+  var qk=S.region+":ug", q=S.q[qk]||"";
+  var h='<section class="neu-panel search-panel"><h2 class="font-brush" style="font-size:20px;margin:0 0 6px;">'+L("搜索学校","Search schools")+'</h2>'
+    + searchBarHtml("q-"+qk,q,L("输入学校名","School name"))
+    + '<p id="searchhint" class="small dim" style="margin:8px 0 0;">'+esc(searchHintText(lightList(S.region,"ug").length))+'</p>';
   if(S.region==="us"){
     var cur=S.filt["us:ug"]||"全部";
-    h+='<div class="chips">'+US_CATS.map(function(c){
-      return '<button class="chip'+(cur===c?" on":"")+'" data-act="filter" data-kind="cat" data-val="'+esc(c)+'">'+L(c,US_CAT_EN[c]||c)+'</button>';
-    }).join("")+'</div>';
-    var srt=S.sort["us:ug"]||"def";
-    h+='<div style="margin-top:10px;display:flex;align-items:center;gap:8px;"><label class="small dim" for="sortsel">'+L("排序","Sort")+'</label><select class="sortsel" id="sortsel" data-bind="sort">'+
-      '<option value="def"'+(srt==="def"?" selected":"")+'>'+L("默认顺序","Default order")+'</option>'+
-      '<option value="arAsc"'+(srt==="arAsc"?" selected":"")+'>'+L("录取率从低到高","Admission rate: low to high")+'</option>'+
-      '<option value="arDesc"'+(srt==="arDesc"?" selected":"")+'>'+L("录取率从高到低","Admission rate: high to low")+'</option>'+
-      '<option value="tuiAsc"'+(srt==="tuiAsc"?" selected":"")+'>'+L("学费从低到高","Tuition: low to high")+'</option>'+
-      '<option value="tuiDesc"'+(srt==="tuiDesc"?" selected":"")+'>'+L("学费从高到低","Tuition: high to low")+'</option></select></div>';
+    h+=filterGroupHtml("分类","Category",US_CATS.map(function(c){
+      return chipBtn("filter",'data-kind="cat" data-val="'+esc(c)+'"',L(c,US_CAT_EN[c]||c),cur===c);
+    }).join(""));
+    var srt=S.sort["us:ug"]; if(srt!=="tuiAsc"&&srt!=="tuiDesc") srt="arAsc";
+    /* 排序行（定稿逐值）：标签独占一行、select 全宽在其下；选项文案照定稿。 */
+    h+='<div class="selgroup2"><span style="font-size:14px;font-weight:500;color:var(--dim);">'+L("列表排序：","Sort:")+'</span>'
+      +'<select class="sortsel font-brush" data-bind="sort" aria-label="'+L("排序方式","Sort order")+'" style="display:block;width:100%;margin-top:8px;">'
+      +'<option value="arAsc"'+(srt==="arAsc"?" selected":"")+'>'+L("按录取率（最难进在前）","By admission rate (hardest first)")+'</option>'
+      +'<option value="tuiAsc"'+(srt==="tuiAsc"?" selected":"")+'>'+L("按学费（从低到高）","By tuition (low to high)")+'</option>'
+      +'<option value="tuiDesc"'+(srt==="tuiDesc"?" selected":"")+'>'+L("按学费（从高到低）","By tuition (high to low)")+'</option></select></div>';
+  } else if(S.region==="ca"){
+    var curT=S.filt["ca:tier"]||"all";
+    h+=filterGroupHtml("分类","Category",
+      chipBtn("filter",'data-kind="tier" data-val="all"',L("全部","All"),curT==="all")
+      +chipBtn("filter",'data-kind="tier" data-val="famous"',L("知名大学","Leading Universities"),curT==="famous")
+      +chipBtn("filter",'data-kind="tier" data-val="other"',L("其他大学","Other Universities"),curT==="other"));
+    h+=filterGroupHtml("省份","Province",areaChipsHtml("prov",function(v){return v;}));
+  } else if(S.region==="uk"){
+    var curU=S.filt["uk:tier"]||"all";
+    h+=filterGroupHtml("分类","Category",
+      chipBtn("filter",'data-kind="tier" data-val="all"',L("全部","All"),curU==="all")
+      +chipBtn("filter",'data-kind="tier" data-val="g5"',L("顶尖名校","Top Universities"),curU==="g5")
+      +chipBtn("filter",'data-kind="tier" data-val="russell"',L("罗素集团","Russell Group"),curU==="russell")
+      +chipBtn("filter",'data-kind="tier" data-val="other"',L("其他大学","Other Universities"),curU==="other"));
+    h+=filterGroupHtml("地区","Region",areaChipsHtml("reg",ukRegLabel));
+  } else if(S.region==="au"){
+    var curA=S.filt["au:tier"]||"all";
+    h+=filterGroupHtml("分类","Category",
+      chipBtn("filter",'data-kind="tier" data-val="all"',L("全部","All"),curA==="all")
+      +chipBtn("filter",'data-kind="tier" data-val="go8"',L("八大名校","Group of Eight"),curA==="go8")
+      +chipBtn("filter",'data-kind="tier" data-val="other"',L("其他大学","Other Universities"),curA==="other"));
+    h+=filterGroupHtml("州 / 领地","State / Territory",areaChipsHtml("st",auStateLabel));
+  } else if(S.region==="jp"){
+    var curG=S.filt["jp:grp"]||"all";
+    h+=filterGroupHtml("分组","Group",
+      chipBtn("filter",'data-kind="grp" data-val="all"',L("全部","All"),curG==="all")
+      + JP_GROUPS.map(function(g){return chipBtn("filter",'data-kind="grp" data-val="'+g.key+'"',L(g.zh,g.en),curG===g.key);}).join(""));
+    h+=filterGroupHtml("地区","Region",
+      chipBtn("filter",'data-kind="area" data-val="全部"',L("全部","All"),(S.filt["jp:ug"]||"全部")==="全部")
+      + JP_REGIONS.map(function(r){return chipBtn("filter",'data-kind="area" data-val="'+r.key+'"',L(r.zh,r.en),(S.filt["jp:ug"]||"全部")===r.key);}).join(""));
   } else if(S.region==="eu"){
     var curC=S.filt["eu:ug"]||"全部";
-    h+='<div class="chips"><button class="chip'+(curC==="全部"?" on":"")+'" data-act="filter" data-kind="area" data-val="全部">'+L("全部","All")+'</button>'+
-      EU_COUNTRIES.map(function(c){return '<button class="chip'+(curC===c.key?" on":"")+'" data-act="filter" data-kind="area" data-val="'+c.key+'">'+L(c.zh,c.en)+' · '+c.count+'</button>';}).join("")+'</div>';
-  } else if(S.region==="jp"){
-    var curJ=S.filt["jp:ug"]||"全部";
-    h+='<div class="chips"><button class="chip'+(curJ==="全部"?" on":"")+'" data-act="filter" data-kind="area" data-val="全部">'+L("全部","All")+'</button>'+
-      JP_REGIONS.map(function(r){var n=lightList("jp","ug").filter(function(li){return li.area===r.key;}).length;return '<button class="chip'+(curJ===r.key?" on":"")+'" data-act="filter" data-kind="area" data-val="'+r.key+'">'+L(r.zh,r.en)+' · '+n+'</button>';}).join("")+'</div>';
-  } else {
-    var field=S.region==="ca"?"prov":S.region==="uk"?"reg":"st";
-    var vals=[], seen={};
-    lightList(S.region,"ug").forEach(function(li){var v=li[field]; if(v&&!seen[v]){seen[v]=1;vals.push(v);}});
-    if(S.region==="au"){ var ord=["nsw","vic","qld","wa","sa","act","tas"]; vals.sort(function(a,b){var ia=ord.indexOf(a),ib=ord.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);}); }
-    var curF=S.filt[S.region+":ug"]||"全部";
-    var lab=function(v){return S.region==="uk"?ukRegLabel(v):S.region==="au"?auStateLabel(v):v;};
-    h+='<div class="chips"><button class="chip'+(curF==="全部"?" on":"")+'" data-act="filter" data-kind="area" data-val="全部">'+L("全部","All")+'</button>'+
-      vals.map(function(v){return '<button class="chip'+(curF===v?" on":"")+'" data-act="filter" data-kind="area" data-val="'+esc(v)+'">'+esc(lab(v))+'</button>';}).join("")+'</div>';
+    h+=filterGroupHtml("欧洲国家","European countries",
+      chipBtn("filter",'data-kind="area" data-val="全部"',L("全部","All"),curC==="全部")
+      + EU_COUNTRIES.map(function(c){return chipBtn("filter",'data-kind="area" data-val="'+c.key+'"',L(c.zh,c.en),curC===c.key);}).join(""));
   }
-  h+='</div>';
+  h+='</section>';
   return h;
 }
 function countLineHtml(n){
@@ -1420,9 +2017,9 @@ function renderListZone(){
   if(S.region==="us"){
     var cat=S.filt["us:ug"]||"全部";
     if(cat!=="全部") list=list.filter(function(u){return (u.cats||"").split(",").indexOf(cat)!==-1;});
-    var srt=S.sort["us:ug"]||"def";
+    /* 排序（定稿纠正轮 A7）：默认录取率序；旧存值 def/arDesc 归一到 arAsc。 */
+    var srt=S.sort["us:ug"]; if(srt!=="tuiAsc"&&srt!=="tuiDesc") srt="arAsc";
     if(srt==="arAsc") list=list.slice().sort(function(a,b){return (a.ar==null?9:a.ar)-(b.ar==null?9:b.ar);});
-    if(srt==="arDesc") list=list.slice().sort(function(a,b){return (b.ar==null?-1:b.ar)-(a.ar==null?-1:a.ar);});
     if(srt==="tuiAsc") list=list.slice().sort(function(a,b){return (a.tout||9e9)-(b.tout||9e9);});
     if(srt==="tuiDesc") list=list.slice().sort(function(a,b){return (b.tout||0)-(a.tout||0);});
   } else {
@@ -1431,19 +2028,32 @@ function renderListZone(){
     if(f!=="全部") list=list.filter(function(li){return li[field]===f;});
     var tier=S.filt[S.region+":tier"];
     if(tier) list=list.filter(function(li){return li.tier===tier;});
+    var grp=S.filt["jp:grp"];
+    if(S.region==="jp"&&grp&&grp!=="all") list=list.filter(function(li){return li.grp===grp;});
   }
+  /* 搜索提示行同步（定稿 SearchBox 实时提示，纠正轮 A5） */
+  var sh=$("searchhint"); if(sh) sh.textContent=searchHintText(list.length);
   var h="";
-  /* §22：欧洲筛到单个国家时，该国概况（原首页内容）出现在名单上方 */
+  /* §22：欧洲筛到单个国家时，该国概况（原首页内容）出现在名单上方；
+     纠正轮 A23：概况面已改 .neu-panel（.relief-scope .card 规则）。 */
   if(S.region==="eu"){
     var ef=S.filt["eu:ug"]||"全部";
     if(ef!=="全部"){
       var keepEu=S.euCountry; S.euCountry=ef; h+=euCountryOverviewHtml(); S.euCountry=keepEu;
     }
   }
-  h+=countLineHtml(list.length);
-  if(!list.length) h+='<div class="notice">'+L("没有找到符合条件的学校，换个关键词试试。","No schools match — try a different keyword.")+'</div>';
-  else { h+='<div class="cards">'; list.forEach(function(li){h+=ugCardHtml(li);}); h+='</div>'; }
-  h+='<div class="footer-note">'+L("数据截至 2026 年 11 月 27 日","Data as of 27 November 2026")+'</div>';
+  /* 名单（定稿纠正轮 A8/A12/A14）：一张 .neu-panel 内的行列；计数已
+     移到页首引言（A15），名单上方不再有计数行。 */
+  if(!list.length) h+='<p class="dim" style="padding:64px 0;text-align:center;margin:0;">'+L("没有符合条件的学校，换个关键词或筛选试试。","No schools match — try a different keyword or filter.")+'</p>';
+  else { h+='<section class="neu-panel list-panel">'; list.forEach(function(li){h+=ugCardHtml(li);}); h+='</section>'; }
+  /* 页末长说明（定稿各地区页逐值，纠正轮 A15） */
+  h+='<p class="list-note">'+(
+    S.region==="us"?L("说明：录取率、标化分数、学费为美国教育部最新发布数据（通常滞后一至两年），不是当年实时招生简章；申请前请到各校官网核对当年要求。平均净价为获得助学金后的平均实际支付，国际生获得助学金的情况与美国学生不同，仅作参考。","Note: Admission rates, test scores, and tuition are the latest figures published by the U.S. Department of Education (usually lagging one to two years), not this year's live admissions brochure; always confirm the current year's requirements on each school's official site before applying. The average net price is what students pay on average after aid; international students' aid differs from U.S. students', so treat it as a reference only.")
+    :S.region==="ca"?L("说明：加拿大大学不公布统一口径的录取率，本板块不显示录取率。学费为加元（CAD），按各校官网公布的国际生口径；录取要求逐校逐项目不同，见学校页。","Note: Canadian universities do not publish admission rates on a unified basis, so this section shows none. Tuition is in Canadian dollars (CAD), on each school's published international-student basis; entry requirements differ by school and program — see the school pages.")
+    :S.region==="uk"?L("说明：英国大学不公布统一口径的录取率，本板块不显示录取率。学费为英镑（GBP）、按课程公布；录取要求按课程公布，学校页为典型区间，具体以课程页为准。","Note: UK universities do not publish admission rates on a unified basis, so this section shows none. Tuition is in British pounds (GBP) and set per course; entry requirements are published per course — the school pages show typical ranges, and the course page governs.")
+    :S.region==="au"?L("说明：澳洲无全澳统一录取率口径，本板块不显示录取率。学费为澳元（AUD）、按课程公布；录取要求按课程公布，学校页为学校层面的典型区间或最低值，具体以课程页为准。","Note: Australia has no unified published admission rate, so this section shows none. Tuition is in Australian dollars (AUD) and set per course; entry requirements are published per course — the school pages show school-level figures, and the course page governs.")
+    :S.region==="jp"?L("说明：日本大学不公布统一口径的留学生录取率，本板块不显示录取率。录取数据只用各校留学生特别选考的官方数字（带选拔名与年份）；学费为日元、逐校按入学年份与层级标注。申请前请在学校页确认授课语言与各学部要求的 EJU 科目。","Note: no Japanese university publishes a unified admission rate for international students, so this section shows none. Admission figures come only from each school's international-student special selection (name and year stated); tuition is in yen, per school, with its entry-year and level basis — check the language of instruction and each faculty's EJU subjects on the school page before applying.")
+    :L("说明：欧洲五国均无统一录取率口径，本板块不显示录取率。授课语言逐国逐层差异很大——德国、法国、瑞士的本科多为本国语言授课——每所学校页都显著标注，先看语言再看学校。","Note: none of the five countries publishes a unified admission rate, so this section shows none. Teaching language differs sharply by country and level — German, French and Swiss bachelor's degrees are mostly taught in the local language — and is stated prominently on every school page."))+'</p>';
   zone.innerHTML=h;
 }
 </script>
@@ -1452,7 +2062,7 @@ function renderListZone(){
 /* ================= graduate zones ================= */
 function euCountryChipsHtml(){
   return '<div class="selgroup">'+grpLabelHtml("欧洲国家","Country in Europe")+'<div class="chips">'+EU_COUNTRIES.map(function(c){
-    return '<button class="chip'+(S.euCountry===c.key?" on":"")+'" data-act="eucountry" data-country="'+c.key+'">'+L(c.zh,c.en)+' · '+c.count+'</button>';
+    return chipBtn("eucountry",'data-country="'+c.key+'"',L(c.zh,c.en)+' · '+c.count,S.euCountry===c.key);
   }).join("")+'</div></div>';
 }
 function gradAllTotals(region){
@@ -1472,7 +2082,13 @@ function renderGradZone(){
         ci.zh+" "+ci.count+" 所大学，与本科板块同一批学校、同一固定顺序。欧洲大学与研究生项目都不公布录取率，本页不显示录取率。",
         ci.count+" universities in "+ci.en+" — the same schools, in the same fixed order as the undergraduate section. European universities and their graduate programs don't publish admission rates, so none is shown here.")+'</p>';
     }
-    h+='<div style="margin-top:12px;">'+searchBarHtml("q-"+qk,q,L("输入学校名","School name"))+'</div><div id="gradlist"></div>';
+    /* 搜索面板（定稿 GradSchoolsView 逐值，2026-12-03 定稿纠正轮）：
+       .neu-panel＋「搜索学校」刷体标＋搜索框＋口径说明（数字取当前实数）。 */
+    var gN=lightList(S.region,"grad").filter(function(li){return li.ap>0;}).length;
+    h+='<section class="neu-panel search-panel"><h2 class="font-brush" style="font-size:18px;margin:0 0 8px;">'+L("搜索学校","Search schools")+'</h2>'
+      + searchBarHtml("q-"+qk,q,L("输入学校名称搜索","Search by school name"))
+      + '<p class="small dim" style="margin:8px 0 0;line-height:1.55;">'+L("已收录研究生数据的学校中有研究生项目的 "+gN+" 所"+(S.region==="us"?"，按最近一年研究生在读人数排序":"")+"；没有研究生项目的学校、以及新扩充尚未收录研究生数据的学校不在此列出。","Of the schools with graduate data collected so far, "+gN+" have graduate programs"+(S.region==="us"?", sorted by latest graduate enrollment":"")+"; schools with no graduate programs — and newly added schools whose graduate data has not been collected yet — aren't listed here.")+'</p></section>'
+      + '<div id="gradlist"></div>';
     zone.innerHTML=h; renderGradList();
   } else if(S.gradTab==="major"){
     if(S.region==="eu"){
@@ -1508,9 +2124,11 @@ function renderGradList(){
   var list=lightList(S.region,"grad");
   if(S.region==="eu") list=list.filter(function(li){return li.country===S.euCountry;});
   list=list.filter(function(li){return nameMatches(li.cn,li.en,q,li.al);});
-  var h='<p class="dim" style="margin:14px 0 10px;">'+L("共 "+list.length+" 所学校，点学校卡片进详情页。",list.length+" schools — tap a card for details.")+'</p>';
-  if(!list.length) h+='<div class="notice">'+L("没有找到符合条件的学校，换个关键词试试。","No schools match — try a different keyword.")+'</div>';
-  else { h+='<div class="cards">'; list.forEach(function(li){h+=gradSchoolCardHtml(li);}); h+='</div>'; }
+  /* 定稿 GradSchoolsView：美国按最近一年研究生在读人数降序。 */
+  if(S.region==="us") list=list.slice().sort(function(a,b){return (b.tot||0)-(a.tot||0);});
+  var h='';
+  if(!list.length) h+='<section class="neu-panel list-panel" style="padding:32px 16px;text-align:center;"><p class="small dim" style="margin:0;">'+L("没有匹配的学校，或所查学校的研究生信息暂未收录。","No schools match — or the school's graduate information isn't available yet.")+'</p></section>';
+  else { h+='<section class="neu-panel list-panel">'; list.forEach(function(li){h+=gradSchoolCardHtml(li);}); h+='</section>'; }
   zone.innerHTML=h;
 }
 /* short program-type badge, same rule as the main app's ukTypeShort */
@@ -1551,10 +2169,10 @@ function renderFeatured(){
     :S.region==="eu"?L("先选学科，再横向比较"+euCountryInfo(S.euCountry).zh+"的 "+euCountryProgramCount(S.euCountry)+" 个精选研究生项目的要求、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+euCountryInfo(S.euCountry).en+"'s "+euCountryProgramCount(S.euCountry)+" featured graduate programs side by side — requirements, tuition and deadlines, all from the programs' official pages.")
     :S.region==="jp"?L("精选 50 个研究生项目（理工 25 + 商科社科 25），全部按项目官网核对：先选学科，再横向比较要求、学费与截止。注意「研究生」是非学位预备身份、不是硕士——每所学校的研究生页有专节说明。","50 featured graduate programs (25 STEM + 25 business & social sciences), each checked against the program's official site: pick a discipline, then compare requirements, tuition and deadlines. Note that a kenkyusei is a non-degree preparatory status, not a master's student — every school's graduate page has a dedicated section on it.")
     :L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 50 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare 50 featured UK graduate programs on requirements, tuition and deadlines."))+'</p>';
-  h+='<div class="chips" style="margin-bottom:14px;"><button class="chip'+(S.disc==="all"?" on":"")+'" data-act="disc" data-disc="all">'+L("全部","All")+'</button>'+
+  h+='<div class="chips" style="margin-bottom:14px;">'+chipBtn("disc",'data-disc="all"',L("全部","All"),S.disc==="all")+
     discs.map(function(d){
       var n=gd.programs.filter(function(p){return p.disc===d.key&&inScope(p);}).length;
-      return '<button class="chip'+(S.disc===d.key?" on":"")+'" data-act="disc" data-disc="'+d.key+'">'+L(d.zh,d.en)+' · '+n+'</button>';
+      return chipBtn("disc",'data-disc="'+d.key+'"',L(d.zh,d.en)+' · '+n,S.disc===d.key);
     }).join("")+'</div>';
   var list=gd.programs.filter(function(p){return (S.disc==="all"||p.disc===S.disc)&&inScope(p);});
   list.sort(function(a,b){return (b.feat-a.feat)||a.code.localeCompare(b.code,undefined,{numeric:true});});
@@ -2439,7 +3057,7 @@ function euCalcHtml(){
   if(!pinMode){
     h+='<p class="serif" style="font-size:18px;font-weight:700;margin:0;">'+L("1 · 先选国家","1 · Choose a country")+'</p>';
     h+='<div class="chips" style="margin-top:12px;">'+EU_COUNTRIES.map(function(c){
-      return '<button class="chip'+(country===c.key?" on":"")+'" data-act="eucountry" data-country="'+c.key+'">'+L(c.zh,c.en)+'</button>';
+      return chipBtn("eucountry",'data-country="'+c.key+'"',L(c.zh,c.en),country===c.key);
     }).join("")+'</div>';
   }
   if(hasNumeric){
@@ -2696,11 +3314,23 @@ function calcWrap(html){ return '<div class="relief-scope calc-scope">'+html+'</
 var viewToken=0;
 function render(){
   renderNav();
+  renderCompareBar();
   var app=$("app");
   if(S.view){
     var v=S.view, tok=++viewToken;
     app.innerHTML='<div class="loading">'+L("加载中…","Loading…")+'</div>';
     if(v.type==="checklist"){ app.innerHTML=checklistHtml(v.region,v.level,v.slug); return; }
+    if(v.type==="compare"){
+      /* 日本对比表的建校年份取详情数据 DATA.jp，未载时先补载再画（其余
+         地区字段全在本科轻索引里、同步可画）。 */
+      var cmpRegion=compareEntries().length?compareEntries()[0].region:"us";
+      if(cmpRegion==="jp"&&!DATA.jp){
+        loadData("jp").then(function(){ if(tok!==viewToken)return; app.innerHTML=compareHtml(); });
+      } else {
+        app.innerHTML=compareHtml();
+      }
+      return;
+    }
     if(v.type==="program"){
       loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(programDetailHtml(v.region,v.code)); });
     } else if(v.level==="grad"){
@@ -2745,12 +3375,14 @@ function render(){
 }
 function openSchool(region,level,slug){
   S.calcFrom=null;
+  S.compareReturn=false;
   S.fromTab=S.view?S.fromTab:(S.tab||"schools");
   S.view={type:"school",region:region,level:level,slug:slug};
   window.scrollTo(0,0); render();
 }
 function openProgram(region,code){
   S.calcFrom=null;
+  S.compareReturn=false;
   S.fromTab=S.view?S.fromTab:(S.tab||"schools");
   S.view={type:"program",region:region,code:code};
   window.scrollTo(0,0); render();
@@ -2759,17 +3391,30 @@ document.addEventListener("click",function(e){
   var el=e.target.closest?e.target.closest("[data-act]"):null;
   if(!el) return;
   var act=el.getAttribute("data-act");
-  if(act==="nav"){ S.view=null; S.calcFrom=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); window.scrollTo(0,0); render(); }
+  if(act==="nav"){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); window.scrollTo(0,0); render(); }
   else if(act==="lang"){ S.lang=el.getAttribute("data-lang"); saveUiLang(S.lang); render(); }
   else if(act==="region"){ if(S.thrPinRegion&&el.getAttribute("data-region")!==S.thrPinRegion) clearThrPin(); S.region=el.getAttribute("data-region"); S.est=null; noteLastVisit(); render(); }
   else if(act==="level"){ if(el.getAttribute("data-level")!=="ug") clearThrPin(); S.level=el.getAttribute("data-level"); S.est=null; noteLastVisit(); render(); }
   else if(act==="goregion"){ S.region=el.getAttribute("data-region"); S.view=null; S.tab="schools"; noteLastVisit(); window.scrollTo(0,0); render(); }
   else if(act==="lastvisit"){ var lv=lastVisit(); if(lv){ S.region=lv.region; S.level=lv.level; } S.view=null; S.tab="schools"; window.scrollTo(0,0); render(); }
   else if(act==="fav"){ toggleFav(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
+  else if(act==="compare"){
+    var cmpRes=(window.CM&&CM.toggleCompare)?CM.toggleCompare(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")):null;
+    if(cmpRes&&cmpRes.reason==="region") showCompareNotice();
+    render();
+  }
+  else if(act==="cmpopen"){ openCompare(); }
+  else if(act==="cmpclose"){ closeCompare(); }
+  else if(act==="cmpclear"){ if(window.CM&&CM.clearCompare) CM.clearCompare(); closeCompare(); }
+  else if(act==="cmpschool"){ openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); S.compareReturn=true; }
   else if(act==="school"){ openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
   else if(act==="program"){ openProgram(el.getAttribute("data-region"),el.getAttribute("data-code")); }
   else if(act==="back"){
-    if(!S.view&&S.tab==="calc"&&S.calcFrom){
+    if(S.compareReturn){
+      /* 从对比表点进的详情：返回重开对比页（定稿 compareReturnRef 口径） */
+      S.compareReturn=false; S.view={type:"compare"}; window.scrollTo(0,0); render();
+    }
+    else if(!S.view&&S.tab==="calc"&&S.calcFrom){
       var cf=S.calcFrom; S.calcFrom=null;
       if(cf.view){ S.view=cf.view; } else { S.tab=cf.tab||"schools"; }
       window.scrollTo(0,0); render();
@@ -2788,7 +3433,11 @@ document.addEventListener("click",function(e){
   else if(act==="tiergo"){ S.filt[S.region+":tier"]=el.getAttribute("data-tier"); S.filt[S.region+":ug"]="全部"; S.tab="schools"; S.view=null; window.scrollTo(0,0); render(); }
   else if(act==="filter"){
     var kind=el.getAttribute("data-kind"), val=el.getAttribute("data-val");
-    if(kind==="cat") S.filt["us:ug"]=val; else { S.filt[S.region+":ug"]=val; delete S.filt[S.region+":tier"]; }
+    /* 纠正轮：分类（板块）与地区/省份为两组独立筛选（定稿同构），互不清空。 */
+    if(kind==="cat") S.filt["us:ug"]=val;
+    else if(kind==="tier"){ if(val==="all") delete S.filt[S.region+":tier"]; else S.filt[S.region+":tier"]=val; }
+    else if(kind==="grp"){ S.filt["jp:grp"]=val; }
+    else { S.filt[S.region+":ug"]=val; }
     render();
   }
   else if(act==="gradtab"){ S.gradTab=el.getAttribute("data-gtab"); S.tab="schools"; S.view=null; S.region=S.region; window.scrollTo(0,0); render(); }

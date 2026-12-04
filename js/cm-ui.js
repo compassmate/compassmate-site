@@ -68,26 +68,64 @@ function widgetHintHtml() {
   return '<p class="small dim widget-hint" style="margin:10px 0 0;">' + L("这张倒计时也能放到手机桌面：需先收藏学校才有倒计时；长按主屏幕空白处 → 点「+」→ 搜索「留学罗盘」→ 添加「截止倒计时」小组件。", "This countdown can also live on your home screen: save a school first for a live countdown; long-press an empty area of the home screen → tap “+” → search “CompassMate” → add the Deadline Countdown widget.") + '</p>';
 }
 
+/* 机械数字窗（定稿 MechCountdown 逐字移植，2026-12-03 定稿纠正轮）：
+ * 每位数字一个 .neu-window 窗、窗内 0–9 长条按 transform 定位（时长按
+ * 位数：个位 550ms/十位 850ms/百位 1150ms）；天数变化时播落定动画
+ * （mech-drop、逐位延迟 0.09s）；≤7 天朱红。整段以 role="img"＋
+ * aria-label 给出完整倒计时句（窗内长条数字不进无障碍朗读）。 */
+var mechSeen = {};
+function mechCountdownHtml(days, rollKey, opts) {
+  var urgent = !opts || opts.urgent !== false;
+  var str = String(days);
+  var width = days >= 100 ? 3 : 2;
+  while (str.length < width) str = "0" + str;
+  var drop = mechSeen[rollKey] !== days;
+  mechSeen[rollKey] = days;
+  var wins = "";
+  for (var i = 0; i < str.length; i++) {
+    var d = +str[i];
+    var place = str.length - 1 - i;
+    var dur = place === 0 ? 550 : place === 1 ? 850 : 1150;
+    wins += '<span class="neu-window' + (drop ? " mech-drop" : "") + '" style="display:inline-block;height:1.5em;width:0.92em;border-radius:6px;overflow:hidden;text-align:center;' + (drop ? "animation-delay:" + (i * 0.09) + "s;" : "") + '">' +
+      '<span class="mech-reel" style="display:flex;flex-direction:column;transform:translateY(-' + (d * 1.5) + 'em);transition-duration:' + dur + 'ms;">' +
+      [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(function (n) { return '<span class="tnum" style="display:block;height:1.5em;line-height:1.5em;">' + n + '</span>'; }).join("") +
+      '</span></span>';
+  }
+  return '<span role="img" aria-label="' + esc(cmCountdown(days)) + '" class="' + (urgent && days <= 7 ? "mech-urgent" : "") + '" style="display:inline-flex;align-items:center;gap:4px;font-weight:700;font-size:30px;line-height:1;vertical-align:middle;">' + wins + '</span>';
+}
+/* 日期行（定稿 centerDateText 逐值）：年月日；只有月份时到月。 */
+var CM_EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+function cmDateText(e) {
+  if (!e) return "";
+  if (e.date) {
+    var p = e.date.split("-").map(Number);
+    return en() ? CM_EN_MONTHS[p[1] - 1] + " " + p[2] + ", " + p[0] : p[0] + "年" + p[1] + "月" + p[2] + "日";
+  }
+  if (e.month) {
+    var q = e.month.split("-").map(Number);
+    return en() ? CM_EN_MONTHS[q[1] - 1] + " " + q[0] : q[0] + "年" + q[1] + "月";
+  }
+  return e.dateText || "";
+}
+
 /* ---------------- 首页「我的申请季」卡 ----------------
  * 呈现（设计移植第一批，2026-12-03 按正式版首页卡定版）：.neu-card 浮雕
  * 面＋圆角 24px＋半圆水印（圆盘右半融进卡右缘、opacity .36、进页淡入）；
  * 标题文楷 20px；截止块按正式版分行——小标签 → 校名文楷 18px 独占行 →
- * 标签·日期行 → 倒计时行（整段天数一个 .neu-window 数字窗，临期朱红）。
- * 内容口径不动：空态文案、本版独有的清单进度（改 .neu-groove 凹槽＋金
- * 填充）与小组件提示都在；「打开申请季中心」仍为 .btn-gold 功能钮
- * （本版 §28 统一口径，verify §28 按此断言）。 */
-/* 倒计时行：整段天数装一个数字窗，文字层保持「还有 X 天」整串连续
-   （verify §2 按整串断言，不逐字拆窗）；≤1 天（中文）/≤0 天走粗体整句。 */
+ * 标签·年月日行 → 倒计时行。【2026-12-03 定稿纠正轮】倒计时改定稿逐字
+ * 机械数字窗（mechCountdownHtml）；「打开申请季中心」改定稿素浮雕键
+ * （B1，原 .btn-gold 金边与定稿不符）。 */
+/* 倒计时行：≥2 天（英文含 1 天）走逐字数字窗；其余走粗体整句（定稿同规）。 */
 function homeCountdownHtml(days) {
   if (days === null || days === undefined) return "";
   if (days <= 0 || (!en() && days === 1)) {
     return '<div style="margin-top:16px;font-size:16px;"><b class="' + (days <= 7 ? "mech-urgent" : "") + '">' + esc(cmCountdown(days)) + '</b></div>';
   }
-  var win = '<span class="neu-window mech-digit' + (days <= 7 ? " mech-urgent" : "") + '" style="font-size:30px;vertical-align:middle;">' + days + '</span>';
+  var cd = mechCountdownHtml(days, "home");
   var inner = en()
-    ? win + ' ' + (days === 1 ? "day left" : "days left")
-    : "还有 " + win + " 天";
-  return '<div style="margin-top:16px;font-size:16px;">' + inner + '</div>';
+    ? cd + ' <span>' + (days === 1 ? "day left" : "days left") + '</span>'
+    : '<span>还有</span> ' + cd + ' <span>天</span>';
+  return '<div style="margin-top:16px;font-size:16px;display:flex;align-items:center;gap:8px;">' + inner + '</div>';
 }
 function seasonCardHtml() {
   if (!window.CMX || !CMX.ready) return "";
@@ -97,14 +135,14 @@ function seasonCardHtml() {
   h += '<div style="position:relative;">';
   h += '<h2 class="font-brush" style="font-size:20px;letter-spacing:.04em;margin:0;">' + L("我的申请季", "My Application Season") + '</h2>';
   if (s.empty) {
-    h += '<p class="small dim" style="margin:6px 0 0;line-height:1.65;">' + L("收藏你心仪的学校后，这里会显示最近的申请截止倒计时，桌面小组件也会同步。", "Save schools you like and this card will show your nearest deadline countdown — the home-screen widget syncs too.") + '</p>' +
+    h += '<p class="small dim" style="margin:6px 0 0;line-height:1.65;">' + L("收藏你心仪的学校后，这里会显示最近的申请截止倒计时。", "Save schools you like and this card will show your nearest deadline countdown.") + '</p>' +
       '<button class="neu-key font-brush" data-act="nav" data-tab="schools" style="margin-top:12px;min-height:44px;border-radius:16px;padding:0 20px;letter-spacing:.05em;">' + L("去选校", "Browse schools") + '</button>';
   } else {
     if (s.nextEvent) {
       var nx = s.nextEvent;
       h += '<div style="margin-top:12px;font-size:12px;line-height:16px;letter-spacing:.08em;color:var(--dim);">' + L("最近的截止", "Nearest deadline") + '</div>' +
         '<div class="font-brush" style="margin-top:6px;font-size:18px;line-height:1.35;letter-spacing:.04em;">' + esc(en() ? nx.nameEn : nx.nameCn) + '</div>' +
-        '<div style="margin-top:4px;font-size:16px;">' + esc(en() ? nx.labelEn : nx.labelCn) + ' · ' + esc(nx.dateText) + (nx.entryTerm ? ' · ' + esc(nx.entryTerm) : "") + '</div>' +
+        '<div style="margin-top:4px;font-size:16px;">' + esc(en() ? nx.labelEn : nx.labelCn) + ' · ' + esc(cmDateText(nx)) + '</div>' +
         homeCountdownHtml(s.daysToNext);
     } else {
       h += '<p class="small dim" style="margin:8px 0 0;">' + L("收藏的学校暂无未过期的结构化截止日期。", "None of your saved schools has an upcoming structured deadline on record.") + '</p>';
@@ -112,8 +150,10 @@ function seasonCardHtml() {
     /* 申请清单总进度行与横条已删（2026-12-03 补齐 Lan 2026-11-29 定版：
        正式版当时已删、商店版漏改，本次同删）：卡面只留最近截止倒计时
        与「打开申请季中心」钮；每校自己的清单进度在申请季中心照旧，
-       清单数据与 summary 计算（checklistTotal/Done）一律不动。 */
-    h += '<div style="margin-top:24px;"><button class="btn-gold font-brush" data-act="nav" data-tab="saved" style="letter-spacing:.05em;">' + L("打开申请季中心", "Open Application Season Center") + '</button></div>';
+       清单数据与 summary 计算（checklistTotal/Done）一律不动。
+       【2026-12-03 定稿纠正轮 B1】钮改定稿素浮雕键（圆角 16、最小高
+       44、左右 20px），原 .btn-gold 金边废止。 */
+    h += '<div style="margin-top:24px;"><button class="neu-key font-brush" data-act="nav" data-tab="saved" style="min-height:44px;border-radius:16px;padding:0 20px;letter-spacing:.05em;">' + L("打开申请季中心", "Open Application Season Center") + '</button></div>';
   }
   /* 第 17 条：小组件提示跟着申请季卡走，引导态与倒计时态都显示 */
   return h + widgetHintHtml() + '</div></div>';
@@ -187,40 +227,125 @@ function seasonToolsHtml(region, level, slug, opts) {
   return h + '</div>';
 }
 
-/* ---------------- 收藏页 = 申请季中心（覆盖主脚本同名函数） ---------------- */
-function savedHtml() {
-  var h = '<div class="wrap"><h2 class="sec-title" style="margin-top:20px;">' + L("申请季中心", "Application Season Center") + '</h2>';
-  if (!window.CMX || !CMX.ready) {
-    return h + '<div class="notice" style="margin-top:14px;">' + L("正在载入本机收藏…", "Loading your saved schools…") + '</div></div>';
+/* ---------------- 收藏页 = 申请季中心（覆盖主脚本同名函数） ----------------
+ * 【2026-12-03 定稿纠正轮 C1/C2/C4/C5】整页按正式版 FavoritesPage 定稿
+ * 移植：.season-scope 浅浮雕全出血页（圆盘＋玻璃片页头意象以本版圆盘
+ * 图＋刷体大标题近似，正式版的玻璃片/圆盘全景头图属美术资产、不在本
+ * 轮）→ 一张 .neu-panel 衬底（圆角 28）内装地区筛选网格（定稿既有
+ * 功能，原版整组缺失、C1 补回：全部＋有收藏的地区、3 列浮雕方键、
+ * 选中压印＋右上金点）与各校 .neu-card；卡内：校名行＋收藏键、副行、
+ * 截止行（标签·年月日）、逐字机械数字窗倒计时（提醒关时压暗、朱红
+ * 只在提醒开且 ≤7 天）、提醒行（分隔线＋凹槽轨道开关、开态旋钮内
+ * 金点＋金字时机行）、清单进度（凹槽轨道＋金填充）、「打开申请清单」
+ * 素浮雕键（C4）。筛选状态存模块变量、进出详情不重置（定稿同口径）。
+ * 内容口径不动：排序（最近截止升序）、小组件提示、页脚数据日期照旧。 */
+var seasonRegionFilter = "all";
+function centerCountdownHtml(r) {
+  var days = r.days;
+  if (days === null || days === undefined) return "";
+  var on = CM.reminderOn(r.fav.region, r.fav.level, r.fav.slug);
+  if (days >= 2 || (en() && days === 1)) {
+    var cd = mechCountdownHtml(days, "c:" + r.fav.region + ":" + r.fav.slug, { urgent: on });
+    var inner = en()
+      ? cd + ' <span>' + (days === 1 ? "day left" : "days left") + '</span>'
+      : '<span>还有</span> ' + cd + ' <span>天</span>';
+    return '<div style="margin-top:12px;font-size:16px;display:flex;align-items:center;gap:8px;' + (on ? '' : 'color:var(--dim);opacity:.55;') + '">' + inner + '</div>';
   }
-  h += '<p class="small dim">' + L("收藏、清单与提醒只保存在这台设备上。学校按最近的截止日期排序，最急的在最上面。", "Saved schools, checklists and reminders live only on this device. Schools are sorted by nearest deadline, most urgent first.") + '</p>';
+  return '<div style="margin-top:12px;font-size:16px;"><b class="' + (on && days <= 7 ? "mech-urgent" : "") + '" style="' + (on ? '' : 'color:var(--dim);') + '">' + esc(cmCountdown(days)) + '</b></div>';
+}
+function seasonCenterCardHtml(r) {
+  var f = r.fav;
+  var name = en() ? f.nameEn : f.nameCn, sub = en() ? f.nameCn : f.nameEn;
+  var h = '<article class="neu-card season-card">';
+  h += '<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;"><button data-act="school" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" style="flex:1;min-width:0;text-align:left;background:none;border:none;padding:0;cursor:pointer;"><span class="font-brush" style="font-size:20px;line-height:1.35;letter-spacing:.02em;color:var(--text);">' + esc(name) + ' ›</span></button>' + favBtnHtml(f.region, f.level, f.slug) + '</div>';
+  h += '<div class="small" style="color:var(--dim);margin-top:4px;">' + esc(sub) + ' · ' + esc((en() ? REGION_EN[f.region] : REGION_ZH[f.region]) || f.region) + ' · ' + (f.level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</div>';
+  if (r.next) {
+    h += '<div style="margin-top:10px;font-size:16px;">' + esc(en() ? r.next.labelEn : r.next.labelCn) + ' · ' + esc(cmDateText(r.next)) + '</div>';
+    h += centerCountdownHtml(r);
+    var on = CM.reminderOn(f.region, f.level, f.slug);
+    h += '<div style="border-top:1px solid var(--border);margin-top:16px;padding-top:14px;">' +
+      '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">' +
+      '<span style="font-size:14px;font-weight:500;">' + L("截止提醒", "Deadline reminder") + '</span>' +
+      '<button type="button" class="neu-switch-track" role="switch" aria-checked="' + on + '" aria-label="' + L("截止提醒开关", "Deadline reminder toggle") + '" data-act="remind" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" style="position:relative;width:56px;min-height:32px;border:none;border-radius:999px;cursor:pointer;flex:none;padding:0;">' +
+      '<span class="neu-switch-knob" style="position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:999px;display:flex;align-items:center;justify-content:center;transform:translateX(' + (on ? 24 : 0) + 'px);">' +
+      '<span class="neu-lamp' + (on ? ' neu-lamp-on' : '') + '" style="width:8px;height:8px;border-radius:999px;"></span></span></button></div>' +
+      (on ? '<div class="small" style="color:var(--gold);margin-top:8px;">' + esc(remindWhenText(r.next)) + '</div>' : '') +
+      '</div>';
+    var msg = CMX.remindMsg[f.region + ":" + f.level + ":" + f.slug];
+    if (msg) h += '<p class="small" style="margin:8px 0 0;color:var(--gold);">' + esc(msg) + '</p>';
+  } else {
+    h += '<div class="small" style="color:var(--dim);margin-top:10px;">' + L("暂无未过期的结构化截止日期", "No upcoming structured deadline") + '</div>';
+  }
+  if (r.progress && r.progress.total > 0) {
+    h += '<div style="margin-top:12px;"><div class="small" style="color:var(--dim);">' + L("申请清单 " + r.progress.done + "/" + r.progress.total, "Checklist " + r.progress.done + "/" + r.progress.total) + '</div><div class="neu-groove prog-groove"><div style="width:' + Math.round(r.progress.done / r.progress.total * 100) + '%;"></div></div></div>';
+  } else {
+    h += '<div class="small" style="color:var(--dim);margin-top:12px;">' + L("尚未生成申请清单", "No checklist yet") + '</div>';
+  }
+  h += '<button class="neu-key font-brush" data-act="checklist" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" style="min-height:44px;border-radius:12px;padding:0 20px;letter-spacing:.05em;margin-top:14px;">' + L("打开申请清单", "Open checklist") + '</button>';
+  h += '</article>';
+  return h;
+}
+/* ---------------- 申请季中心对比区（2026-12-03 对比功能轮） ----------------
+ * 定稿 FavoritesPage 对比区逐值：独立 .neu-panel（圆角 28）＋标题
+ * 「学校对比（已选 N/3）」＋已选学校筹码（.neu-chip 刷体＋✕ 移除钮）＋
+ * 对比钮（.neu-key；<2 所禁用并显示「再选 1 所就能对比」）；0 所时只剩
+ * 标题（定稿同口径，空状态说明文字已按 Lan 要求删除）。筹码与计数只
+ * 算本科条目（定稿对比只有本科；storage 的 level 为存储口径
+ * 'undergrad'）。移除走 CM.toggleCompare（与名单行对比键同一开关）。 */
+function seasonCompareHtml() {
+  if (!window.CM || !CM.compareList) return "";
+  var entries = (CM.compareList() || []).filter(function (e) { return e && e.level === "undergrad"; });
+  var h = '<div class="neu-panel" style="margin-top:24px;border-radius:28px;padding:20px;">';
+  h += '<h2 class="font-brush" style="font-size:18px;letter-spacing:.04em;margin:0;">' + L("学校对比（已选 " + entries.length + "/3）", "Compare schools (" + entries.length + "/3 selected)") + '</h2>';
+  if (entries.length) {
+    h += '<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:8px;">';
+    entries.forEach(function (e) {
+      var li = lightBySlug(e.region, "ug", e.slug);
+      if (!li) return;
+      h += '<span class="neu-chip font-brush" style="display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:4px 8px 4px 12px;font-size:14px;letter-spacing:.04em;">' + esc(en() ? li.en : li.cn) +
+        '<button data-act="cmprem" data-region="' + e.region + '" data-level="ug" data-slug="' + esc(e.slug) + '" aria-label="' + esc(L("从对比中移除" + li.cn, "Remove " + li.en + " from compare")) + '" style="background:none;border:none;padding:0 4px;min-height:0;color:var(--dim);cursor:pointer;">✕</button></span>';
+    });
+    h += '</div>';
+    var dis = entries.length < 2;
+    h += '<button class="neu-key font-brush" data-act="cmpshow"' + (dis ? ' disabled' : '') + ' style="min-height:44px;border-radius:12px;padding:0 24px;letter-spacing:.05em;margin-top:12px;' + (dis ? 'opacity:.5;' : '') + '">' +
+      (dis ? L("再选 1 所就能对比", "Pick 1 more to compare") : L("对比这 " + entries.length + " 所学校", "Compare these " + entries.length + " schools")) + '</button>';
+  }
+  return h + '</div>';
+}
+function savedHtml() {
+  var h = '<div class="season-scope"><div style="padding:0 16px;">';
+  if (!window.CMX || !CMX.ready) {
+    return h + '<div class="notice" style="margin-top:14px;">' + L("正在载入本机收藏…", "Loading your saved schools…") + '</div></div></div>';
+  }
+  h += '<div style="text-align:center;padding-top:10px;"><img src="assets/medallion-masthead.webp" alt="" style="width:72px;height:72px;">' +
+    '<h2 class="font-brush" style="font-size:27px;line-height:1.3;margin:10px 0 0;">' + L("申请季中心", "Application Season Center") + '</h2>' +
+    '<p class="small" style="color:var(--dim);margin:6px 0 0;">' + L("你收藏的学校 · 申请截止与清单进度都在这里", "Your saved schools · deadlines and checklist progress, all here") + '</p></div>';
+  h += '<p class="small" style="color:var(--dim);margin-top:14px;">' + L("收藏、清单与提醒只保存在这台设备上。学校按最近的截止日期排序，最急的在最上面。", "Saved schools, checklists and reminders live only on this device. Schools are sorted by nearest deadline, most urgent first.") + '</p>';
   var rows = CMX.seasonRows;
   /* 第 17 条：已有收藏时页顶补一行小组件提示（空状态文案原有提及保留不动） */
   if (rows.length) h += widgetHintHtml();
   if (!rows.length) {
-    h += '<div class="notice" style="margin-top:14px;">' + L("还没有收藏的学校。收藏之后，这里就是你的申请季中心：每所学校自动生成一份申请清单、显示最近的申请截止倒计时，倒计时还会同步到桌面小组件，不怕错过日期。在学校卡片或详情页点「收藏」就能加进来。", "No saved schools yet. Once you save schools, this page becomes your Application Season Center: a checklist is generated for each school, the nearest deadline countdown shows here, and the countdown syncs to the home-screen widget so you never miss a date. Tap “Save” on a school card or detail page to add it.") + '</div>' +
-      '<div style="margin-top:12px;"><button class="btn-dark" data-act="nav" data-tab="schools">' + L("去选校", "Browse schools") + '</button></div>';
+    h += '<div class="neu-panel" style="margin-top:20px;border-radius:28px;padding:20px 16px;text-align:center;">' +
+      '<p style="font-size:16px;margin:0;">' + L("还没有收藏的学校", "No saved schools yet") + '</p>' +
+      '<p class="small" style="color:var(--dim);margin:8px 0 0;line-height:1.65;">' + L("收藏之后，这里就是你的申请季中心：每所学校自动生成一份申请清单、显示最近的申请截止倒计时，倒计时还会同步到桌面小组件，不怕错过日期。在学校卡片或详情页点「收藏」就能加进来。", "Once you save schools, this page becomes your Application Season Center: a checklist is generated for each school, the nearest deadline countdown shows here, and the countdown syncs to the home-screen widget so you never miss a date. Tap “Save” on a school card or detail page to add it.") + '</p>' +
+      '<div style="margin-top:16px;"><button class="neu-key font-brush" data-act="nav" data-tab="schools" style="min-height:44px;border-radius:999px;padding:0 20px;">' + L("去选校", "Browse schools") + '</button></div></div>';
+  } else {
+    var counts = { all: rows.length };
+    rows.forEach(function (r) { counts[r.fav.region] = (counts[r.fav.region] || 0) + 1; });
+    if (!counts[seasonRegionFilter]) seasonRegionFilter = "all";
+    var keys = [{ key: "all", zh: "全部", en: "All" }].concat(REGIONS.filter(function (r) { return counts[r.key]; }).map(function (r) { return { key: r.key, zh: r.zh, en: r.en }; }));
+    h += '<section class="neu-panel season-panel"><div class="season-filter" role="group" aria-label="' + L("按国家筛选收藏学校", "Filter saved schools by country") + '">' +
+      keys.map(function (k) {
+        var on = seasonRegionFilter === k.key;
+        return '<button type="button" class="fkey neu-key font-brush' + (on ? ' neu-key-pressed' : '') + '" data-act="seasonfilter" data-val="' + k.key + '" aria-pressed="' + on + '">' + esc(en() ? k.en : k.zh) + (on ? '<span class="neu-lamp neu-lamp-on" style="position:absolute;top:7px;right:9px;width:7px;height:7px;border-radius:999px;"></span>' : '') + '</button>';
+      }).join("") + '</div>';
+    var shown = rows.filter(function (r) { return seasonRegionFilter === "all" || r.fav.region === seasonRegionFilter; });
+    if (!shown.length) h += '<p class="small" style="color:var(--dim);text-align:center;margin:16px 0 4px;">' + L("该地区暂无收藏的学校。", "No saved schools in this region yet.") + '</p>';
+    shown.forEach(function (r) { h += seasonCenterCardHtml(r); });
+    h += '</section>';
   }
-  rows.forEach(function (r, i) {
-    var f = r.fav;
-    var name = en() ? f.nameEn : f.nameCn, sub = en() ? f.nameCn : f.nameEn;
-    h += '<div class="card" style="padding:14px 16px;margin-top:12px;">';
-    h += '<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;"><button class="cardlink" data-act="school" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" style="font-weight:700;font-size:17px;">' + esc(name) + ' ›</button>' + favBtnHtml(f.region, f.level, f.slug) + '</div>';
-    h += '<div class="small dim">' + esc(sub) + ' · ' + esc((en() ? REGION_EN[f.region] : REGION_ZH[f.region]) || f.region) + ' · ' + (f.level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</div>';
-    if (r.next) {
-      h += '<div style="margin-top:8px;">' + esc(en() ? r.next.labelEn : r.next.labelCn) + ' · ' + esc(r.next.dateText) + ' · <b class="' + ((i === 0 || (r.days != null && r.days <= 7)) ? "days-red" : "") + '">' + esc(cmCountdown(r.days)) + '</b></div>';
-    } else {
-      h += '<div class="small dim" style="margin-top:8px;">' + L("暂无未过期的结构化截止日期", "No upcoming structured deadline") + '</div>';
-    }
-    if (r.progress && r.progress.total > 0) {
-      h += '<div style="margin-top:10px;"><div class="small dim" style="margin-bottom:6px;">' + L("申请清单 " + r.progress.done + "/" + r.progress.total, "Checklist " + r.progress.done + "/" + r.progress.total) + '</div>' + pbarHtml(r.progress.done, r.progress.total) + '</div>';
-    } else {
-      h += '<div class="small dim" style="margin-top:10px;">' + L("尚未生成申请清单", "No checklist yet") + '</div>';
-    }
-    h += '<div class="btn-pair"><button class="btn-gold" data-act="checklist" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '">' + L("打开申请清单", "Open checklist") + '</button></div>';
-    h += '</div>';
-  });
-  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div>';
+  h += seasonCompareHtml();
+  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div></div>';
   return h;
 }
 
@@ -233,19 +358,24 @@ function openChecklist(region, level, slug) {
   render();
 }
 function checklistHtml(region, level, slug) {
+  /* 【2026-12-03 定稿纠正轮 C7】整页进 .season-scope 浅浮雕作用域（定稿
+     清单页在 .season-light 内）：头部卡＝.neu-card 面、条目卡＝.neu-panel
+     面（.cl-items）、勾选＝圆形凹槽钮（选中黑碟白勾）、小键＝浮雕方键、
+     添加行＝凹槽输入＋素浮雕键（原金边废止）；头部进度条维持平面口径
+     （定稿 SeasonProgressBar 非凹槽变体）。结构与口径不变。 */
   var backTop = '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;"><button class="btn-back" data-act="clback">← ' + L("返回", "Back") + '</button>' + favBtnHtml(region, level, slug) + '</div>';
   var backBottom = '<div style="margin:22px 0 26px;"><button class="btn-back" data-act="clback">← ' + L("返回", "Back") + '</button></div>';
   if (!window.CM || !CM.ready) {
-    return '<div class="wrap">' + backTop + '<div class="notice" style="margin-top:16px;">' + L("清单功能正在载入…", "Checklist is loading…") + '</div>' + backBottom + '</div>';
+    return '<div class="season-scope"><div style="padding:0 16px;">' + backTop + '<div class="notice" style="margin-top:16px;">' + L("清单功能正在载入…", "Checklist is loading…") + '</div>' + backBottom + '</div></div>';
   }
   var v = CM.getChecklistView(region, level, slug);
   if (!v) {
-    return '<div class="wrap">' + backTop + '<div class="notice" style="margin-top:16px;">' + L("没有找到这所学校。", "School not found.") + '</div>' + backBottom + '</div>';
+    return '<div class="season-scope"><div style="padding:0 16px;">' + backTop + '<div class="notice" style="margin-top:16px;">' + L("没有找到这所学校。", "School not found.") + '</div>' + backBottom + '</div></div>';
   }
   var attrs = ' data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '"';
-  var h = '<div class="wrap">' + backTop;
-  h += '<h1 class="serif" style="font-size:24px;margin:16px 0 2px;">' + esc(en() ? v.nameEn : v.nameCn) + '</h1>' +
-    '<p class="dim" style="margin:0;">' + esc(en() ? v.nameCn : v.nameEn) + ' · ' + L("申请清单", "Application checklist") + ' · ' + (level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</p>';
+  var h = '<div class="season-scope"><div style="padding:0 16px;">' + backTop;
+  h += '<h1 class="font-brush" style="font-size:24px;margin:16px 0 2px;">' + esc(en() ? v.nameEn : v.nameCn) + '</h1>' +
+    '<p style="margin:0;color:var(--dim);">' + esc(en() ? v.nameCn : v.nameEn) + ' · ' + L("申请清单", "Application checklist") + ' · ' + (level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</p>';
   h += '<div class="card" style="padding:14px 16px;margin-top:14px;">';
   if (v.next) {
     h += '<div>' + esc(en() ? v.next.labelEn : v.next.labelCn) + ' · ' + esc(v.next.dateText) + ' · <b class="' + (v.days != null && v.days <= 7 ? "days-red" : "") + '">' + esc(cmCountdown(v.days)) + '</b></div>';
@@ -258,7 +388,7 @@ function checklistHtml(region, level, slug) {
     (p.total ? pbarHtml(p.done, p.total) : "") + '</div>';
   if (p.total && p.done === p.total) h += '<p style="margin:10px 0 0;color:var(--green);font-weight:700;">' + L("全部完成，祝申请顺利！", "All done — good luck with your application!") + '</p>';
   h += '</div>';
-  h += '<div class="card" style="padding:6px 16px;margin-top:14px;">';
+  h += '<div class="card cl-items" style="padding:6px 16px;margin-top:14px;">';
   if (!v.checklist.items.length) {
     h += '<p class="small dim" style="padding:10px 0;margin:0;">' + L("清单是空的，在下面添加你的第一项。", "The checklist is empty — add your first item below.") + '</p>';
   }
@@ -272,9 +402,9 @@ function checklistHtml(region, level, slug) {
       '<button class="cl-mini" data-act="cl-del"' + attrs + ' data-id="' + esc(it.id) + '">' + L("删", "Del") + '</button></div>';
   });
   h += '</div>';
-  h += '<div class="cl-add"><input id="cl-new" type="text" enterkeyhint="done" placeholder="' + L("添加一项…", "Add an item…") + '"><button class="btn-gold" data-act="cl-add"' + attrs + '>' + L("添加", "Add") + '</button></div>';
+  h += '<div class="cl-add"><input id="cl-new" type="text" enterkeyhint="done" placeholder="' + L("添加一项…", "Add an item…") + '"><button class="neu-key font-brush" data-act="cl-add"' + attrs + ' style="min-height:44px;border-radius:12px;padding:0 20px;">' + L("添加", "Add") + '</button></div>';
   h += '<p class="small dim" style="margin-top:10px;">' + L("清单按学校类型自动生成默认项，你可以自由勾选、增删、改名和排序；改动只保存在这台设备上。", "Default items are generated from the school type; check, add, rename and reorder freely — changes stay on this device.") + '</p>';
-  return h + backBottom + '</div>';
+  return h + backBottom + '</div></div>';
 }
 
 /* ---------------- 分享卡：数据组装 + 弹窗 ---------------- */
@@ -438,7 +568,7 @@ function meHtml() {
     '<button class="btn-fav" data-act="clearlocal">' + L("清空本地数据", "Clear on-device data") + '</button></div>';
   h += '<h2 class="sec-title">' + L("数据更新", "Data updates") + '</h2><div class="card" style="padding:16px;"><p style="margin:0;">' + L("数据截至 2026 年 11 月 27 日。学校数据会随版本持续更新。", "Data as of 27 November 2026. School data keeps being updated.") + '</p></div>';
   h += '<h2 class="sec-title">' + L("反馈", "Feedback") + '</h2><div class="card" style="padding:16px;"><p style="margin:0;">' + L("有意见或发现数据问题，可发邮件到 support@compassmate.cn。", "For comments or data issues, email support@compassmate.cn.") + '</p></div>';
-  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div>';
+  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div></div>';
   return h;
 }
 
@@ -452,6 +582,16 @@ document.addEventListener("click", function (e) {
     if (!window.CM || !CM.ready) return;
     var on = el.getAttribute("aria-checked") !== "true";
     CM.setReminder(region, level, slug, on);
+  } else if (act === "cmprem") {
+    /* 申请季中心对比区筹码移除（2026-12-03 对比功能轮）：与名单行对比
+       键同一开关（CM.toggleCompare 切换语义），移除后重渲染本页。 */
+    if (window.CM && CM.toggleCompare) CM.toggleCompare(region, level, slug);
+    render();
+  } else if (act === "cmpshow") {
+    if (typeof openCompare === "function") openCompare();
+  } else if (act === "seasonfilter") {
+    seasonRegionFilter = el.getAttribute("data-val") || "all";
+    render();
   } else if (act === "caladd") {
     if (!window.CM || !CM.ready) return;
     CM.addToCalendar(region, level, slug).then(function (r) {
