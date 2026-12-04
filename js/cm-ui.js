@@ -517,7 +517,7 @@ function guideRowHtml(title, text) {
   return '<div class="rowline"><div class="rl">' + esc(title) + '</div><div class="rv">' + esc(text) + '</div></div>';
 }
 function featureGuideHtml() {
-  return '<h2 class="sec-title">' + L("功能指南", "Guide") + '</h2><div class="card" style="padding:6px 16px;">' +
+  return '<h2 class="sec-title">' + L("功能指南", "Guide") + '</h2><div class="card" style="padding:16px;">' +
     guideRowHtml(L("截止提醒", "Deadline reminders"),
       L("在学校详情页的截止日期旁边打开开关，截止前 7 天上午 9:00 会收到本地通知，不怕错过申请截止。", "Switch it on next to the deadlines on a school's detail page — a local notification arrives 7 days before each deadline, at 9:00 AM.")) +
     guideRowHtml(L("申请清单", "Application checklist"),
@@ -530,31 +530,45 @@ function featureGuideHtml() {
 }
 
 /* ---------------- 「我的」页（覆盖主脚本同名函数） ---------------- */
+/* 小组件预览的倒计时（定稿 9f841dc WidgetCountdown 逐值）：中文 ≤1 天、
+   英文 ≤0 天及无天数时走整句（cmCountdown 与定稿 countdownText 同文）；
+   其余天数逐位进 .neu-window 静态数字窗，≤7 天整段朱红（.mech-urgent）。 */
+function widgetCountdownHtml(days, large) {
+  if (days === null || days === undefined || (!en() && days <= 1) || (en() && days <= 0)) {
+    return esc(cmCountdown(days));
+  }
+  var digits = String(days).split("").map(function (d) {
+    return '<span class="neu-window wp-digit">' + d + '</span>';
+  }).join("");
+  return '<span class="wp-count' + (days <= 7 ? " mech-urgent" : "") + '" style="font-size:' + (large ? 24 : 15) + 'px;gap:' + (large ? 6 : 4) + 'px;">' +
+    (en() ? "" : '<span>还有</span>') + digits +
+    '<span>' + (en() ? (days === 1 ? "day left" : "days left") : "天") + '</span></span>';
+}
 function widgetPreviewHtml() {
   var w = CMX.widget;
   var h = "";
   if (!w || (!w.next && !(w.upcoming && w.upcoming.length))) {
-    h += '<div class="widget-prev"><div style="font-weight:700;">' + L("留学罗盘 · 截止倒计时", "CompassMate · Deadline countdown") + '</div>' +
-      '<div style="margin-top:6px;color:#B2C4DB;">' + esc(en() ? w && w.emptyTextEn || "Save a school to start your countdown" : w && w.emptyTextCn || "收藏学校，开启申请季倒计时") + '</div></div>';
+    h += '<div class="wp-card"><div class="wp-name" style="font-size:16px;margin-top:0;">' + L("留学罗盘 · 截止倒计时", "CompassMate · Deadline countdown") + '</div>' +
+      '<div style="margin-top:6px;font-size:14px;color:var(--dim);">' + esc(en() ? w && w.emptyTextEn || "Save a school to start your countdown" : w && w.emptyTextCn || "收藏学校，开启申请季倒计时") + '</div></div>';
     return h;
   }
   var nx = w.next;
   h += '<div style="display:flex;gap:12px;flex-wrap:wrap;">';
-  h += '<div class="widget-prev" style="flex:1 1 150px;"><div class="small wp-gold">' + L("最近的截止", "Nearest deadline") + '</div>' +
-    '<div style="font-weight:700;margin-top:2px;">' + esc(en() ? nx.nameEn : nx.nameCn) + '</div>' +
-    '<div class="wp-days' + (nx.days != null && nx.days <= 7 ? " wp-red" : "") + '">' + esc(cmCountdown(nx.days)) + '</div>' +
-    '<div class="small" style="color:#B2C4DB;">' + esc(en() ? nx.labelEn : nx.labelCn) + ' · ' + esc(nx.date || nx.month || "") + '</div></div>';
-  h += '<div class="widget-prev" style="flex:2 1 220px;"><div class="small wp-gold">' + L("接下来三个截止", "Next three deadlines") + '</div>';
+  h += '<div class="wp-card" style="flex:1 1 150px;"><div class="wp-label"><span class="wp-dot"></span>' + L("最近的截止", "Nearest deadline") + '</div>' +
+    '<div class="wp-name">' + esc(en() ? nx.nameEn : nx.nameCn) + '</div>' +
+    '<div style="margin-top:6px;">' + widgetCountdownHtml(nx.days, true) + '</div>' +
+    '<div style="margin-top:8px;font-size:14px;color:var(--dim);">' + esc(en() ? nx.labelEn : nx.labelCn) + ' · ' + esc(nx.date || nx.month || "") + '</div></div>';
+  h += '<div class="wp-card" style="flex:2 1 220px;"><div class="wp-label"><span class="wp-dot"></span>' + L("接下来三个截止", "Next three deadlines") + '</div>';
   (w.upcoming || []).forEach(function (e) {
-    h += '<div style="display:flex;justify-content:space-between;gap:10px;margin-top:8px;"><span>' + esc(en() ? e.nameEn : e.nameCn) + ' · ' + esc(en() ? e.labelEn : e.labelCn) + '</span><b class="' + (e.days != null && e.days <= 7 ? "wp-red" : "") + '">' + esc(cmCountdown(e.days)) + '</b></div>';
+    h += '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;"><span class="wp-name-sm" style="flex:1;min-width:0;">' + esc(en() ? e.nameEn : e.nameCn) + ' · ' + esc(en() ? e.labelEn : e.labelCn) + '</span>' + widgetCountdownHtml(e.days, false) + '</div>';
   });
   h += '</div></div>';
   return h;
 }
 function meHtml() {
-  var h = '<div class="wrap"><div style="text-align:center;padding-top:22px;">' +
+  var h = '<div class="me-scope"><div class="wrap"><div style="text-align:center;padding-top:22px;">' +
     '<img src="assets/logo.webp" alt="" width="64" height="64" style="border-radius:14px;">' +
-    '<h2 class="serif" style="margin:8px 0 0;font-size:24px;">' + L("关于留学罗盘", "About CompassMate") + '</h2>' +
+    '<h2 class="serif me-title" style="margin:8px 0 0;font-size:24px;">' + L("关于留学罗盘", "About CompassMate") + '</h2>' +
     '<p style="margin:6px 0 0;">' + L("世界那么大，选校不迷路", "Follow your compass, find your campus.") + '</p>' +
     '<p class="dim small" style="margin:0;">' + L("CompassMate", "留学罗盘") + '</p></div>';
   h += featureGuideHtml();
@@ -568,7 +582,7 @@ function meHtml() {
     '<button class="btn-fav" data-act="clearlocal">' + L("清空本地数据", "Clear on-device data") + '</button></div>';
   h += '<h2 class="sec-title">' + L("数据更新", "Data updates") + '</h2><div class="card" style="padding:16px;"><p style="margin:0;">' + L("数据截至 2026 年 11 月 27 日。学校数据会随版本持续更新。", "Data as of 27 November 2026. School data keeps being updated.") + '</p></div>';
   h += '<h2 class="sec-title">' + L("反馈", "Feedback") + '</h2><div class="card" style="padding:16px;"><p style="margin:0;">' + L("有意见或发现数据问题，可发邮件到 support@compassmate.cn。", "For comments or data issues, email support@compassmate.cn.") + '</p></div>';
-  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div></div>';
+  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div></div></div>';
   return h;
 }
 
