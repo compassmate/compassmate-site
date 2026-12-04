@@ -1061,6 +1061,15 @@
       .cmp-bottombar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 61;
         display: flex; justify-content: center; padding: 17.5px 16px; pointer-events: none; }
       .cmp-bottombar .btn-back { pointer-events: auto; }
+      /* 底部固定居中返回栏（定稿「底部固定返回栏」的本版对应物，2026-12-03
+         按 Lan 真机指出恢复）：与对比页 .cmp-bottombar 同构——固定、居中、
+         栏内 17.5px 上下衬、只有钮可点；栏底边贴底部导航顶边（导航实测
+         高 62px＝6px 上衬＋56px 钮高，另加安全区，与定稿栏停在导航上方
+         的几何一致）。选校/测算等页签页与详情/研究生子页共用一处实现。 */
+      .back-bottombar { position: fixed; left: 0; right: 0; z-index: 45;
+        bottom: calc(62px + env(safe-area-inset-bottom));
+        display: flex; justify-content: center; padding: 17.5px 16px; pointer-events: none; }
+      .back-bottombar .btn-back { pointer-events: auto; }
       /* 对比悬浮条＋跨地区提示丸（定稿同位：底部导航上方居中，提示丸在
          悬浮条上方、约 2.6 秒自动消失）；容器本身不挡点按，只有钮可点。 */
       #cmpbar { position: fixed; left: 0; right: 0; z-index: 55;
@@ -1491,6 +1500,13 @@ function searchBarHtml(id,value,placeholder){
 }
 function backBtnHtml(label){
   return '<button class="btn-back" data-act="back" aria-label="'+esc(label||L("返回","Back"))+'">← '+L("返回","Back")+'</button>';
+}
+/* 底部固定居中返回栏（定稿 ToolBackBottom／各页底部固定返回栏，2026-12-03
+   恢复）：包住与页顶同一枚 .btn-back（动作属性与文案由调用方原样给出），
+   栏前 80px 占位与定稿 h-20 同值，避免页末内容被固定栏遮住。此前各页
+   页底钮是流式左对齐小丸、本科选校页甚至没有页底钮，与定稿不符。 */
+function backBarHtml(btnHtml){
+  return '<div aria-hidden="true" style="height:80px"></div><div class="back-bottombar">'+btnHtml+'</div>';
 }
 function favBtnHtml(region,level,slug){
   var on=isFav(region,level,slug);
@@ -2107,8 +2123,9 @@ function schoolsHtml(){
   h+=schoolsTitleHtml();
   if(S.level==="grad"){
     h+=gradEntryCardsHtml();
-    /* S1：研究生入口页页底返回键（定稿 ToolBackBottom）。 */
-    h+='<div style="margin:22px 0 26px;"><button class="btn-back" data-act="nav" data-tab="home" aria-label="'+L("返回首页","Back to home")+'">← '+L("返回","Back")+'</button></div></div></div>';
+    /* S1：研究生入口页页底返回键（定稿 ToolBackBottom）；2026-12-03 改回
+       定稿的底部固定居中栏（原为页末流式钮）。 */
+    h+=backBarHtml('<button class="btn-back" data-act="nav" data-tab="home" aria-label="'+L("返回首页","Back to home")+'">← '+L("返回","Back")+'</button>')+'</div></div>';
     return h;
   }
   h+=schoolsIntroHtml();
@@ -2250,6 +2267,9 @@ function renderListZone(){
     :S.region==="au"?L("说明：澳洲无全澳统一录取率口径，本板块不显示录取率。学费为澳元（AUD）、按课程公布；录取要求按课程公布，学校页为学校层面的典型区间或最低值，具体以课程页为准。","Note: Australia has no unified published admission rate, so this section shows none. Tuition is in Australian dollars (AUD) and set per course; entry requirements are published per course — the school pages show school-level figures, and the course page governs.")
     :S.region==="jp"?L("说明：日本大学不公布统一口径的留学生录取率，本板块不显示录取率。录取数据只用各校留学生特别选考的官方数字（带选拔名与年份）；学费为日元、逐校按入学年份与层级标注。申请前请在学校页确认授课语言与各学部要求的 EJU 科目。","Note: no Japanese university publishes a unified admission rate for international students, so this section shows none. Admission figures come only from each school's international-student special selection (name and year stated); tuition is in yen, per school, with its entry-year and level basis — check the language of instruction and each faculty's EJU subjects on the school page before applying.")
     :L("说明：欧洲五国均无统一录取率口径，本板块不显示录取率。授课语言逐国逐层差异很大——德国、法国、瑞士的本科多为本国语言授课——每所学校页都显著标注，先看语言再看学校。","Note: none of the five countries publishes a unified admission rate, so this section shows none. Teaching language differs sharply by country and level — German, French and Swiss bachelor's degrees are mostly taught in the local language — and is stated prominently on every school page."))+'</p>';
+  /* 页底返回（定稿选校页底部固定返回栏：固定居中、回首页；2026-12-03
+     恢复——此前本科名单页没有任何页底返回钮，Lan 真机指出缺失）。 */
+  h+=backBarHtml('<button class="btn-back" data-act="nav" data-tab="home" aria-label="'+L("返回首页","Back to home")+'">← '+L("返回","Back")+'</button>');
   zone.innerHTML=h;
 }
 </script>
@@ -2397,13 +2417,13 @@ function gradDiscBodyHtml(disc){
   return h;
 }
 function gradHubHtml(v){
-  var back='<div style="margin:22px 0 26px;">'+backBtnHtml()+'</div>';
+  var back=backBarHtml(backBtnHtml());
   if(v.type==="graddisc"){
     var head='<div style="display:flex;align-items:center;gap:10px;padding-top:16px;"><button class="btn-back" data-act="gradhub" data-page="popular">← '+L("返回","Back")+'</button>'
       +'<span class="font-brush" style="font-size:18px;font-weight:700;">'+esc(discLabel(v.disc))+'</span>'
       +'<span style="margin-left:auto;">'+langToggleHtml()+'</span></div>';
     return '<div class="wrap">'+head+gradDiscBodyHtml(v.disc)
-      +'<div style="margin:22px 0 26px;"><button class="btn-back" data-act="gradhub" data-page="popular">← '+L("返回","Back")+'</button></div></div>';
+      +backBarHtml('<button class="btn-back" data-act="gradhub" data-page="popular">← '+L("返回","Back")+'</button>')+'</div>';
   }
   var title=v.page==="school"?L("按学校找","Browse by school"):v.page==="major"?L("按专业找","By Major"):L("热门项目推荐","Popular Programs");
   var body=v.page==="school"?gradBySchoolBodyHtml():v.page==="major"?gradByMajorBodyHtml():gradPopularBodyHtml();
@@ -2553,7 +2573,7 @@ function programDetailHtml(region,code){
   if(pick(p.note,p.noteEn)) h+='<h2 class="sec-title">'+L("备注","Notes")+'</h2><div class="prose">'+nl(pick(p.note,p.noteEn))+'</div>';
   if(pick(p.contact,p.contactEn)||p.url) h+='<h2 class="sec-title">'+L("联系方式","Contact")+'</h2>'+(pick(p.contact,p.contactEn)?'<div class="prose">'+nl(pick(p.contact,p.contactEn))+'</div>':"")+(p.url?'<p style="margin-top:8px;">'+nl(p.url)+'</p>':"");
   
-  h+='<div style="margin:10px 0 26px;">'+backBtnHtml(L("返回项目列表","Back to programs"))+'</div></div>';
+  h+=backBarHtml(backBtnHtml(L("返回项目列表","Back to programs")))+'</div>';
   return h;
 }
 /* ================= graduate school detail ================= */
@@ -2611,7 +2631,7 @@ function gradSchoolDetailHtml(region,slug){
   }
   /* 8 · 研究生招生联系方式 */
   if(pick(gs.contact_text,gs.contact_text_en)) h+='<h2 class="sec-title">'+L("研究生招生联系方式","Graduate admissions contact")+'</h2><div class="prose">'+nl(pick(gs.contact_text,gs.contact_text_en))+'</div>';
-  h+='<div style="margin:10px 0 26px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+'</div></div>';
+  h+=backBarHtml(backBtnHtml(L("返回学校列表","Back to school list")))+'</div>';
   return h;
 }
 function fillAllPrograms(region,slug){
@@ -2873,7 +2893,7 @@ function usDetailHtml(slug){
     if(off.contact) h+='<div class="prose">'+nl(off.contact)+'</div>';
     if(li.url) h+='<p style="margin-top:8px;"><a href="https://'+esc(li.url.replace(/^https?:\/\//,""))+'" target="_blank" rel="noopener">'+L("学校官网","Official website")+' ↗</a></p>';
   }
-  h+='<div style="margin:22px 0 26px;">'+backBtnHtml(L("返回大学列表","Back to the school list"))+'</div></div>';
+  h+=backBarHtml(backBtnHtml(L("返回大学列表","Back to the school list")))+'</div>';
   return h;
 }
 /* ================= regional undergrad detail (ca/uk/au) ================= */
@@ -2948,7 +2968,7 @@ function regionDetailHtml(region,slug){
     if(pick(s.contact_cn,s.contact_en)) h+='<div class="prose">'+nl(pick(s.contact_cn,s.contact_en))+'</div>';
     if(s.school_url) h+='<p style="margin-top:8px;"><a href="'+esc(s.school_url)+'" target="_blank" rel="noopener">'+L("学校官网","Official website")+' ↗</a></p>';
   }
-  h+='<div style="margin:22px 0 26px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+'</div></div>';
+  h+=backBarHtml(backBtnHtml(L("返回学校列表","Back to school list")))+'</div>';
   return h;
 }
 /* ================= Europe undergrad detail ================= */
@@ -3009,7 +3029,7 @@ function euDetailHtml(slug){
     if(s.school_url) h+='<p style="margin-top:8px;"><a href="'+esc(s.school_url)+'" target="_blank" rel="noopener">'+L("学校官网","Official website")+' ↗</a></p>';
   }
   h+='<p class="small dim" style="margin-top:16px;">'+L("欧洲五国大学均未公布统一录取率，本页不显示录取率。学费、语言要求与截止日期按各校官网对应学年公布，金额币种与口径（按学期 / 按年、按州或学校）已在原文中标注，申请前请到学校官网核对。","No university in these five countries publishes a unified admission rate, so no admission rate is shown for this school. Tuition, language requirements and deadlines follow each school's official site for the stated academic year, with the currency and basis (per semester / per year, by state or school) kept in the published wording — confirm on the official site before applying.")+'</p>';
-  h+='<div style="margin:22px 0 26px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+'</div></div>';
+  h+=backBarHtml(backBtnHtml(L("返回学校列表","Back to school list")))+'</div>';
   return h;
 }
 /* ================= Japan undergrad detail (section order mirrors the main app) ================= */
@@ -3082,7 +3102,7 @@ function jpDetailHtml(slug){
     if(pick(s.contact_cn,s.contact_en)) h+='<div class="prose">'+nl(pick(s.contact_cn,s.contact_en))+'</div>';
     if(s.school_url) h+='<p style="margin-top:8px;"><a href="'+esc(s.school_url)+'" target="_blank" rel="noopener">'+L("学校官网","Official website")+' ↗</a></p>';
   }
-  h+='<div style="margin:22px 0 26px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+'</div></div>';
+  h+=backBarHtml(backBtnHtml(L("返回学校列表","Back to school list")))+'</div>';
   return h;
 }
 /* ================= Japan graduate school detail ================= */
@@ -3116,7 +3136,7 @@ function jpGradSchoolHtml(slug){
   }
   h+='<div id="allprog"><div class="loading">'+L("加载中…","Loading…")+'</div></div>';
   if(pick(gs.contact_text,gs.contact_text_en)) h+='<h2 class="sec-title">'+L("研究生招生联系方式","Graduate admissions contact")+'</h2><div class="prose">'+nl(pick(gs.contact_text,gs.contact_text_en))+'</div>';
-  h+='<div style="margin:10px 0 26px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+'</div></div>';
+  h+=backBarHtml(backBtnHtml(L("返回学校列表","Back to school list")))+'</div>';
   return h;
 }
 </script>
@@ -3792,7 +3812,7 @@ function thrCalcHtml(region){
 }
 function calcHtml(){
   var backTop='<div style="padding-top:16px;">'+backBtnHtml()+'</div>';
-  var backBottom='<div style="margin:22px 0 26px;">'+backBtnHtml()+'</div>';
+  var backBottom=backBarHtml(backBtnHtml());
   var h='<div class="wrap">'+backTop+'<div style="padding-top:12px;">'+pageSwitchersHtml()+'</div>';
   if(!regionAvailable(S.region,S.level)){
     h+='<div class="notice" style="margin-top:18px;text-align:center;padding:30px 16px;">'+L("即将上线，敬请期待","Coming soon — stay tuned.")+'</div>'+backBottom+'</div>';
