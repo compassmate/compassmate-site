@@ -416,7 +416,10 @@ function checklistHtml(region, level, slug) {
      添加行＝凹槽输入＋素浮雕键（原金边废止）；头部进度条维持平面口径
      （定稿 SeasonProgressBar 非凹槽变体）。结构与口径不变。 */
   var backTop = '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;"><button class="btn-back" data-act="clback">← ' + L("返回", "Back") + '</button>' + favBtnHtml(region, level, slug) + '</div>';
-  var backBottom = '<div style="margin:22px 0 26px;"><button class="btn-back" data-act="clback">← ' + L("返回", "Back") + '</button></div>';
+  /* 页底返回（2026-12-03 Lan 定：全 App 底部返回只留视口下方正中悬浮
+     一种形态）：原页尾流式左钮改走 index.html 的 backBarHtml 共用悬浮栏；
+     清单是全屏页（无底部导航），栏由 body.cl-full 口径钉屏幕底。 */
+  var backBottom = backBarHtml('<button class="btn-back" data-act="clback">← ' + L("返回", "Back") + '</button>');
   if (!window.CM || !CM.ready) {
     return '<div class="season-scope"><div style="padding:0 16px;">' + backTop + '<div class="notice" style="margin-top:16px;">' + L("清单功能正在载入…", "Checklist is loading…") + '</div>' + backBottom + '</div></div>';
   }

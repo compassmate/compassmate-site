@@ -1070,6 +1070,9 @@
         bottom: calc(62px + env(safe-area-inset-bottom));
         display: flex; justify-content: center; padding: 17.5px 16px; pointer-events: none; }
       .back-bottombar .btn-back { pointer-events: auto; }
+      /* 全屏页（申请清单，无底部导航）时按定稿全屏页口径钉屏幕底（与
+         对比页 .cmp-bottombar 的 bottom:0 同为本版全屏口径）。 */
+      body.cl-full .back-bottombar { bottom: 0; }
       /* 对比悬浮条＋跨地区提示丸（定稿同位：底部导航上方居中，提示丸在
          悬浮条上方、约 2.6 秒自动消失）；容器本身不挡点按，只有钮可点。 */
       #cmpbar { position: fixed; left: 0; right: 0; z-index: 55;
@@ -2544,7 +2547,7 @@ function gradField(label,value){
 function programDetailHtml(region,code){
   var gd=DATA[gradFile(region)]; if(!gd) return "";
   var p=null; gd.programs.forEach(function(x){if(x.code===code)p=x;});
-  if(!p) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这个项目。","Program not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
+  if(!p) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这个项目。","Program not found.")+'</div>'+backBarHtml(backBtnHtml())+'</div>';
   var li=lightBySlug(region,"grad",p.slug);
   var h='<div class="wrap">'+gradHeadHtml(L("返回项目列表","Back to programs"),L("项目详情","Program details"));
   /* D8（定稿 GradProgramView 名下构成）：学科＋学位两枚胶囊在题上，
@@ -2789,7 +2792,7 @@ function fiveYearChartHtml(d){
 }
 function usDetailHtml(slug){
   var li=lightBySlug("us","ug",slug), d=(DATA.us||{})[slug];
-  if(!li||!d) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
+  if(!li||!d) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div>'+backBarHtml(backBtnHtml())+'</div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var h='<div class="wrap">'+detailHeadHtml(L("返回大学列表","Back to the school list"),favLangHtml("us","ug",slug));
   h+=detailPhotoHtml(li);
@@ -2911,7 +2914,7 @@ function sysLabel(region,sys){
 function regionDetailHtml(region,slug){
   var rd=DATA[region]; if(!rd) return "";
   var s=rd.schools[slug], li=lightBySlug(region,"ug",slug);
-  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
+  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div>'+backBarHtml(backBtnHtml())+'</div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var cur=region==="ca"?L("加元 CAD","CAD"):region==="uk"?L("英镑 GBP","GBP"):L("澳元 AUD","AUD");
   var h='<div class="wrap">'+detailHeadHtml(L("返回学校列表","Back to school list"),favLangHtml(region,"ug",slug));
@@ -2980,7 +2983,7 @@ function euStatusChip(status){
 function euDetailHtml(slug){
   var rd=DATA.eu; if(!rd) return "";
   var s=rd.schools[slug], li=lightBySlug("eu","ug",slug);
-  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
+  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div>'+backBarHtml(backBtnHtml())+'</div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var cur=s.country==="ch"?L("瑞郎 CHF","CHF"):L("欧元 EUR","EUR");
   var h='<div class="wrap">'+detailHeadHtml(L("返回学校列表","Back to school list"),favLangHtml("eu","ug",slug));
@@ -3041,7 +3044,7 @@ function jpStatusChip(status){
 function jpDetailHtml(slug){
   var rd=DATA.jp; if(!rd) return "";
   var s=rd.schools[slug], li=lightBySlug("jp","ug",slug);
-  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
+  if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div>'+backBarHtml(backBtnHtml())+'</div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var h='<div class="wrap">'+detailHeadHtml(L("返回学校列表","Back to school list"),favLangHtml("jp","ug",slug));
   h+=detailPhotoHtml(li);
