@@ -51,6 +51,9 @@
         padding-top: env(safe-area-inset-top);
         padding-bottom: calc(76px + env(safe-area-inset-bottom));
       }
+      /* L1（总对照纠正第五组，2026-12-03）：清单页全屏承载——body.cl-full
+         时去底部导航预留，导航与对比悬浮条由 render() 同步隐藏。 */
+      body.cl-full { padding-bottom: env(safe-area-inset-bottom); }
       .serif { font-family: "Noto Serif SC", "Songti SC", serif; }
       .tnum { font-variant-numeric: tabular-nums; }
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
@@ -3811,6 +3814,11 @@ var viewToken=0;
 function render(){
   renderNav();
   renderCompareBar();
+  /* L1：清单视图全屏——隐藏底部导航与对比悬浮条（定稿清单页无底导）。 */
+  var clFull=!!(S.view&&S.view.type==="checklist");
+  document.body.classList.toggle("cl-full",clFull);
+  var bn=$("bottomnav"); if(bn) bn.style.display=clFull?"none":"";
+  var cb=$("cmpbar"); if(cb) cb.style.display=clFull?"none":"";
   var app=$("app");
   if(S.view){
     var v=S.view, tok=++viewToken;
