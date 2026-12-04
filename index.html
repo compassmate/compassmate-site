@@ -1582,7 +1582,10 @@ var NAVS=[
 function renderNav(){
   var h="";
   NAVS.forEach(function(n){
-    h+='<button data-act="nav" data-tab="'+n.key+'" aria-label="'+L(n.zh,n.en)+'"><span class="nav-pill'+(S.tab===n.key&&!S.view?" on":"")+'">'+n.svg+'<span>'+L(n.zh,n.en)+'</span></span></button>';
+    /* X1（总对照纠正第四组）：收藏键带当前收藏数「收藏 (N)」（定稿同式）。 */
+    var label=L(n.zh,n.en);
+    if(n.key==="saved"){ var fc=(window.CMX&&typeof CMX.favCount==="number")?CMX.favCount:Object.keys(S.favs||{}).length; label=L("收藏 ("+fc+")","Saved ("+fc+")"); }
+    h+='<button data-act="nav" data-tab="'+n.key+'" aria-label="'+esc(label)+'"><span class="nav-pill'+(S.tab===n.key&&!S.view?" on":"")+'">'+n.svg+'<span>'+esc(label)+'</span></span></button>';
   });
   $("bottomnav").innerHTML=h;
 }
@@ -1658,8 +1661,8 @@ function continueLastHtml(){
    说明行文案沿用本版 §22 定版（verify §22 按此断言），只换呈现。 */
 function countryBoardHtml(){
   var lv=lastVisit();
-  var h='<h2 class="home-sec-title">'+L("先选国家","Start with a country")+'</h2>';
-  h+='<p class="small dim" style="margin:8px 0 12px;">'+L("点一个国家，进入这个国家的选校页；进去之后在选校、测算页顶部也能随时换国家，不用回首页。","Tap a country to open its school pages. You can also switch countries at the top of the Schools and Chances pages — no need to come back here.")+'</p>';
+  /* H2（总对照纠正第四组）：定稿只有组标「国家」，无「先选国家」标题与说明段。 */
+  var h=grpLabelHtml("国家","Country");
   h+='<div class="region-grid">';
   REGIONS.forEach(function(r){
     var n=regionSchoolCount(r.key);
@@ -1677,6 +1680,21 @@ function langToggleHtml(){
   return '<div class="lang-toggle" role="group" aria-label="语言切换 Language">'+
     '<button data-act="lang" data-lang="zh" class="'+(S.lang==="zh"?"on":"")+'" aria-pressed="'+(S.lang==="zh")+'">中文</button>'+
     '<button data-act="lang" data-lang="en" class="'+(S.lang==="en"?"on":"")+'" aria-pressed="'+(S.lang==="en")+'">English</button></div>';
+}
+/* H3（总对照纠正第四组）：最近更新行回定稿口径——日期取载荷
+   manifest 的 generatedAt（CMX.snapshotDate，与关于页同一来源），
+   取不到日期时只留年度更新说明（定稿同式，不编造）。 */
+function homeUpdatedText(){
+  var sd=(window.CMX&&CMX.snapshotDate)||null;
+  if(sd){
+    var sp=String(sd).split("-").map(Number);
+    if(sp.length===3&&sp[0]&&sp[1]>=1&&sp[1]<=12){
+      var months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+      return en()?("Last updated "+months[sp[1]-1]+" "+sp[2]+", "+sp[0]+" · Data is updated annually")
+                 :("最近更新："+sp[0]+"年"+sp[1]+"月"+sp[2]+"日 · 数据每年更新");
+    }
+  }
+  return L("数据每年更新","Data is updated annually");
 }
 /* ================= home ================= */
 function homeHtml(){
@@ -1701,7 +1719,7 @@ function homeHtml(){
   h+=countryBoardHtml();
   h+='<section class="plain-frame" style="margin-top:24px;border-radius:14px;padding:10px 12px;">'+
      '<h2 class="font-brush" style="font-size:16px;letter-spacing:.04em;margin:0;">'+L("最近更新","Latest update")+'</h2>'+
-     '<div style="margin-top:4px;font-size:13px;color:var(--dim);">'+L("数据截至 2026 年 11 月 27 日 · 数据每年更新","Data as of 27 November 2026 · Data is updated annually")+'</div></section>';
+     '<div style="margin-top:4px;font-size:13px;color:var(--dim);">'+homeUpdatedText()+'</div></section>';
   h+='</div></div>';
   return h;
 }

@@ -155,8 +155,14 @@ function seasonCardHtml() {
        44、左右 20px），原 .btn-gold 金边废止。 */
     h += '<div style="margin-top:24px;"><button class="neu-key font-brush" data-act="nav" data-tab="saved" style="min-height:44px;border-radius:16px;padding:0 20px;letter-spacing:.05em;">' + L("打开申请季中心", "Open Application Season Center") + '</button></div>';
   }
-  /* 第 17 条：小组件提示跟着申请季卡走，引导态与倒计时态都显示 */
-  return h + widgetHintHtml() + '</div></div>';
+  /* H1（总对照纠正第四组，2026-12-03）：定稿 SeasonCalendarHint——
+     有收藏时卡内按钮下是加入日历说明（定稿原文逐字）；空卡时无提示
+     段。小组件说明只在「关于」页小组件块出现，不上首页卡（原第 17 条
+     的 widgetHintHtml 挂卡做法按总对照单撤下）。 */
+  if (!s.empty) {
+    h += '<p class="small dim" style="margin:16px 0 0;font-size:12px;line-height:1.9;opacity:.8;">' + L("在学校详情页点『加入日历』，再点『在浏览器打开日历文件』、在打开的页面点『全部添加』，截止就进手机日历，提前 7 天提醒。", "On a school's detail page, tap “Add to calendar”, then open the calendar file in your browser and tap “Add All” — the deadlines land in your phone calendar, with a reminder 7 days ahead.") + '</p>';
+  }
+  return h + '</div></div>';
 }
 
 /* 开启态的具体提醒时间（清单第 18 条）：与 reminders.reminderFireDate
