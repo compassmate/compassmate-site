@@ -3831,12 +3831,12 @@ document.addEventListener("click",function(e){
     var inp={gpa:gv("in-gpa"),sat:gv("in-sat"),act:gv("in-act"),ib:gv("in-ib"),aLevels:als};
     var err=$("esterr");
     var fail=function(msg){ if(err){err.style.display="";err.style.color="var(--gold)";err.textContent=msg;} };
-    if(inp.gpa!=null&&(inp.gpa<0||inp.gpa>4.3)){ fail(L("GPA 请填 0–4.3 之间（4.0 制，未加权）。","Enter a GPA between 0 and 4.3 (4.0 scale, unweighted).")); return; }
-    if(inp.sat!=null&&(inp.sat<400||inp.sat>1600)){ fail(L("SAT 总分请填 400–1600 之间。","Enter an SAT total between 400 and 1600.")); return; }
-    if(inp.act!=null&&(inp.act<1||inp.act>36)){ fail(L("ACT 请填 1–36 之间。","Enter an ACT score between 1 and 36.")); return; }
-    if(inp.ib!=null&&(inp.ib<0||inp.ib>45)){ fail(L("IB 预估分请填 0–45 之间。","Enter an IB predicted score between 0 and 45.")); return; }
+    if(inp.gpa!=null&&(inp.gpa<0||inp.gpa>4.3)){ fail(L("GPA 请填 0–4.3 之间的数字（4.0 制）。","Enter a GPA between 0 and 4.3 (4.0 scale).")); return; }
+    if(inp.sat!=null&&(inp.sat<400||inp.sat>1600)){ fail(L("SAT 总分请填 400–1600 之间的整数。","Enter an SAT total between 400 and 1600.")); return; }
+    if(inp.act!=null&&(inp.act<1||inp.act>36)){ fail(L("ACT 请填 1–36 之间的整数。","Enter an ACT score between 1 and 36.")); return; }
+    if(inp.ib!=null&&(inp.ib<0||inp.ib>45)){ fail(L("IB 预估分请填 0–45 之间的整数。","Enter an IB predicted score between 0 and 45.")); return; }
     if(inp.gpa==null&&inp.sat==null&&inp.act==null&&inp.ib==null&&!als.length){
-      fail(L("先至少填一项成绩（GPA、IB、SAT、ACT 或 A-Level），才能开始测算。","Enter at least one score (GPA, IB, SAT, ACT, or A-Level) to run the estimate."));
+      fail(L("先至少填一项成绩（GPA、SAT、ACT、IB 预估分或 A-Level），再点开始测算。","Enter at least one score first (GPA, SAT, ACT, IB predicted score, or A-Level), then tap Estimate."));
       return;
     }
     if(err) err.style.display="none";
@@ -3860,13 +3860,13 @@ document.addEventListener("click",function(e){
       var n=$("in-thr"); score=n&&n.value!==""?parseFloat(n.value):null;
       if(score==null||isNaN(score)){
         if(sys==="ib") tfail(L("请输入 IB 总分（0–45 分）。","Enter your IB total (0–45)."));
-        else if(sys==="cn"&&region==="ca") tfail(L("请输入普高均分（百分制 0–100）。","Enter your senior-high average (percentage, 0–100)."));
-        else if(sys==="cn") tfail(L("请输入高考总分占满分的百分比（0–100）。","Enter your Gaokao total as a percentage of full marks (0–100)."));
+        else if(sys==="cn"&&region==="ca") tfail(L("请输入普高均分（百分制 0–100）。","Enter your senior-high average as a percentage (0–100)."));
+        else if(sys==="cn") tfail(L("请输入高考总分占满分的百分比（0–100）。","Enter your Gaokao score as a percentage of the full marks (0–100)."));
         else if(sys==="alevel") tfail(L("请输入 A-Level 总点数（0–18）。","Enter your A-Level total points (0–18)."));
         return;
       }
       if(sys==="ib"&&(score<0||score>45)){ tfail(L("请输入 IB 总分（0–45 分）。","Enter your IB total (0–45).")); return; }
-      if(sys==="cn"&&(score<0||score>100)){ tfail(region==="ca"?L("请输入普高均分（百分制 0–100）。","Enter your senior-high average (percentage, 0–100)."):L("请输入高考总分占满分的百分比（0–100）。","Enter your Gaokao total as a percentage of full marks (0–100).")); return; }
+      if(sys==="cn"&&(score<0||score>100)){ tfail(region==="ca"?L("请输入普高均分（百分制 0–100）。","Enter your senior-high average as a percentage (0–100)."):L("请输入高考总分占满分的百分比（0–100）。","Enter your Gaokao score as a percentage of the full marks (0–100).")); return; }
       if(sys==="alevel"&&(score<0||score>18)){ tfail(L("请输入 A-Level 总点数（0–18）。","Enter your A-Level total points (0–18).")); return; }
     }
     if(terr) terr.style.display="none";
