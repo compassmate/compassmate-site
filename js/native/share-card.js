@@ -9,6 +9,9 @@
  *   银白；「我的申请季」为浅灰玻璃方板（#C2C3C8→#8A8B91 斜向渐变、
  *   深色字、亮边＋柔光）；页脚一条浅色细线＋品牌行，标语/日期右置。
  *   无照片时框内照片区为炭灰底＋银色罗盘环。
+ *   2026-12-03 增补（Lan 裁定分享卡带二维码）：页脚右下加白底板
+ *   二维码指向 App Store 正式链接，标语/日期右界内收让位，品牌行
+ *   位置不变；码面矩阵为离线生成的静态数据（见 SHARE_QR_URL 处）。
  *
  * Lan 内容红线（不变）：
  *   1. 个性化区块：对照结论只给档位（不露分数）、距截止天数、清单
@@ -76,6 +79,56 @@ const BLOCK_TITLE_BOTTOM = 38; /* 仅标题时标题基线 → 框底 */
 export const NOTE_FONT_PX = 44;
 export const NOTE_MAX_CHARS = 20;
 export const NOTE_LINE_BUDGET = 812; /* 玻璃框内文字宽：框 89..991，内距 58/32 */
+
+/* ---------------- 商店二维码（Lan 2026-12-03 裁定） ----------------
+ * 指向 App Store 正式链接原文。矩阵为离线生成的 Version 4 / 纠错
+ * 等级 M / 33×33 模块静态数据，渲染不依赖网络与第三方库；生成后
+ * 已用独立解码器回读、与链接逐字一致（改链接必须重新生成矩阵并
+ * 重新回读校验）。底板落在页脚线（1266）与画框内缘（1399）之间：
+ * 118×118 白底板右对齐 TEXT_R、顶 1271；标语/日期右界内收至
+ * QR_SAFE_R 让位，品牌行位置与字号不动。 */
+export const SHARE_QR_URL = 'https://apps.apple.com/us/app/compassmate/id6839995797?uo=4';
+export const QR_MODULES = 33;
+const QR_ROWS = [
+  '111111101111011010100110001111111',
+  '100000101001111000110110101000001',
+  '101110101100011110001111001011101',
+  '101110100111001011110111001011101',
+  '101110101100010110011110101011101',
+  '100000100011011111001011101000001',
+  '111111101010101010101010101111111',
+  '000000000111010110000010000000000',
+  '100111111000001001110000110010111',
+  '111110001011111100110101100011110',
+  '011010100110010100000101001011111',
+  '110101001011010011010010110100110',
+  '001010111010010110110011101100000',
+  '110010000010101001001011000100100',
+  '100101100011100111011110001010100',
+  '110011010011110000000010110101101',
+  '110110101000010110001010011111000',
+  '111011011110101100011000001010101',
+  '001001110101011100011011101101101',
+  '011010010101001000000010111011100',
+  '111000101000100101001010100101001',
+  '110100011100101110011001100110100',
+  '100110110000111111000101001010111',
+  '101010001001110001000010010010111',
+  '111011101001001010001000111110010',
+  '000000001010101110001101100010110',
+  '111111101100000100011111101010100',
+  '100000101110011100000001100011110',
+  '101110101111111010000001111110001',
+  '101110101011011111110101110101111',
+  '101110100101101100110101100110011',
+  '100000100101011110011000001111111',
+  '111111101110011011100000100111000',
+];
+const QR_PLATE = 118;
+const QR_PLATE_X = TEXT_R - QR_PLATE;
+const QR_PLATE_Y = 1271;
+const QR_INSET = 7; /* 底板内距；模块区另含四边各 4 模块静区 */
+export const QR_SAFE_R = QR_PLATE_X - 24; /* 标语/日期右界（让位后） */
 
 /* ---------------- 纯逻辑（可单测） ---------------- */
 
@@ -458,6 +511,34 @@ function drawGlassBox(ctx, x, y, w, h, r) {
   ctx.restore();
 }
 
+/** 页脚商店二维码：白底板 + 深色模块，模块边按整数像素对齐防糊。 */
+function drawShareQr(ctx) {
+  ctx.save();
+  ctx.shadowColor = 'rgba(0,0,0,0.35)';
+  ctx.shadowBlur = 10;
+  ctx.shadowOffsetY = 3;
+  roundRect(ctx, QR_PLATE_X, QR_PLATE_Y, QR_PLATE, QR_PLATE, 14);
+  ctx.fillStyle = '#FFFFFF';
+  ctx.fill();
+  ctx.restore();
+  const cells = QR_MODULES + 8; /* 含四边静区各 4 模块 */
+  const cell = (QR_PLATE - QR_INSET * 2) / cells;
+  const ox = QR_PLATE_X + QR_INSET;
+  const oy = QR_PLATE_Y + QR_INSET;
+  ctx.fillStyle = '#101114';
+  for (let r = 0; r < QR_MODULES; r++) {
+    const row = QR_ROWS[r];
+    for (let c = 0; c < QR_MODULES; c++) {
+      if (row[c] !== '1') continue;
+      const x0 = Math.round(ox + (c + 4) * cell);
+      const x1 = Math.round(ox + (c + 5) * cell);
+      const y0 = Math.round(oy + (r + 4) * cell);
+      const y1 = Math.round(oy + (r + 5) * cell);
+      ctx.fillRect(x0, y0, x1 - x0, y1 - y0);
+    }
+  }
+}
+
 /**
  * 渲染分享卡到 canvas。
  * school: { nameCn, nameEn, metaCn, metaEn, photoUrl, facts: [...] }
@@ -674,16 +755,21 @@ export async function renderShareCard(school, personal, opts = {}) {
   ctx.fillStyle = '#C4C5C9';
   ctx.fillText('CompassMate', 93 + brandW + 16, 1326);
 
+  /* 标语/日期右界内收至 QR_SAFE_R 给二维码让位：中文标语 28px 原样，
+   * 英文标语较长时逐级缩字号（下限 20），不压品牌行、不压码面。 */
   const slogan = en ? 'Follow your compass, find your campus.' : '世界那么大，选校不迷路';
-  ctx.font = font(28);
+  const sloganPx = fitFontPx(ctx, slogan, QR_SAFE_R - 470, 28, 20);
+  ctx.font = font(sloganPx);
   ctx.fillStyle = '#B2B3B7';
   ctx.textAlign = 'right';
-  ctx.fillText(slogan, TEXT_R, 1312);
+  ctx.fillText(slogan, QR_SAFE_R, 1312);
   const dateStr = formatCardDate(now, lang);
   ctx.font = font(25);
   ctx.fillStyle = '#A5A6AA';
-  ctx.fillText(dateStr, TEXT_R, 1358);
+  ctx.fillText(dateStr, QR_SAFE_R, 1358);
   ctx.textAlign = 'left';
+
+  drawShareQr(ctx);
 
   ctx.restore();
 
