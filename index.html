@@ -3085,7 +3085,8 @@ function renderEstResults(){
   h+='<p class="small dim" style="margin:4px 0 0;line-height:1.6;">'+L("结果：冲刺 "+cntAll["冲刺"]+" 所 · 匹配 "+cntAll["匹配"]+" 所 · 保底 "+cntAll["保底"]+" 所 · 不做概率测算 "+cntAll.na+" 所。再次提醒：国际生请把概率往下打折看。","Results: "+cntAll["冲刺"]+" Reach · "+cntAll["匹配"]+" Match · "+cntAll["保底"]+" Safety · "+cntAll.na+" not estimated. Reminder: international students should discount the chances shown.")+'</p>';
   if(pin.length){
     h+='<div class="prog-row gold-relief focus-frame pin-frame" data-slug="'+pin[0].slug+'" style="margin-top:16px;">'
-      +'<p class="small" style="margin:0 0 8px;">★ '+L("你正在看的学校","The school you were viewing")+'</p>'+estRowHtml(pin[0],true)+'</div>';
+      +'<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;"><span class="pin-cap">'+L("★ 你正在看的学校","★ The school you were viewing")+'</span><span class="small dim">'+L("从详情页带过来的，已置顶在这里——分档和概率区间直接看这一张，下面的其余学校按档位收起。","Pinned from its detail page — its tier and chance range are right here; the other schools follow below, grouped by tier and collapsed.")+'</span></div>'
+      +'<div style="margin-top:12px;">'+estRowHtml(pin[0],true)+'</div></div>';
   } else if(S.calcPin){
     h+='<div style="margin-top:16px;">'+pinMissHtml()+'</div>';
   }
