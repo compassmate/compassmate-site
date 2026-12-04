@@ -24,7 +24,8 @@ function makeItem(text) {
 
 /**
  * 取该校清单；不存在则按模板生成并保存。
- * meta: { slug, level, region, country?, extras? }（extras 为要纳入的条件项 tag）
+ * meta: { slug, level, region, country?, extras?, lang? }（extras 为要纳入的条件项 tag；
+ * lang 为界面语言，'en' 时新生成的清单用英文模板；已生成清单不回溯改语言）
  */
 export function getOrCreateChecklist(meta) {
   const key = schoolKey(meta.slug, meta.level);
@@ -33,6 +34,7 @@ export function getOrCreateChecklist(meta) {
   const texts = generateTemplateItems(meta.region, meta.level, {
     country: meta.country,
     extras: meta.extras ?? [],
+    lang: meta.lang,
   });
   const checklist = {
     templateId: templateIdFor(meta.region, meta.level),

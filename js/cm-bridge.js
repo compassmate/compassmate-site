@@ -82,7 +82,8 @@ function metaFor(region, level, slug) {
   return {
     slug: slug, level: sLevel(level), region: region,
     country: li && li.country ? String(li.country).toUpperCase() : undefined,
-    extras: extrasFor(region, level, slug, li)
+    extras: extrasFor(region, level, slug, li),
+    lang: lang()
   };
 }
 

@@ -3,6 +3,10 @@
  * 第 2 节 v1 草案（Lan 待过目增删的两处已按草案保留：美本未含财力/签证提前项、
  * 日研未含奖学金默认项；她拍板后改本文件即可，只影响新生成的清单）。
  *
+ * 双语（2026-12-03 Lan 指示）：T_EN 与 T 逐条一一对应（同顺序、同条件字段），
+ * 生成时按界面语言取表；两表的取舍口径完全一致（美本无财力/签证默认项、
+ * 日研无奖学金项，英文版同样不含）。改条目必须两表同改，smoke 有结构同构断言。
+ *
  * 条目形态：
  *   '纯文本'                                  → 无条件生成
  *   { t, country: 'DE' }                      → 仅该国学校生成（欧洲按国家套项）
@@ -143,6 +147,131 @@ const T = {
   ],
 };
 
+/** 英文表：与 T 逐条一一对应（同顺序、同 country/notCountry/tag/first 条件）。 */
+const T_EN = {
+  'us-undergrad': [
+    'Confirm application rounds (ED/EA/RD) and each deadline',
+    'Send SAT/ACT scores',
+    'Send language scores (TOEFL/IELTS/Duolingo)',
+    'High school transcript and enrollment/graduation certificate',
+    'Two recommendation letters + counselor recommendation',
+    'Finalize main essay',
+    "Finalize each school's supplemental essays",
+    'Organize activities list',
+    { t: 'Submit portfolio', tag: 'art' },
+    { t: 'CSS Profile and proof of funds', tag: 'aid' },
+    'Interview preparation (if offered)',
+    'After submitting, verify all materials are complete (check the application portal)',
+  ],
+  'us-grad': [
+    'Confirm program deadlines and rounds',
+    'Transcripts (and credential evaluation such as WES, if required)',
+    'Send GRE/GMAT scores (if required)',
+    'Send language scores',
+    'Three recommendation letters',
+    'Finalize statement of purpose (SOP)',
+    'Finalize résumé/CV',
+    { t: 'Writing sample / portfolio (if required)', tag: 'sample' },
+    'Pay application fees',
+    'After submitting, confirm all recommendation letters have arrived',
+  ],
+  'ca-undergrad': [
+    'Register on the provincial application system (OUAC, etc.)',
+    'Submit transcripts',
+    'Send language scores',
+    'Supplementary applications/essays for each school (if any)',
+    { t: 'Video interview or supplementary assessment (business/engineering, etc.)', tag: 'supplement' },
+    'Pay the deposit after receiving an offer',
+    'Prepare study permit documents',
+  ],
+  'ca-grad': [
+    'Confirm program deadlines (note the separate international-student deadline)',
+    'Transcripts',
+    'Send language scores',
+    'Recommendation letters',
+    'Finalize statement of purpose',
+    'Finalize résumé/CV',
+    { t: 'Contact potential supervisors and get a reply (research-based programs)', tag: 'research' },
+    'Prepare proof of funds',
+  ],
+  'uk-undergrad': [
+    'Register on UCAS and complete all five choices',
+    'Finalize personal statement (PS)',
+    'Arrange the reference',
+    'Confirm predicted grades',
+    'Language scores: confirm whether they can follow later and the final submission date',
+    { t: 'Register for admissions tests (ESAT/TMUA/LNAT, etc., by subject)', tag: 'admission-test' },
+    { t: 'Confirm the October 15 early deadline', tag: 'oxbridge-med' },
+    'Interview preparation (if invited)',
+  ],
+  'uk-grad': [
+    'Confirm program rounds / rolling deadlines',
+    'Transcripts and degree certificate (with translations)',
+    'Finalize personal statement',
+    'Recommendation letters',
+    'Send language scores',
+    { t: 'GMAT/GRE (if required by the business school)', tag: 'test' },
+    { t: 'Finalize research proposal (research-based programs)', tag: 'research' },
+  ],
+  'au-undergrad': [
+    'Confirm intake (February/July) and application channel (state centre/direct)',
+    'Prepare transcripts (or Gaokao results)',
+    'Send language scores',
+    { t: 'Confirm the foundation pathway course and its start date', tag: 'foundation' },
+    'Pay the tuition deposit after receiving an offer',
+    'Prepare student visa (subclass 500) documents',
+  ],
+  'au-grad': [
+    'Confirm intake and program start date',
+    'Transcripts and degree certificate',
+    'Send language scores',
+    { t: 'Proof of work experience (if required, e.g. MBA)', tag: 'work-exp' },
+    'Pay the deposit after receiving an offer',
+    'Prepare student visa documents',
+  ],
+  'eu-undergrad': [
+    { t: 'Apply for the APS certificate (takes the longest — do it first)', country: 'DE', first: true },
+    'Notarize/certify academic documents',
+    'Language scores (English or the language of instruction)',
+    'Finalize motivation letter',
+    { t: 'Confirm application channel (uni-assist, etc., as the university requires)', country: 'DE' },
+    { t: 'Confirm application channel (register on Studielink)', country: 'NL' },
+    { t: 'Confirm application channel (Études en France procedure)', country: 'FR' },
+    { t: "Confirm application channel (each university's application portal)", notCountry: 'DE' },
+    { t: 'Open a blocked account', country: 'DE' },
+    'Prepare visa/residence permit documents',
+  ],
+  'eu-grad': [
+    { t: 'Apply for the APS certificate', country: 'DE', first: true },
+    { t: "Transcripts, degree certificate and course descriptions (for Germany's course-matching review)", country: 'DE' },
+    { t: 'Transcripts and degree certificate', notCountry: 'DE' },
+    'Send language scores',
+    'Finalize motivation letter',
+    'Recommendation letters (if required)',
+    { t: 'GRE/GMAT (if required by individual programs)', tag: 'test' },
+    'Confirm application channel (by country/university)',
+    'Prepare visa/residence permit documents',
+  ],
+  'jp-undergrad': [
+    'Confirm your route (Japanese-track international admissions / English-program AO)',
+    'Register for the EJU and plan the trip (no test centre in mainland China: Hong Kong or Taipei — book travel early)',
+    { t: 'Prepare JLPT scores (Japanese track)', tag: 'jlpt' },
+    'Send English scores (TOEFL/IELTS, if your route requires them)',
+    'Prepare all application documents (transcripts, statement of purpose, etc.)',
+    { t: 'On-campus exam/interview: plan the trip to Japan', tag: 'onsite-exam' },
+    'Prepare the admission fee and first-year tuition',
+  ],
+  'jp-grad': [
+    "Confirm your path (start as a non-degree research student, or apply directly to the master's selection)",
+    'Finalize research plan',
+    'Contact your prospective supervisor (prior consultation) and obtain informal acceptance',
+    { t: 'Submit the AAO preliminary screening (Kyoto, etc.)', tag: 'aao' },
+    'Prepare language scores (English/Japanese, by program)',
+    'Prepare all application documents',
+    { t: 'Certificate of Eligibility and visa documents', tag: 'coc' },
+  ],
+};
+
 export function templateIdFor(region, level) {
   return `${region}-${level}`;
 }
@@ -153,10 +282,12 @@ export function hasTemplate(region, level) {
 
 /**
  * 按模板生成条目文本数组。
- * opts: { country?: 'DE'|'NL'|'FR'|'IE'|'CH', extras?: string[]（要纳入的 tag 列表） }
+ * opts: { country?: 'DE'|'NL'|'FR'|'IE'|'CH', extras?: string[]（要纳入的 tag 列表）,
+ *         lang?: 'en' 时取英文表，其余取中文表 }
  */
 export function generateTemplateItems(region, level, opts = {}) {
-  const raw = T[templateIdFor(region, level)] ?? [];
+  const table = opts.lang === 'en' ? T_EN : T;
+  const raw = table[templateIdFor(region, level)] ?? [];
   const extras = new Set(opts.extras ?? []);
   const picked = [];
   for (const item of raw) {
