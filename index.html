@@ -207,18 +207,24 @@
       .lv-bar .lv-t { font-family: var(--font-brush); font-weight: 400; letter-spacing: .03em; font-size: 16px; display: block; }
       .lv-bar .lv-s { font-size: 14px; color: var(--dim); display: block; margin-top: 2px; }
       .lv-bar .lv-arrow { color: var(--sel-bg); font-weight: 800; font-size: 20px; flex: 0 0 auto; }
-      /* language toggle（设计移植第一批，2026-12-03 改正式版 LangToggle
-         定版，Lan 2026-11-29 拍板全 App 一起换）：轨道是刻进材料面的凹槽
-         （同材 --neu-base＋柔内阴影），选中项是凸起的浮雕键，未选中是槽内
-         平字、次级色——选中态靠凹凸分，不再用金底（国家/学段/分类的实心金
-         选中是另一套标准，不在此列）。 */
-      .lang-toggle { display: inline-flex; align-items: center; gap: 4px; background: var(--neu-base); border-radius: 999px; padding: 4px;
-        box-shadow: inset 4px 4px 10px var(--neu-inset-dark), inset -4px -4px 10px var(--neu-inset-light); }
-      .lang-toggle button { border-radius: 999px; padding: 6px 20px; font-size: 16px; font-weight: 700; color: var(--dim); min-height: 40px; }
-      .lang-toggle button.on { background: var(--neu-key-base); color: var(--text);
+      /* language toggle（2026-12-03 晚 Lan 选定方案二「单键极简」，取代
+         同日设计移植第一批的双段凹槽滑键——Lan 真机指双段大胶囊太大
+         太笨）：一颗小浮雕圆角键，钮体做法与全 App 同套（.btn-fav 同族
+         键面 --neu-key-base＋双向柔影＋顶部高光线＋按压下沉），只是尺寸
+         小、字简。键面一行「中/EN」小字：当前语言在前、加粗、正文色，
+         另一语言在其后、次级色；点按整键切到另一语言（data-lang 恒为
+         目标语言）。键高 34px、明显小于同排收藏键（40px）；::after
+         上下各扩 3px 把点击热区补到 40px 高。 */
+      .lang-key { position: relative; display: inline-flex; align-items: center; gap: 5px;
+        background: var(--neu-key-base); color: var(--text); border: none; border-radius: 12px;
+        padding: 5px 12px; font-size: 13px; line-height: 18px; min-height: 34px; cursor: pointer;
         box-shadow: 4px 4px 12px var(--neu-shadow-dark), -4px -4px 12px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
         transition: box-shadow .22s cubic-bezier(.34,1.56,.64,1), transform .22s cubic-bezier(.34,1.56,.64,1); }
-      .lang-toggle button.on:active { transform: translateY(1px); }
+      .lang-key:active { transform: translateY(1px); }
+      .lang-key::after { content: ""; position: absolute; left: 0; right: 0; top: -3px; bottom: -3px; }
+      .lang-key .lk-cur { font-weight: 700; color: var(--text); }
+      .lang-key .lk-sep { color: var(--dim); opacity: .55; }
+      .lang-key .lk-alt { color: var(--dim); font-weight: 500; }
       /* search bar (shared SearchBar)（设计移植第一批，2026-12-03 改正式版
          定版）：粗边框深灰 #4A5058（与周围浅灰层相融、不用近黑）、左侧放大
          镜、输入文楷；右钮不再是红色大钮——改与其它钮同材的浮雕键（.neu-key
@@ -554,8 +560,8 @@
          线，与 .relief-scope .card 同值）；.sec-title 去金色横线、换
          文楷（定稿关于页标题为 font-brush、无横线）；页首标题换文楷。
          功能指南行 .rowline 本就与定稿同值（标签 92px＋虚线分隔），
-         作用域内自动落浅色值；语言切换为共用 .lang-toggle 凹槽＋凸起
-         键（第一批已定版），本页不另起规格。结构差异维持本版现状并
+         作用域内自动落浅色值；语言切换为共用 .lang-key 单颗小浮雕
+         键（2026-12-03 晚方案二），本页不另起规格。结构差异维持本版现状并
          登记：定稿关于页无页首字头、无语言/本地数据块、区块标题在面
          板内；本版保留既有功能块与「标题在外＋面板在下」排布（与第
          三批详情页同口径），只对齐面材、字体与横线处理。 */
@@ -665,14 +671,12 @@
         box-shadow: inset 3px 3px 8px var(--neu-inset-dark), inset -3px -3px 8px var(--neu-inset-light); }
       .neu-groove { background: var(--neu-card-base);
         box-shadow: inset 2px 2px 6px var(--neu-inset-dark), inset -2px -2px 6px var(--neu-inset-light); }
-      /* 凹槽轨道分段控件（定稿 .lang-toggle 逐值）：语言切换/学段/课程
-         体系共用——轨道与页同材＋内影成槽、选中为凸起浮雕键、未选为
-         槽内平字次级色。【2026-12-03 定稿纠正轮补齐】 */
-      .lang-toggle { background: var(--neu-base);
-        box-shadow: inset 4px 4px 10px var(--neu-inset-dark), inset -4px -4px 10px var(--neu-inset-light); }
-      .lang-toggle-btn { color: var(--dim); }
-      .lang-toggle-btn-on { background: var(--neu-key-base); color: var(--text);
-        box-shadow: 4px 4px 12px var(--neu-shadow-dark), -4px -4px 12px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+      /* 凹槽轨道分段控件（定稿逐值）：学段/课程体系共用——轨道与页
+         同材＋内影成槽、选中为凸起浮雕键、未选为槽内平字次级色，
+         规则由下方 .seg 自带。【2026-12-03 定稿纠正轮补齐】语言切换
+         原同用此套双段结构，2026-12-03 晚 Lan 选定方案二改单颗小
+         浮雕键（.lang-key，见 language toggle 处），旧 .lang-toggle
+         规则随之删除。 */
       /* 选中金点（定稿选择器选中态标记）：浮雕键右上角小金点＋辉光，
          挂在 .on 的选择器键内（相对定位由各键自身保证）。 */
       .sel-dot { position: absolute; top: 7px; right: 9px; width: 7px; height: 7px; border-radius: 999px;
@@ -759,8 +763,7 @@
         .neu-switch-track { box-shadow: inset 5px 5px 12px var(--neu-inset-dark), inset -5px -5px 12px var(--neu-inset-light); }
         .neu-switch-knob { background: linear-gradient(180deg, #3d5280 0%, var(--neu-key-base) 100%); box-shadow: 4px 5px 12px var(--neu-shadow-dark), -2px -3px 8px var(--neu-shadow-light), inset 0 1px 0 rgba(255,255,255,.35); }
         .neu-window { box-shadow: inset 0 6px 10px rgba(3,6,11,.55), inset 3px 3px 8px var(--neu-inset-dark), inset -3px -3px 8px var(--neu-inset-light), inset 0 -1px 0 rgba(255,255,255,.22); }
-        .lang-toggle { box-shadow: inset 5px 5px 12px var(--neu-inset-dark), inset -5px -5px 12px var(--neu-inset-light); }
-        .lang-toggle button.on { box-shadow: 5px 6px 16px var(--neu-shadow-dark), -4px -5px 14px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
+        .lang-key { box-shadow: 5px 6px 16px var(--neu-shadow-dark), -4px -5px 14px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
         .searchbar { box-shadow: 0 4px 20px rgba(0,0,0,.45); }
       }
 
@@ -1691,9 +1694,14 @@ function countryBoardHtml(){
   return h+'</div>';
 }
 function langToggleHtml(){
-  return '<div class="lang-toggle" role="group" aria-label="语言切换 Language">'+
-    '<button data-act="lang" data-lang="zh" class="'+(S.lang==="zh"?"on":"")+'" aria-pressed="'+(S.lang==="zh")+'">中文</button>'+
-    '<button data-act="lang" data-lang="en" class="'+(S.lang==="en"?"on":"")+'" aria-pressed="'+(S.lang==="en")+'">English</button></div>';
+  /* 方案二单键（2026-12-03 晚 Lan 选定）：一颗小浮雕键，键面一行
+     「当前/另一」小字——当前语言在前、加粗正文色（.lk-cur），另一
+     语言在其后、次级色（.lk-alt）；data-lang 恒为目标语言，点按整
+     键切换（处理端 act=lang 不变）。中文界面显「中/EN」、英文界面
+     显「EN/中」。 */
+  var zh=S.lang==="zh";
+  return '<button class="lang-key" data-act="lang" data-lang="'+(zh?"en":"zh")+'" aria-label="'+(zh?"切换到 English":"Switch to 中文")+'">'
+    +'<span class="lk-cur">'+(zh?"中":"EN")+'</span><span class="lk-sep" aria-hidden="true">/</span><span class="lk-alt">'+(zh?"EN":"中")+'</span></button>';
 }
 /* H3（总对照纠正第四组）：最近更新行回定稿口径——日期取载荷
    manifest 的 generatedAt（CMX.snapshotDate，与关于页同一来源），
@@ -3043,8 +3051,6 @@ function jpDetailHtml(slug){
       if(pick(lst.noteCn,lst.noteEn)) fh+='<div class="prose small" style="margin-top:10px;">'+nl(pick(lst.noteCn,lst.noteEn))+'</div>';
     }
   }
-  /* English-taught programmes */
-  if(pick(s.teach_lang_cn,s.teach_lang_en)) h+='<h2 class="sec-title">'+L("英语授课项目","English-taught programmes")+'</h2>'+structuredHtml(pick(s.teach_lang_cn,s.teach_lang_en));
   /* selection requirements + faculty EJU bases */
   h+='<h2 class="sec-title">'+L("留学生选考要求","Requirements for international applicants")+'</h2>';
   if(pick(s.admissions_cn,s.admissions_en)) h+=structuredHtml(pick(s.admissions_cn,s.admissions_en));
@@ -3063,6 +3069,8 @@ function jpDetailHtml(slug){
   if(hasDlJp&&rmJp) h+='<div class="card" style="padding:6px 16px;margin-top:12px;">'+rmJp+'</div>';
   h+=seasonToolsHtml("jp","ug",slug,(hasDlJp&&rmJp)?{remindPlaced:true}:null);
   h+=fh;
+  /* English-taught programmes：紧跟学部板块（定稿顺序：概况 → 选考要求类 → 申请季 → 学部 → 英语项目 → 学费） */
+  if(pick(s.teach_lang_cn,s.teach_lang_en)) h+='<h2 class="sec-title">'+L("英语授课项目","English-taught programmes")+'</h2>'+structuredHtml(pick(s.teach_lang_cn,s.teach_lang_en));
   if(pick(s.tuition_cn,s.tuition_en)||pick(s.total_cost_cn,s.total_cost_en)){
     h+='<h2 class="sec-title">'+L("学费与费用","Tuition & costs")+'</h2>';
     if(pick(s.tuition_cn,s.tuition_en)) h+=structuredHtml(pick(s.tuition_cn,s.tuition_en));
@@ -3086,8 +3094,6 @@ function jpGradSchoolHtml(slug){
   var h='<div class="wrap">'+gradHeadHtml(L("返回学校列表","Back to school list"),L("学校研究生页","Graduate overview"));
   h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+(li?' · '+esc(li.jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(li.grp)):"")+' · '+L("研究生","Graduate")+'</p>';
   if(pick(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究科名单","Graduate schools")+'</h2>'+structuredHtml(pick(gs.colleges_text,gs.colleges_text_en));
-  
-  h+=seasonToolsHtml("jp","grad",slug);
   if(pick(gs.routes_text,gs.routes_text_en)) h+='<h2 class="sec-title">'+L("读研路线","Routes into a degree")+'</h2>'+structuredHtml(pick(gs.routes_text,gs.routes_text_en));
   if(pick(gs.kenkyusei_text,gs.kenkyusei_text_en)){
     h+='<div class="teachbox"><div class="tk">'+L("研究生（非学位）制度","THE KENKYUSEI SYSTEM (NON-DEGREE RESEARCH STUDENT)")+'</div>'+
@@ -3101,6 +3107,8 @@ function jpGradSchoolHtml(slug){
     if(pick(gs.intl_text,gs.intl_text_en)) h+='<h3 class="sub-title">'+L("留学生数据","International graduate students")+'</h3>'+structuredHtml(pick(gs.intl_text,gs.intl_text_en));
     if(pick(gs.admission_text,gs.admission_text_en)) h+='<h3 class="sub-title">'+L("录取数据","Admission data")+'</h3>'+structuredHtml(pick(gs.admission_text,gs.admission_text_en));
   }
+  /* 申请季：定稿位置在研究生概况之后、热门项目之前（与通用研究生页「概况 → 申请季 → 热门」同序） */
+  h+=seasonToolsHtml("jp","grad",slug);
   var fps=gd.programs.filter(function(p){return p.slug===slug;});
   if(fps.length){
     h+='<h2 class="sec-title">'+L("该校热门项目","Featured programs at this school")+'</h2>';
