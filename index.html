@@ -1245,21 +1245,21 @@ var REGION_EN={us:"United States",ca:"Canada",uk:"United Kingdom",au:"Australia"
 var US_CATS=["全部","藤校","私立名校","公立名校","UC 加州大学","文理学院","艺术院校","其他公立学校","其他私立学校"];
 var US_CAT_EN={"全部":"All","藤校":"Ivy League","私立名校":"Top Private","公立名校":"Top Public","UC 加州大学":"UC System","文理学院":"Liberal Arts","艺术院校":"Arts Schools","其他公立学校":"Other Public Universities","其他私立学校":"Other Private Universities"};
 var DISCIPLINES=[
-  {key:"cs",zh:"计算机科学",en:"Computer Science"},
-  {key:"ds",zh:"数据科学",en:"Data Science"},
-  {key:"finance",zh:"金融",en:"Finance"},
-  {key:"ba",zh:"商业分析",en:"Business Analytics"},
-  {key:"ee",zh:"电子工程",en:"Electrical Engineering"},
-  {key:"film",zh:"电影与影视",en:"Film & Television"},
-  {key:"design",zh:"设计与视觉艺术",en:"Design & Visual Arts"},
-  {key:"music",zh:"音乐",en:"Music"},
-  {key:"performing",zh:"表演与互动娱乐",en:"Performing & Interactive Entertainment"},
-  {key:"med",zh:"医学与健康",en:"Medicine & Health"},
-  {key:"law",zh:"法学",en:"Law"},
-  {key:"policy",zh:"公共政策",en:"Public Policy"},
-  {key:"education",zh:"教育学",en:"Education"},
-  {key:"journalism",zh:"新闻与传播",en:"Journalism & Communication"},
-  {key:"humanities",zh:"人文社科",en:"Humanities & Social Sciences"}
+  {key:"cs",zh:"计算机科学",en:"Computer Science",blurb:"人工智能、系统、软件工程",blurbEn:"AI, systems, software engineering"},
+  {key:"ds",zh:"数据科学",en:"Data Science",blurb:"统计、机器学习与数据工程",blurbEn:"Statistics, machine learning, data engineering"},
+  {key:"finance",zh:"金融",en:"Finance",blurb:"量化、公司金融与金融工程",blurbEn:"Quantitative finance, corporate finance, financial engineering"},
+  {key:"ba",zh:"商业分析",en:"Business Analytics",blurb:"数据驱动的商业决策",blurbEn:"Data-driven business decision-making"},
+  {key:"ee",zh:"电子工程",en:"Electrical Engineering",blurb:"芯片、通信、信号处理与电力",blurbEn:"Chips, communications, signal processing, power"},
+  {key:"film",zh:"电影与影视",en:"Film & Television",blurb:"影视制作、编剧、制片与动画",blurbEn:"Film & TV production, screenwriting, producing, animation"},
+  {key:"design",zh:"设计与视觉艺术",en:"Design & Visual Arts",blurb:"平面、工业、交互与视觉传达",blurbEn:"Graphic, industrial, interaction and communication design"},
+  {key:"music",zh:"音乐",en:"Music",blurb:"演奏、作曲与音乐制作硕士",blurbEn:"Performance, composition and music production master's"},
+  {key:"performing",zh:"表演与互动娱乐",en:"Performing & Interactive Entertainment",blurb:"表演、导演与互动媒体/游戏",blurbEn:"Acting, directing, interactive media and games"},
+  {key:"med",zh:"医学与健康",en:"Medicine & Health",blurb:"MD、公共卫生 MPH 与生物医学博士",blurbEn:"MD programs, public health MPH and biomedical PhDs"},
+  {key:"law",zh:"法学",en:"Law",blurb:"面向法学本科毕业生的 LLM 项目",blurbEn:"LL.M. programs for holders of a first law degree"},
+  {key:"policy",zh:"公共政策",en:"Public Policy",blurb:"公共政策、国际事务与公共管理硕士",blurbEn:"Public policy, international affairs and public administration master's"},
+  {key:"education",zh:"教育学",en:"Education",blurb:"高等教育、学习设计与教育政策硕士",blurbEn:"Master's in higher education, learning design and education policy"},
+  {key:"journalism",zh:"新闻与传播",en:"Journalism & Communication",blurb:"新闻、整合营销传播与媒介研究",blurbEn:"Journalism, integrated marketing communications and media studies"},
+  {key:"humanities",zh:"人文社科",en:"Humanities & Social Sciences",blurb:"历史、社会学、文学与东亚研究博士",blurbEn:"PhDs in history, sociology, literature and East Asian studies"}
 ];
 var EU_DISC_EXTRA=[
   {key:"mim",zh:"管理学硕士（MiM）",en:"Master in Management (MiM)"},
@@ -1994,13 +1994,17 @@ function gradSchoolCardHtml(li){
   else if(li.fp>0) caps='<span class="capsule">'+L("热门详解 ","Featured in detail ")+'<b>'+li.fp+'</b>'+(en()?"":" 个")+'</span>';
   var stats="";
   if(S.region==="us"&&li.tot!=null){
+    /* S5（总对照纠正第三组）：第二行带最近一年年份（定稿
+       「2023 年 · 国际生 38.4%」），年份取该校 enroll 最新年。 */
+    var yr=null, gdY=DATA[gradFile("us")];
+    if(gdY&&gdY.schools&&gdY.schools[li.s]&&gdY.schools[li.s].enroll&&gdY.schools[li.s].enroll.length) yr=gdY.schools[li.s].enroll[gdY.schools[li.s].enroll.length-1][0];
     stats='<span class="grow-stats"><span class="v tnum" style="display:block;">'+L("研究生在读 ","Grad students ")+fmtN(li.tot)+'</span>'
-      +(li.intl!=null?'<span class="l tnum" style="display:block;">'+L("国际生 ","Intl. ")+(li.tot?(li.intl/li.tot*100).toFixed(1):"—")+'%</span>':'')+'</span>';
+      +(li.intl!=null?'<span class="l tnum" style="display:block;">'+(yr?yr+(en()?" · Intl. ":" 年 · 国际生 "):L("国际生 ","Intl. "))+(li.tot?(li.intl/li.tot*100).toFixed(1):"—")+'%</span>':'')+'</span>';
   }
   var main=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   return '<button class="grow-row" data-act="school" data-region="'+S.region+'" data-level="grad" data-slug="'+esc(li.s)+'" aria-label="'+esc(main)+'">'
     +'<span style="flex:1;min-width:0;"><span class="srow-name font-brush" style="display:block;">'+esc(main)+'</span>'
-    +'<span class="srow-sub" style="display:block;font-size:14px;">'+esc(sub)+' · '+esc(place)+'</span>'
+    +'<span class="srow-sub" style="display:block;font-size:14px;white-space:normal;overflow:visible;text-overflow:clip;">'+esc(sub)+' · '+esc(place)+'</span>'
     +(caps?'<span style="display:block;margin-top:8px;">'+caps+'</span>':'')+'</span>'+stats+'</button>';
 }
 /* ================= schools tab ================= */
@@ -2008,6 +2012,7 @@ function gradSchoolCardHtml(li){
    计数与构成写进页首引言，名单上方不再单独一行计数。 */
 function schoolsTitleHtml(){
   var r=REGIONS.find(function(x){return x.key===S.region;});
+  if(S.level==="grad") return '<h1 class="page-h1 font-brush">'+L("研究生 · "+r.zh,"Graduate · "+r.en)+'</h1>';
   var t=S.region==="us"?L("选校","Schools"):L("选校 · "+r.zh,"Schools · "+r.en);
   return '<h1 class="page-h1 font-brush">'+t+'</h1>';
 }
@@ -2029,24 +2034,32 @@ function schoolsIntroHtml(){
 function gradEntryCardsHtml(){
   var tt=gradAllTotals(S.region);
   var fl=lightList(S.region,"grad");
-  var fS=fl.filter(function(li){return (li.fp||0)>0;}).length;
+  var withProg=fl.filter(function(li){return (li.ap||0)>0;}).length;
   var fT=fl.reduce(function(a,li){return a+(li.fp||0);},0);
-  var discN=(window.DISCIPLINES||[]).length||26;
+  /* S3（总对照纠正第三组，2026-12-03）：卡题与说明回定稿 GradHome
+     内容型文案（计数取本地区当前实数）；卡点进独立页（S4/S6/S7），
+     不再同页换区。热门卡的学科列举为美版定稿原文；其余地区用本区
+     学科集列举（各地区定稿同式）。 */
+  var discList=S.region==="us"
+    ? L("计算机科学、数据科学、金融、商业分析、电子工程、电影与影视、设计与视觉艺术、音乐、表演与互动娱乐、医学与健康、法学、公共政策、教育学、新闻与传播、人文社科","computer science, data science, finance, business analytics, electrical engineering, film, design, music, performing arts, medicine & health, law, public policy, education, journalism & communication, humanities & social sciences")
+    : gradDiscs(S.region).map(function(d){return en()?d.en:d.zh;}).join(en()?", ":"、");
   var cards=[
-    {k:"school",t:L("按学校找学校","Find schools"),d:L("已收录研究生数据的 "+tt.schools+" 所学校、共 "+fmtN(tt.total)+" 个项目，按学校浏览，点学校名进学校页。",tt.schools+" schools with graduate data collected so far, "+fmtN(tt.total)+" programs in total — browse by school and tap a school name for its page.")},
-    {k:"major",t:L("按专业找项目","Find programs by major"),d:L("输入专业名，一次看全哪些学校开设这个专业——数据来自 "+tt.schools+" 所学校全部 "+fmtN(tt.total)+" 个研究生项目的完整名单。","Type a major name to see every school that offers it — data covers the full list of all "+fmtN(tt.total)+" graduate programs at "+tt.schools+" schools.")},
-    {k:"featured",t:L("热门项目详解","Featured programs in detail"),d:L(fS+" 所学校的 "+fmtN(fT)+" 个热门项目逐个详解：申请要求、语言门槛、学费与截止日期都按项目官网核对。",fmtN(fT)+" featured programs at "+fS+" schools, each in detail — requirements, language thresholds, tuition and deadlines, all checked against official program pages.")}
+    {k:"school",t:L("按学校找","By school"),d:L("有研究生项目的 "+withProg+" 所学校的研究生概况：在读人数、国际生占比、学校统一价学费、研究生院与学院名单、招生联系方式，下面还有该校的热门项目。","Graduate overviews for the "+withProg+" schools with graduate programs — enrollment, international-student share, school-wide tuition, graduate schools & colleges, admissions contacts — plus each school's featured programs.")},
+    {k:"major",t:L("按专业找","By Major"),d:L("输入中文或英文专业名——比如「数据科学」或「Data Science」——一次看全哪些学校开设这个专业。数据来自 "+tt.schools+" 所学校全部 "+fmtN(tt.total)+" 个研究生项目的完整名单。","Type a major or program name in Chinese or English — say “Data Science” or “数据科学” — and see every school that offers it, drawn from the full catalog of "+fmtN(tt.total)+" graduate programs at "+tt.schools+" schools.")},
+    {k:"popular",t:L("热门项目推荐","Popular Programs"),d:L("先选学科——"+discList+"——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Start from a discipline — "+discList+" — and compare "+fT+" featured graduate programs side by side.")}
   ];
-  return '<h2 class="font-brush" style="font-size:20px;margin:22px 0 0;">'+L("找研究生项目","Find graduate programs")+'</h2>'
+  return grpLabelHtml("研究生入口","Graduate entry points")
+    +'<h2 class="font-brush" style="font-size:20px;margin:10px 0 0;">'+L("找研究生项目","Find a graduate program")+'</h2>'
     +cards.map(function(c){
-      return '<button class="grad-entry-card neu-card'+(S.gradTab===c.k?" neu-key-pressed":"")+'" data-act="gradtab" data-gtab="'+c.k+'" aria-pressed="'+(S.gradTab===c.k)+'">'
+      return '<button class="grad-entry-card neu-card" data-act="gradhub" data-page="'+c.k+'" aria-label="'+esc(c.t)+'">'
         +'<span style="display:flex;align-items:center;justify-content:space-between;gap:12px;"><span class="font-brush" style="font-size:20px;">'+c.t+'</span>'
-        +'<span class="neu-key-deep font-brush" style="display:inline-flex;align-items:center;min-height:44px;border-radius:12px;padding:0 20px;font-size:16px;">'+L("点击进入","Enter")+'</span></span>'
+        +'<span class="neu-key-deep font-brush" style="display:inline-flex;align-items:center;min-height:44px;border-radius:12px;padding:0 20px;font-size:16px;">'+L("点击进入","Tap to open")+'</span></span>'
         +'<span class="small dim" style="display:block;margin-top:8px;line-height:1.55;">'+c.d+'</span></button>';
     }).join("");
 }
 function schoolsHtml(){
-  var h='<div class="relief-scope"><div class="wrap"><div style="padding-top:16px;">'+pageSwitchersHtml()+'</div>';
+  /* S1（总对照纠正第三组）：选校页页顶「← 返回」（回首页），与定稿同位。 */
+  var h='<div class="relief-scope"><div class="wrap"><div style="padding-top:16px;"><button class="btn-back" data-act="nav" data-tab="home" aria-label="'+L("返回首页","Back to home")+'">← '+L("返回","Back")+'</button></div><div style="padding-top:12px;">'+pageSwitchersHtml()+'</div>';
   if(!regionAvailable(S.region,S.level)){
     h+='<div class="notice" style="margin-top:18px;text-align:center;padding:30px 16px;">'+L("即将上线，敬请期待","Coming soon — stay tuned.")+'</div></div></div>';
     return h;
@@ -2054,7 +2067,8 @@ function schoolsHtml(){
   h+=schoolsTitleHtml();
   if(S.level==="grad"){
     h+=gradEntryCardsHtml();
-    h+='<div id="gradzone"></div></div></div>';
+    /* S1：研究生入口页页底返回键（定稿 ToolBackBottom）。 */
+    h+='<div style="margin:22px 0 26px;"><button class="btn-back" data-act="nav" data-tab="home" aria-label="'+L("返回首页","Back to home")+'">← '+L("返回","Back")+'</button></div></div></div>';
     return h;
   }
   h+=schoolsIntroHtml();
@@ -2091,7 +2105,7 @@ function areaChipsHtml(field,labelOf){
 function searchPanelHtml(){
   var qk=S.region+":ug", q=S.q[qk]||"";
   var h='<section class="neu-panel search-panel"><h2 class="font-brush" style="font-size:20px;margin:0 0 6px;">'+L("搜索学校","Search schools")+'</h2>'
-    + searchBarHtml("q-"+qk,q,L("输入学校名","School name"))
+    + searchBarHtml("q-"+qk,q,L("搜索学校名称，如哈佛、斯坦福","Search by school name, e.g. Harvard, Stanford"))
     + '<p id="searchhint" class="small dim" style="margin:8px 0 0;">'+esc(searchHintText(lightList(S.region,"ug").length))+'</p>';
   if(S.region==="us"){
     var cur=S.filt["us:ug"]||"全部";
@@ -2212,52 +2226,155 @@ function gradAllTotals(region){
   list.forEach(function(li){ if(li.ap>0){schools++; total+=li.ap;} });
   return {schools:schools,total:total};
 }
-function renderGradZone(){
-  var zone=$("gradzone"); if(!zone) return;
-  if(S.gradTab==="school"){
-    var qk=S.region+":grad", q=S.q[qk]||"";
-    var h="";
-    if(S.region==="eu"){
-      h+=euCountryChipsHtml();
-      var ci=euCountryInfo(S.euCountry);
-      h+='<p class="small dim" style="margin:10px 0 0;">'+L(
-        ci.zh+" "+ci.count+" 所大学，与本科板块同一批学校、同一固定顺序。欧洲大学与研究生项目都不公布录取率，本页不显示录取率。",
-        ci.count+" universities in "+ci.en+" — the same schools, in the same fixed order as the undergraduate section. European universities and their graduate programs don't publish admission rates, so none is shown here.")+'</p>';
-    }
-    /* 搜索面板（定稿 GradSchoolsView 逐值，2026-12-03 定稿纠正轮）：
-       .neu-panel＋「搜索学校」刷体标＋搜索框＋口径说明（数字取当前实数）。 */
-    var gN=lightList(S.region,"grad").filter(function(li){return li.ap>0;}).length;
-    h+='<section class="neu-panel search-panel"><h2 class="font-brush" style="font-size:18px;margin:0 0 8px;">'+L("搜索学校","Search schools")+'</h2>'
-      + searchBarHtml("q-"+qk,q,L("输入学校名称搜索","Search by school name"))
-      + '<p class="small dim" style="margin:8px 0 0;line-height:1.55;">'+L("已收录研究生数据的学校中有研究生项目的 "+gN+" 所"+(S.region==="us"?"，按最近一年研究生在读人数排序":"")+"；没有研究生项目的学校、以及新扩充尚未收录研究生数据的学校不在此列出。","Of the schools with graduate data collected so far, "+gN+" have graduate programs"+(S.region==="us"?", sorted by latest graduate enrollment":"")+"; schools with no graduate programs — and newly added schools whose graduate data has not been collected yet — aren't listed here.")+'</p></section>'
-      + '<div id="gradlist"></div>';
-    zone.innerHTML=h; renderGradList();
-  } else if(S.gradTab==="major"){
-    if(S.region==="eu"){
-      var ci2=euCountryInfo(S.euCountry);
-      var euT=euCountryAllTotals(S.euCountry);
-      zone.innerHTML=euCountryChipsHtml()+
-        '<p class="disc-intro" style="margin-top:14px;">'+L(
-          "输入中文或英文专业名——比如「数据科学」或「Data Science」——一次看全"+ci2.zh+"哪些学校开设这个专业。数据来自"+ci2.zh+" "+euT.schools+" 所学校全部 "+fmtN(euT.total)+" 个研究生项目的完整名单；与精选项目是同一个项目的行带「详情」入口。",
-          "Enter a major name in Chinese or English — e.g. “Data Science” — to see every school in "+ci2.en+" that offers it. Data covers the full list of all "+fmtN(euT.total)+" graduate programs at "+euT.schools+" schools in "+ci2.en+"; rows that are also featured programs carry a Details link.")+'</p>'+
-        searchBarHtml("q-major",S.majorQ,L("输入专业名，如：金融 / Finance","Major name, e.g. Finance"))+
-        '<div id="majorzone"></div>';
-      if(S.majorQ.trim()) runMajorSearch();
-      else $("majorzone").innerHTML='<p class="dim" style="margin-top:16px;">'+L("在上方输入专业名，就能看到哪些学校开设这个专业——试试「金融」「数据科学」「data science」或「finance」。","Type a major above to see which schools offer it — try “finance”, “data science”, “金融” or “数据科学”.")+'</p>';
-      return;
-    }
-    var tt=gradAllTotals(S.region);
-    var totals=L(tt.schools+" 所学校全部 "+fmtN(tt.total)+" 个研究生项目","all "+fmtN(tt.total)+" graduate programs at "+tt.schools+" schools");
-    zone.innerHTML='<p class="disc-intro" style="margin-top:14px;">'+L(
-      "输入中文或英文专业名——比如「数据科学」或「Data Science」——一次看全哪些学校开设这个专业。数据来自"+totals+"的完整名单；与热门项目是同一个项目的行带「详情」入口。",
-      "Enter a major name in Chinese or English — e.g. “Data Science” — to see every school that offers it. Data covers "+totals+"; rows that are also featured programs carry a Details link.")+'</p>'+
-      searchBarHtml("q-major",S.majorQ,L("输入专业名，如：金融 / Finance","Major name, e.g. Finance"))+
-      '<div id="majorzone"></div>';
-    if(S.majorQ.trim()) runMajorSearch();
-    else $("majorzone").innerHTML='<p class="dim" style="margin-top:16px;">'+L("在上方输入专业名，就能看到哪些学校开设这个专业——试试「计算机」「金融」「public policy」或「law」。","Type a major name above to see which schools offer it — try “计算机”, “Finance”, “public policy” or “law”.")+'</p>';
-  } else {
-    zone.innerHTML='<div class="loading">'+L("加载中…","Loading…")+'</div>';
-    loadData(gradFile(S.region)).then(function(){ renderFeatured(); });
+/* ================= 研究生独立页组（总对照纠正第三组 S4/S6/S7，2026-12-03） =================
+   定稿 GradPage 页组：按学校找 / 按专业找 / 热门项目推荐 / 学科项目页
+   各为独立页（页眉＝返回＋页题＋语言段，页底返回键）。 */
+function gradBySchoolBodyHtml(){
+  var h="";
+  if(S.region==="eu"){
+    h+=euCountryChipsHtml();
+    var ci=euCountryInfo(S.euCountry);
+    h+='<p class="small dim" style="margin:10px 0 14px;">'+L(
+      ci.zh+" "+ci.count+" 所大学，与本科板块同一批学校、同一固定顺序。欧洲大学与研究生项目都不公布录取率，本页不显示录取率。",
+      ci.count+" universities in "+ci.en+" — the same schools, in the same fixed order as the undergraduate section. European universities and their graduate programs don't publish admission rates, so none is shown here.")+'</p>';
+  }
+  var qk=S.region+":grad", q=S.q[qk]||"";
+  var gN=lightList(S.region,"grad").filter(function(li){return li.ap>0;}).length;
+  h+='<section class="neu-panel search-panel"><h2 class="font-brush" style="font-size:18px;margin:0 0 8px;">'+L("搜索学校","Search schools")+'</h2>'
+    + searchBarHtml("q-"+qk,q,L("输入学校名称搜索","Search by school name"))
+    + '<p class="small dim" style="margin:8px 0 0;line-height:1.55;">'+L("已收录研究生数据的学校中有研究生项目的 "+gN+" 所"+(S.region==="us"?"，按最近一年研究生在读人数排序":"")+"；没有研究生项目的学校、以及新扩充尚未收录研究生数据的学校不在此列出。","Of the schools with graduate data collected so far, "+gN+" have graduate programs"+(S.region==="us"?" , sorted by latest graduate enrollment":"")+"; schools with no graduate programs — and newly added schools whose graduate data has not been collected yet — aren't listed here.")+'</p></section>'
+    + '<div id="gradlist"></div>';
+  return h;
+}
+function gradByMajorBodyHtml(){
+  var h="";
+  if(S.region==="eu"){
+    var ci2=euCountryInfo(S.euCountry);
+    var euT=euCountryAllTotals(S.euCountry);
+    h+=euCountryChipsHtml()
+      +'<section class="neu-panel search-panel" style="margin-top:14px;"><h2 class="font-brush" style="font-size:18px;margin:0 0 8px;">'+L("搜索专业","Search programs")+'</h2>'
+      + searchBarHtml("q-major",S.majorQ,L("输入专业名，如：数据科学 / Data Science","Major name, e.g. Data Science / 数据科学"))+'</section>'
+      +'<p class="small dim" style="margin-top:10px;line-height:1.6;">'+L(
+        "输入中文或英文专业名——比如「数据科学」或「Data Science」——一次看全"+ci2.zh+"哪些学校开设这个专业。数据来自"+ci2.zh+" "+euT.schools+" 所学校全部 "+fmtN(euT.total)+" 个研究生项目的完整名单；与精选项目是同一个项目的行带「详情」入口。",
+        "Enter a major name in Chinese or English — e.g. “Data Science” — to see every school in "+ci2.en+" that offers it. Data covers the full list of all "+fmtN(euT.total)+" graduate programs at "+euT.schools+" schools in "+ci2.en+"; rows that are also featured programs carry a Details link.")+'</p>'
+      +'<div id="majorzone"></div>';
+    return h;
+  }
+  var tt=gradAllTotals(S.region);
+  h+='<section class="neu-panel search-panel"><h2 class="font-brush" style="font-size:18px;margin:0 0 8px;">'+L("搜索专业","Search programs")+'</h2>'
+    + searchBarHtml("q-major",S.majorQ,L("输入专业名，如：数据科学 / Data Science","Major name, e.g. Data Science / 数据科学"))+'</section>'
+    +'<p class="small dim" style="margin-top:10px;line-height:1.6;">'+L(
+      "在 "+tt.schools+" 所学校全部 "+fmtN(tt.total)+" 个研究生项目里按中文或英文专业名搜索。点学校名进该校研究生页；带「详情」的行同时是热门项目，点开看项目详情页。",
+      "Searches the full catalog of "+fmtN(tt.total)+" graduate programs at "+tt.schools+" schools by Chinese or English program name. Tap a school to open its graduate page; rows marked “Details” are also featured programs with a full program page.")+'</p>'
+    +'<div id="majorzone"></div>';
+  return h;
+}
+function majorEmptyHtml(){
+  return '<section class="neu-panel" style="margin-top:22px;padding:32px 16px;text-align:center;"><p class="small dim" style="margin:0;">'
+    +L("在上方输入专业名，就能看到哪些学校开设这个专业——试试「计算机」「金融」「public policy」或「law」。","Type a major above to see which schools offer it — try “computer science”, “finance”, “公共政策” or “教育学”.")
+    +'</p></section>';
+}
+function popularIntroHtml(){
+  var fl=lightList(S.region,"grad");
+  var fT=fl.reduce(function(a,li){return a+(li.fp||0);},0);
+  if(S.region==="us") return L("十五学科共 "+fT+" 个热门研究生项目，全部按项目官网核对。艺术类写清作品集与试镜要求；医学与健康类逐个项目标明留学生能不能申请；文科类写清资助格局，只招博士的项目带硕博连读标记。",fT+" featured graduate programs across fifteen disciplines, all researched from program official sites. Arts programs spell out portfolio and audition requirements; every Medicine & Health program states whether international students are eligible; the humanities entries spell out the funding picture, and PhD-only programs carry the PhD-track badge.");
+  if(S.region==="ca") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。每个项目都标明 thesis-based / course-based / 是否带 co-op。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured graduate programs on requirements, tuition and deadlines. Each program states whether it is thesis-based / course-based / with co-op.");
+  if(S.region==="au") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured Australian graduate programs on requirements, tuition and deadlines.");
+  if(S.region==="eu") return L("先选学科，再横向比较"+euCountryInfo(S.euCountry).zh+"的 "+euCountryProgramCount(S.euCountry)+" 个精选研究生项目的要求、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+euCountryInfo(S.euCountry).en+"'s "+euCountryProgramCount(S.euCountry)+" featured graduate programs side by side — requirements, tuition and deadlines, all from the programs' official pages.");
+  if(S.region==="jp") return L("精选 "+fT+" 个研究生项目（理工 25 + 商科社科 25），全部按项目官网核对：先选学科，再横向比较要求、学费与截止。注意「研究生」是非学位预备身份、不是硕士——每所学校的研究生页有专节说明。",fT+" featured graduate programs (25 STEM + 25 business & social sciences), each checked against the program's official site: pick a discipline, then compare requirements, tuition and deadlines. Note that a kenkyusei is a non-degree preparatory status, not a master's student — every school's graduate page has a dedicated section on it.");
+  return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured UK graduate programs on requirements, tuition and deadlines.");
+}
+function gradPopularBodyHtml(){
+  var gd=DATA[gradFile(S.region)]; if(!gd) return "";
+  var inScope=function(p){
+    if(S.region!=="eu") return true;
+    var li=lightBySlug("eu","grad",p.slug);
+    return li&&li.country===S.euCountry;
+  };
+  var h="";
+  if(S.region==="eu") h+=euCountryChipsHtml();
+  h+='<p class="small dim" style="line-height:1.6;margin:0 0 14px;">'+popularIntroHtml()+'</p>';
+  h+=gradDiscs(S.region).map(function(d){
+    var n=gd.programs.filter(function(p){return p.disc===d.key&&inScope(p);}).length;
+    if(S.region==="eu"&&n===0) return "";
+    var phdN=gd.programs.filter(function(p){return p.disc===d.key&&p.phd&&inScope(p);}).length;
+    return '<button class="neu-panel" data-act="graddisc" data-disc="'+d.key+'" aria-label="'+esc(L("打开"+d.zh+"项目列表","Open "+d.en+" programs"))+'" style="display:block;width:100%;text-align:left;padding:20px;margin-bottom:12px;cursor:pointer;">'
+      +'<span style="display:flex;align-items:center;justify-content:space-between;gap:10px;"><span class="font-brush" style="font-size:20px;font-weight:900;">'+esc(en()?d.en:d.zh)+'</span>'
+      +'<span class="tnum small dim" style="font-weight:700;">'+L(n+" 个项目",n+" programs")+'</span></span>'
+      +(d.blurb?'<span class="small dim" style="display:block;margin-top:4px;">'+esc(en()?(d.blurbEn||d.blurb):d.blurb)+'</span>':"")
+      +(phdN>0?'<span style="display:block;margin-top:8px;"><span class="tag gold">'+L("硕博连读 · 无独立硕士","PhD-track only · No standalone master's")+'</span><span class="small dim" style="margin-left:8px;">'+L("本列表含 "+phdN+" 个",phdN+" in this list")+'</span></span>':"")
+      +'</button>';
+  }).join("");
+  return h;
+}
+function shortText1(t){
+  var first=String(t||"").split("\n")[0].trim();
+  return first.length>110?first.slice(0,110)+"…":first;
+}
+function gradProgramCardHtml(p){
+  var schoolName=schoolNameFor(S.region,p.slug);
+  var dur=pick(p.dur,p.durEn);
+  return '<button class="neu-card" data-act="program" data-region="'+S.region+'" data-code="'+esc(p.code)+'" aria-label="'+esc(p.nameEn)+'" style="display:block;width:100%;text-align:left;padding:16px;margin-bottom:12px;cursor:pointer;">'
+    +'<span style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;"><span class="tag" style="background:var(--surface2);font-weight:700;">'+esc(discLabel(p.disc))+'</span>'
+    +(p.degree?'<span class="tag" style="background:transparent;border:1px solid var(--border);">'+esc(p.degree)+'</span>':"")
+    +(p.feat?'<span class="tag gold">'+L("热门","Hot")+'</span>':"")
+    +(p.phd?'<span class="tag gold">'+L("硕博连读 · 无独立硕士","PhD-track only · No standalone master's")+'</span>':"")
+    +'</span>'
+    +'<span style="display:block;font-weight:700;font-size:16px;margin-top:8px;line-height:1.4;">'+esc(p.nameEn||p.nameCn)+'</span>'
+    +'<span class="small dim" style="display:block;margin-top:4px;">'+esc(schoolName)+'</span>'
+    +(dur?'<span class="small dim" style="display:block;margin-top:2px;">'+L("学制：","Duration: ")+esc(shortText1(dur))+'</span>':"")
+    +'</button>';
+}
+function gradDiscBodyHtml(disc){
+  var gd=DATA[gradFile(S.region)]; if(!gd) return "";
+  var inScope=function(p){
+    if(S.region!=="eu") return true;
+    var li=lightBySlug("eu","grad",p.slug);
+    return li&&li.country===S.euCountry;
+  };
+  var inDisc=gd.programs.filter(function(p){return p.disc===disc&&inScope(p);});
+  var noFilter=(disc==="med"||disc==="humanities");
+  var n=inDisc.length;
+  var intro;
+  if(disc==="med") intro=L("共 "+n+" 个项目：MD 医学博士、公共卫生 MPH 与生物医学研究型 PhD 三类，带「热门」标记的排在最前面。美国医学院招留学生极少，每个项目详情页都有独立的「留学生资格」板块，写明招不招、有什么附加条件——先看那一栏。",n+" programs: MD degrees, public-health MPH degrees, and research PhDs in the biomedical sciences — the ones badged “Hot” are listed first. US medical schools admit very few international students — every program page carries a dedicated eligibility section stating whether international students can apply and on what terms. Read that first.");
+  else if(disc==="humanities") intro=L("共 "+n+" 个项目，全是历史、社会学、英语、东亚研究方向的研究型 PhD，多数提供五到六年全额资助；带「硕博连读」标记的只招博士、硕士是途中学位。每个项目详情页都写清了资助结构与学位结构。",n+" programs, all research PhDs in history, sociology, English and East Asian studies. Most are fully funded for five to six years; the ones badged “PhD-track only” admit PhD students only, with the master's earned on the way. Each program page spells out its funding package and degree structure.");
+  else intro=L("共 "+n+" 个项目，带「热门」标记的排在最前面。带「硕博连读」标记的没有可单独申请的硕士，用下面的筛选可以把两类分开看。",n+" programs — the ones badged “Hot” are listed first. Programs badged “PhD-track only” have no standalone master's you can apply to — the filter separates them from master's you can apply to directly.");
+  var h="";
+  if(S.region==="eu") h+=euCountryChipsHtml();
+  h+='<p class="small dim" style="line-height:1.6;margin:0 0 12px;">'+intro+'</p>';
+  if(!noFilter){
+    var modes=[["all",L("全部","All")],["standalone",L("可单独申请的硕士","Standalone master's")],["phd",L("硕博连读","PhD-track only")]];
+    h+='<div class="seg syssel" role="group" aria-label="'+L("按硕士类型筛选","Filter by master's type")+'" style="margin-bottom:14px;">'
+      +modes.map(function(m){return '<button data-act="discmode" data-mode="'+m[0]+'" class="'+(S.discMode===m[0]?"on":"")+'" aria-pressed="'+(S.discMode===m[0])+'">'+m[1]+'</button>';}).join("")+'</div>';
+  }
+  var rows=inDisc.filter(function(p){
+    if(noFilter||S.discMode==="all") return true;
+    return S.discMode==="phd"?!!p.phd:!p.phd;
+  });
+  rows=rows.slice().sort(function(a,b){return (b.feat-a.feat)||a.code.localeCompare(b.code,undefined,{numeric:true});});
+  if(!rows.length) h+='<section class="neu-panel" style="padding:32px 16px;text-align:center;"><p class="small dim" style="margin:0;">'+L("这个筛选下没有项目。","No programs under this filter.")+'</p></section>';
+  rows.forEach(function(p){h+=gradProgramCardHtml(p);});
+  return h;
+}
+function gradHubHtml(v){
+  var back='<div style="margin:22px 0 26px;">'+backBtnHtml()+'</div>';
+  if(v.type==="graddisc"){
+    var head='<div style="display:flex;align-items:center;gap:10px;padding-top:16px;"><button class="btn-back" data-act="gradhub" data-page="popular">← '+L("返回","Back")+'</button>'
+      +'<span class="font-brush" style="font-size:18px;font-weight:700;">'+esc(discLabel(v.disc))+'</span>'
+      +'<span style="margin-left:auto;">'+langToggleHtml()+'</span></div>';
+    return '<div class="wrap">'+head+gradDiscBodyHtml(v.disc)
+      +'<div style="margin:22px 0 26px;"><button class="btn-back" data-act="gradhub" data-page="popular">← '+L("返回","Back")+'</button></div></div>';
+  }
+  var title=v.page==="school"?L("按学校找","Browse by school"):v.page==="major"?L("按专业找","By Major"):L("热门项目推荐","Popular Programs");
+  var body=v.page==="school"?gradBySchoolBodyHtml():v.page==="major"?gradByMajorBodyHtml():gradPopularBodyHtml();
+  return '<div class="wrap">'+gradHeadHtml(L("返回","Back"),title)+body+back+'</div>';
+}
+function fillGradHub(v){
+  if(v.type!=="gradhub") return;
+  if(v.page==="school") renderGradList();
+  else if(v.page==="major"){
+    var z=$("majorzone");
+    if(z){ if(S.majorQ.trim()) runMajorSearch(); else z.innerHTML=majorEmptyHtml(); }
   }
 }
 function renderGradList(){
@@ -2291,38 +2408,6 @@ function programRowHtml(p){
     (en()?(p.nameCn?'<span class="small dim" style="display:block;">'+esc(p.nameCn)+'</span>':""):(p.nameEn?'<span class="small dim" style="display:block;">'+esc(p.nameEn)+'</span>':""))+
     '<span class="small dim" style="display:block;margin-top:4px;">'+esc(schoolName)+' · '+esc(p.degree)+(pick(p.dur,p.durEn)?' · '+esc(pick(p.dur,p.durEn)):"")+'</span>'+
     (badges?'<span style="display:block;margin-top:6px;">'+badges+'</span>':"")+'</button>';
-}
-function renderFeatured(){
-  var zone=$("gradzone"); if(!zone) return;
-  var gd=DATA[gradFile(S.region)]; if(!gd) return;
-  var discs=gradDiscs(S.region);
-  if(S.disc!=="all"&&!discs.some(function(d){return d.key===S.disc;})) S.disc="all";
-  var inScope=function(p){
-    if(S.region!=="eu") return true;
-    var li=lightBySlug("eu","grad",p.slug);
-    return li&&li.country===S.euCountry;
-  };
-  var h="";
-  if(S.region==="eu") h+=euCountryChipsHtml();
-  h+='<p class="disc-intro" style="margin-top:14px;">'+(
-    S.region==="us"?L("十五学科共 190 个热门研究生项目，全部按项目官网核对。艺术类写清作品集与试镜要求；医学与健康类逐个项目标明留学生能不能申请；文科类写清资助格局，只招博士的项目带硕博连读标记。","190 featured graduate programs across 15 disciplines, each checked against the program's official site. Arts programs spell out portfolio/audition requirements; medicine & health programs state international-student eligibility one by one; humanities programs explain funding, and PhD-only programs carry a PhD-track marker.")
-    :S.region==="ca"?L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 50 个热门研究生项目的要求、学费与截止日期。每个项目都标明 thesis-based / course-based / 是否带 co-op。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare 50 featured graduate programs on requirements, tuition and deadlines. Each program states whether it is thesis-based / course-based / with co-op.")
-    :S.region==="au"?L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 50 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare 50 featured Australian graduate programs on requirements, tuition and deadlines.")
-    :S.region==="eu"?L("先选学科，再横向比较"+euCountryInfo(S.euCountry).zh+"的 "+euCountryProgramCount(S.euCountry)+" 个精选研究生项目的要求、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+euCountryInfo(S.euCountry).en+"'s "+euCountryProgramCount(S.euCountry)+" featured graduate programs side by side — requirements, tuition and deadlines, all from the programs' official pages.")
-    :S.region==="jp"?L("精选 50 个研究生项目（理工 25 + 商科社科 25），全部按项目官网核对：先选学科，再横向比较要求、学费与截止。注意「研究生」是非学位预备身份、不是硕士——每所学校的研究生页有专节说明。","50 featured graduate programs (25 STEM + 25 business & social sciences), each checked against the program's official site: pick a discipline, then compare requirements, tuition and deadlines. Note that a kenkyusei is a non-degree preparatory status, not a master's student — every school's graduate page has a dedicated section on it.")
-    :L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 50 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare 50 featured UK graduate programs on requirements, tuition and deadlines."))+'</p>';
-  h+='<div class="chips" style="margin-bottom:14px;">'+chipBtn("disc",'data-disc="all"',L("全部","All"),S.disc==="all")+
-    discs.map(function(d){
-      var n=gd.programs.filter(function(p){return p.disc===d.key&&inScope(p);}).length;
-      return chipBtn("disc",'data-disc="'+d.key+'"',L(d.zh,d.en)+' · '+n,S.disc===d.key);
-    }).join("")+'</div>';
-  var list=gd.programs.filter(function(p){return (S.disc==="all"||p.disc===S.disc)&&inScope(p);});
-  list.sort(function(a,b){return (b.feat-a.feat)||a.code.localeCompare(b.code,undefined,{numeric:true});});
-  if(S.disc==="med") h+='<p class="notice" style="margin-bottom:12px;">'+L("共 "+list.length+" 个项目：MD 医学博士、公共卫生 MPH 与生物医学研究型 PhD 三类，带「热门」标记的排在最前面。美国医学院招留学生极少，每个项目详情页都有独立的「留学生资格」板块，写明招不招、有什么附加条件——先看那一栏。",list.length+" programs: MD, public-health MPH and biomedical research PhDs, featured ones first. US medical schools admit very few international students; every program page has its own International Eligibility section — check that first.")+'</p>';
-  else if(S.disc==="humanities") h+='<p class="notice" style="margin-bottom:12px;">'+L("共 "+list.length+" 个项目，全是历史、社会学、英语、东亚研究方向的研究型 PhD，多数提供五到六年全额资助；带「硕博连读」标记的只招博士、硕士是途中学位。每个项目详情页都写清了资助结构与学位结构。",list.length+" programs, all research PhDs in history, sociology, English and East Asian studies, most with five to six years of full funding. PhD-track markers mean PhD-only admission, with the master's earned en route.")+'</p>';
-  else if(S.disc!=="all") h+='<p class="dim" style="margin-bottom:10px;">'+L("共 "+list.length+" 个项目，带「热门」标记的排在最前面。带「硕博连读」标记的没有可单独申请的硕士。",list.length+" programs, featured ones first. PhD-track programs have no separately applicable master's.")+'</p>';
-  list.forEach(function(p){h+=programRowHtml(p);});
-  zone.innerHTML=h;
 }
 function runMajorSearch(){
   var zone=$("majorzone"); if(!zone) return;
@@ -3724,7 +3809,9 @@ function render(){
       }
       return;
     }
-    if(v.type==="program"){
+    if(v.type==="gradhub"||v.type==="graddisc"){
+      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(gradHubHtml(v)); fillGradHub(v); });
+    } else if(v.type==="program"){
       loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(programDetailHtml(v.region,v.code)); });
     } else if(v.level==="grad"){
       loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(v.region==="jp"?jpGradSchoolHtml(v.slug):gradSchoolDetailHtml(v.region,v.slug)); fillAllPrograms(v.region,v.slug); });
@@ -3744,7 +3831,7 @@ function render(){
   else if(S.tab==="schools"){
     app.innerHTML=schoolsHtml();
     if(regionAvailable(S.region,S.level)){
-      if(S.level==="ug") renderListZone(); else renderGradZone();
+      if(S.level==="ug") renderListZone(); /* 研究生入口改为独立页组（S3），选校页只剩三卡 */
     }
   }
   else if(S.tab==="calc"){
@@ -3834,11 +3921,13 @@ document.addEventListener("click",function(e){
     render();
   }
   else if(act==="gradtab"){ S.gradTab=el.getAttribute("data-gtab"); S.tab="schools"; S.view=null; S.region=S.region; window.scrollTo(0,0); render(); }
-  else if(act==="disc"){ S.disc=el.getAttribute("data-disc"); renderFeatured(); }
+  else if(act==="gradhub"){ S.fromTab="schools"; S.view={type:"gradhub",page:el.getAttribute("data-page"),region:S.region}; window.scrollTo(0,0); render(); }
+  else if(act==="graddisc"){ S.discMode="all"; S.view={type:"graddisc",disc:el.getAttribute("data-disc"),region:S.region}; window.scrollTo(0,0); render(); }
+  else if(act==="discmode"){ S.discMode=el.getAttribute("data-mode"); render(); }
   else if(act==="clearq"){
     var fid=el.getAttribute("data-for"), inp=$(fid);
     if(inp) inp.value="";
-    if(fid==="q-major"){ S.majorQ=""; renderGradZone(); }
+    if(fid==="q-major"){ S.majorQ=""; render(); }
     else if(fid.indexOf("q-")===0){ var key=fid.slice(2); S.q[key]=""; if(key.indexOf("grad")>-1||key.split(":")[1]==="grad") renderGradList(); else renderListZone(); }
   }
   else if(act==="searchgo"){
