@@ -228,17 +228,14 @@ function seasonToolsHtml(region, level, slug, opts) {
 }
 
 /* ---------------- 收藏页 = 申请季中心（覆盖主脚本同名函数） ----------------
- * 【2026-12-03 定稿纠正轮 C1/C2/C4/C5】整页按正式版 FavoritesPage 定稿
- * 移植：.season-scope 浅浮雕全出血页（圆盘＋玻璃片页头意象以本版圆盘
- * 图＋刷体大标题近似，正式版的玻璃片/圆盘全景头图属美术资产、不在本
- * 轮）→ 一张 .neu-panel 衬底（圆角 28）内装地区筛选网格（定稿既有
- * 功能，原版整组缺失、C1 补回：全部＋有收藏的地区、3 列浮雕方键、
- * 选中压印＋右上金点）与各校 .neu-card；卡内：校名行＋收藏键、副行、
- * 截止行（标签·年月日）、逐字机械数字窗倒计时（提醒关时压暗、朱红
- * 只在提醒开且 ≤7 天）、提醒行（分隔线＋凹槽轨道开关、开态旋钮内
- * 金点＋金字时机行）、清单进度（凹槽轨道＋金填充）、「打开申请清单」
- * 素浮雕键（C4）。筛选状态存模块变量、进出详情不重置（定稿同口径）。
- * 内容口径不动：排序（最近截止升序）、小组件提示、页脚数据日期照旧。 */
+ * 【2026-12-03 按定稿结构重排，Lan 拍板】页首按定稿 FavoritesPage 结构
+ * 落地：大圆盘全景＋玻璃片承载（标题 27px 文楷在片内左对齐）、副标题
+ * 定稿文案、地区键恒显 7 键、卡内已收藏浮雕丸/30px 数字窗/提醒两栏
+ * 时机行、空态一行短句；说明段、中心页小组件提示行、页脚注按定稿
+ * 删除。圆盘美术用本版既有圆盘资产近似（资产口径已登记）。此前纠正
+ * 轮（C1–C7）的面板/卡片/筛选/进度结构保留：.season-scope 浅浮雕全
+ * 出血页 → 玻璃片内一张 .neu-panel 衬底（圆角 28）装筛选网格与各校
+ * .neu-card；筛选状态存模块变量、进出详情不重置（定稿同口径）。 */
 var seasonRegionFilter = "all";
 function centerCountdownHtml(r) {
   var days = r.days;
@@ -249,7 +246,10 @@ function centerCountdownHtml(r) {
     var inner = en()
       ? cd + ' <span>' + (days === 1 ? "day left" : "days left") + '</span>'
       : '<span>还有</span> ' + cd + ' <span>天</span>';
-    return '<div style="margin-top:12px;font-size:16px;display:flex;align-items:center;gap:8px;' + (on ? '' : 'color:var(--dim);opacity:.55;') + '">' + inner + '</div>';
+    /* S8/S9（2026-12-03 按定稿重排）：30px 数字窗独占一行（字号在
+       mechCountdownHtml 内 30px、窗高 45px，实测一致）；提醒关时整行
+       只变灰（定稿 text-[dim]），不再叠 opacity 压暗。 */
+    return '<div style="margin-top:12px;display:flex;align-items:center;gap:8px;' + (on ? '' : 'color:var(--dim);') + '">' + inner + '</div>';
   }
   return '<div style="margin-top:12px;font-size:16px;"><b class="' + (on && days <= 7 ? "mech-urgent" : "") + '" style="' + (on ? '' : 'color:var(--dim);') + '">' + esc(cmCountdown(days)) + '</b></div>';
 }
@@ -257,22 +257,27 @@ function seasonCenterCardHtml(r) {
   var f = r.fav;
   var name = en() ? f.nameEn : f.nameCn, sub = en() ? f.nameCn : f.nameEn;
   var h = '<article class="neu-card season-card">';
-  h += '<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;"><button data-act="school" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" style="flex:1;min-width:0;text-align:left;background:none;border:none;padding:0;cursor:pointer;"><span class="font-brush" style="font-size:20px;line-height:1.35;letter-spacing:.02em;color:var(--text);">' + esc(name) + ' ›</span></button>' + favBtnHtml(f.region, f.level, f.slug) + '</div>';
+  h += '<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;"><button data-act="school" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" style="flex:1;min-width:0;text-align:left;background:none;border:none;padding:0;cursor:pointer;"><span class="font-brush" style="font-size:20px;line-height:1.35;letter-spacing:.02em;color:var(--text);">' + esc(name) + ' ›</span></button>' +
+    /* S7（2026-12-03 按定稿重排）：已收藏丸改定稿 .neu-key 浮雕丸
+       （全 App 的 .btn-fav 口径不动、只此一处按定稿换）。 */
+    '<button type="button" class="neu-key font-brush" data-act="fav" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" aria-label="' + esc(L("取消收藏" + f.nameCn, "Remove " + f.nameEn + " from saved")) + '" style="flex:none;border-radius:999px;padding:8px 16px;font-size:14px;letter-spacing:.05em;">★ ' + L("已收藏", "Saved") + '</button></div>';
   h += '<div class="small" style="color:var(--dim);margin-top:4px;">' + esc(sub) + ' · ' + esc((en() ? REGION_EN[f.region] : REGION_ZH[f.region]) || f.region) + ' · ' + (f.level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</div>';
   if (r.next) {
-    h += '<div style="margin-top:10px;font-size:16px;">' + esc(en() ? r.next.labelEn : r.next.labelCn) + ' · ' + esc(cmDateText(r.next)) + '</div>';
-    h += centerCountdownHtml(r);
     var on = CM.reminderOn(f.region, f.level, f.slug);
-    h += '<div style="border-top:1px solid var(--border);margin-top:16px;padding-top:14px;">' +
-      '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">' +
-      '<span style="font-size:14px;font-weight:500;">' + L("截止提醒", "Deadline reminder") + '</span>' +
+    /* S9：截止行随提醒开关变灰联动（定稿 reminderOn ? 正文色 : dim）。 */
+    h += '<div style="margin-top:10px;font-size:16px;' + (on ? '' : 'color:var(--dim);') + '">' + esc(en() ? r.next.labelEn : r.next.labelCn) + ' · ' + esc(cmDateText(r.next)) + '</div>';
+    h += centerCountdownHtml(r);
+    /* S10（2026-12-03 按定稿重排）：提醒行改定稿两栏——左栏标签＋
+       其下时机行（次级灰字、只报下一次提醒时间，与定稿 remindWhenText
+       同口径，本版文案本就同源）、右栏开关；原金字时机行与原生回执
+       行（CMX.remindMsg）整段删除，不再重复报同一信息。 */
+    h += '<div style="border-top:1px solid var(--border);margin-top:16px;padding-top:14px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">' +
+      '<div style="min-width:0;"><div style="font-size:14px;font-weight:500;">' + L("截止提醒", "Deadline reminder") + '</div>' +
+      (on ? '<div data-role="remind-when" style="font-size:14px;line-height:1.65;color:var(--dim);margin-top:2px;">' + esc(remindWhenText(r.next)) + '</div>' : '') +
+      '</div>' +
       '<button type="button" class="neu-switch-track" role="switch" aria-checked="' + on + '" aria-label="' + L("截止提醒开关", "Deadline reminder toggle") + '" data-act="remind" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" style="position:relative;width:56px;min-height:32px;border:none;border-radius:999px;cursor:pointer;flex:none;padding:0;">' +
       '<span class="neu-switch-knob" style="position:absolute;top:4px;left:4px;width:24px;height:24px;border-radius:999px;display:flex;align-items:center;justify-content:center;transform:translateX(' + (on ? 24 : 0) + 'px);">' +
-      '<span class="neu-lamp' + (on ? ' neu-lamp-on' : '') + '" style="width:8px;height:8px;border-radius:999px;"></span></span></button></div>' +
-      (on ? '<div class="small" style="color:var(--gold);margin-top:8px;">' + esc(remindWhenText(r.next)) + '</div>' : '') +
-      '</div>';
-    var msg = CMX.remindMsg[f.region + ":" + f.level + ":" + f.slug];
-    if (msg) h += '<p class="small" style="margin:8px 0 0;color:var(--gold);">' + esc(msg) + '</p>';
+      '<span class="neu-lamp' + (on ? ' neu-lamp-on' : '') + '" style="width:8px;height:8px;border-radius:999px;"></span></span></button></div>';
   } else {
     h += '<div class="small" style="color:var(--dim);margin-top:10px;">' + L("暂无未过期的结构化截止日期", "No upcoming structured deadline") + '</div>';
   }
@@ -295,7 +300,7 @@ function seasonCenterCardHtml(r) {
 function seasonCompareHtml() {
   if (!window.CM || !CM.compareList) return "";
   var entries = (CM.compareList() || []).filter(function (e) { return e && e.level === "undergrad"; });
-  var h = '<div class="neu-panel" style="margin-top:24px;border-radius:28px;padding:20px;">';
+  var h = '<div class="neu-panel season-glass-panel" style="margin-top:24px;border-radius:28px;padding:20px;">';
   h += '<h2 class="font-brush" style="font-size:18px;letter-spacing:.04em;margin:0;">' + L("学校对比（已选 " + entries.length + "/3）", "Compare schools (" + entries.length + "/3 selected)") + '</h2>';
   if (entries.length) {
     h += '<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:8px;">';
@@ -317,35 +322,49 @@ function savedHtml() {
   if (!window.CMX || !CMX.ready) {
     return h + '<div class="notice" style="margin-top:14px;">' + L("正在载入本机收藏…", "Loading your saved schools…") + '</div></div></div>';
   }
-  h += '<div style="text-align:center;padding-top:10px;"><img src="assets/medallion-masthead.webp" alt="" style="width:72px;height:72px;">' +
-    '<h2 class="font-brush" style="font-size:27px;line-height:1.3;margin:10px 0 0;">' + L("申请季中心", "Application Season Center") + '</h2>' +
-    '<p class="small" style="color:var(--dim);margin:6px 0 0;">' + L("你收藏的学校 · 申请截止与清单进度都在这里", "Your saved schools · deadlines and checklist progress, all here") + '</p></div>';
-  h += '<p class="small" style="color:var(--dim);margin-top:14px;">' + L("收藏、清单与提醒只保存在这台设备上。学校按最近的截止日期排序，最急的在最上面。", "Saved schools, checklists and reminders live only on this device. Schools are sorted by nearest deadline, most urgent first.") + '</p>';
+  /* 页首（S1/S2，2026-12-03 按定稿重排）：大圆盘（91vw/上限 355px、
+   * 呼吸动画，美术用本版既有圆盘资产近似）＋玻璃片（86.75vw/上限
+   * 472px、负边距 −0.481×显示框叠压、毛玻璃）承载标题与全部内容；
+   * 标题 27px 文楷在片内左对齐＋浮雕字；副标题改定稿文案（S2）；
+   * 副标题下说明段（S3）与中心页小组件提示行整段删除（定稿无此两
+   * 处；小组件说明在「我的」页小组件块里已有）。圆盘图加载失败时
+   * .season-head-nomed 降级：无圆盘、片回正常流不叠压（定稿同口径）。 */
+  h += '<div class="season-head">' +
+    '<div class="season-medallion-wrap" aria-hidden="true"><div class="season-medallion-disc"><img class="season-medallion-breathe" src="assets/medallion-masthead.webp" alt="" onerror="this.closest(\'.season-head\').classList.add(\'season-head-nomed\')"></div></div>' +
+    '<div class="season-sheet season-glass-sheet">' +
+    '<h1 class="font-brush season-title-relief" style="font-size:27px;line-height:1.25;letter-spacing:.05em;margin:0;">' + L("申请季中心", "Application Season Center") + '</h1>' +
+    '<p style="margin:10px 0 0;font-size:14px;line-height:1.65;color:var(--dim);">' + L("收藏学校的截止倒计时与提醒", "Deadline countdowns and reminders for your saved schools") + '</p>';
   var rows = CMX.seasonRows;
-  /* 第 17 条：已有收藏时页顶补一行小组件提示（空状态文案原有提及保留不动） */
-  if (rows.length) h += widgetHintHtml();
   if (!rows.length) {
-    h += '<div class="neu-panel" style="margin-top:20px;border-radius:28px;padding:20px 16px;text-align:center;">' +
-      '<p style="font-size:16px;margin:0;">' + L("还没有收藏的学校", "No saved schools yet") + '</p>' +
-      '<p class="small" style="color:var(--dim);margin:8px 0 0;line-height:1.65;">' + L("收藏之后，这里就是你的申请季中心：每所学校自动生成一份申请清单、显示最近的申请截止倒计时，倒计时还会同步到桌面小组件，不怕错过日期。在学校卡片或详情页点「收藏」就能加进来。", "Once you save schools, this page becomes your Application Season Center: a checklist is generated for each school, the nearest deadline countdown shows here, and the countdown syncs to the home-screen widget so you never miss a date. Tap “Save” on a school card or detail page to add it.") + '</p>' +
-      '<div style="margin-top:16px;"><button class="neu-key font-brush" data-act="nav" data-tab="schools" style="min-height:44px;border-radius:999px;padding:0 20px;">' + L("去选校", "Browse schools") + '</button></div></div>';
+    /* S14：空态改定稿一行短句＋去选校钮（左对齐、面板 px-5 py-6）。 */
+    h += '<div class="neu-panel" style="margin-top:20px;border-radius:28px;padding:24px 20px;">' +
+      '<p style="margin:0;line-height:1.65;">' + L("还没有收藏的学校。在学校卡片或详情页点「收藏」就能加进来。", "No saved schools yet. Tap “Save” on a school card or detail page to add it.") + '</p>' +
+      '<div style="margin-top:16px;"><button class="neu-key font-brush" data-act="nav" data-tab="schools" style="min-height:44px;border-radius:999px;padding:0 24px;letter-spacing:.05em;">' + L("去选校", "Browse schools") + '</button></div></div>';
   } else {
-    var counts = { all: rows.length };
-    rows.forEach(function (r) { counts[r.fav.region] = (counts[r.fav.region] || 0) + 1; });
-    if (!counts[seasonRegionFilter]) seasonRegionFilter = "all";
-    var keys = [{ key: "all", zh: "全部", en: "All" }].concat(REGIONS.filter(function (r) { return counts[r.key]; }).map(function (r) { return { key: r.key, zh: r.zh, en: r.en }; }));
-    h += '<section class="neu-panel season-panel"><div class="season-filter" role="group" aria-label="' + L("按国家筛选收藏学校", "Filter saved schools by country") + '">' +
+    /* S4：地区键恒显 7 键——定稿 9f841dc FavoritesPage 的 filterKeys
+     * 是写死的 7 项数组（全部/美国/加拿大/英国/澳大利亚/欧洲/日本）
+     * 并以 .map 无条件渲染，与收藏内容无关；本版照此（键序与英文短名
+     * 按定稿，REGIONS 顺序与全名不同、不用它拼）。原「只显有收藏的
+     * 地区＋筛选失效自动回全部」的逻辑随之删除。 */
+    var keys = [
+      { key: "all", zh: "全部", en: "All" }, { key: "us", zh: "美国", en: "US" },
+      { key: "ca", zh: "加拿大", en: "Canada" }, { key: "uk", zh: "英国", en: "UK" },
+      { key: "au", zh: "澳大利亚", en: "Australia" }, { key: "eu", zh: "欧洲", en: "Europe" },
+      { key: "jp", zh: "日本", en: "Japan" }
+    ];
+    h += '<section class="neu-panel season-panel season-glass-panel"><div class="season-filter" role="group" aria-label="' + L("按国家筛选收藏学校", "Filter saved schools by country") + '">' +
       keys.map(function (k) {
         var on = seasonRegionFilter === k.key;
         return '<button type="button" class="fkey neu-key font-brush' + (on ? ' neu-key-pressed' : '') + '" data-act="seasonfilter" data-val="' + k.key + '" aria-pressed="' + on + '">' + esc(en() ? k.en : k.zh) + (on ? '<span class="neu-lamp neu-lamp-on" style="position:absolute;top:7px;right:9px;width:7px;height:7px;border-radius:999px;"></span>' : '') + '</button>';
       }).join("") + '</div>';
     var shown = rows.filter(function (r) { return seasonRegionFilter === "all" || r.fav.region === seasonRegionFilter; });
-    if (!shown.length) h += '<p class="small" style="color:var(--dim);text-align:center;margin:16px 0 4px;">' + L("该地区暂无收藏的学校。", "No saved schools in this region yet.") + '</p>';
+    if (!shown.length) h += '<p class="small" style="color:var(--dim);margin:16px 0 4px;padding:0 8px;">' + L("这个国家还没有收藏的学校。", "No saved schools in this country yet.") + '</p>';
     shown.forEach(function (r) { h += seasonCenterCardHtml(r); });
     h += '</section>';
   }
   h += seasonCompareHtml();
-  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div></div>';
+  /* S15：页脚注删除（定稿无）。关片、关页首、关内边距、关作用域。 */
+  h += '</div></div></div></div>';
   return h;
 }
 
@@ -517,7 +536,7 @@ function guideRowHtml(title, text) {
   return '<div class="rowline"><div class="rl">' + esc(title) + '</div><div class="rv">' + esc(text) + '</div></div>';
 }
 function featureGuideHtml() {
-  return '<h2 class="sec-title">' + L("功能指南", "Guide") + '</h2><div class="card" style="padding:16px;">' +
+  return '<div class="card me-panel"><h2>' + L("功能指南", "Guide") + '</h2><div>' +
     guideRowHtml(L("截止提醒", "Deadline reminders"),
       L("在学校详情页的截止日期旁边打开开关，截止前 7 天上午 9:00 会收到本地通知，不怕错过申请截止。", "Switch it on next to the deadlines on a school's detail page — a local notification arrives 7 days before each deadline, at 9:00 AM.")) +
     guideRowHtml(L("申请清单", "Application checklist"),
@@ -526,7 +545,7 @@ function featureGuideHtml() {
       L("在学校详情页点「生成分享卡」，学校照片与关键数字会做成一张图片，可保存下来或发给家人。", "Tap “Share card” on a school's detail page — its photo and key figures become one image you can save or send to family.")) +
     guideRowHtml(L("桌面小组件", "Home-screen widget"),
       L("把最近的申请截止倒计时放到手机主屏幕。需先收藏学校才有倒计时，没收藏时只显示提示文字。添加方法：长按主屏幕空白处 → 点「添加小组件」→ 选「留学罗盘 / CompassMate」。", "Puts your nearest deadline countdown on the home screen. Save a school first — without one it only shows a hint. To add: long-press an empty area of the home screen → tap “Add Widget” → choose “CompassMate”.")) +
-    '</div>';
+    '</div></div>';
 }
 
 /* ---------------- 「我的」页（覆盖主脚本同名函数） ---------------- */
@@ -565,24 +584,48 @@ function widgetPreviewHtml() {
   h += '</div></div>';
   return h;
 }
+/* ---------------- 「我的」页（2026-12-03 按定稿结构重排，Lan 拍板） ----------------
+ * 定稿 9f841dc MePage 五块结构逐值：h1「关于」→ ①关于我们（标题在
+ * 面板内＋罗盘球水印＋Lan 原文四段、末句加粗）→ ②功能指南 → ③桌面
+ * 小组件 → ④数据更新 → ⑤反馈；原页首（图标/口号）、页内语言块、
+ * 本地数据块、页脚注按定稿整块删除。功能指南行文案保留本版（讲原生
+ * 开关/本地通知，与本版实际功能一致；定稿文案讲正式版日历流程、
+ * 不适用本版——已报备）。数据更新日期取快照 manifest 的 generatedAt
+ * （CMX.snapshotDate，载荷自带时间戳），取不到则不写日期、不编造。 */
 function meHtml() {
-  var h = '<div class="me-scope"><div class="wrap"><div style="text-align:center;padding-top:22px;">' +
-    '<img src="assets/logo.webp" alt="" width="64" height="64" style="border-radius:14px;">' +
-    '<h2 class="serif me-title" style="margin:8px 0 0;font-size:24px;">' + L("关于留学罗盘", "About CompassMate") + '</h2>' +
-    '<p style="margin:6px 0 0;">' + L("世界那么大，选校不迷路", "Follow your compass, find your campus.") + '</p>' +
-    '<p class="dim small" style="margin:0;">' + L("CompassMate", "留学罗盘") + '</p></div>';
+  var h = '<div class="me-scope"><div class="wrap">' +
+    '<h1 class="me-h1">' + L("关于", "About") + '</h1>';
+  /* 1. 关于我们：Lan 原文（英文为批准译稿），末句加粗；球水印在文字下层。 */
+  h += '<div class="card me-panel me-panel-clip"><img class="about-ball" src="assets/medallion-card.webp" alt="" aria-hidden="true">' +
+    '<h2>' + L("关于我们", "About us") + '</h2><div class="me-about">' +
+    '<p>' + L("留学罗盘将全球六大留学地区数百所大学的招生信息、专业设置、申请条件、就读成本及历年录取数据整合于同一平台，提供院校筛选、专业检索、横向比较和录取机会评估，帮助用户建立自己的选校方案。", "CompassMate brings together admissions information, programs, entry requirements, costs, and historical admissions data for hundreds of universities across six study destinations — all on one platform, offering school filtering, program search, side-by-side comparison, and admission-chance assessment to help you build your own application plan.") + '</p>' +
+    '<p>' + L("我们重视数据的真实性、时效性和可追溯性，以大学官方资料及教育统计数据为基础，区分已知与未知、事实与测算，不以主观判断代替客观信息。", "We value data that is accurate, current, and traceable. Everything is based on official university sources and education statistics. We distinguish what is known from what is not, and facts from estimates, and never let subjective judgment take the place of objective information.") + '</p>' +
+    '<p>' + L("留学罗盘的定位是一款独立的教育信息工具，而非留学中介。<br>致力于让原本分散、复杂且难以获取的教育信息变得清晰、透明、易于使用。", "CompassMate is an independent education information tool, not a study-abroad agency. We are committed to making information that was once scattered, complex, and hard to obtain clear, transparent, and easy to use.") + '</p>' +
+    '<p style="font-weight:700;">' + L("让选校回归理性，让选择权属于学生自己。", "Bringing reason back to school choice — and putting the decision back in students' own hands.") + '</p>' +
+    '</div></div>';
+  /* 2. 功能指南（标题在面板内，featureGuideHtml 组装） */
   h += featureGuideHtml();
-  h += '<h2 class="sec-title">' + L("语言", "Language") + '</h2><div style="display:flex;">' + langToggleHtml() + '</div>';
-  h += '<h2 class="sec-title">' + L("桌面小组件", "Home-screen widget") + '</h2><div class="card" style="padding:16px;">' +
-    '<p style="margin:0 0 12px;">' + L("把「截止倒计时」小组件放到主屏幕，随时看最近的申请截止：长按主屏幕空白处 → 点左上角「+」→ 搜索「留学罗盘」→ 选择小号（最近一个截止）或中号（接下来三个）添加。需先收藏学校才有倒计时，没收藏时组件只显示提示文字。下面是按你当前收藏生成的预览。", "Put the Deadline Countdown widget on your home screen: long-press an empty area → tap “+” → search “CompassMate” → add the small (nearest deadline) or medium (next three) size. Save a school first for a live countdown — without one the widget only shows a hint. Preview below uses your current saved schools.") + '</p>' +
-    widgetPreviewHtml() + '</div>';
-  h += '<h2 class="sec-title">' + L("本地数据", "On-device data") + '</h2><div class="card" style="padding:16px;">' +
-    '<p style="margin:0;">' + L("收藏、申请清单、测算结论与提醒设置只保存在这台设备上，不上传服务器，卸载 App 即删除。", "Saved schools, checklists, check results and reminder settings live only on this device — never uploaded; deleting the app removes them.") + '</p>' +
-    '<p class="small dim" style="margin:8px 0 12px;">' + L("当前：收藏 " + CMX.favCount + " 所 · 申请清单 " + CMX.checklistCount + " 份", "Currently: " + CMX.favCount + " saved schools · " + CMX.checklistCount + " checklists") + '</p>' +
-    '<button class="btn-fav" data-act="clearlocal">' + L("清空本地数据", "Clear on-device data") + '</button></div>';
-  h += '<h2 class="sec-title">' + L("数据更新", "Data updates") + '</h2><div class="card" style="padding:16px;"><p style="margin:0;">' + L("数据截至 2026 年 11 月 27 日。学校数据会随版本持续更新。", "Data as of 27 November 2026. School data keeps being updated.") + '</p></div>';
-  h += '<h2 class="sec-title">' + L("反馈", "Feedback") + '</h2><div class="card" style="padding:16px;"><p style="margin:0;">' + L("有意见或发现数据问题，可发邮件到 support@compassmate.cn。", "For comments or data issues, email support@compassmate.cn.") + '</p></div>';
-  h += '<div class="footer-note">' + L("数据截至 2026 年 11 月 27 日", "Data as of 27 November 2026") + '</div></div></div></div>';
+  /* 3. 桌面小组件：说明＋按当前收藏生成的预览（本版文案与预览件沿用） */
+  h += '<div class="card me-panel"><h2>' + L("桌面小组件", "Home-screen widget") + '</h2>' +
+    '<p class="me-text" style="margin:8px 0 0;">' + L("把「截止倒计时」小组件放到主屏幕，随时看最近的申请截止：长按主屏幕空白处 → 点左上角「+」→ 搜索「留学罗盘」→ 选择小号（最近一个截止）或中号（接下来三个）添加。需先收藏学校才有倒计时，没收藏时组件只显示提示文字。下面是按你当前收藏生成的预览。", "Put the Deadline Countdown widget on your home screen: long-press an empty area → tap “+” → search “CompassMate” → add the small (nearest deadline) or medium (next three) size. Save a school first for a live countdown — without one the widget only shows a hint. Preview below uses your current saved schools.") + '</p>' +
+    '<div style="margin-top:12px;">' + widgetPreviewHtml() + '</div></div>';
+  /* 4. 数据更新：日期取载荷 manifest 的 generatedAt（定稿动态日期口径） */
+  var sd = (window.CMX && CMX.snapshotDate) || null, sdCn = "", sdEn = "";
+  if (sd) {
+    var sp = String(sd).split("-").map(Number);
+    if (sp.length === 3 && sp[0] && sp[1] >= 1 && sp[1] <= 12) {
+      sdCn = sp[0] + "年" + sp[1] + "月" + sp[2] + "日";
+      sdEn = CM_EN_MONTHS[sp[1] - 1] + " " + sp[2] + ", " + sp[0];
+    }
+  }
+  h += '<div class="card me-panel"><h2>' + L("数据更新", "Data updates") + '</h2>' +
+    '<p class="me-text" style="margin:8px 0 0;">' + (sdCn
+      ? L("学校数据会持续更新（最近一次更新：" + sdCn + "）。申请前请再以各校官网当年公布为准。", "School data keeps being updated (last updated: " + sdEn + "). Before applying, please double-check the current year's figures on each school's official website.")
+      : L("学校数据会持续更新。申请前请再以各校官网当年公布为准。", "School data keeps being updated. Before applying, please double-check the current year's figures on each school's official website.")) + '</p></div>';
+  /* 5. 反馈：纯邮箱一行 */
+  h += '<div class="card me-panel"><h2>' + L("反馈", "Feedback") + '</h2>' +
+    '<p class="me-text" style="margin:8px 0 0;">' + L("有意见或发现数据问题，可发邮件到 support@compassmate.cn。", "Have feedback or spotted a data problem? Email us at support@compassmate.cn.") + '</p></div>';
+  h += '</div></div>';
   return h;
 }
 

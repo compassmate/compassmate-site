@@ -554,6 +554,69 @@
       .me-scope .sec-title { font-family: var(--font-brush); border-bottom: none; padding-bottom: 0; }
       .me-scope .me-title { font-family: var(--font-brush); letter-spacing: .04em; }
 
+      /* ================= 我的页结构重排（2026-12-03 按定稿重排，Lan 拍板） =================
+         定稿 9f841dc MePage 结构逐值：页首只有 h1「关于」一行；五块顺序
+         固定（关于我们 → 功能指南 → 桌面小组件 → 数据更新 → 反馈），
+         标题全部在面板内（.neu-panel 内 h2 文楷 18px/700）；原页首卡、
+         语言块、本地数据块、页脚注按定稿删除。「关于我们」卡背景大球
+         水印 .about-ball 几何与扫光动画照 theme.css 定稿原文（880/840
+         幅面、opacity .36、mask 渐变＋mask-position 4s 扫光一遍）。 */
+      .me-h1 { font-family: var(--font-brush); font-size: 30px; line-height: 1.25; margin: 0; padding-top: 24px; }
+      .me-panel { position: relative; margin-top: 20px; padding: 16px; }
+      .me-panel > h2 { font-family: var(--font-brush); font-size: 18px; font-weight: 700; margin: 0; position: relative; }
+      .me-panel-clip { overflow: hidden; }
+      .me-about { position: relative; }
+      .me-about p { margin: 12px 0 0; font-size: 14px; line-height: 1.65; }
+      .me-about p:first-child { margin-top: 8px; }
+      .me-text { font-size: 14px; line-height: 1.65; }
+      .about-ball { position: absolute; left: 50%; top: 50%; width: 104.76%; height: 104.76%; max-width: none;
+        transform: translate(-50%, -50%); object-fit: cover; opacity: .36; pointer-events: none; user-select: none;
+        -webkit-mask-image: linear-gradient(to top right, rgb(0 0 0 / 1) 48.33%, rgb(0 0 0 / .143) 55%);
+        mask-image: linear-gradient(to top right, rgb(0 0 0 / 1) 48.33%, rgb(0 0 0 / .143) 55%);
+        -webkit-mask-size: 300% 300%; mask-size: 300% 300%;
+        -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+        -webkit-mask-position: 80% 20%; mask-position: 80% 20%;
+        animation: about-ball-sweep 4s cubic-bezier(.3,.7,.4,1) 1 forwards; }
+      @keyframes about-ball-sweep {
+        from { -webkit-mask-position: 80% 20%; mask-position: 80% 20%; }
+        to { -webkit-mask-position: 20% 80%; mask-position: 20% 80%; } }
+      @media (prefers-reduced-motion: reduce) { .about-ball { animation: none; } }
+
+      /* ================= 申请季中心页首结构（2026-12-03 按定稿重排） =================
+         定稿 9f841dc FavoritesPage 页首逐值：大圆盘全景（显示框 91vw、
+         上限 355px、距顶 8px、圆盘占满显示框）＋呼吸动画（6s opacity
+         1↔.35）；玻璃片宽 86.75vw（上限 472px）居中、负边距 −0.481×
+         显示框叠压圆盘、顶部圆角 28px、顶部柔影；片与衬底面板挂毛玻
+         璃（.season-glass-sheet .47/blur 9px＋亮玻璃边；.season-glass-
+         panel .54/blur 8px，theme.css 定稿原文）；标题 27px 文楷在片
+         内左对齐＋.season-title-relief 浮雕字。圆盘图加载失败时整段
+         降级（.season-head-nomed）：不渲染圆盘、片取消负边距与毛玻璃
+         回不透明底（定稿同口径）。圆盘美术用本版既有圆盘资产近似。 */
+      .season-head { position: relative; margin: 0 -16px; }
+      .season-medallion-wrap { display: flex; justify-content: center; overflow: hidden; }
+      .season-medallion-disc { margin-top: 8px; width: 91vw; max-width: 355px; aspect-ratio: 1; flex: none;
+        border-radius: 999px; overflow: hidden; position: relative; z-index: 0; }
+      .season-medallion-disc img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .season-medallion-breathe { animation: season-medallion-breathe 6s ease-in-out infinite; }
+      @keyframes season-medallion-breathe { 0% { opacity: 1; } 50% { opacity: .35; } 100% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .season-medallion-breathe { animation: none; } }
+      .season-sheet { position: relative; z-index: 1; width: 86.75vw; max-width: 472px;
+        margin: calc(min(91vw, 355px) * -0.481) auto 0; border-radius: 28px 28px 0 0;
+        background: var(--bg); padding: 24px 8px 0;
+        box-shadow: 0 -14px 30px -14px rgba(31,42,61,.22); }
+      .season-glass-sheet { background: rgba(234,236,241,.47);
+        -webkit-backdrop-filter: blur(9px) saturate(1.05); backdrop-filter: blur(9px) saturate(1.05);
+        border-top: 1px solid rgba(255,255,255,.65); border-left: 1px solid rgba(255,255,255,.5);
+        border-right: 1px solid rgba(255,255,255,.5); }
+      .season-glass-panel { background: rgba(234,236,241,.54);
+        -webkit-backdrop-filter: blur(8px) saturate(1.05); backdrop-filter: blur(8px) saturate(1.05); }
+      .season-title-relief { text-shadow: 2px 2px 2px rgba(255,255,255,.95),
+        -2px -2px 3px rgba(120,130,150,.45), -3px -3px 6px rgba(120,130,150,.18); }
+      .season-head-nomed .season-medallion-wrap { display: none; }
+      .season-head-nomed .season-sheet { margin-top: 0; }
+      .season-head-nomed .season-glass-sheet, .season-head-nomed .season-glass-panel {
+        background: var(--neu-panel-base); -webkit-backdrop-filter: none; backdrop-filter: none; }
+
       /* ================= 浅浮雕地基（设计移植第一批，2026-12-03） =================
          与正式版 theme.css 同名同值，一处共用实现，各页移植时只挂类、不另
          写影值。面一律平色、不靠边框分层：凸起＝左上近白高光影＋右下冷灰

@@ -19,7 +19,8 @@ var S2F = { undergrad: "ug", grad: "grad" };
 
 var CMX = window.CMX || (window.CMX = {
   ready: false, favs: [], seasonRows: [], summary: { empty: true },
-  remindMsg: {}, widget: null, favCount: 0, checklistCount: 0
+  remindMsg: {}, widget: null, favCount: 0, checklistCount: 0,
+  snapshotDate: null // 「我的」页数据更新块日期：快照 manifest 的 generatedAt（载荷自带时间戳）
 });
 CMX.remindMsg = CMX.remindMsg || {};
 
@@ -333,6 +334,17 @@ window.CM = CM;
 
 /* ---------------- 初始化 ---------------- */
 async function init() {
+  /* 「我的」页数据更新块的日期：拉快照 manifest 的 generatedAt（载荷自带
+   * 时间戳），取到后若正停在「我的」页则重绘；取不到就不显示日期、不
+   * 编造（2026-12-03 按定稿重排，不再写死日期）。 */
+  try {
+    fetch("snapshot/manifest.json").then(function (r) { return r.json(); }).then(function (m) {
+      if (m && m.generatedAt) {
+        CMX.snapshotDate = m.generatedAt;
+        if (window.S && S.tab === "me" && typeof window.render === "function") window.render();
+      }
+    }).catch(function () {});
+  } catch (e) { /* manifest 缺失：日期留空 */ }
   try { await storage.initStorage(); } catch (e) { /* 存储对账失败不挡启动：localStorage 垫底仍可用 */ }
   /* 语言校正：Preferences 权威的已保存选择与首屏同步解析不一致时按已保存选择
    * 校正（典型场合：换节点后 localStorage 垫底为空、首屏按系统语言渲染，而用户
