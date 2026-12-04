@@ -2401,19 +2401,19 @@ function programDetailHtml(region,code){
   var p=null; gd.programs.forEach(function(x){if(x.code===code)p=x;});
   if(!p) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这个项目。","Program not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var li=lightBySlug(region,"grad",p.slug);
-  var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;padding-top:16px;">'+backBtnHtml(L("返回项目列表","Back to programs"))+'</div>';
-  h+='<h1 class="dname">'+esc(en()?(p.nameEn||p.nameCn):(p.nameCn||p.nameEn))+'</h1>';
-  h+='<p class="dim dsub" style="margin:0 0 4px;">'+esc(en()?(p.nameCn||""):p.nameEn)+'</p>';
-  h+='<p style="margin:6px 0;">'+(p.feat?'<span class="tag gold">'+L("热门","Featured")+'</span>':"")+'<span class="tag">'+esc(discLabel(p.disc))+'</span>'+(p.type?'<span class="tag">'+esc(typeShort(pick(p.type,p.typeEn)))+'</span>':"")+'</p>';
-  if(li) h+='<p style="margin:8px 0;"><button class="btn-fav" data-act="school" data-region="'+region+'" data-level="grad" data-slug="'+p.slug+'">'+L("学校：","School: ")+esc(en()?li.en:li.cn)+' ›</button></p>';
-  else if(EXTRA_SCHOOL_NAMES[p.slug]) h+='<p style="margin:8px 0;"><span class="btn-fav">'+L("学校：","School: ")+esc(en()?EXTRA_SCHOOL_NAMES[p.slug].en:EXTRA_SCHOOL_NAMES[p.slug].cn)+'</span></p>';
+  var h='<div class="wrap">'+gradHeadHtml(L("返回项目列表","Back to programs"),L("项目详情","Program details"));
+  /* D8（定稿 GradProgramView 名下构成）：学科＋学位两枚胶囊在题上，
+     题为英文项目名，学校入口是下划线文字链接「X · 研究生页 →」。 */
+  h+='<p style="margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;"><span class="tag" style="background:var(--surface2);font-weight:700;">'+esc(discLabel(p.disc))+'</span>'+(p.degree?'<span class="tag" style="background:transparent;border:1px solid var(--border);">'+esc(p.degree)+'</span>':"")+'</p>';
+  h+='<h1 class="dname" style="margin-top:10px;">'+esc(p.nameEn||p.nameCn)+'</h1>';
+  if(li) h+='<p style="margin:8px 0 0;"><button data-act="school" data-region="'+region+'" data-level="grad" data-slug="'+p.slug+'" style="background:none;border:none;padding:0;cursor:pointer;font-size:16px;font-weight:500;color:var(--text);text-decoration:underline;text-underline-offset:2px;">'+esc(en()?li.en:li.cn)+L(" · 研究生页 →"," — graduate page →")+'</button></p>';
+  else if(EXTRA_SCHOOL_NAMES[p.slug]) h+='<p class="dim" style="margin:8px 0 0;">'+esc(en()?EXTRA_SCHOOL_NAMES[p.slug].en:EXTRA_SCHOOL_NAMES[p.slug].cn)+'</p>';
   if(p.phd) h+='<div class="notice phd-note" style="margin:12px 0;">'+L("这个项目没有可单独申请的终端硕士：硕士学位只是攻读博士过程中的一站，或研究型硕士只面向已在读的博士生。想单独读硕士的，请看没有这条提示的项目。","This program has no separately applicable terminal master's: the master's is earned en route to the PhD, or the research master's is only for enrolled PhD students. For a standalone master's, look at programs without this note.")+'</div>';
-  h+='<h2 class="sec-title">'+L("项目概况","Program overview")+'</h2><div class="card" style="padding:6px 16px;">'+
-    gradField(L("学位","Degree"),p.degree)+
+  h+='<h2 class="sec-title">'+L("基本信息","The basics")+'</h2><div class="card" style="padding:6px 16px;">'+
     ((pick(p.type,p.typeEn)&&pick(p.type,p.typeEn).length>42)?gradField(L("项目类型","Program type"),pick(p.type,p.typeEn)):"")+
     gradField(L("学制","Duration"),pick(p.dur,p.durEn))+
     gradField(L("学费（项目口径）","Tuition (program's own figure)"),pick(p.tui,p.tuiEn))+
-    gradField(L("申请截止","Deadline"),pick(p.dl,p.dlEn))+
+    gradField(L("申请截止日期","Application deadline"),pick(p.dl,p.dlEn))+
     gradField(L("录取率","Admission rate"),pick(p.ar,p.arEn))+
     '</div>';
   var req=gradField(L("专业背景","Background"),pick(p.bg,p.bgEn))+
@@ -2423,7 +2423,7 @@ function programDetailHtml(region,code){
     gradField(L("其他材料","Other materials"),pick(p.other,p.otherEn));
   if(req) h+='<h2 class="sec-title">'+L("申请要求","Application requirements")+'</h2><div class="card" style="padding:6px 16px;">'+req+'</div>';
   if(pick(p.pre,p.preEn)) h+='<h2 class="sec-title">'+L("是否可渡日前完成","Applying from overseas")+'</h2><div class="prose">'+nl(pick(p.pre,p.preEn))+'</div>';
-  if(pick(p.fund,p.fundEn)) h+='<h2 class="sec-title">'+L("资助","Funding")+'</h2><div class="prose">'+nl(pick(p.fund,p.fundEn))+'</div>';
+  if(pick(p.fund,p.fundEn)) h+='<h2 class="sec-title">'+L("资助情况","Funding")+'</h2><div class="prose">'+nl(pick(p.fund,p.fundEn))+'</div>';
   if(pick(p.intl,p.intlEn)) h+='<h2 class="sec-title">'+L("留学生资格","International student eligibility")+'</h2><div class="prose">'+nl(pick(p.intl,p.intlEn))+'</div>';
   if(pick(p.note,p.noteEn)) h+='<h2 class="sec-title">'+L("备注","Notes")+'</h2><div class="prose">'+nl(pick(p.note,p.noteEn))+'</div>';
   if(pick(p.contact,p.contactEn)||p.url) h+='<h2 class="sec-title">'+L("联系方式","Contact")+'</h2>'+(pick(p.contact,p.contactEn)?'<div class="prose">'+nl(pick(p.contact,p.contactEn))+'</div>':"")+(p.url?'<p style="margin-top:8px;">'+nl(p.url)+'</p>':"");
@@ -2437,51 +2437,55 @@ function gradSchoolDetailHtml(region,slug){
   var li=lightBySlug(region,"grad",slug);
   var gs=gd.schools[slug]||{};
   var name=li?(en()?li.en:li.cn):slug, sub=li?(en()?li.cn:li.en):"";
-  var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml(region,"grad",slug)+'</div>';
-  h+=detailPhotoHtml(li);
-  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+'</p>';
-  /* overview */
-  h+='<h2 class="sec-title">'+L("研究生概况","Graduate overview")+'</h2>';
-  /* 最新年三格数字卡（设计移植第三批，2026-12-03 补正式版
-     GradSchoolView 定版件）：取 enroll 末年（在读/国际/占比），
-     下方五年全表保留不动。 */
+  /* D6（定稿 GradSchoolView 页型）：无照片；页眉带页题＋语言段；
+     校名下「EN · 城市 · 研究生」行；首板块学院名单。 */
+  var h='<div class="wrap">'+gradHeadHtml(L("返回学校列表","Back to school list"),L("学校研究生页","Graduate overview"));
+  var cityBit="";
+  if(li&&li.city){
+    if(region==="us") cityBit=" · "+esc(li.city)+", "+esc(li.st||"");
+    else if(region==="ca") cityBit=" · "+esc(li.city)+", "+esc(li.prov||"");
+    else if(region==="eu") cityBit=" · "+esc(li.city)+" · "+esc(euCountryLabel(li.country));
+    else cityBit=" · "+esc(li.city);
+  }
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+cityBit+' · '+L("研究生","Graduate")+'</p>';
+  /* 1 · 学院名单（定稿首板块） */
+  if(pick(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究生院 / 学院名单","Graduate schools & colleges")+'</h2><div class="prose">'+nl(pick(gs.colleges_text,gs.colleges_text_en))+'</div>';
+  /* 2 · 统计（美：最新年三格卡；其余：概况卡的在读/国际两行） */
   if(region==="us"&&gs.enroll&&gs.enroll.length){
     var ly=gs.enroll[gs.enroll.length-1];
-    h+='<div class="grad-latest">'+
+    h+='<div class="grad-latest" style="margin-top:16px;">'+
       '<div class="gl-cell"><div class="gl-v tnum">'+fmtN(ly[1])+'</div><div class="gl-k">'+L("研究生在读（"+ly[0]+"）","Grad students ("+ly[0]+")")+'</div></div>'+
       '<div class="gl-cell"><div class="gl-v tnum">'+fmtN(ly[2])+'</div><div class="gl-k">'+L("国际研究生","International grad students")+'</div></div>'+
       '<div class="gl-cell"><div class="gl-v tnum">'+(ly[1]?(Math.round(ly[2]/ly[1]*1000)/10)+"%":"—")+'</div><div class="gl-k">'+L("国际生占比","International share")+'</div></div>'+
       '</div>';
-  }
-  if(region==="us"){
-    if(gs.enroll&&gs.enroll.length){
-      h+='<h3 class="sub-title">'+L("近五年研究生在读（IPEDS）","Graduate enrollment, 2019–2023 (IPEDS)")+'</h3><div style="overflow-x:auto;"><table class="data"><tr><th>'+L("年份","Year")+'</th><th>'+L("研究生在读","Graduate enrollment")+'</th><th>'+L("国际研究生","International")+'</th><th>'+L("国际占比","Intl share")+'</th></tr>';
-      gs.enroll.forEach(function(y){h+='<tr><td class="tnum">'+y[0]+'</td><td class="tnum">'+fmtN(y[1])+'</td><td class="tnum">'+fmtN(y[2])+'</td><td class="tnum">'+(y[1]?(Math.round(y[2]/y[1]*1000)/10)+"%":"—")+'</td></tr>';});
-      h+='</table></div>';
-    }
-    if(pick(gs.tuition_text,gs.tuition_text_en)) h+='<div class="rowline"><div class="rl">'+L("学费","Tuition")+'</div><div class="rv">'+nl(pick(gs.tuition_text,gs.tuition_text_en))+'</div></div>';
-  } else {
-    var rows=gradField(L("研究生在读","Graduate enrollment"),pick(gs.enrollment_text,gs.enrollment_text_en))+
+  } else if(region!=="us"){
+    var srows=gradField(L("研究生在读","Graduate enrollment"),pick(gs.enrollment_text,gs.enrollment_text_en))+
       gradField(L("国际研究生","International graduate students"),pick(gs.intl_text,gs.intl_text_en))+
-      gradField(L("学费","Tuition"),pick(gs.tuition_text,gs.tuition_text_en))+
       gradField(L("特点","Features"),pick(gs.features_text,gs.features_text_en));
-    if(rows) h+='<div class="card" style="padding:6px 16px;">'+rows+'</div>';
+    if(srows) h+='<h2 class="sec-title">'+L("研究生概况","Graduate overview")+'</h2><div class="card" style="padding:6px 16px;">'+srows+'</div>';
   }
-  /* 申请季板块前置（构建 2 第二组）：研究生校页没有学校级截止板块，
-     提醒开关连同下一截止放在本板块顶部，故板块须靠前——置于概况之后、
-     学院名单之前，不埋进长名单之后。 */
+  /* 3 · 申请季 */
   h+=seasonToolsHtml(region,"grad",slug);
-  if(pick(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究生院 / 学院名单","Graduate schools & colleges")+'</h2><div class="prose">'+nl(pick(gs.colleges_text,gs.colleges_text_en))+'</div>';
-  /* featured programs at this school */
+  /* 4 · 该校热门项目 */
   var fps=gd.programs.filter(function(p){return p.slug===slug;});
   if(fps.length){
     h+='<h2 class="sec-title">'+L("该校热门项目","Featured programs at this school")+'</h2>';
     fps.forEach(function(p){h+=programRowHtml(p);});
   }
-  /* all programs */
+  /* 5 · 全部研究生项目 */
   h+='<div id="allprog"><div class="loading">'+L("加载中…","Loading…")+'</div></div>';
+  /* 6 · 研究生学费（美带定稿金胶囊「学校统一价 · 非项目学费」） */
+  if(pick(gs.tuition_text,gs.tuition_text_en)){
+    h+='<h2 class="sec-title">'+L("研究生学费","Graduate tuition")+(region==="us"?' <span class="tag gold" style="vertical-align:2px;">'+L("学校统一价 · 非项目学费","School-wide rate · Not program tuition")+'</span>':"")+'</h2><div class="prose">'+nl(pick(gs.tuition_text,gs.tuition_text_en))+'</div>';
+  }
+  /* 7 · 近五年研究生在读（IPEDS，仅美） */
+  if(region==="us"&&gs.enroll&&gs.enroll.length){
+    h+='<h2 class="sec-title">'+L("近五年研究生在读（IPEDS）","Graduate enrollment, 2019–2023 (IPEDS)")+'</h2><div style="overflow-x:auto;"><table class="data"><tr><th>'+L("年份","Fall")+'</th><th>'+L("在读总数","Total")+'</th><th>'+L("国际研究生","International")+'</th><th>'+L("占比","Intl. share")+'</th></tr>';
+    gs.enroll.forEach(function(y){h+='<tr><td class="tnum">'+y[0]+'</td><td class="tnum">'+fmtN(y[1])+'</td><td class="tnum">'+fmtN(y[2])+'</td><td class="tnum">'+(y[1]?(Math.round(y[2]/y[1]*1000)/10)+"%":"—")+'</td></tr>';});
+    h+='</table></div><p class="small dim">'+L("IPEDS Fall Enrollment 研究生口径；「国际」指非居民（Nonresident）学生。","IPEDS Fall Enrollment, graduate level; “international” = nonresident students.")+'</p>';
+  }
+  /* 8 · 研究生招生联系方式 */
   if(pick(gs.contact_text,gs.contact_text_en)) h+='<h2 class="sec-title">'+L("研究生招生联系方式","Graduate admissions contact")+'</h2><div class="prose">'+nl(pick(gs.contact_text,gs.contact_text_en))+'</div>';
-  
   h+='<div style="margin:10px 0 26px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+'</div></div>';
   return h;
 }
@@ -2511,6 +2515,58 @@ function fillAllPrograms(region,slug){
 </script>
 <script>
 "use strict";
+/* ================= 详情页眉与 IB 对照（总对照纠正第二组 D1/D4，2026-12-03） =================
+   D1：本科页眉 = 返回＋收藏丸＋语言段（右组）；研究生/项目页眉 =
+   返回＋页题（文楷 18px）＋语言段（右对齐），无收藏丸（定稿 GradPage
+   页眉逐值）。语言段复用 langToggleHtml（与首页同一件）。 */
+function detailHeadHtml(backLabel,rightHtml){
+  return '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(backLabel)+(rightHtml||"")+'</div>';
+}
+function favLangHtml(region,level,slug){
+  return '<span style="display:inline-flex;align-items:center;gap:8px;">'+favBtnHtml(region,level,slug)+langToggleHtml()+'</span>';
+}
+function gradHeadHtml(backLabel,title){
+  return '<div style="display:flex;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(backLabel)
+    +'<span class="font-brush" style="font-size:18px;font-weight:700;">'+title+'</span>'
+    +'<span style="margin-left:auto;">'+langToggleHtml()+'</span></div>';
+}
+/* IB 预估分对照（换算参考）：定稿 IbReference 逐值——锚点与测算公示
+   同表（45≈4.0…24≈2.3），把学校公布的 GPA 数据反向换算，只作对标。 */
+var IB_ANCHORS=[[24,2.3],[28,2.7],[30,2.9],[32,3.05],[35,3.3],[38,3.6],[40,3.75],[42,3.9],[45,4.0]];
+function gpaToIb(gpa){
+  if(gpa>=4.0) return 45;
+  if(gpa<=0) return 0;
+  if(gpa<2.3) return Math.round(24*gpa/2.3);
+  for(var i=1;i<IB_ANCHORS.length;i++){
+    var x1=IB_ANCHORS[i][0],y1=IB_ANCHORS[i][1],x0=IB_ANCHORS[i-1][0],y0=IB_ANCHORS[i-1][1];
+    if(gpa<=y1) return Math.round(x0+((x1-x0)*(gpa-y0))/(y1-y0));
+  }
+  return 45;
+}
+function ibReferenceHtml(g){
+  var heading=L("IB 预估分对照（换算参考）","IB predicted-score comparison (converted reference)");
+  var disclaimer=L("IB 对照按留学罗盘公示锚点（45≈4.0、42≈3.9、40≈3.75、38≈3.6、35≈3.3、30≈2.9、24≈2.3）从该校公布的 GPA 数据粗略换算，不是学校公布的 IB 分数：美国大学一般不公布录取新生的 IB 分数分布，IB 预估分由各校招生办连同课程难度一起评估。想按自己的预估分看定位，用上方「录取概率测算（可填 IB 预估分）」。","The IB comparison is roughly converted from this school's published GPA data using this site's published anchors (45≈4.0, 42≈3.9, 40≈3.75, 38≈3.6, 35≈3.3, 30≈2.9, 24≈2.3); it is not an IB score published by the school. US universities generally do not publish IB score distributions for admitted freshmen, and admissions offices assess IB predicted scores together with course rigour. To see where your own predicted score places you, use “Estimate my chances (IB predicted score accepted)” above.");
+  var inner="";
+  if(g.bands&&g.bands.length===9){
+    var total=0; g.bands.forEach(function(v){total+=v;});
+    var rows=[[3.75,2],[3.5,3],[3.25,4],[3.0,5]];
+    inner='<ul style="list-style:none;margin:8px 0 0;padding:0;font-size:14px;line-height:1.65;">'+rows.map(function(r){
+      var cum=0; for(var i=0;i<r[1];i++) cum+=g.bands[i];
+      var pctv=total>0?Math.round(cum/total*100):0;
+      return '<li>'+(en()?("About <b>"+pctv+"%</b> of freshmen scored GPA "+r[0]+" or above, roughly an IB predicted score of <b>"+gpaToIb(r[0])+"</b> or above"):("新生中约 <b>"+pctv+"%</b> 的成绩在 GPA "+r[0]+" 以上，约合 IB 预估分 <b>"+gpaToIb(r[0])+" 分</b>及以上"))+'</li>';
+    }).join("")+'</ul>';
+  } else if(g.mean!=null){
+    var mean4=g.scale==="percent"?(g.mean-60)/10:g.mean;
+    inner='<p style="font-size:14px;line-height:1.65;margin:8px 0 0;">'+(en()
+      ?("This school's freshman mean GPA is "+(g.scale==="percent"?(g.mean+"/100 on a percentage scale (about "+mean4.toFixed(2)+" on a 4.0 scale)"):String(g.mean))+", roughly an IB predicted score of about <b>"+gpaToIb(mean4)+"</b>"+(g.weighted?"; this school reports on a weighted scale, so treat the conversion as a rough reference only":"")+".")
+      :("该校新生平均 GPA"+(g.scale==="percent"?("为百分制 "+g.mean+"/100（折算 4.0 制约 "+mean4.toFixed(2)+"）"):(" "+g.mean))+"，约合 IB 预估分 <b>"+gpaToIb(mean4)+" 分</b>上下"+(g.weighted?"；该校为加权口径，换算结果只作参考":"")+"。"))+'</p>';
+  } else {
+    inner='<p style="font-size:14px;line-height:1.65;margin:8px 0 0;">'+L("这所学校没有公布可换算的新生 GPA 分布或平均值，IB 对照无从换算。读 IB 的同学可用上方「录取概率测算（可填 IB 预估分）」输入预估分，按录取率与标化对标这所学校；美国大学一般不公布录取新生的 IB 分数分布，IB 预估分由各校招生办连同课程难度一起评估。","This school has not published a freshman GPA distribution or mean that can be converted, so no IB comparison can be derived. IB students can use “Estimate my chances (IB predicted score accepted)” above and enter a predicted score to benchmark this school by admission rate and test scores; US universities generally do not publish IB score distributions for admitted freshmen, and admissions offices assess IB predicted scores together with course rigour.")+'</p>';
+  }
+  return '<div style="background:var(--surface2);border-radius:var(--radius);padding:12px 16px;margin-top:14px;">'
+    +'<h3 class="font-brush" style="font-size:16px;font-weight:700;margin:0;">'+heading+'</h3>'+inner
+    +'<p class="dim" style="font-size:12px;line-height:1.6;margin:8px 0 0;">'+disclaimer+'</p></div>';
+}
 /* ================= US undergrad detail ================= */
 function statCell(k,v){return '<div class="cell"><div class="k">'+esc(k)+'</div><div class="v tnum">'+esc(v)+'</div></div>';}
 /* §30 近五年组合图（原生 SVG 手绘，与正式版 ComposedChart 同口径同色）：
@@ -2590,12 +2646,17 @@ function usDetailHtml(slug){
   var li=lightBySlug("us","ug",slug), d=(DATA.us||{})[slug];
   if(!li||!d) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
-  var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回大学列表","Back to the school list"))+favBtnHtml("us","ug",slug)+'</div>';
+  var h='<div class="wrap">'+detailHeadHtml(L("返回大学列表","Back to the school list"),favLangHtml("us","ug",slug));
   h+=detailPhotoHtml(li);
-  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+", "+esc(li.st)+' · '+L(li.cat,US_CAT_EN[li.cat]||li.cat)+'</p>';
+  var ownTxt=li.own===1?L("公立大学","Public university"):L("私立大学","Private university");
+  var catsTxt=(li.cats||li.cat||"").split(",").filter(Boolean).map(function(c){return en()?(US_CAT_EN[c]||c):c;}).join(" · ");
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+", "+esc(li.st)+' · '+ownTxt+(catsTxt?' · '+esc(catsTxt):"")+(li.size?' · '+L("在校本科生约 "+fmtN(li.size)+" 人","About "+fmtN(li.size)+" undergraduates"):"")+'</p>';
   if(pick(d.introCn,d.introEn)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(d.introCn,d.introEn))+'</div>';
   /* chances shortcut */
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("测算这所学校的录取概率","Estimate your chances for this school")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("读 IB 的填预估分（满分 45），也可填 GPA / SAT / ACT / A-Level。点「开始测算」后，"+li.cn+"会单独置顶在结果最上面，显示它的分档和概率区间，下面才是 222 所的完整列表（估算，不是录取承诺）。","Studying for the IB? Enter your predicted score (out of 45) — or GPA / SAT / ACT / A-Level. After you estimate, "+li.en+" will be pinned at the top of the results with its tier and chance range, above the full list for all 222 schools (an estimate, not a guarantee of admission).")+'</p><button class="btn-gold" data-act="calcfor" data-slug="'+slug+'">'+L("去测算（结果置顶这所学校）","Estimate — pin this school on top")+'</button></div>';
+  h+='<button class="btn-gold" data-act="calcfor" data-slug="'+slug+'" aria-label="'+L("测算"+li.cn+"的录取概率，可填IB预估分，测算结果会把这所学校置顶","Estimate my chances for "+li.en+" (IB predicted score accepted) — this school will be pinned at the top of the results")+'" style="display:block;width:100%;margin-top:16px;border-radius:var(--radius);padding:12px 16px;text-align:left;">'
+    +'<span style="display:flex;align-items:flex-start;gap:12px;"><span class="font-brush" style="flex:1;font-size:16px;font-weight:700;">'+L("录取概率测算（可填 IB 预估分）","Estimate my chances (IB predicted score accepted)")+'</span>'
+    +'<span class="neu-key-deep" aria-hidden="true" style="display:inline-flex;width:102px;height:56px;flex:none;align-items:center;justify-content:center;border-radius:12px;"><span class="search-ball" style="width:36px;height:36px;"><span class="search-ball-face"><img src="assets/medallion-card.webp" alt=""></span><span class="search-ball-shade"></span></span></span></span>'
+    +'<span class="small dim" style="display:block;margin-top:2px;line-height:1.6;">'+L("读 IB 的填预估分（满分 45），也可填 GPA / SAT / ACT / A-Level。点「开始测算」后，"+li.cn+"会单独置顶在结果最上面，显示它的分档和概率区间，下面的其余学校按冲刺 · 匹配 · 保底分档收起（估算，不是录取承诺）。","Studying for the IB? Enter your predicted score (out of 45) — or GPA / SAT / ACT / A-Level. After you estimate, "+li.en+" will be pinned at the top of the results with its tier and chance range, and the other schools below are folded into Reach · Match · Safety groups (an estimate, not a guarantee of admission).")+'</span></button>';
   
   /* stats */
   var satTxt=li.sLo?li.sLo+"–"+li.sHi:L("暂无","No data");
@@ -2654,12 +2715,6 @@ function usDetailHtml(slug){
     if(pick(d.intl.basis,d.intl.basisEn)) h+='<div class="prose small">'+nl(pick(d.intl.basis,d.intl.basisEn))+'</div>';
     if(pick(d.intl.note,d.intl.noteEn)) h+='<div class="prose small">'+nl(pick(d.intl.note,d.intl.noteEn))+'</div>';
   }
-  /* contact */
-  if(off&&(off.contact||li.url)){
-    h+='<h2 class="sec-title">'+L("联系方式","Contact")+'</h2>';
-    if(off.contact) h+='<div class="prose">'+nl(off.contact)+'</div>';
-    if(li.url) h+='<p style="margin-top:8px;"><a href="https://'+esc(li.url.replace(/^https?:\/\//,""))+'" target="_blank" rel="noopener">'+L("学校官网","Official website")+' ↗</a></p>';
-  }
   /* GPA */
   var g=d.gpa;
   if(g&&(g.bandsText||g.meanText||(g.bands&&g.bands.length))){
@@ -2674,6 +2729,7 @@ function usDetailHtml(slug){
     }
     if(g.bandsText) h+='<div class="prose small" style="margin-top:10px;">'+nl(g.bandsText)+'</div>';
     if(g.meanText) h+='<div class="prose small">'+nl(g.meanText)+'</div>';
+    h+=ibReferenceHtml(g);
     if(pick(g.note,g.noteEn)) h+='<div class="prose small dim">'+nl(pick(g.note,g.noteEn))+'</div>';
   }
   /* reviews */
@@ -2685,6 +2741,12 @@ function usDetailHtml(slug){
     if(pick(r.niche,r.nicheEn)) h+='<div class="prose" style="margin-bottom:8px;">'+nl(pick(r.niche,r.nicheEn))+'</div>';
     dims.forEach(function(dm){ var v=pick(r[dm[0]],r[dm[0]+"En"]); if(v) h+='<h3 class="sub-title">'+dm[1]+'</h3><div class="prose">'+nl(v)+'</div>'; });
     if(pick(r.note,r.noteEn)) h+='<div class="prose small dim" style="margin-top:10px;">'+nl(pick(r.note,r.noteEn))+'</div>';
+  }
+  /* contact（D4：定稿末位，学生评价之后） */
+  if(off&&(off.contact||li.url)){
+    h+='<h2 class="sec-title">'+L("联系方式与官方入口","Contact & Official Links")+'</h2>';
+    if(off.contact) h+='<div class="prose">'+nl(off.contact)+'</div>';
+    if(li.url) h+='<p style="margin-top:8px;"><a href="https://'+esc(li.url.replace(/^https?:\/\//,""))+'" target="_blank" rel="noopener">'+L("学校官网","Official website")+' ↗</a></p>';
   }
   h+='<div style="margin:22px 0 26px;">'+backBtnHtml(L("返回大学列表","Back to the school list"))+'</div></div>';
   return h;
@@ -2707,9 +2769,13 @@ function regionDetailHtml(region,slug){
   if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var cur=region==="ca"?L("加元 CAD","CAD"):region==="uk"?L("英镑 GBP","GBP"):L("澳元 AUD","AUD");
-  var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml(region,"ug",slug)+'</div>';
+  var h='<div class="wrap">'+detailHeadHtml(L("返回学校列表","Back to school list"),favLangHtml(region,"ug",slug));
   h+=detailPhotoHtml(li);
-  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+(li.prov?" · "+esc(li.prov):li.reg?" · "+esc(ukRegLabel(li.reg)):"")+'</p>';
+  var metaLine;
+  if(region==="ca") metaLine=esc(sub)+' · '+esc(li.city)+", "+esc(li.prov||"")+' · '+L("公立大学","Public university")+' · '+esc(thrTierLabel("ca",li.tier));
+  else if(region==="uk") metaLine=esc(sub)+' · '+esc(li.city)+", "+esc(ukRegLabel(li.reg))+' · '+esc(thrTierLabel("uk",li.tier));
+  else metaLine=esc(sub)+' · '+esc(li.city)+' · '+esc(thrTierLabel("au",li.tier));
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+metaLine+'</p>';
   if(li.lang==="fr") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("法语授课为主","Mainly French-taught")+'</span></p>';
   if(region==="uk"&&li.reg==="scotland") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("苏格兰 · 荣誉学位通常四年制","Scotland · 4-year honours degree")+'</span></p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
@@ -2772,7 +2838,7 @@ function euDetailHtml(slug){
   if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
   var cur=s.country==="ch"?L("瑞郎 CHF","CHF"):L("欧元 EUR","EUR");
-  var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml("eu","ug",slug)+'</div>';
+  var h='<div class="wrap">'+detailHeadHtml(L("返回学校列表","Back to school list"),favLangHtml("eu","ug",slug));
   h+=detailPhotoHtml(li);
   h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(li.city)+' · '+euCountryLabel(s.country)+'</p>';
   /* teaching language: prominent, right under the name */
@@ -2832,9 +2898,9 @@ function jpDetailHtml(slug){
   var s=rd.schools[slug], li=lightBySlug("jp","ug",slug);
   if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div><div style="margin:10px 0 26px;">'+backBtnHtml()+'</div></div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
-  var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml("jp","ug",slug)+'</div>';
+  var h='<div class="wrap">'+detailHeadHtml(L("返回学校列表","Back to school list"),favLangHtml("jp","ug",slug));
   h+=detailPhotoHtml(li);
-  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(s.name_jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(s.group_key))+' · '+esc(jpRegionLabel(s.region_key))+'</p>';
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(s.name_jp)+' · '+esc(li.city)+' · '+esc(jpRegionLabel(s.region_key))+'</p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
   h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的 EJU 门槛","Check this school's EJU bases")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("这所学校有学部公布了 EJU 数字口径的，输入你的 EJU 日语分数逐学部对照。是门槛对照，不是录取概率；校内考、面试与英语要求同样要满足。","Where this school's faculties publish a numeric EJU score basis, enter your EJU Japanese score to check them faculty by faculty. A threshold check, not an admission probability — the school's own exams, interviews and English requirements also apply.")+'</p><button class="btn-gold" data-act="thrfor" data-region="jp" data-slug="'+slug+'">'+L("去测算页做 EJU 门槛对照","Go to the EJU Threshold Check")+'</button></div>';
   
@@ -2900,9 +2966,8 @@ function jpGradSchoolHtml(slug){
   var li=lightBySlug("jp","grad",slug);
   var gs=gd.schools[slug]||{};
   var name=li?(en()?li.en:li.cn):slug, sub=li?(en()?li.cn:li.en):"";
-  var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtnHtml(L("返回学校列表","Back to school list"))+favBtnHtml("jp","grad",slug)+'</div>';
-  h+=detailPhotoHtml(li);
-  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+(li?' · '+esc(li.jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(li.grp))+' · '+esc(jpRegionLabel(li.area)):"")+'</p>';
+  var h='<div class="wrap">'+gradHeadHtml(L("返回学校列表","Back to school list"),L("学校研究生页","Graduate overview"));
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+(li?' · '+esc(li.jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(li.grp)):"")+' · '+L("研究生","Graduate")+'</p>';
   if(pick(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究科名单","Graduate schools")+'</h2>'+structuredHtml(pick(gs.colleges_text,gs.colleges_text_en));
   
   h+=seasonToolsHtml("jp","grad",slug);
