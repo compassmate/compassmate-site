@@ -981,6 +981,53 @@
          对照 .card）本体即卡，只补同值深灰边作框，DOM 结构不动
          （verify §21/§27 按 :scope > .prog-row／.card 定位置顶卡）。 */
       .calc-scope .pin-card { border: 2px solid #4a5058; }
+      /* ---------- 全页结构总对照纠正·第一组（2026-12-03）：测算/对照页
+         按定稿 9f841dc 构成重排 ---------- */
+      /* 页题（T1）：文楷大标题 30px＋灰字说明段，代旧 .sec-title 小字
+         标题＋粗黑横线（calc 页内不再用 .sec-title）。 */
+      .calc-h1 { font-family: var(--font-brush); font-weight: 400; font-size: 30px; line-height: 1.25; margin: 14px 0 0; }
+      .calc-intro { margin: 8px 0 0; font-size: 14px; line-height: 1.65; color: var(--dim); max-width: 672px; }
+      /* 面板内文楷标题（ChanceForm h2 20px）与小标题（输入你的成绩/
+         分步题 18px）。 */
+      .calc-panel-h { font-family: var(--font-brush); font-weight: 400; font-size: 20px; margin: 0; line-height: 1.35; }
+      .calc-sub-h { font-family: var(--font-brush); font-weight: 400; font-size: 18px; margin: 20px 0 0; line-height: 1.35; }
+      .calc-sub-h:first-child { margin-top: 0; }
+      /* 美国测算字段网格（定稿 2 列；A-Level 四门同排）。 */
+      .calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+      .calc-grid .field { margin: 0; }
+      .calc-grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 4px; }
+      .calc-grid4 .al-sub { display: block; font-size: 12px; color: var(--dim); margin-bottom: 4px; }
+      /* 对照结果行（定稿 .neu-card 行卡）：整行即按钮；面由 .card 的
+         panel 面改 raised 卡面（与 .neu-card 同值），圆角 12。 */
+      .calc-scope button.card { font: inherit; color: var(--text); text-align: left; width: 100%; cursor: pointer; }
+      .calc-scope .thr-row { background: var(--neu-card-base); border: none; border-radius: var(--radius);
+        box-shadow: 6px 6px 20px var(--neu-shadow-dark), -6px -6px 20px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight);
+        padding: 12px 16px; margin-bottom: 8px; display: block; }
+      .calc-scope .thr-row .thr-name { font-family: var(--font-brush); font-size: 16px; }
+      .calc-scope .thr-row .thr-tier { font-size: 12px; color: var(--dim); }
+      .thr-chip { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+      /* 分组标题（非聚焦模式）：文楷 18px＋次级计数。 */
+      .calc-scope h3.thr-gh { font-family: var(--font-brush); font-weight: 400; font-size: 18px; margin: 22px 0 8px; }
+      .calc-scope h3.thr-gh .thr-n { font-size: 14px; font-weight: 500; color: var(--dim); }
+      /* 美国测算结果行：展开面板内发丝线分隔的紧凑行（定稿
+         ChanceRow），覆盖 .relief-scope .prog-row 的独立卡面。 */
+      .calc-scope #estzone .expbody .prog-row { background: transparent; border: none; border-radius: 0;
+        box-shadow: none; margin: 0; padding: 10px 8px; }
+      .calc-scope #estzone .expbody .prog-row + .prog-row { border-top: 1px solid var(--border); }
+      .calc-scope #estzone .expbody .prog-row .est-name { font-family: var(--font-brush); font-size: 16px; font-weight: 400;
+        background: none; border: none; padding: 0; color: var(--text); cursor: pointer; text-align: left; }
+      /* 置顶框（定稿 ThresholdPinnedCard / 测算置顶卡）：gold-relief
+         面＋#4A5058 框由 .gold-relief/.focus-frame 提供，此处只定版式。 */
+      .calc-scope .pin-frame { border-radius: var(--radius); padding: 12px 16px; margin-bottom: 14px; }
+      .calc-scope .pin-frame .prog-row { background: transparent; box-shadow: none; border: none; border-radius: 0; padding: 0; }
+      .calc-scope .calc-grid4 select { width: 100%; background: var(--neu-card-base); border: none; border-radius: var(--radius); font-size: 16px;
+        box-shadow: inset 3px 3px 8px var(--neu-inset-dark), inset -3px -3px 8px var(--neu-inset-light); }
+      .pin-cap { display: inline-block; border-radius: 999px; background: #4a5058; color: #fff; padding: 4px 12px; font-size: 14px; font-weight: 700; }
+      /* 欧洲国家胶囊（E2）：紧凑一排五枚（定稿 neu-key 小丸）。 */
+      .calc-scope .eu-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+      .calc-scope .eu-chips .chip { min-height: 40px; padding: 6px 13px; font-size: 14px; }
+      /* 研究生入口组标（G1）：与选校页 SelGroup 同款组标行。 */
+      .calc-grad-group { margin-top: 26px; }
       /* ================= 学校对比（2026-12-03 对比功能轮） =================
          定稿 CompareView 逐值：全屏浮板（fixed、四边留白 12px、圆角 28、
          板外投影、板内自滚）挂 .relief-scope 浅浮雕作用域（定稿
@@ -1432,12 +1479,16 @@ function favBtnHtml(region,level,slug){
   var on=isFav(region,level,slug);
   return '<button class="btn-fav'+(on?" on":"")+'" data-act="fav" data-region="'+region+'" data-level="'+level+'" data-slug="'+esc(slug)+'" aria-label="'+(on?L("取消收藏","Remove from Saved"):L("收藏","Save"))+'">'+(on?"★ "+L("已收藏","Saved"):"☆ "+L("收藏","Save"))+'</button>';
 }
-function expandBarHtml(id,label,countText){
+function expandBarHtml(id,label,countText,countOpenOnly,goldLabel){
   var open=!!S.expanded[id];
   /* 右端圆盘球键（定稿 ListExpandBar 逐值，2026-12-03 定稿纠正轮 A24）：
      条右端 102×56 深档键、内嵌 36px 旋转圆盘球。箭头仍紧跟条数文字
      （§24 本版既定口径），球键在其后靠右。 */
-  return '<button class="expandbar" data-act="expand" data-id="'+id+'" data-label="'+esc(label)+'" data-cnt="'+esc(countText||"")+'" aria-expanded="'+open+'"><span class="exmain">'+(open?L("收起","Hide ")+label:L("展开","Show ")+label)+'</span><span class="cnt">'+esc(countText||"")+'</span><span class="exarrow"><svg viewBox="0 0 48 24" width="44" height="22" aria-hidden="true" focusable="false"><rect x="2" y="9" width="31" height="6" rx="3" fill="currentColor"></rect><path d="M29 2 L46 12 L29 22 Z" fill="currentColor"></path></svg></span><span class="exball neu-key-deep" aria-hidden="true"><span class="search-ball"><span class="search-ball-face"><img src="assets/medallion-card.webp" alt=""></span><span class="search-ball-shade"></span></span></span></button>';
+  /* countOpenOnly（2026-12-03 总对照纠正第一组）：定稿测算/对照折叠条
+     计数只出现在展开态文案（展开「X」· 共 N 所），收起态不带数——
+     计数段随展开隐藏，由 data-cntopen 标记、切换处理器配合。 */
+  var cntShown=(countOpenOnly&&open)?"":(countText||"");
+  return '<button class="expandbar" data-act="expand" data-id="'+id+'" data-label="'+esc(label)+'" data-cnt="'+esc(countText||"")+'"'+(countOpenOnly?' data-cntopen="1"':"")+' aria-expanded="'+open+'"><span class="exmain"'+(goldLabel?' style="color:var(--gold)"':'')+'>'+(open?L("收起","Hide ")+label:L("展开","Show ")+label)+'</span><span class="cnt">'+esc(cntShown)+'</span><span class="exarrow"><svg viewBox="0 0 48 24" width="44" height="22" aria-hidden="true" focusable="false"><rect x="2" y="9" width="31" height="6" rx="3" fill="currentColor"></rect><path d="M29 2 L46 12 L29 22 Z" fill="currentColor"></path></svg></span><span class="exball neu-key-deep" aria-hidden="true"><span class="search-ball"><span class="search-ball-face"><img src="assets/medallion-card.webp" alt=""></span><span class="search-ball-shade"></span></span></span></button>';
 }
 function expBodyHtml(id,inner){
   return '<div class="expbody" data-exp="'+id+'" style="display:'+(S.expanded[id]?"":"none")+'">'+inner+'</div>';
@@ -2984,43 +3035,75 @@ function estimateChances(inp){
 }
 function bandLabel(b){return b==="冲刺"?L("冲刺","Reach"):b==="匹配"?L("匹配","Match"):L("保底","Safety");}
 function bandClass(b){return b==="冲刺"?"band-reach":b==="匹配"?"band-match":"band-safety";}
-function estRowHtml(r,pin){
-  var name=en()?r.en:r.cn;
-  var right=r.band?'<span class="band '+bandClass(r.band)+'">'+bandLabel(r.band)+'</span> <b class="tnum">'+Math.round(r.lo*100)+"%–"+Math.round(r.hi*100)+"%</b>":"";
-  var sig=r.signals.length?'<div class="small dim" style="margin-top:4px;">'+r.signals.map(esc).join("；")+'</div>':"";
-  if(r.na) sig='<div class="small dim" style="margin-top:4px;">'+esc(r.na)+'</div>'+sig;
-  return '<button class="prog-row'+(pin?" pin-card":"")+'" data-act="school" data-region="us" data-level="ug" data-slug="'+r.slug+'"><span style="display:flex;justify-content:space-between;gap:10px;align-items:center;"><span style="font-weight:700;">'+esc(name)+' <span class="small dim" style="font-weight:400;">'+L(r.cat,US_CAT_EN[r.cat]||r.cat)+' · '+L("录取率 ","rate ")+pct(r.ar)+'</span></span><span style="flex:0 0 auto;">'+right+'</span></span>'+sig+'</button>';
-}
 var ESTBAND_IDS=["estband:reach","estband:match","estband:safety","estband:na"];
+function estBandChip(bk){
+  var txt={reach:L("冲刺","Reach"),match:L("匹配","Match"),safety:L("保底","Safety")}[bk];
+  var bg=bk==="safety"?"#2f7d4f":"var(--gold)";
+  return '<span class="chip" style="background:'+bg+';color:#fff;font-weight:700;font-size:12px;padding:2px 10px;border-radius:999px;">'+txt+'</span>';
+}
+/* 测算结果行与结果区（U8–U11，定稿 ChanceRow/ChanceResults 逐值）：
+   行 = 校名键＋档 chip；录取率 · 约 L%–H%；测算依据折叠（默认收起，
+   信号以「；」连接）。置顶行多分类·整体录取率行与金色概率条，
+   外裹金浮雕框＋★ 标。结果头部两行：GPA 口径行＋四档计数行；
+   其余学校按四档折叠，展开条只在收起态带「· 共 N 所」计数。 */
+function estRowHtml(r,pin){
+  var name=esc(en()?r.en:r.cn);
+  var head='<div style="display:flex;gap:10px;align-items:center;">'
+    +'<button class="est-name" data-act="school" data-slug="'+r.slug+'" style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">'+name+'</button>';
+  if(!r.band){
+    return '<article class="prog-row calc-row">'+head+'</div>'
+      +'<div style="margin-top:6px;font-size:14px;line-height:1.6;"><p style="margin:0;">'+esc(r.na)+'</p>'
+      +r.signals.map(function(x){return '<p class="dim" style="margin:4px 0 0;">'+esc(x)+'</p>';}).join("")+'</div></article>';
+  }
+  var bk={"冲刺":"reach","匹配":"match","保底":"safety"}[r.band];
+  var lo=Math.round(r.lo*100), hi=Math.round(r.hi*100);
+  var num=function(v){return '<b style="color:var(--text);font-weight:700;">'+v+'</b>';};
+  var h='<article class="prog-row calc-row">'+head+estBandChip(bk)+'</div>';
+  if(pin){
+    h+='<p style="font-size:13px;color:var(--dim);margin:6px 0 0;">'+esc(r.cat)+' · '+L("整体录取率 ","Overall admission rate ")+num(pct(r.ar))+'</p>';
+    h+='<div style="display:flex;align-items:center;gap:12px;margin-top:8px;"><div class="neu-groove" role="progressbar" aria-valuenow="'+lo+'" aria-label="'+L("录取概率","Admission chance")+'" style="position:relative;height:10px;border-radius:999px;flex:1;overflow:hidden;"><div style="position:absolute;top:0;height:100%;left:'+lo+'%;width:'+Math.max(2,hi-lo)+'%;background:var(--gold);border-radius:999px;"></div></div>'
+      +'<span style="font-size:14px;font-weight:700;">'+L("约 ","About ")+lo+'%\u2013'+hi+'%</span></div>';
+  } else {
+    h+='<p style="font-size:13px;color:var(--dim);margin:6px 0 0;">'+L("录取率 ","Admission rate ")+num(pct(r.ar))+' · '+L("约 ","about ")+num(lo+'%\u2013'+hi+'%')+'</p>';
+  }
+  h+='<details style="margin-top:4px;"><summary style="cursor:pointer;padding:4px 0;font-size:12px;font-weight:500;color:var(--gold);">'+L("测算依据","How this was estimated")+'</summary>'
+    +'<ul class="dim" style="list-style:disc;padding-left:20px;margin:2px 0 0;font-size:12px;line-height:1.6;">'
+    +r.signals.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></details></article>';
+  return h;
+}
 function renderEstResults(){
   var zone=$("estzone"); if(!zone||!S.est) return;
   if(window.CM) S.est.results.forEach(function(r){ if(r.band) CM.saveAssessment("us","ug",r.slug,{"冲刺":"reach","匹配":"match","保底":"safety"}[r.band],r.band,{"冲刺":"Reach","匹配":"Match","保底":"Safety"}[r.band]); });
   var res=S.est.results, h="";
-  if(S.est.gpaSource) h+='<p class="small dim" style="margin-bottom:12px;">'+esc(S.est.gpaSource)+'</p>';
   var pin=S.calcPin?res.filter(function(r){return r.slug===S.calcPin;}):[];
   var rest=res.filter(function(r){return r.slug!==S.calcPin;});
+  var cnt={"冲刺":0,"匹配":0,"保底":0,na:0};
+  rest.forEach(function(r){ if(r.band) cnt[r.band]++; else cnt.na++; });
+  var cntAll={"冲刺":0,"匹配":0,"保底":0,na:0};
+  res.forEach(function(r){ if(r.band) cntAll[r.band]++; else cntAll.na++; });
+  if(S.est.gpaSource) h+='<p class="small dim" style="margin:0;line-height:1.6;">'+L("本次 GPA 口径：","GPA basis for this estimate: ")+esc(S.est.gpaSource)+(S.est.effectiveGpa!=null?L("（有效 GPA ","(effective GPA ")+S.est.effectiveGpa.toFixed(2)+L("）。",")."):L("。","."))+'</p>';
+  h+='<p class="small dim" style="margin:4px 0 0;line-height:1.6;">'+L("结果：冲刺 "+cntAll["冲刺"]+" 所 · 匹配 "+cntAll["匹配"]+" 所 · 保底 "+cntAll["保底"]+" 所 · 不做概率测算 "+cntAll.na+" 所。再次提醒：国际生请把概率往下打折看。","Results: "+cntAll["冲刺"]+" Reach · "+cntAll["匹配"]+" Match · "+cntAll["保底"]+" Safety · "+cntAll.na+" not estimated. Reminder: international students should discount the chances shown.")+'</p>';
   if(pin.length){
-    var pli=lightBySlug("us","ug",S.calcPin);
-    h+='<h3 class="sub-title">'+L("你正在看的学校","The school you were viewing")+'<button class="btn-fav" style="margin-left:10px;" data-act="unpin">'+L("取消置顶","Unpin")+'</button></h3>'+estRowHtml(pin[0],true);
+    h+='<div class="prog-row gold-relief focus-frame pin-frame" data-slug="'+pin[0].slug+'" style="margin-top:16px;">'
+      +'<p class="small" style="margin:0 0 8px;">★ '+L("你正在看的学校","The school you were viewing")+'</p>'+estRowHtml(pin[0],true)+'</div>';
+  } else if(S.calcPin){
+    h+='<div style="margin-top:16px;">'+pinMissHtml()+'</div>';
   }
-  /* 结果按档折叠（§21 原为入口分流：置顶收起、页签展开；2026-12-03
-     设计移植第四批按正式版 2026-11-29 定版改全折叠——两种入口其余
-     学校一律按档收进共用展开条，条上数字 = 点开后实际卡片数（置顶
-     校已扣除）；置顶校仍单独展开在最上方。verify §21 页签断言已同步。 */
-  var bandKey={"冲刺":"reach","匹配":"match","保底":"safety"};
-  ["冲刺","匹配","保底"].forEach(function(b){
-    var rows=rest.filter(function(r){return r.band===b;});
+  [["冲刺","reach"],["匹配","match"],["保底","safety"]].forEach(function(bd){
+    var rows=rest.filter(function(r){return r.band===bd[0];});
     if(!rows.length) return;
+    var bid="estband:"+bd[1];
     var cards=""; rows.forEach(function(r){cards+=estRowHtml(r);});
-    var bid="estband:"+bandKey[b];
-    h+='<div style="margin-top:14px;">'+expandBarHtml(bid,bandLabel(b)+L("学校"," schools"),L("共 "+rows.length+" 所",rows.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
+    h+='<div style="margin-top:12px;">'+expandBarHtml(bid,(en()?"“":"「")+bandLabel(bd[0])+(en()?"”":"」"),L("· 共 "+rows.length+" 所","— "+rows.length+" schools"),true,bd[1]==="reach")
+      +expBodyHtml(bid,cards)+'</div>';
   });
   var nas=rest.filter(function(r){return !r.band;});
   if(nas.length){
     var naCards=""; nas.forEach(function(r){naCards+=estRowHtml(r);});
-    h+='<div style="margin-top:14px;">'+expandBarHtml("estband:na",L("不做概率测算的学校","Schools with no estimate"),L("共 "+nas.length+" 所",nas.length+" schools"))+expBodyHtml("estband:na",naCards)+'</div>';
+    var nbid="estband:na";
+    h+='<div style="margin-top:12px;">'+expandBarHtml(nbid,(en()?"“":"「")+L("不做概率测算","Not estimated")+(en()?"”":"」"),L("· 共 "+nas.length+" 所","— "+nas.length+" schools"),true)
+      +expBodyHtml(nbid,naCards)+'</div>';
   }
-  h+='<p class="small dim" style="margin-top:14px;">'+L("结果是估算，不是录取承诺；很多学校国际生录取率低于整体，算出的概率请往下打折看。艺术院校看作品集 / 试演、三所军校只招美国公民，不做概率测算（在结果末尾单独列出）。","Results are estimates, not admission promises; many schools admit international students at rates below their overall rate, so discount the figures. Arts schools (portfolio/audition) and the three federal academies (US citizens only) get no probability and are listed separately at the end.")+'</p>';
   zone.innerHTML=h;
 }
 /* §27 门槛对照来源校聚焦（Lan 2026-11-27 真机发现，规则与 §21 美国测算置顶同构）：
@@ -3031,13 +3114,140 @@ function thrPinActive(region){ return !!(S.thrPin&&S.thrPinRegion===region&&S.re
 var THRBAND_PREFIXES=["thrband:","euband:","jpband:"];
 function clearThrBands(){ Object.keys(S.expanded).forEach(function(k){ if(THRBAND_PREFIXES.some(function(p){return k.indexOf(p)===0;})) delete S.expanded[k]; }); }
 function clearThrPin(){ S.thrPin=null; S.thrPinRegion=null; }
-function thrPinNoticeHtml(region){
-  var li=lightBySlug(region,"ug",S.thrPin); if(!li) return "";
-  var where=(region==="eu"&&li.country)?euCountryLabel(li.country)+" · ":"";
-  return '<div class="gold-relief focus-frame" style="border-radius:var(--radius);padding:12px 16px;margin-bottom:12px;">'+L("你正在看的学校：","The school you were viewing: ")+esc(where)+esc(en()?li.en:li.cn)+L("（对照结果会先展开这所学校）"," (its result is expanded first)")+'<button class="btn-fav" style="margin-left:10px;" data-act="thrunpin">'+L("取消聚焦","Unfocus")+'</button></div>';
+/* ===== 总对照纠正第一组（2026-12-03）：定稿门槛对照/测算共用件
+   （9f841dc 的 ThresholdFocusBanner / ThresholdPinnedCard /
+   SharedRowTexts / ThresholdGroupFold 逐值移植） ===== */
+function stripNoteLead(s){ return String(s==null?"":s).replace(/^\s*(?:口径注记|口径|Basis note|Basis)\s*[:：]\s*/i,""); }
+function repeatedTextSet(values){
+  var freq={}, out={};
+  values.forEach(function(v){ var t=(v==null?"":String(v)).trim(); if(t) freq[t]=(freq[t]||0)+1; });
+  Object.keys(freq).forEach(function(k){ if(freq[k]>=2) out[k]=1; });
+  return out;
 }
-function thrPinHeadHtml(){
-  return '<h3 class="sub-title">'+L("你正在看的学校","The school you were viewing")+'</h3>';
+function sharedListOf(rows,get,set){
+  var seen={}, out=[];
+  rows.forEach(function(r){ var v=get(r); if(v){ var k=String(v).trim(); if(set[k]&&!seen[k]){ seen[k]=1; out.push(v); } } });
+  return out;
+}
+function sharedRowTextsHtml(texts,notes){
+  if(!texts.length&&!notes.length) return "";
+  var h='<div class="neu-panel shared-panel" style="border-radius:var(--radius);padding:12px 16px;margin-bottom:14px;"><p style="font-weight:700;font-size:14px;margin:0;">'+L("以下各校共用的口径（逐校相同，只在这里列一次）","Wording shared by the schools below (identical on every card — shown once here)")+'</p>';
+  texts.forEach(function(t){ h+='<p style="margin:8px 0 0;font-size:14px;line-height:1.6;">'+nl(t)+'</p>'; });
+  notes.forEach(function(t){ h+='<p class="dim" style="margin:8px 0 0;font-size:12px;line-height:1.6;">'+L("说明：","Note: ")+nl(stripNoteLead(t))+'</p>'; });
+  return h+'</div>';
+}
+function focusBannerHtml(name,hint,act,context){
+  return '<div class="gold-relief focus-frame" role="status" style="border-radius:var(--radius);padding:12px 16px;margin-bottom:16px;">'
+    +'<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;"><span class="pin-cap">'+L("你正在看的学校","The school you were viewing")+'</span>'
+    +'<span class="font-brush" style="font-size:16px;">'+esc(name)+'</span>'
+    +'<button class="neu-key font-brush" data-act="'+act+'" style="margin-left:auto;min-height:36px;border-radius:999px;padding:0 14px;font-size:14px;">'+L("取消置顶","Unpin")+'</button></div>'
+    +(context?'<p style="margin:6px 0 0;font-size:14px;font-weight:500;">'+esc(context)+'</p>':"")
+    +'<p class="dim" style="margin:6px 0 0;font-size:14px;line-height:1.6;">'+hint+'</p></div>';
+}
+function pinnedCardHtml(inner,note){
+  return '<div class="card gold-relief focus-frame pin-frame"><div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;"><span class="pin-cap">'+L("★ 你正在看的学校","★ The school you were viewing")+'</span><span class="small dim">'+note+'</span></div><div style="margin-top:12px;">'+inner+'</div></div>';
+}
+function pinMissHtml(){
+  return '<p style="background:var(--surface2);border-radius:var(--radius);padding:12px 16px;font-size:14px;line-height:1.6;margin:0 0 14px;">'+L("你从详情页带过来的学校不在本次结果里，没法置顶——下面的完整列表照常是全的。","The school you came from isn't in this set of results, so there's nothing to pin — the full list below is complete as usual.")+'</p>';
+}
+function thrFoldHtml(id,title,count,unit,inner){
+  var label=en()?"“"+title+"”":"「"+title+"」";
+  var cnt=en()?" — "+count+" "+(unit==="条"?"entries":"schools"):"· 共 "+count+" "+unit;
+  return '<div style="margin-top:14px;">'+expandBarHtml(id,label,cnt,true)+expBodyHtml(id,'<div class="expand-panel">'+inner+'</div>')+'</div>';
+}
+function thrGroups(region){
+  if(region==="ca") return [
+    {k:"met",t:L("达到往年区间","Met the published range")},{k:"edge",t:L("门槛边缘","Borderline")},
+    {k:"below",t:L("低于最低要求","Below the minimum")},{k:"na",t:L("未公布数值门槛","No published numeric threshold")}];
+  if(region==="uk"||region==="au") return [
+    {k:"met",t:L("达到典型区间","Within the typical range")},{k:"edge",t:L("门槛边缘","Borderline")},
+    {k:"below",t:L("低于典型要求","Below the typical requirement")},{k:"na",t:L("未公布数值门槛","No published numeric threshold")}];
+  if(region==="eu") return [
+    {k:"met",t:L("达到公布门槛","Meets the published threshold")},{k:"edge",t:L("门槛边缘","Borderline")},
+    {k:"below",t:L("低于公布门槛","Below the published threshold")},{k:"na",t:L("无数值门槛（看原文）","No numeric threshold — published wording")}];
+  return [
+    {k:"met",t:L("达到公布门槛","Meets the published basis")},{k:"edge",t:L("门槛边缘（15 分以内）","Borderline (within 15 points)")},
+    {k:"below",t:L("低于公布门槛","Below the published basis")},{k:"na",t:L("无数值门槛（看原文）","No numeric basis — published wording")}];
+}
+function thrTierLabel(region,tier){
+  if(region==="ca") return tier==="famous"?L("知名大学","Leading Universities (U15)"):L("其他大学","Other Universities");
+  if(region==="uk") return tier==="g5"?L("顶尖名校（G5）","Top Universities (G5)"):tier==="russell"?L("罗素集团","Russell Group"):L("其他大学","Other Universities");
+  if(region==="au") return tier==="go8"?L("八大名校","Group of Eight"):L("其他大学","Other Universities");
+  if(region==="jp"){ for(var i=0;i<JP_GROUPS.length;i++) if(JP_GROUPS[i].key===tier) return L(JP_GROUPS[i].zh,JP_GROUPS[i].en); return tier||""; }
+  return tier||"";
+}
+function ukStatusChip(status){
+  return status==="range"?L("官网公布典型区间","Published typical range")
+    :status==="structural"?L("只公布路径 / 结构说明","Route / structure only")
+    :L("未公布","Not published");
+}
+function auStatusChip(status){
+  return status==="range"?L("官网公布区间 / 最低值","Published range / minimum")
+    :status==="structural"?L("只公布路径 / 结构说明","Route / structure only")
+    :L("未公布","Not published");
+}
+/* 定稿结果行（neu-card）：校名文楷＋分组小字＋右端判定胶囊；JP 另有
+   学部行；UK/AU/EU/JP 未公布档带状态胶囊；门槛原文（text）成行直显
+   （加拿大行无 text）；注记带「说明：」前缀；共用文本已上提的不重出。 */
+function thrRowHtml(region,r,sharedTexts,sharedNotes){
+  var li=lightBySlug(region,"ug",r.slug), t=r.t;
+  var name=li?(en()?li.en:li.cn):r.slug;
+  var small="";
+  if(region==="ca"||region==="uk"||region==="au") small=li?thrTierLabel(region,li.tier):"";
+  else if(region==="eu") small=li&&li.country?euCountryLabel(li.country):"";
+  else if(region==="jp") small=li?thrTierLabel("jp",li.grp):"";
+  var chipCls=r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"v-na";
+  var gTitle=""; thrGroups(region).forEach(function(g){ if(g.k===r.v) gTitle=g.t; });
+  var h='<button class="card thr-row" data-act="school" data-region="'+region+'" data-level="ug" data-slug="'+r.slug+'">'
+    +'<span style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;"><span class="thr-name">'+esc(name)+'</span>'
+    +(small?'<span class="thr-tier">'+esc(small)+'</span>':"")
+    +'<span class="'+chipCls+' thr-chip" style="margin-left:auto;">'+gTitle+'</span></span>';
+  if(region==="jp"){
+    h+='<span style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:4px;"><span style="font-size:14px;font-weight:600;">'+esc(pick(t.faculty_cn,t.faculty_en)||L("全学部","All faculties"))+'</span>'
+      +(r.v==="na"?'<span class="statuschip">'+esc(jpStatusChip(t.status))+'</span>':"")+'</span>';
+  } else if(r.v==="na"&&(region==="uk"||region==="au"||region==="eu")){
+    h+='<span style="display:block;margin-top:6px;"><span class="statuschip">'+esc(region==="uk"?ukStatusChip(t.status):region==="au"?auStatusChip(t.status):euStatusChip(t.status))+'</span></span>';
+  }
+  var label=pick(t.label_cn,t.label_en);
+  if(label) h+='<span style="display:block;margin-top:4px;font-size:14px;font-weight:500;">'+esc(label)+'</span>';
+  if(region!=="ca"){
+    var text=pick(t.text_cn,t.text_en);
+    if(text&&!sharedTexts[String(text).trim()]) h+='<span style="display:block;margin-top:4px;font-size:14px;line-height:1.6;">'+nl(text)+'</span>';
+  }
+  var note=pick(t.note_cn,t.note_en);
+  if(note&&!sharedNotes[String(note).trim()]) h+='<span class="dim" style="display:block;margin-top:4px;font-size:12px;line-height:1.6;">'+L("说明：","Note: ")+nl(stripNoteLead(note))+'</span>';
+  return h+'</button>';
+}
+/* 结果区组装（四地区共用）：共用文本上提→聚焦置顶卡/落空提示→
+   非聚焦分组平铺（文楷组标题）或聚焦按档折叠（定稿展开条文案）。 */
+function thrResultsHtml(region,rows,opts){
+  opts=opts||{};
+  var getText=function(r){return pick(r.t.text_cn,r.t.text_en);};
+  var getNote=function(r){return pick(r.t.note_cn,r.t.note_en);};
+  var sharedTexts=opts.noText?{}:repeatedTextSet(rows.map(getText));
+  var sharedNotes=repeatedTextSet(rows.map(getNote));
+  var pinMode=thrPinActive(region);
+  var pinRows=pinMode?rows.filter(function(r){return r.slug===S.thrPin;}):[];
+  var rest=pinMode?rows.filter(function(r){return r.slug!==S.thrPin;}):rows;
+  var h=sharedRowTextsHtml(sharedListOf(rows,getText,sharedTexts),sharedListOf(rows,getNote,sharedNotes));
+  if(pinMode){
+    if(pinRows.length){
+      var inner=""; pinRows.forEach(function(r){ inner+=thrRowHtml(region,r,sharedTexts,sharedNotes); });
+      h+=pinnedCardHtml(inner,L("从详情页带过来的，已置顶在这里——这所学校的对照结论直接看这里，下面的其余学校按档位收起。","Pinned from its detail page — its threshold result is right here; the other schools follow below, grouped by verdict and collapsed."));
+    } else h+=pinMissHtml();
+  }
+  thrGroups(region).forEach(function(g){
+    var grp=rest.filter(function(r){return r.v===g.k;});
+    if(!grp.length) return;
+    var cards=""; grp.forEach(function(r){ cards+=thrRowHtml(region,r,sharedTexts,sharedNotes); });
+    if(pinMode){
+      var bid=region==="eu"?("euband:"+g.k):region==="jp"?("jpband:"+g.k):("thrband:"+region+":"+g.k);
+      h+=thrFoldHtml(bid,g.t,grp.length,region==="jp"?"条":"所",cards);
+    } else {
+      h+='<h3 class="sub-title thr-gh">'+g.t+' <span class="thr-n">· '+grp.length+'</span></h3>'+cards;
+    }
+  });
+  return h;
 }
 /* §27 文本去重（Lan 2026-11-27 同轮追加）：对照结果集内逐字重复的 text/note
    （如德国 10 校共用同一段通用规则与口径注记）只在结果区顶部展示一次，各校卡
@@ -3049,21 +3259,7 @@ function commonTextOf(rows,get){
   Object.keys(freq).forEach(function(k){ if(freq[k]>bestN){bestN=freq[k];best=k;tie=false;} else if(freq[k]===bestN){tie=true;} });
   return (best&&bestN>=2&&!tie)?best:null;
 }
-function sharedBlockHtml(text,note,thrStyle){
-  if(!text&&!note) return "";
-  var h='<div class="card shared-panel" style="padding:12px 16px;margin-bottom:14px;"><div style="font-weight:700;">'+L("通用规则与口径","Shared rules & basis")+' <span class="small dim" style="font-weight:400;">'+L("（各校相同，只列一次）","(identical for every school — shown once)")+'</span></div>';
-  if(thrStyle){
-    if(note) h+='<div class="small dim" style="margin-top:4px;">'+nl(note)+'</div>';
-    if(text) h+='<details class="thr-text"><summary>'+L("门槛原文","Original wording")+'</summary><div class="prose small">'+nl(text)+'</div></details>';
-  } else {
-    if(text) h+='<div class="prose small" style="margin-top:4px;">'+nl(text)+'</div>';
-    if(note) h+='<div class="small dim" style="margin-top:4px;">'+L("口径注记：","Basis note: ")+nl(note)+'</div>';
-  }
-  return h+'</div>';
-}
-function thrPinEmptyHtml(){
-  return '<div class="notice">'+L("这所学校没有对当前口径公布可对照的门槛行；下面是全部学校的对照结果（按档收起，点开看）。","This school publishes no threshold row for the current basis; the full results are below, collapsed by band.")+'</div>';
-}
+
 /* threshold compare */
 function thrVerdict(region,t,sys,score){
   var numericStatus=region==="ca"?"numeric":"range";
@@ -3084,7 +3280,7 @@ function runThreshold(region){
   var rd=DATA[region]; if(!rd){zone.innerHTML="";return;}
   var sys=S.thrSys[region];
   var score=S.thrScore[region+":"+sys];
-  if(score==null||isNaN(score)){zone.innerHTML='<div class="notice">'+L("请先输入成绩。","Enter your score first.")+'</div>';return;}
+  if(score==null||isNaN(score)){zone.innerHTML="";return;}
   var order={}; lightList(region,"ug").forEach(function(li,i){order[li.s]=i;});
   var rank={met:0,edge:1,below:2,na:3};
   var rows=[];
@@ -3092,79 +3288,46 @@ function runThreshold(region){
     rd.thr[slug].forEach(function(t){ if(t.system===sys) rows.push({slug:slug,t:t,v:thrVerdict(region,t,sys,score)}); });
   });
   rows.sort(function(a,b){return rank[a.v]-rank[b.v]||((order[a.slug]==null?999:order[a.slug])-(order[b.slug]==null?999:order[b.slug]));});
-  if(window.CM){ var seen={}; rows.forEach(function(r){ if(r.v!=="na"&&!seen[r.slug]){ seen[r.slug]=1; CM.saveAssessment(region,"ug",r.slug,r.v,{"met":"达到门槛","edge":"门槛边缘","below":"低于门槛"}[r.v],{"met":"Met","edge":"Edge","below":"Below"}[r.v]); } }); }
-  /* §27 去重：结果集内共用的 text/note 上提到顶部共用块，卡内不再重复 */
-  var sharedText=commonTextOf(rows,function(r){return pick(r.t.text_cn,r.t.text_en);});
-  var sharedNote=commonTextOf(rows,function(r){return pick(r.t.note_cn,r.t.note_en);});
-  function thrCardHtml(r,showVerdict){
-    var li=lightBySlug(region,"ug",r.slug);
-    var note=pick(r.t.note_cn,r.t.note_en), text=pick(r.t.text_cn,r.t.text_en);
-    return '<div class="card'+(showVerdict?" pin-card":"")+'" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="'+region+'" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
-      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"v-na")+'">'+thrVerdictLabel(region,r.v)+'</span>':"")+
-      '<div style="font-size:15px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>'+
-      (note&&note!==sharedNote?'<div class="small dim">'+nl(note)+'</div>':"")+
-      (text&&text!==sharedText?'<details class="thr-text"><summary>'+L("门槛原文","Original wording")+'</summary><div class="prose small">'+nl(text)+'</div></details>':"")+'</div>';
-  }
-  /* §27 聚焦分流：来源校行先展开（带判定标签），其余按档收进共用展开条；
-     无聚焦时保持原全清单分组展开，一字不变。 */
-  var pinMode=thrPinActive(region);
-  var pinRows=pinMode?rows.filter(function(r){return r.slug===S.thrPin;}):[];
-  var rest=pinMode?rows.filter(function(r){return r.slug!==S.thrPin;}):rows;
-  var h=sharedBlockHtml(sharedText,sharedNote,true);
-  if(pinMode){
-    h+=thrPinHeadHtml();
-    if(pinRows.length) pinRows.forEach(function(r){ h+=thrCardHtml(r,true); });
-    else h+=thrPinEmptyHtml();
-  }
-  ["met","edge","below","na"].forEach(function(v){
-    var grp=rest.filter(function(r){return r.v===v;});
-    if(!grp.length) return;
-    var cards=""; grp.forEach(function(r){ cards+=thrCardHtml(r,false); });
-    if(pinMode){
-      var bid="thrband:"+region+":"+v;
-      h+='<div style="margin-top:14px;">'+expandBarHtml(bid,thrVerdictLabel(region,v),L("共 "+grp.length+" 所",grp.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
-    } else {
-      h+='<h3 class="sub-title" style="margin-top:20px;"><span>'+thrVerdictLabel(region,v)+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>'+cards;
-    }
-  });
-  var note=region==="ca"
-    ? L("这是把你的成绩与各校针对你所在课程体系公布的门槛对照，不是录取概率；达到最低门槛也不等于保证录取（热门专业实际录取常高于最低线）。「门槛边缘」指与最低门槛相差很小（IB 2 分内 / 普高 3 个百分点内 / A-Level 约一门差一级）。未对你的体系公布数值门槛的学校单列一组——不估算，也不拿本地高中均分顶替。","This compares your score with each school's published threshold for your curriculum system — not an admission probability; meeting the minimum does not guarantee admission (popular programs often admit above the minimum). “Edge” means very close to the minimum (within 2 IB points / 3 percentage points / about one A-Level grade). Schools that publish no figure for your system are listed separately — no estimates, and no local-high-school averages substituted.")
-    : region==="uk"
-    ? L("这是把你的成绩与各校针对你所在课程体系公布的学校层面典型区间对照，不是录取概率。英国按课程录取：这里对照的是学校层面的典型区间，你想读的课程的具体要求以课程页为准。「门槛边缘」指与典型区间低端相差很小（IB 2 分内 / 高考 3 个百分点内 / A-Level 约一门差一级）。对你的体系只有结构性说法（如不接受高考直录、须走预科、按课程公布）或未公布的学校单列一组、如实显示原文——不硬凑数值判定。","This compares your score with each school's published school-level typical range for your system — not an admission probability. UK admission is by course: the exact requirement for your course is on its course page. “Edge” means very close to the low end of the typical range (within 2 IB points / 3 Gaokao percentage points / about one A-Level grade). Schools with only structural wording or nothing published for your system are listed separately with the original text — no forced numeric verdict.")
-    : L("各校分制不同：有的按 A*=6、A=5、B=4、C=3、D=2、E=1 计，有的按 A=5 至 E=1 计。每行标签都注明了该校的分制，对照只拿你的总点数与该校自己口径的区间比。澳洲按课程录取，具体要求以课程页为准。","Scoring bases differ by school: some count A*=6, A=5, B=4, C=3, D=2, E=1, others A=5 down to E=1. Each row's label states that school's basis, and the check compares your total only against that school's own range. Australian admission is by course — check the course page for exact requirements.");
-  h+='<p class="small dim" style="margin-top:14px;">'+note+'</p>';
-  zone.innerHTML=h;
+  if(window.CM){ var seen={}, lab={}; thrGroups(region).forEach(function(g){ lab[g.k]=g.t; });
+    var labEn={ca:{met:"Met the published range",edge:"Borderline",below:"Below the minimum"},uk:{met:"Within the typical range",edge:"Borderline",below:"Below the typical requirement"},au:{met:"Within the typical range",edge:"Borderline",below:"Below the typical requirement"}}[region]||{};
+    rows.forEach(function(r){ if(r.v!=="na"&&!seen[r.slug]){ seen[r.slug]=1; CM.saveAssessment(region,"ug",r.slug,r.v,lab[r.v],labEn[r.v]||lab[r.v]); } }); }
+  zone.innerHTML=thrResultsHtml(region,rows,{noText:region==="ca"});
 }
 /* ================= Europe threshold check ================= */
 function euCalcHtml(){
   var country=S.euCountry, info=euCountryInfo(country);
   var hasNumeric=country==="de"||country==="nl"||country==="ie";
   var sys=country==="ie"?S.euCalcSys:"gaokao";
-  /* §27 聚焦模式：国家已由来源学校锁定，不再摆「先选国家」步，改一行上下文标注 */
+  /* §27 聚焦模式（定稿 EuChanceSection 同构）：国家已由来源学校锁定，
+     第一步标题改「国家（已按你正在看的学校选定）」、胶囊仍可改选
+     （改选其他国家即退出聚焦，见 eucountry 处理器）。 */
   var pinMode=thrPinActive("eu");
-  var h='<h2 class="sec-title">'+L("门槛对照","Threshold Check")+'</h2>';
-  if(pinMode) h+=thrPinNoticeHtml("eu");
+  var pinLi=pinMode?lightBySlug("eu","ug",S.thrPin):null;
+  var h="";
+  if(pinMode&&pinLi) h+=focusBannerHtml(en()?pinLi.en:pinLi.cn,
+    L("国家已按这所学校选定，不用再选。填好成绩点「开始对照」后，这所学校的对照结论会单独出现在结果最上面，其余学校按档位收起；改选其他国家会退出聚焦、回到完整对照。","The country is already set to this school's country — no need to choose it again. Enter your score and tap “Check”: this school's result will appear on its own at the very top, and the other schools stay grouped by verdict, collapsed. Picking a different country leaves this focused view and returns to the full tool."),
+    "thrunpin",
+    L("正在对照："+pinLi.cn+"（"+euCountryLabel(country)+"）","Checking: "+pinLi.en+" ("+euCountryLabel(country)+")"));
   h+='<div class="card form-panel" style="padding:16px;">';
-  if(!pinMode){
-    h+='<p class="serif" style="font-size:18px;font-weight:700;margin:0;">'+L("1 · 先选国家","1 · Choose a country")+'</p>';
-    h+='<div class="chips" style="margin-top:12px;">'+EU_COUNTRIES.map(function(c){
-      return chipBtn("eucountry",'data-country="'+c.key+'"',L(c.zh,c.en),country===c.key);
-    }).join("")+'</div>';
-  }
+  h+='<p class="calc-sub-h" style="margin-top:0;">'+(pinMode?L("1 · 国家（已按你正在看的学校选定）","1 · Country — set to your school's country"):L("1 · 先选国家","1 · Choose a country"))+'</p>';
+  h+='<div class="eu-chips">'+EU_COUNTRIES.map(function(c){
+    return chipBtn("eucountry",'data-country="'+c.key+'"',L(c.zh,c.en),country===c.key);
+  }).join("")+'</div>';
+  if(pinMode) h+='<p class="small dim" style="margin-top:8px;">'+L("这是你刚才看的学校所在国；改选其他国家就会退出聚焦、回到完整对照。","This is the country of the school you were viewing. Pick a different country to leave the focused view and use the full check.")+'</p>';
   if(hasNumeric){
     if(country==="ie"){
-      h+='<p class="serif" style="font-size:18px;font-weight:700;margin:'+(pinMode?"0":"18px 0 0")+';">'+(pinMode?L("选对照口径","Choose the basis"):L("2 · 选对照口径","2 · Choose the basis"))+'</p>';
+      h+='<p class="calc-sub-h">'+L("2 · 选对照口径","2 · Choose the basis")+'</p>';
       h+='<div class="seg syssel" style="margin-top:12px;" role="tablist">'+
         '<button data-act="eusys" data-sys="gaokao" class="'+(sys==="gaokao"?"on":"")+'">'+L("高考百分比","Gaokao %")+'</button>'+
         '<button data-act="eusys" data-sys="hsavg" class="'+(sys==="hsavg"?"on":"")+'">'+L("高中均分","High-school average")+'</button></div>';
       h+='<p class="small dim" style="margin-top:8px;">'+L("爱尔兰公布了两种不同口径：梅努斯公布的是高考百分比档，TCD 与 UCC 公布的是高中均分档。高中均分不是高考分数——你手里是哪个数，就选哪个口径。","Ireland publishes two different bases: Maynooth publishes Gaokao percentage bands, while TCD and UCC publish senior-high average bands. A high-school average is NOT a Gaokao score — pick the basis that matches the figure you have.")+'</p>';
     }
-    h+='<p class="serif" style="font-size:18px;font-weight:700;margin:'+((pinMode&&country!=="ie")?"0":"18px 0 0")+';">'+(pinMode?L("输入你的成绩","Enter your score"):country==="ie"?L("3 · 输入你的成绩","3 · Enter your score"):L("2 · 输入你的成绩","2 · Enter your score"))+'</p>';
+    h+='<p class="calc-sub-h">'+(country==="ie"?L("3 · 输入你的成绩","3 · Enter your score"):L("2 · 输入你的成绩","2 · Enter your score"))+'</p>';
     h+='<div class="field" style="margin-top:12px;"><label for="in-euthr">'+(sys==="hsavg"
       ? L("高中均分百分比（例如平均分 85 分、按百分制即 85）","Senior-high average as a percentage (e.g. 85 means an 85% average)")
       : L("高考总分占本省满分的百分比（例如总分 600、满分 750，即 80%）","Gaokao total as a percentage of your province's full marks (e.g. 600 out of 750 = 80%)"))+'</label>'+
-      '<input type="number" id="in-euthr" min="0" max="100" step="0.5" inputmode="decimal" value="'+(S.euCalcScore!=null?S.euCalcScore:"")+'"></div>';
-    h+='<p class="small" id="euerr" style="color:var(--gold);display:none;"></p>';
+      '<input type="number" id="in-euthr" min="0" max="100" step="0.5" inputmode="decimal" placeholder="'+L("选填","Optional")+'" value="'+(S.euCalcScore!=null?S.euCalcScore:"")+'"></div>';
+    h+='<p class="small" id="euerr" role="alert" style="color:var(--gold);display:none;"></p>';
     h+='<button class="btn-red" data-act="euthrgo" style="width:100%;">'+L("对照"+info.zh+" "+info.count+" 所大学","Check against the "+info.count+" universities in "+info.en)+'</button>';
   } else {
     h+='<p style="margin:14px 0 0;">'+(country==="fr"
@@ -3189,7 +3352,7 @@ function runEuThreshold(){
   var sys=country==="ie"?S.euCalcSys:"gaokao";
   var hasNumeric=country==="de"||country==="nl"||country==="ie";
   var score=hasNumeric?S.euCalcScore:null;
-  if(hasNumeric&&(score==null||isNaN(score))){zone.innerHTML='<div class="notice">'+L("请先输入成绩。","Enter your score first.")+'</div>';return;}
+  if(hasNumeric&&(score==null||isNaN(score))){zone.innerHTML="";return;}
   var order={}; lightList("eu","ug").forEach(function(li,i){order[li.s]=i;});
   var rank={met:0,edge:1,below:2,na:3};
   var rows=[];
@@ -3199,56 +3362,28 @@ function runEuThreshold(){
     rd.thr[slug].forEach(function(t){ if(t.system===sys) rows.push({slug:slug,t:t,v:euVerdict(t,score)}); });
   });
   rows.sort(function(a,b){return rank[a.v]-rank[b.v]||((order[a.slug]==null?999:order[a.slug])-(order[b.slug]==null?999:order[b.slug]));});
-  if(window.CM){ var seen={}; rows.forEach(function(r){ if(r.v!=="na"&&!seen[r.slug]){ seen[r.slug]=1; CM.saveAssessment("eu","ug",r.slug,r.v,{"met":"达到门槛","edge":"门槛边缘","below":"低于门槛"}[r.v],{"met":"Met","edge":"Edge","below":"Below"}[r.v]); } }); }
-  var labels={met:L("达到公布门槛","Meets the published threshold"),edge:L("门槛边缘","Borderline"),below:L("低于公布门槛","Below the published threshold"),na:L("无数值门槛（看原文）","No numeric threshold — published wording")};
-  /* §27 去重：该国结果集内共用的 text/note 上提到顶部共用块，卡内不再重复 */
-  var sharedText=commonTextOf(rows,function(r){return pick(r.t.text_cn,r.t.text_en);});
-  var sharedNote=commonTextOf(rows,function(r){return pick(r.t.note_cn,r.t.note_en);});
-  function euCardHtml(r,showVerdict){
-    var li=lightBySlug("eu","ug",r.slug);
-    var text=pick(r.t.text_cn,r.t.text_en), note=pick(r.t.note_cn,r.t.note_en);
-    return '<div class="card'+(showVerdict?" pin-card":"")+'" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="eu" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
-      '<span class="small dim"> '+esc(euCountryLabel(country))+'</span>'+
-      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"v-na")+'">'+labels[r.v]+'</span>':"")+
-      (r.v==="na"?'<div style="margin-top:4px;"><span class="statuschip">'+esc(euStatusChip(r.t.status))+'</span></div>':"")+
-      (pick(r.t.label_cn,r.t.label_en)?'<div style="font-size:15px;margin-top:4px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>':"")+
-      (text&&text!==sharedText?'<div class="prose small" style="margin-top:4px;">'+nl(text)+'</div>':"")+
-      (note&&note!==sharedNote?'<div class="small dim" style="margin-top:4px;">'+L("口径注记：","Basis note: ")+nl(note)+'</div>':"")+'</div>';
-  }
-  /* §27 聚焦分流（同 runThreshold）：来源校先展开，其余按档收起 */
-  var pinMode=thrPinActive("eu");
-  var pinRows=pinMode?rows.filter(function(r){return r.slug===S.thrPin;}):[];
-  var rest=pinMode?rows.filter(function(r){return r.slug!==S.thrPin;}):rows;
-  var h=sharedBlockHtml(sharedText,sharedNote,false);
-  if(pinMode){
-    h+=thrPinHeadHtml();
-    if(pinRows.length) pinRows.forEach(function(r){ h+=euCardHtml(r,true); });
-    else h+=thrPinEmptyHtml();
-  }
-  ["met","edge","below","na"].forEach(function(v){
-    var grp=rest.filter(function(r){return r.v===v;});
-    if(!grp.length) return;
-    var cards=""; grp.forEach(function(r){ cards+=euCardHtml(r,false); });
-    if(pinMode){
-      var bid="euband:"+v;
-      h+='<div style="margin-top:14px;">'+expandBarHtml(bid,labels[v],L("共 "+grp.length+" 所",grp.length+" schools"))+expBodyHtml(bid,cards)+'</div>';
-    } else {
-      h+='<h3 class="sub-title" style="margin-top:20px;"><span>'+labels[v]+'</span> '+L("共 "+grp.length+" 所",grp.length+" schools")+'</h3>'+cards;
-    }
-  });
-  if(!rows.length) h='<div class="notice">'+L("该国暂无可对照的门槛行。","No threshold rows for this country yet.")+'</div>';
-  zone.innerHTML=h;
+  if(window.CM){ var seen={}, lab={}, labEn={}; thrGroups("eu").forEach(function(g){ lab[g.k]=g.t; });
+    labEn={met:"Meets the published threshold",edge:"Borderline",below:"Below the published threshold"};
+    rows.forEach(function(r){ if(r.v!=="na"&&!seen[r.slug]){ seen[r.slug]=1; CM.saveAssessment("eu","ug",r.slug,r.v,lab[r.v],labEn[r.v]||lab[r.v]); } }); }
+  if(!rows.length){ zone.innerHTML='<div class="notice">'+L("该国暂无可对照的门槛行。","No threshold rows for this country yet.")+'</div>'; return; }
+  zone.innerHTML=thrResultsHtml("eu",rows,{});
 }
 /* ================= Japan EJU threshold check (mirrors main app compareJpThresholds) ================= */
 function jpCalcHtml(){
-  var h='<h2 class="sec-title">'+L("EJU 门槛对照","EJU Threshold Check")+'</h2>';
-  if(thrPinActive("jp")) h+=thrPinNoticeHtml("jp");
+  var h="";
+  if(thrPinActive("jp")){
+    var li=lightBySlug("jp","ug",S.thrPin);
+    if(li) h+=focusBannerHtml(en()?li.en:li.cn,
+      L("填好 EJU 日语分数点「开始对照」后，这所学校各学部的对照结论会单独出现在结果最上面；其余学校按档位收起。","Enter your EJU Japanese score and tap “Check” — this school's faculty-by-faculty results will appear on their own at the very top; the other schools stay grouped by verdict, collapsed."),
+      "thrunpin");
+  }
+  var n=lightList("jp","ug").length;
   h+='<div class="card form-panel" style="padding:16px;">';
-  h+='<p class="serif" style="font-size:18px;font-weight:700;margin:0;">'+L("输入你的 EJU 日语分数","Enter your EJU Japanese score")+'</p>';
+  h+='<p class="calc-sub-h" style="margin-top:0;">'+L("输入你的 EJU 日语分数","Enter your EJU Japanese score")+'</p>';
   h+='<div class="field" style="margin-top:12px;"><label for="in-jpeju">'+L("EJU 日语科目总分，满分 450（读解、听解与记述 50 分合计）","EJU Japanese subject score, out of 450 (reading, listening and the 50-point writing section combined)")+'</label>'+
-    '<input type="number" id="in-jpeju" min="0" max="450" step="1" inputmode="numeric" value="'+(S.jpScore!=null?S.jpScore:"")+'"></div>';
-  h+='<p class="small" id="jperr" style="color:var(--gold);display:none;"></p>';
-  h+='<button class="btn-red" data-act="jpgo" style="width:100%;">'+L("对照 26 所大学的公布口径","Check against the 26 universities' published bases")+'</button>';
+    '<input type="number" id="in-jpeju" min="0" max="450" step="1" inputmode="numeric" placeholder="'+L("选填","Optional")+'" value="'+(S.jpScore!=null?S.jpScore:"")+'"></div>';
+  h+='<p class="small" id="jperr" role="alert" style="color:var(--gold);display:none;"></p>';
+  h+='<button class="btn-red" data-act="jpgo" style="width:100%;">'+L("对照 "+n+" 所大学的公布口径","Check against the "+n+" universities' published bases")+'</button>';
   h+='<p class="small dim" style="margin-top:12px;">'+L("这是把你的分数与各校针对留学生公布的学部级 EJU 口径对照，不是录取概率。「门槛边缘」指低于公布线 15 分以内。多数公布口径还要求理科或综合科目、各校校内考或面试，以及英语成绩（常见 TOEFL）——EJU 日语分数只是其中一项，完整要求见各校学校页。","This compares your score with the faculty-level EJU bases published for international applicants — it is not an admission probability. “Borderline” means within 15 points below the published line. Most published bases also require science or comprehensive-studies subjects, the university's own exams or interviews, and an English score (often TOEFL) — the EJU Japanese score is only one part; see each school page for the full requirements.")+'</p>';
   h+='</div><div id="jpzone" style="margin-top:16px;"></div>';
   return h;
@@ -3257,7 +3392,7 @@ function runJpThreshold(){
   var zone=$("jpzone"); if(!zone) return;
   var rd=DATA.jp; if(!rd){zone.innerHTML="";return;}
   var score=S.jpScore;
-  if(score==null||isNaN(score)){zone.innerHTML='<div class="notice">'+L("请先输入成绩。","Enter your score first.")+'</div>';return;}
+  if(score==null||isNaN(score)){zone.innerHTML="";return;}
   var order={}; lightList("jp","ug").forEach(function(li,i){order[li.s]=i;});
   var rank={met:0,edge:1,below:2,na:3};
   var rows=[];
@@ -3271,47 +3406,199 @@ function runJpThreshold(){
     });
   });
   rows.sort(function(a,b){return rank[a.v]-rank[b.v]||((order[a.slug]==null?999:order[a.slug])-(order[b.slug]==null?999:order[b.slug]))||String(a.t.faculty_cn).localeCompare(String(b.t.faculty_cn));});
-  if(window.CM){ var seen={}; rows.forEach(function(r){ if(r.v!=="na"&&!seen[r.slug]){ seen[r.slug]=1; CM.saveAssessment("jp","ug",r.slug,r.v,{"met":"达到门槛","edge":"门槛边缘","below":"低于门槛"}[r.v],{"met":"Met","edge":"Edge","below":"Below"}[r.v]); } }); }
-  var labels={met:L("达到公布门槛","Meets the published basis"),edge:L("门槛边缘（15 分以内）","Borderline (within 15 points)"),below:L("低于公布门槛","Below the published basis"),na:L("无数值门槛（看原文）","No numeric basis — published wording")};
-  /* §27 去重：结果集内共用的 text/note 上提到顶部共用块，卡内不再重复 */
-  var sharedText=commonTextOf(rows,function(r){return pick(r.t.text_cn,r.t.text_en);});
-  var sharedNote=commonTextOf(rows,function(r){return pick(r.t.note_cn,r.t.note_en);});
-  function jpCardHtml(r,showVerdict){
-    var li=lightBySlug("jp","ug",r.slug);
-    var text=pick(r.t.text_cn,r.t.text_en), note=pick(r.t.note_cn,r.t.note_en);
-    return '<div class="card'+(showVerdict?" pin-card":"")+'" style="padding:12px 16px;margin-bottom:10px;"><button data-act="school" data-region="jp" data-level="ug" data-slug="'+r.slug+'" style="font-weight:700;font-size:16px;text-align:left;padding:2px 0;">'+esc(li?(en()?li.en:li.cn):r.slug)+' ›</button>'+
-      (showVerdict?' <span class="'+(r.v==="met"?"v-met":r.v==="edge"?"v-edge":r.v==="below"?"v-below":"v-na")+'">'+labels[r.v]+'</span>':"")+
-      '<div style="font-size:15px;">'+esc(pick(r.t.faculty_cn,r.t.faculty_en)||L("全学部","All faculties"))+'<span class="small dim"> · '+(r.t.component==="japanese"?L("EJU 日语科目","EJU Japanese subject"):L("多科合计","Combined subjects"))+'</span></div>'+
-      (r.v==="na"?'<div style="margin-top:4px;"><span class="statuschip">'+esc(jpStatusChip(r.t.status))+'</span></div>':"")+
-      (pick(r.t.label_cn,r.t.label_en)?'<div style="font-size:15px;margin-top:4px;">'+esc(pick(r.t.label_cn,r.t.label_en))+'</div>':"")+
-      (text&&text!==sharedText?'<div class="prose small" style="margin-top:4px;">'+nl(text)+'</div>':"")+
-      (note&&note!==sharedNote?'<div class="small dim" style="margin-top:4px;">'+L("口径注记：","Basis note: ")+nl(note)+'</div>':"")+'</div>';
-  }
-  /* §27 聚焦分流（同 runThreshold）：来源校全部学部行先展开，其余按档收起 */
-  var pinMode=thrPinActive("jp");
-  var pinRows=pinMode?rows.filter(function(r){return r.slug===S.thrPin;}):[];
-  var rest=pinMode?rows.filter(function(r){return r.slug!==S.thrPin;}):rows;
-  var h=sharedBlockHtml(sharedText,sharedNote,false);
-  if(pinMode){
-    h+=thrPinHeadHtml();
-    if(pinRows.length) pinRows.forEach(function(r){ h+=jpCardHtml(r,true); });
-    else h+=thrPinEmptyHtml();
-  }
-  ["met","edge","below","na"].forEach(function(v){
-    var grp=rest.filter(function(r){return r.v===v;});
-    if(!grp.length) return;
-    var cards=""; grp.forEach(function(r){ cards+=jpCardHtml(r,false); });
-    if(pinMode){
-      var bid="jpband:"+v;
-      h+='<div style="margin-top:14px;">'+expandBarHtml(bid,labels[v],L("共 "+grp.length+" 条",grp.length+" rows"))+expBodyHtml(bid,cards)+'</div>';
-    } else {
-      h+='<h3 class="sub-title" style="margin-top:20px;"><span>'+labels[v]+'</span> '+L("共 "+grp.length+" 条",grp.length+" rows")+'</h3>'+cards;
-    }
-  });
-  if(!rows.length) h='<div class="notice">'+L("暂无可对照的门槛行。","No threshold rows yet.")+'</div>';
-  zone.innerHTML=h;
+  if(window.CM){ var seen={}, lab={}, labEn={}; thrGroups("jp").forEach(function(g){ lab[g.k]=g.t; });
+    labEn={met:"Meets the published basis",edge:"Borderline (within 15 points)",below:"Below the published basis"};
+    rows.forEach(function(r){ if(r.v!=="na"&&!seen[r.slug]){ seen[r.slug]=1; CM.saveAssessment("jp","ug",r.slug,r.v,lab[r.v],labEn[r.v]||lab[r.v]); } }); }
+  if(!rows.length){ zone.innerHTML='<div class="notice">'+L("暂无可对照的门槛行。","No threshold rows yet.")+'</div>'; return; }
+  zone.innerHTML=thrResultsHtml("jp",rows,{});
 }
 /* ================= calc page ================= */
+/* 页题（T1，定稿 9f841dc 工具页分发段逐值）：文楷大标题＋标题下
+   灰字说明段，各地区文案以定稿原文为准。 */
+function calcTitleHtml(){
+  var region=S.region;
+  if(S.level==="grad")
+    return '<h1 class="calc-h1 calc-title">'+L("研究生没有录取概率测算","No chances estimator for graduate study")+'</h1><p class="calc-intro">'+gradNoCalcText(region)+'</p>';
+  if(region==="us"){
+    var n=lightList("us","ug").length||426;
+    return '<h1 class="calc-h1 calc-title">'+L("录取概率测算","Admission Chances")+'</h1><p class="calc-intro">'+L("填入你的成绩，测算结果会把 "+n+" 所学校分成冲刺、匹配、保底三档，并给出每所的概率区间与测算依据。","Enter your scores and the results sort all "+n+" schools into Reach, Match, and Safety, with a chance range and the basis for each estimate.")+'</p>';
+  }
+  if(region==="jp")
+    return '<h1 class="calc-h1 calc-title">'+L("EJU 门槛对照","EJU Threshold Check")+'</h1><p class="calc-intro">'+L("日本大学不公布统一口径的留学生录取率，没有概率可算。换个诚实的做法：把你的 EJU 日语分数与各校自己公布的学部级 EJU 分数口径逐校逐学部对照。只有公布了数字口径的学部做数值判定——东北、名古屋、北海道、九州逐学部，大阪外国语学部与医学部，东京科学大学理工学系；其余学校与学部只显示官方原文说明。EJU 之外各校还有校内考、面试与英语要求，具体见各校学校页。","Japanese universities publish no unified admission rate for international students, so there is no probability to calculate. Instead, check your EJU Japanese score against the faculty-level EJU score bases the universities themselves publish. Only faculties with a published numeric basis get a numeric verdict — Tohoku, Nagoya, Hokkaido and Kyushu faculty by faculty, Osaka's School of Foreign Studies and School of Medicine, and Science Tokyo's science-and-engineering cluster; every other school and faculty shows its published wording instead. Beyond the EJU, each university also runs its own exams or interviews and sets English requirements — see each school page.")+'</p>';
+  var intros={
+    ca:["加拿大大学不公布录取率，没有概率可算。换个诚实的做法：把你的成绩与各校针对你所在课程体系（IB / 中国普高 / A-Level）公布的官方门槛逐校对照。","Canadian universities don't publish admission rates, so there is no probability to calculate. Instead, check your score against each university's officially published threshold for your curriculum system (IB / Chinese senior high school / A-Level)."],
+    uk:["英国大学不公布统一录取率，没有概率可算。换个诚实的做法：把你的成绩与各校针对你所在课程体系（A-Level / IB / 中国普高）公布的学校层面典型区间逐校对照。英国按课程录取，这里是典型区间，具体课程的要求以课程页为准。苏格兰荣誉学位通常四年制，英格兰、威尔士与北爱尔兰通常三年制。","UK universities don't publish a unified admission rate, so there is no probability to calculate. Instead, check your score against each university's published school-level typical range for your curriculum system (A-Level / IB / Chinese senior high school). UK admission is by course: these are typical ranges, and the exact requirement for your course is on its course page. Scottish honours degrees usually take four years; English, Welsh and Northern Irish degrees usually take three."],
+    au:["澳洲大学不公布统一录取率，没有概率可算。换个诚实的做法：把你的成绩与各校针对你所在课程体系（A-Level / IB / 中国普高）公布的学校层面数值逐校对照。澳洲按课程录取，且各校计分口径不同，这里对照的是学校层面的典型区间或最低值，具体课程的要求以课程页为准。","Australian universities don't publish a unified admission rate, so there is no probability to calculate. Instead, check your score against each university's published school-level figures for your curriculum system (A-Level / IB / Chinese senior high school). Australian admission is by course, and each university uses its own scoring scale — the exact requirement for your course is on its course page."],
+    eu:["欧洲大学不公布统一录取率，没有概率可算。换个诚实的做法：只在文件给出明确数值门槛的地方做对照——德国高考百分比直录路线、荷兰代尔夫特理工与埃因霍温理工高考 ≥75%、爱尔兰公布的百分比档；法国没有官方高考分数线、瑞士对中国普高没有任何直录通道，这两国只逐校显示原文路径说明，不做数值判定。","European universities don't publish a unified admission rate, so there is no probability to calculate. Where a country publishes an explicit numeric threshold for Chinese applicants — Germany's Gaokao percentage route, TU Delft / TU/e's Gaokao ≥75%, Ireland's published percentage bands — you can check your score against it below. France publishes no official Gaokao line, and Switzerland has no direct bachelor's entry from a Chinese high-school diploma at all, so those two countries show each school's published route wording instead of a number."]
+  };
+  return '<h1 class="calc-h1 calc-title">'+L("门槛对照","Threshold Check")+'</h1><p class="calc-intro">'+L(intros[region][0],intros[region][1])+'</p>';
+}
+/* 研究生态说明段（G2，逐地区定稿原文）。 */
+function gradNoCalcText(region){
+  if(region==="us") return L("研究生录取由各项目逐个决定，留学罗盘项目不公布统一录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的 GPA、标化、语言与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and the programs here don't publish a unified admission rate, so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published GPA, test, language, and deadline requirements to check yourself against.");
+  if(region==="ca") return L("研究生录取由各项目逐个决定，加拿大项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的 GPA、标化、语言与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and Canadian programs don't publish admission rates, so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published GPA, test, language, and deadline requirements to check yourself against.");
+  if(region==="uk") return L("研究生录取由各项目逐个决定，英国项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科成绩要求（英国学位等级 First / 2:1 与项目公布的中国本科对应口径）、语言等级带、GRE/GMAT 口径与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and UK programs don't publish admission rates, so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published degree-class requirement (First / 2:1, with any China-equivalent basis the program publishes), language band, GRE/GMAT position, and deadline to check yourself against.");
+  if(region==="au") return L("研究生录取由各项目逐个决定，澳洲项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科成绩要求（澳洲 WAM / GPA 口径）、IELTS 语言要求、GRE/GMAT 口径与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and Australian programs don't publish admission rates, so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published grade requirement (Australian WAM / GPA basis), IELTS requirement, GRE/GMAT position, and deadline to check yourself against.");
+  if(region==="eu") return L("研究生录取由各项目逐个决定，欧洲项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科背景、成绩口径、GRE/GMAT 口径、语言与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and European programs don't publish admission rates, so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published background, grade, GRE/GMAT, language, and deadline requirements to check yourself against.");
+  return L("研究生录取由各项目逐个决定，日本项目也不公布录取率——留学罗盘 50 个精选项目都没有公布——没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科背景、成绩口径、GRE/GMAT 口径、语言、选拔方式与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and Japanese programs don't publish admission rates — none of the 50 featured programs here does — so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published background, grade, GRE/GMAT, language, selection-method and deadline requirements to check yourself against.");
+}
+/* 研究生入口三卡（G1，定稿各地区 GradHome 逐值；计数取商店版当前
+   实数——计数随数据变不算构成差异，与对照单口径一致）。卡点击走
+   既有 gradtab 处理器进选校页对应研究生区。 */
+function gradCalcCardsHtml(){
+  var region=S.region, fl=lightList(region,"grad"), tt=gradAllTotals(region);
+  var nS=fl.length;
+  var fT=fl.reduce(function(a,li){return a+(li.fp||0);},0);
+  var T={school:L("按学校找","By school"),major:L("按专业找","By Major"),featured:L("热门项目推荐","Popular Programs")};
+  var cards;
+  if(region==="us"){
+    cards=[
+      {k:"school",t:T.school,d:L("有研究生项目的 "+nS+" 所学校的研究生概况：在读人数、国际生占比、学校统一价学费、研究生院与学院名单、招生联系方式，下面还有该校的热门项目。","Graduate overviews for the "+nS+" schools with graduate programs — enrollment, international-student share, school-wide tuition, graduate schools & colleges, admissions contacts — plus each school's featured programs.")},
+      {k:"major",t:T.major,d:L("输入中文或英文专业名——比如「数据科学」或「Data Science」——一次看全哪些学校开设这个专业。数据来自 "+tt.schools+" 所学校全部 "+fmtN(tt.total)+" 个研究生项目的完整名单。","Type a major or program name in Chinese or English — say “Data Science” or “数据科学” — and see every school that offers it, drawn from the full catalog of "+fmtN(tt.total)+" graduate programs at "+tt.schools+" schools.")},
+      {k:"featured",t:T.featured,d:L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程、电影与影视、设计与视觉艺术、音乐、表演与互动娱乐、医学与健康、法学、公共政策、教育学、新闻与传播、人文社科——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Start from a discipline — computer science, data science, finance, business analytics, electrical engineering, film, design, music, performing arts, medicine & health, law, public policy, education, journalism & communication, humanities & social sciences — and compare "+fT+" featured graduate programs side by side.")}
+    ];
+  } else if(region==="ca"){
+    cards=[
+      {k:"school",t:T.school,d:L(nS+" 所加拿大大学的研究生概况：在读人数、国际研究生、学费口径、研究生院与学院名单、招生联系方式，下面还有该校的热门项目。","Graduate overviews for "+nS+" Canadian universities — enrollment, international graduate students, tuition basis, graduate schools & colleges, admissions contacts — plus each school's featured programs.")},
+      {k:"major",t:T.major,d:L("输入中文或英文专业名——比如「金融」或「Finance」——一次看全哪些学校开设这个专业。覆盖 "+nS+" 所大学全部 "+fmtN(tt.total)+" 个研究生项目；与热门项目是同一个项目的行带「详情」入口。","Type a major or program name in Chinese or English — say “Finance” or “金融” — and see every school that offers it, across the full catalog of "+fmtN(tt.total)+" graduate programs at "+nS+" universities. Rows that are also featured programs link to their full program page.")},
+      {k:"featured",t:T.featured,d:L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。每个项目都标明 thesis-based / course-based / 是否带 co-op。","Start from a discipline — computer science, data science, finance, business analytics, electrical engineering — and compare "+fT+" featured graduate programs side by side. Every program is labelled thesis-based / course-based / with co-op.")}
+    ];
+  } else if(region==="uk"){
+    cards=[
+      {k:"school",t:T.school,d:L(nS+" 所英国大学的研究生概况：在读人数、国际研究生、学费口径、研究生院与学院结构、招生联系方式，下面还有该校的热门项目。","Graduate overviews for "+nS+" UK universities — enrollment, international graduate students, tuition basis, graduate schools & faculties, admissions contacts — plus each school's featured programs.")},
+      {k:"major",t:T.major,d:L("输入中文或英文项目名——比如「金融」或「Finance」——一次看全哪些学校开设这个项目。覆盖 "+nS+" 校官网目录的全部 "+fmtN(tt.total)+" 个研究生项目，其中热门项目能点进项目详情页。","Type a program name in Chinese or English — say “Finance” or “金融” — and see every school that offers it, across all "+fmtN(tt.total)+" graduate programs in the "+nS+" universities' official catalogs. Hits that are also featured programs link to their full program page.")},
+      {k:"featured",t:T.featured,d:L("先选学科——计算机科学、数据科学、电子电气工程、金融、商业分析——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。英国授课型硕士多为一年制。","Start from a discipline — computer science, data science, electrical engineering, finance, business analytics — and compare "+fT+" featured graduate programs side by side. Most UK taught master's degrees take one year.")}
+    ];
+  } else if(region==="au"){
+    cards=[
+      {k:"school",t:T.school,d:L(nS+" 所澳大利亚大学的研究生概况：研究生总数、国际研究生、学费口径、研究生院与学院结构、招生联系方式，下面还有该校的热门项目。","Graduate overviews for "+nS+" Australian universities — enrollment, international graduate students, tuition basis, graduate schools & faculties, admissions contacts — plus each school's featured programs.")},
+      {k:"major",t:T.major,d:L("输入中文或英文项目名——比如「金融」或「Finance」——一次看全哪些学校开设这个项目。覆盖留学罗盘收录的 "+fT+" 个热门项目，每个命中都能点进项目详情页。","Type a program name in Chinese or English — say “Finance” or “金融” — and see every school that offers it, across the "+fT+" featured programs collected on this site. Every hit links to its full program page.")},
+      {k:"featured",t:T.featured,d:L("先选学科——计算机、数据科学、金融、商业分析、工程（电气）——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。澳洲授课型硕士多为 1.5–2 年。","Start from a discipline — computer science, data science, finance, business analytics, electrical engineering — and compare "+fT+" featured graduate programs side by side. Most Australian coursework master's degrees take 1.5–2 years.")}
+    ];
+  } else if(region==="jp"){
+    cards=[
+      {k:"school",t:T.school,d:L(nS+" 所大学的研究生概况：研究科全名单、读研路线、每校「研究生（非学位）制度」、英语授课项目、按层级与年份的学费、招生联系方式，下面还有该校的精选项目。","Graduate overviews for "+nS+" universities — graduate schools & faculties, routes into a master's or doctorate, each school's kenkyusei (non-degree) system, English-taught programs, tuition by level and year, admissions contacts — plus each school's featured programs.")},
+      {k:"major",t:T.major,d:L("输入中文或英文项目名——比如「金融」或「Finance」——一次看全哪些学校开设这个项目。覆盖留学罗盘收录的 "+fT+" 个精选项目，每个命中都能点进项目详情页。","Type a program name in Chinese or English — say “Finance” or “金融” — and see every school that offers it, across the "+fT+" featured programs collected here. Every hit links to its full program page.")},
+      {k:"featured",t:T.featured,d:L("先选学科，再横向比较 "+fT+" 个精选研究生项目的要求、选拔方式、能否渡日前完成申请、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+fT+" featured graduate programs side by side — requirements, selection methods, whether you can apply from overseas, tuition and deadlines, all checked against official program pages.")}
+    ];
+  } else {
+    var info=euCountryInfo(S.euCountry);
+    var cfT=fl.filter(function(li){return li.country===S.euCountry;}).reduce(function(a,li){return a+(li.fp||0);},0);
+    cards=[
+      {k:"school",t:T.school,d:L(info.zh+" "+info.count+" 所大学的研究生概况：研究生总数、国际研究生、学费口径、研究生院与学院结构、招生联系方式，下面还有该校的精选项目。","Graduate overviews for "+info.count+" universities in "+info.en+" — enrollment, international graduate students, tuition basis, graduate schools & faculties, admissions contacts — plus each school's featured programs.")},
+      {k:"major",t:T.major,d:L("输入中文或英文项目名——比如「金融」或「Finance」——一次看全"+info.zh+"哪些学校开设这个项目。覆盖留学罗盘收录的"+info.zh+" "+cfT+" 个精选项目，每个命中都能点进项目详情页。","Type a program name in Chinese or English — say “Finance” or “金融” — and see every school in "+info.en+" that offers it, across the "+cfT+" featured programs collected for "+info.en+". Every hit links to its full program page.")},
+      {k:"featured",t:T.featured,d:L("先选学科，再横向比较"+info.zh+"的 "+cfT+" 个精选研究生项目的要求、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+info.en+"'s "+cfT+" featured graduate programs side by side — requirements, tuition and deadlines, all from the programs' official pages.")}
+    ];
+  }
+  return '<div class="selgroup calc-grad-group">'+grpLabelHtml("研究生入口","Graduate entry points")
+    +'<h2 class="font-brush" style="font-size:20px;margin:10px 0 0;">'+L("找研究生项目","Find a graduate program")+'</h2>'
+    +cards.map(function(c){
+      return '<button class="grad-entry-card neu-card" data-act="gradtab" data-gtab="'+c.k+'">'
+        +'<span style="display:flex;align-items:center;justify-content:space-between;gap:12px;"><span class="font-brush" style="font-size:20px;">'+c.t+'</span>'
+        +'<span class="neu-key-deep font-brush" style="display:inline-flex;align-items:center;min-height:44px;border-radius:12px;padding:0 20px;font-size:16px;">'+L("点击进入","Tap to open")+'</span></span>'
+        +'<span class="small dim" style="display:block;margin-top:8px;line-height:1.55;">'+c.d+'</span></button>';
+    }).join("")+'</div>';
+}
+/* 美国本科测算（U1–U12，定稿 ChanceForm 逐值）。 */
+function usCalcHtml(){
+  var h="";
+  var pinLi=S.calcPin?lightBySlug("us","ug",S.calcPin):null;
+  if(pinLi) h+=focusBannerHtml(en()?pinLi.en:pinLi.cn,
+    L("填好成绩点「开始测算」后，这所学校会单独出现在结果最上面，带分档和概率区间，不用再去下面的完整列表里找它。","Enter your scores and tap “Estimate my chances” — this school will appear on its own at the very top of the results with its Reach · Match · Safety tier and chance range, so you don't have to hunt through the full list below."),
+    "unpin");
+  var algo=en()?[
+    "The baseline is each school's overall admission rate (latest release from the U.S. Department of Education's College Scorecard).",
+    "Tests: where your SAT / ACT falls within the school's middle 50% — below the 25th percentile pulls the estimate down noticeably, above the 75th lifts it, and near the middle it barely adjusts.",
+    "GPA: for schools with a CDS band distribution (94 schools), your GPA's percentile among enrolled freshmen is interpolated from the distribution; for schools with only a mean (30 schools), your GPA is compared with the mean as a “mean-based estimate, no bands”, with third-party predicted values and IPEDS-basis means specially labelled; for schools with no GPA data (302 schools), the GPA factor is left out and only the admission rate and tests are used, which the results state.",
+    "For percentage-scale schools (e.g. freshman means of 93.52 or 94.0/100), your GPA is first converted with 60 + 10 × GPA before comparing; weighted-scale means and distributions are not directly comparable with an unweighted GPA, and the results label this.",
+    "When both signals exist they are combined as a geometric mean; the chance range widens with fewer signals and weaker bases — fewer signals, wider range.",
+    "Tiers follow the midpoint of the range: ≥70% Safety, 40%–70% Match, <40% Reach.",
+    "IB anchors: 45≈4.0, 42≈3.9, 40≈3.75, 38≈3.6, 35≈3.3, 30≈2.9, 24≈2.3; A-Level grades average at A*=4.0, A=3.7, B=3.0, C=2.3, D=1.7, E=1.0. Each school converts differently — this is a rough benchmark only."
+  ]:[
+    "基准是学校整体录取率（美国教育部 College Scorecard 最新发布）。",
+    "标化：看你的 SAT / ACT 落在该校录取中间 50% 的什么位置——在 25 分位以下会明显拉低，在 75 分位以上会明显拉高，中点附近基本不调整。",
+    "GPA：有 CDS 分段分布的学校（94 所），按分布插值出你的 GPA 在该校入学新生中的百分位；只有平均值的学校（30 所），拿你的 GPA 与该校均值比，按「均值估算、无分段」处理，其中第三方预测值与 IPEDS 口径均值会特别标注；没有 GPA 数据的学校（302 所），GPA 项留空、只用录取率与标化算，结果里会写明。",
+    "百分制学校（如石溪、RIT 的新生均值是 93.52、94.0/100）先把你的 GPA 按 60 + 10 × GPA 换到百分制再比；加权口径学校的均值 / 分布与未加权 GPA 不可直接比较，结果里会标注。",
+    "两个信号都有时取几何平均合成；概率区间按信号多少与口径强弱放宽——信号越少、口径越弱，区间越宽。",
+    "分档按概率中值：≥70% 保底、40%–70% 匹配、<40% 冲刺。",
+    "IB 换算锚点：45 分≈4.0、42 分≈3.9、40 分≈3.75、38 分≈3.6、35 分≈3.3、30 分≈2.9、24 分≈2.3；A-Level 按 A*=4.0、A=3.7、B=3.0、C=2.3、D=1.7、E=1.0 取平均。各校自己的换算方式不同，这只是对标用的粗略换算。"
+  ];
+  h+='<section class="neu-panel form-panel" style="border-radius:28px;padding:20px 16px;">'
+    +'<h2 class="calc-panel-h">'+L("输入你的成绩，测算录取概率","Enter your scores to estimate your admission chances")+'</h2>'
+    +'<p class="small dim" style="margin:6px 0 0;line-height:1.6;">'+L("在下面填你有的成绩（至少填一项），点「开始测算」，就能看到各所学校的冲刺 · 匹配 · 保底与概率区间。IB 预估分与 A-Level 会先粗略换算成 4.0 制 GPA 再对标。","Fill in whichever scores you have (at least one), tap “Estimate my chances”, and see each school's Reach · Match · Safety tier and chance range. IB predicted scores and A-Level grades are first roughly converted to a 4.0-scale GPA for comparison.")+'</p>'
+    +'<div class="calc-grid">'
+    +'<div class="field"><label for="in-gpa">'+L("GPA（4.0 制，未加权）","GPA (4.0 scale, unweighted)")+'</label><input type="number" id="in-gpa" min="0" max="4.3" step="0.01" inputmode="decimal" placeholder="'+L("选填","Optional")+'"></div>'
+    +'<div class="field"><label for="in-ib">'+L("IB 预估分（满分 45）","IB predicted score (out of 45)")+'</label><input type="number" id="in-ib" min="0" max="45" step="1" inputmode="numeric" placeholder="'+L("选填","Optional")+'"><span class="dim" style="display:block;margin-top:4px;font-size:12px;line-height:1.5;">'+L("读 IB 的填这一项：按锚点换算成 GPA 对标（45≈4.0、42≈3.9、40≈3.75、38≈3.6、35≈3.3、30≈2.9）","Studying for the IB? Enter this one: it is converted to a GPA with anchor points (45≈4.0, 42≈3.9, 40≈3.75, 38≈3.6, 35≈3.3, 30≈2.9)")+'</span></div>'
+    +'<div class="field"><label for="in-sat">'+L("SAT 总分（400–1600）","SAT total (400–1600)")+'</label><input type="number" id="in-sat" min="400" max="1600" step="10" inputmode="numeric" placeholder="'+L("选填","Optional")+'"></div>'
+    +'<div class="field"><label for="in-act">'+L("ACT (1–36)","ACT (1–36)")+'</label><input type="number" id="in-act" min="1" max="36" step="1" inputmode="numeric" placeholder="'+L("选填","Optional")+'"></div>'
+    +'</div>'
+    +'<p style="font-size:14px;font-weight:500;margin:16px 0 0;">'+L("A-Level 成绩（填你考的科目，没有可不填）","A-Level grades (the subjects you took; leave blank if none)")+'</p>'
+    +'<div class="calc-grid4">'+[0,1,2,3].map(function(i){return '<label style="display:block;"><span class="al-sub">'+L("第 "+(i+1)+" 科","Subject "+(i+1))+'</span><select id="in-al'+i+'" aria-label="'+L("A-Level 第 "+(i+1)+" 科等级","A-Level subject "+(i+1)+" grade")+'"><option value="">'+L("不填","Skip")+'</option>'+["A*","A","B","C","D","E"].map(function(g){return '<option value="'+g+'">'+g+'</option>';}).join("")+'</select></label>';}).join("")+'</div>'
+    +'<p class="small" id="esterr" role="alert" style="color:var(--gold);display:none;margin:12px 0 0;"></p>'
+    +'<button class="btn-red" data-act="estgo" style="width:100%;margin-top:16px;">'+L("开始测算","Estimate my chances")+'</button>'
+    +'<p class="dim" style="font-size:12px;line-height:1.6;margin:12px 0 0;">'+L("结果是估算，不是录取承诺；很多学校国际生录取率低于整体，算出的概率请往下打折看。艺术院校看作品集 / 试演、三所军校只招美国公民，不做概率测算（在结果末尾单独列出）。","This is an estimate, not a guarantee of admission. International admission rates at many schools are lower than overall rates — treat your results as optimistic. Arts schools are decided by portfolio or audition, and the three service academies admit U.S. citizens only, so no chances are estimated for them (they are listed separately at the end of the results).")+'</p>'
+    +'<details style="margin-top:8px;"><summary style="cursor:pointer;padding:8px 0;font-size:14px;font-weight:500;color:var(--gold);">'+L("算法说明","How it works")+'</summary><ul class="small dim" style="list-style:disc;padding-left:20px;margin:4px 0 0;line-height:1.6;">'
+    +algo.map(function(t){return '<li>'+esc(t)+'</li>';}).join("")+'</ul></details>'
+    +'</section>'
+    +'<div class="neu-panel" style="border-radius:var(--radius);padding:12px 16px;margin-top:16px;font-size:14px;line-height:1.65;">'
+    +'<p style="margin:0;"><strong>'+L("这是估算，不是录取承诺。","This is an estimate, not a guarantee of admission.")+'</strong>'+L("测算只用录取率、标化分数位置与新生 GPA 分布机械计算，不包含文书、活动、推荐信、专业热度、申请轮次等因素，同一所学校换个专业结果就可能完全不同。"," The estimate is computed mechanically from admission rates, test-score position, and freshman GPA distributions only. It does not include essays, activities, recommendations, major competitiveness, or application round — the same school can give a completely different result for a different major.")+'</p>'
+    +'<p style="margin:8px 0 0;"><strong>'+L("国际生请往下打折看：","International students: discount the results.")+'</strong>'+L("很多学校国际生的录取率明显低于整体录取率，留学罗盘用的是学校公布的整体录取率，所以算出的概率对国际生偏乐观，请自行往下打折。"," International admission rates at many schools are clearly lower than overall rates, and this site uses the published overall rates, so the chances shown are optimistic for international students — discount them yourself.")+'</p>'
+    +'<p style="margin:8px 0 0;">'+L("艺术院校录取看作品集 / 试演，不做概率测算；三所联邦军校只招美国公民，也不做测算。两类学校在结果末尾单独列出。","Arts schools are decided by portfolio or audition, so no chances are estimated; the three federal service academies admit U.S. citizens only and are not estimated either. Both groups are listed separately at the end of the results.")+'</p>'
+    +'</div>'
+    +'<div id="estzone" style="margin-top:16px;"></div>';
+  return h;
+}
+/* 加/英/澳门槛对照表单（A/K/AU 型，定稿各 ChanceSection 逐值）。 */
+function thrFootnote(region){
+  if(region==="ca") return L("这是把你的成绩与各校针对你所在课程体系公布的门槛对照，不是录取概率；达到最低门槛也不等于保证录取（热门专业实际录取常高于最低线）。「门槛边缘」指与最低门槛相差很小（IB 2 分内 / 普高 3 个百分点内 / A-Level 约一门差一级）。未对你的体系公布数值门槛的学校单列一组——不估算，也不拿本地高中均分顶替。","This compares your score with the thresholds each university publishes for your curriculum system — it is not an admission probability, and meeting a minimum does not guarantee an offer (popular programs often admit well above the minimum). “Borderline” means within a small margin of the minimum (IB: 2 points; Chinese HS: 3 percentage points; A-Level: about one grade in one subject). Schools that publish no numeric threshold for your system are listed separately — never estimated, and never replaced with local high-school averages.");
+  if(region==="uk") return L("这是把你的成绩与各校针对你所在课程体系公布的学校层面典型区间对照，不是录取概率。英国按课程录取：这里对照的是学校层面的典型区间，你想读的课程的具体要求以课程页为准。「门槛边缘」指与典型区间低端相差很小（IB 2 分内 / 高考 3 个百分点内 / A-Level 约一门差一级）。对你的体系只有结构性说法（如不接受高考直录、须走预科、按课程公布）或未公布的学校单列一组、如实显示原文——不硬凑数值判定。","This compares your score with the typical range each university publishes at school level for your curriculum system — it is not an admission probability. UK universities admit course by course: the ranges here are school-level typical ranges, and the exact requirement for your course is on its course page. “Borderline” means within a small margin of the low end of the typical range (IB: 2 points; Gaokao: 3 percentage points; A-Level: about one grade in one subject). Schools that publish only a structural position for your system (e.g. Gaokao not accepted for direct entry, foundation route required, requirements set per course) or nothing at all are listed separately with their published wording — never forced into a numeric verdict.");
+  return L("这是把你的成绩与各校针对你所在课程体系公布的学校层面数值对照，不是录取概率。澳洲按课程录取：这里对照的是学校层面的典型区间或最低值，你想读的课程的具体要求以课程页为准。「门槛边缘」指与区间低端相差很小（IB 2 分内 / 高考 3 个百分点内 / A-Level 1 点内）。对你的体系只有结构性说法（如按 Selection Rank 换算、分省分数表、以高三成绩为直录口径、不接受高考直录）或学校级未公布的学校单列一组、如实显示原文——不硬凑数值判定。","This compares your score with the school-level figures each university publishes for your curriculum system — it is not an admission probability. Australian universities admit course by course: the figures here are school-level typical ranges or minima, and the exact requirement for your course is on its course page. “Borderline” means within a small margin of the low end (IB: 2 points; Gaokao: 3 percentage points; A-Level: 1 point). Schools that publish only a structural position for your system (e.g. Selection Rank conversion, per-province score tables, senior-high averages instead of the Gaokao, Gaokao not accepted for direct entry) or nothing at school level are listed separately with their published wording — never forced into a numeric verdict.");
+}
+function alAvgText(grades){
+  var pts={"A*":5,"A":4,"B":3,"C":2,"D":1,"E":0}, sum=0;
+  grades.forEach(function(g){ sum+=(pts[g]==null?0:pts[g]); });
+  return (sum/Math.max(1,grades.length)).toFixed(2);
+}
+function thrCalcHtml(region){
+  var sys=S.thrSys[region];
+  var h="";
+  if(thrPinActive(region)){
+    var pinLi=lightBySlug(region,"ug",S.thrPin);
+    if(pinLi) h+=focusBannerHtml(en()?pinLi.en:pinLi.cn,
+      L("填好成绩点「开始对照」后，这所学校的对照结论会单独出现在结果最上面，不用再去下面的分组里找它；其余学校按档位收起。","Enter your score and tap “Check” — this school's result will appear on its own at the very top, so you don't have to hunt through the groups below; the other schools stay grouped by verdict, collapsed."),
+      "thrunpin");
+  }
+  var n=lightList(region,"ug").length;
+  var saved=S.thrScore[region+":"+sys];
+  h+='<div class="card form-panel" style="padding:16px;">';
+  h+='<div class="selgroup">'+grpLabelHtml("课程体系","Curriculum system")+'<div class="seg syssel" role="tablist">'+[["ib","IB"],["cn",L("中国普高","Chinese HS")],["alevel","A-Level"]].map(function(x){return '<button data-act="syssel" data-sys="'+x[0]+'" class="'+(sys===x[0]?"on":"")+'">'+x[1]+'</button>';}).join("")+'</div></div>';
+  h+='<p class="calc-sub-h">'+L("输入你的成绩","Enter your score")+'</p>';
+  if(sys==="ib"){
+    h+='<div class="field" style="margin-top:12px;"><label for="in-thr">'+L("IB 总分（满分 45；你的学校计奖励分就连奖励分一起填）","IB total (out of 45, incl. bonus points if your school counts them)")+'</label><input type="number" id="in-thr" min="0" max="45" step="1" inputmode="numeric" placeholder="'+L("选填","Optional")+'" value="'+(saved!=null?saved:"")+'"></div>';
+  } else if(sys==="cn"){
+    var cnLabel=region==="ca"
+      ? L("普高均分（百分制，例如部分学校看的高三五门均分）","Senior-high average (percentage, e.g. the five Grade-12 subjects average some schools use)")
+      : L("高考总分占本省满分的百分比（例如总分 600、满分 750，即 80%）","Gaokao total as a percentage of your province's full marks (e.g. 600 out of 750 = 80%)");
+    h+='<div class="field" style="margin-top:12px;"><label for="in-thr">'+cnLabel+'</label><input type="number" id="in-thr" min="0" max="100" step="0.5" inputmode="decimal" placeholder="'+L("选填","Optional")+'" value="'+(saved!=null?saved:"")+'"></div>';
+  } else if(region==="au"){
+    h+='<div class="field" style="margin-top:12px;"><label for="in-thr">'+L("A-Level 总点数（把各科点数相加；各校分制不同，见每行标注）","A-Level total points (add up your subjects' points on the scale your target schools use)")+'</label><input type="number" id="in-thr" min="0" max="18" step="1" inputmode="numeric" placeholder="'+L("选填","Optional")+'" value="'+(saved!=null?saved:"")+'">'
+      +'<p class="dim" style="font-size:12px;line-height:1.6;margin:6px 0 0;">'+L("各校分制不同：有的按 A*=6、A=5、B=4、C=3、D=2、E=1 计，有的按 A=5 至 E=1 计。每行标签都注明了该校的分制，对照只拿你的总点数与该校自己口径的区间比。","Scales differ by university: some count A*=6, A=5, B=4, C=3, D=2, E=1; others count A=5 down to E=1. Each row's label states that university's scale — the check compares your total only against that university's own range on its own scale.")+'</p></div>';
+  } else {
+    if(!S.thrGrades) S.thrGrades={};
+    var grades=S.thrGrades[region]||["A","A","B"];
+    var alLabel=region==="uk"
+      ? L("你的三门 A-Level 预估等级（多数课程要求三门）","Your three predicted A-Level grades (most courses ask for three subjects)")
+      : L("你的三门 A-Level 成绩（多数学校要求三门）","Your three A-Level grades (most schools ask for three subjects)");
+    h+='<div class="field" style="margin-top:12px;"><label>'+alLabel+'</label><div style="display:flex;gap:8px;">'
+      +[0,1,2].map(function(i){return '<select id="in-tg'+i+'" class="al-grade" aria-label="'+L("第 "+(i+1)+" 门 A-Level 等级","A-Level subject "+(i+1)+" grade")+'">'+["A*","A","B","C","D","E"].map(function(g){return '<option value="'+g+'"'+(grades[i]===g?" selected":"")+'>'+g+'</option>';}).join("")+'</select>';}).join("")
+      +'</div><p class="dim" style="font-size:12px;line-height:1.6;margin:6px 0 0;">'+L("按等级分换算（A*=5、A=4、B=3、C=2、D=1、E=0）：你的平均等级分是 ","Converted to grade points (A*=5, A=4, B=3, C=2, D=1, E=0): your average is ")+'<span id="alavg">'+alAvgText(grades)+'</span>'+L("。",".")+'</p></div>';
+  }
+  h+='<p class="small" id="threrr" role="alert" style="color:var(--gold);display:none;margin:12px 0 0;"></p>';
+  h+='<button class="btn-red" data-act="thrgo" style="width:100%;margin-top:16px;">'+L("对照 "+n+" 所大学","Check against the "+n+" universities")+'</button>';
+  h+='<p class="dim" style="font-size:12px;line-height:1.6;margin:12px 0 0;">'+thrFootnote(region)+'</p>';
+  h+='</div><div id="thrzone" style="margin-top:16px;"></div>';
+  return h;
+}
 function calcHtml(){
   var backTop='<div style="padding-top:16px;">'+backBtnHtml()+'</div>';
   var backBottom='<div style="margin:22px 0 26px;">'+backBtnHtml()+'</div>';
@@ -3320,69 +3607,18 @@ function calcHtml(){
     h+='<div class="notice" style="margin-top:18px;text-align:center;padding:30px 16px;">'+L("即将上线，敬请期待","Coming soon — stay tuned.")+'</div>'+backBottom+'</div>';
     return h;
   }
+  h+=calcTitleHtml();
   if(S.level==="grad"){
-    var txt=S.region==="us"
-      ? L("研究生录取由各项目逐个决定，没有统一的录取概率可算。请看热门项目详情页：每个项目都列了官网公布的 GPA、标化、语言与截止要求，可以逐项对照自己是否达标。","Graduate admission is decided program by program, so there is no honest single probability to compute. See the featured program pages: each lists the officially published GPA, test, language and deadline requirements to check yourself against.")
-      : S.region==="ca"
-      ? L("研究生录取由各项目逐个决定，加拿大项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的 GPA、标化、语言与截止要求，可以逐项对照自己是否达标。","Graduate admission is decided program by program, and Canadian programs do not publish admission rates, so there is no honest probability to compute. See the featured program pages: each lists the officially published GPA, test, language and deadline requirements to check yourself against.")
-      : S.region==="au"
-      ? L("研究生录取由各项目逐个决定，澳洲项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的成绩要求（澳洲 WAM/GPA 口径）、语言、专业认证与截止要求，可以逐项对照自己是否达标。","Graduate admission is decided program by program, and Australian programs do not publish admission rates, so there is no honest probability to compute. See the featured program pages: each lists the published grade requirements (Australian WAM/GPA basis), language, professional accreditation and deadlines to check yourself against.")
-      : S.region==="eu"
-      ? L("研究生录取由各项目逐个决定，欧洲项目也不公布录取率，没有诚实的概率可算。请看精选项目详情页：每个项目都列了官网公布的本科背景、成绩口径、GRE/GMAT 逐项口径、语言与截止要求，可以逐项对照自己是否达标。","Graduate admission is decided program by program, and European programs do not publish admission rates, so there is no honest probability to compute. See the featured program pages: each lists the published background, grade basis, program-by-program GRE/GMAT stance, language and deadline requirements to check yourself against.")
-      : S.region==="jp"
-      ? L("日本研究生录取由各研究科逐个决定，没有统一的录取概率可算。请看精选项目详情页：每个项目都列了官网公布的报考资格、导师同意、语言与截止要求，可以逐项对照自己是否达标。注意「研究生」是非学位预备身份、不是硕士——每所学校的研究生页有专节说明。","Graduate admission in Japan is decided by each graduate school, so there is no honest single probability to compute. See the featured program pages: each lists the published eligibility, supervisor-consent, language and deadline requirements to check yourself against. Note that a kenkyusei is a non-degree preparatory status, not a master's student — every school's graduate page has a dedicated section on it.")
-      : L("研究生录取由各项目逐个决定，英国项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科成绩要求（英国学位等级 First / 2:1 与项目公布的中国本科对应口径）、语言等级带、GRE/GMAT 口径与截止要求，可以逐项对照自己是否达标。","Graduate admission is decided program by program, and UK programs do not publish admission rates, so there is no honest probability to compute. See the featured program pages: each lists the published degree requirements (UK First / 2:1 and the program's stated Chinese-degree equivalents), language bands, GRE/GMAT stance and deadlines.");
-    h+='<h2 class="sec-title">'+L("测算","Chances")+'</h2><div class="notice">'+txt+'</div>'+backBottom+'</div>';
+    if(S.region==="eu") h+='<div style="margin-top:20px;">'+euCountryChipsHtml()+'</div>';
+    h+=gradCalcCardsHtml();
+    h+=backBottom+'</div>';
     return h;
   }
-  if(S.region==="eu"){
-    h+=euCalcHtml();
-    h+=backBottom;
-    h+='<div class="footer-note">'+L("数据截至 2026 年 11 月 27 日","Data as of 27 November 2026")+'</div></div>';
-    return h;
-  }
-  if(S.region==="us"){
-    var pinLi=S.calcPin?lightBySlug("us","ug",S.calcPin):null;
-    h+='<h2 class="sec-title">'+L("录取概率测算","Admission Chances")+'</h2>';
-    if(pinLi) h+='<div class="gold-relief focus-frame" style="border-radius:var(--radius);padding:12px 16px;margin-bottom:12px;">'+L("你正在看的学校："+pinLi.cn+"（测算结果会置顶显示）","The school you were viewing: "+pinLi.en+" (pinned at the top of the results)")+'<button class="btn-fav" style="margin-left:10px;" data-act="unpin">'+L("取消置顶","Unpin")+'</button></div>';
-    h+='<p class="disc-intro">'+L("填任意一项或多项：GPA（4.0 制）、SAT、ACT、IB 预估分、A-Level 等级。结果是估算，不是录取承诺。","Fill in any one or more: GPA (4.0 scale), SAT, ACT, IB predicted score, A-Level grades. An estimate, not a guarantee of admission.")+'</p>';
-    h+='<div class="card form-panel" style="padding:16px;">'+
-      '<div class="field"><label for="in-gpa">GPA <span class="hint">'+L("（4.0 制，可空）","(4.0 scale, optional)")+'</span></label><input type="number" id="in-gpa" min="0" max="4.3" step="0.01" inputmode="decimal"></div>'+
-      '<div class="field"><label for="in-sat">SAT <span class="hint">'+L("（400–1600，可空）","(400–1600, optional)")+'</span></label><input type="number" id="in-sat" min="400" max="1600" step="10" inputmode="numeric"></div>'+
-      '<div class="field"><label for="in-act">ACT <span class="hint">'+L("（1–36，可空）","(1–36, optional)")+'</span></label><input type="number" id="in-act" min="1" max="36" step="1" inputmode="numeric"></div>'+
-      '<div class="field"><label for="in-ib">IB '+L("预估分","predicted score")+' <span class="hint">'+L("（0–45，可空）","(0–45, optional)")+'</span></label><input type="number" id="in-ib" min="0" max="45" step="1" inputmode="numeric"></div>'+
-      '<div class="field"><label>A-Level '+L("等级","grades")+' <span class="hint">'+L("（最多 4 门，可空）","(up to 4, optional)")+'</span></label><div style="display:flex;gap:8px;">'+
-      [0,1,2,3].map(function(i){return '<select id="in-al'+i+'" aria-label="A-Level '+(i+1)+'"><option value="">'+L("不填","—")+'</option>'+["A*","A","B","C","D","E"].map(function(g){return '<option value="'+g+'">'+g+'</option>';}).join("")+'</select>';}).join("")+
-      '</div></div>'+
-      '<p class="small" id="esterr" style="color:var(--gold);display:none;"></p>'+
-      '<button class="btn-red" data-act="estgo" style="width:100%;">'+L("开始测算","Estimate my chances")+'</button></div>'+
-      '<div id="estzone" style="margin-top:16px;"></div>';
-  } else if(S.region==="jp"){
-    h+=jpCalcHtml();
-  } else {
-    var region=S.region, sys=S.thrSys[region];
-    var sysList=region==="ca"?[["ib","IB"],["cn",L("中国普高","Chinese senior high")],["alevel","A-Level"]]
-      :[["alevel","A-Level"],["ib","IB"],["cn",L("中国普高","Chinese senior high")]];
-    h+='<h2 class="sec-title">'+L("门槛对照","Threshold Check")+'</h2>';
-    if(thrPinActive(region)) h+=thrPinNoticeHtml(region);
-    h+='<p class="disc-intro">'+(region==="ca"
-      ? L("先选课程体系（IB / 中国普高 / A-Level），再输入你的成绩，逐校对照各校官网公布的门槛：达到往年区间 · 门槛边缘 · 低于最低要求，每条结果都连同口径注记一起显示。这是对照官方公布门槛，不是录取概率。","Pick a curriculum system (IB / Chinese senior high / A-Level), enter your score, and compare with each school's published threshold: Met · Edge · Below, each with its basis note. A threshold check, not an admission probability.")
-      : region==="uk"
-      ? L("先选课程体系（A-Level / IB / 中国普高），再输入你的成绩，逐校对照各校官网公布的学校层面典型区间：达到典型区间 · 门槛边缘 · 低于典型要求，每条结果都连同门槛原文与口径注记一起显示。英国按课程录取，具体要求以课程页为准。这是对照官方公布门槛，不是录取概率。","Pick a curriculum system (A-Level / IB / Chinese senior high), enter your score, and compare with each school's published typical range: Met · Edge · Below, each with the original wording and basis note. UK admission is by course. A threshold check, not an admission probability.")
-      : L("先选课程体系（A-Level / IB / 中国普高），再输入你的成绩，逐校对照各校官网公布的学校层面数值：达到典型区间 · 门槛边缘 · 低于典型要求，每条结果都连同门槛原文一起显示。澳洲按课程录取、各校计分口径不同，具体要求以课程页为准。这是对照官方公布门槛，不是录取概率。","Pick a curriculum system (A-Level / IB / Chinese senior high), enter your score, and compare with each school's published figures: Met · Edge · Below, each with the original wording. Australian admission is by course and bases differ. A threshold check, not an admission probability."))+'</p>';
-    /* 设计移植第四批：体系选择段移进表单面板内（正式版对照表单结构
-       ——体系选择与成绩输入同在一个 .neu-panel 内）；选择器本体与
-       data-act 不动。 */
-    h+='<div class="card form-panel" style="padding:16px;margin-top:14px;">';
-    h+='<div class="selgroup">'+grpLabelHtml("课程体系","Curriculum system")+'<div class="seg syssel" role="tablist">'+sysList.map(function(x){return '<button data-act="syssel" data-sys="'+x[0]+'" class="'+(sys===x[0]?"on":"")+'">'+x[1]+'</button>';}).join("")+'</div></div>';
-    if(sys==="ib") h+='<div class="field"><label for="in-thr">IB '+L("总分","total score")+' <span class="hint">(0–45)</span></label><input type="number" id="in-thr" min="0" max="45" step="1" inputmode="numeric"></div>';
-    else if(sys==="cn") h+='<div class="field"><label for="in-thr">'+(region==="ca"?L("中国普高均分（百分比）","Chinese senior-high average (%)"):L("高考总分占满分的百分比","Gaokao score as % of the full mark"))+' <span class="hint">(0–100)</span></label><input type="number" id="in-thr" min="0" max="100" step="0.5" inputmode="decimal"></div>';
-    else if(region==="au") h+='<div class="field"><label for="in-thr">'+L("A-Level 总点数（把各科点数相加；各校分制不同，见每行标注）","A-Level total points (add up your subjects' points on the scale your target schools use)")+' <span class="hint">(0–18)</span></label><input type="number" id="in-thr" min="0" max="18" step="1" inputmode="numeric"></div>';
-    else h+='<div class="field"><label>'+L("A-Level 三门等级","Three A-Level grades")+'</label><div style="display:flex;gap:8px;">'+[0,1,2].map(function(i){return '<select id="in-tg'+i+'" aria-label="A-Level '+(i+1)+'"><option value="">'+L("不填","—")+'</option>'+["A*","A","B","C","D","E"].map(function(g){return '<option value="'+g+'">'+g+'</option>';}).join("")+'</select>';}).join("")+'</div><p class="hint" style="margin-top:6px;">'+L("按所填科目的平均等级分对照（A*=5、A=4、B=3、C=2、D=1、E=0）；三门都填最准。","Compared as the average grade points of the subjects you enter (A*=5, A=4, B=3, C=2, D=1, E=0); entering all three is most accurate.")+'</p></div>';
-    h+='<button class="btn-red" data-act="thrgo" style="width:100%;">'+L("开始对照","Check thresholds")+'</button></div><div id="thrzone" style="margin-top:16px;"></div>';
-  }
-  h+=backBottom;
-  h+='<div class="footer-note">'+L("数据截至 2026 年 11 月 27 日","Data as of 27 November 2026")+'</div></div>';
+  if(S.region==="eu"){ h+=euCalcHtml(); h+=backBottom+'</div>'; return h; }
+  if(S.region==="jp"){ h+=jpCalcHtml(); h+=backBottom+'</div>'; return h; }
+  if(S.region==="us") h+=usCalcHtml();
+  else h+=thrCalcHtml(S.region);
+  h+=backBottom+'</div>';
   return h;
 }
 /* ================= saved & me ================= */
@@ -3516,7 +3752,7 @@ document.addEventListener("click",function(e){
     var id=el.getAttribute("data-id"); S.expanded[id]=!S.expanded[id];
     var body=document.querySelector('[data-exp="'+id+'"]'); if(body) body.style.display=S.expanded[id]?"":"none";
     var lbl=el.querySelector(".exmain"); if(lbl) lbl.textContent=(S.expanded[id]?L("收起","Hide "):L("展开","Show "))+el.getAttribute("data-label");
-    var cnt=el.querySelector(".cnt"); if(cnt) cnt.textContent=(el.getAttribute("data-cnt")||"");
+    var cnt=el.querySelector(".cnt"); if(cnt) cnt.textContent=(el.getAttribute("data-cntopen")&&S.expanded[id])?"":(el.getAttribute("data-cnt")||"");
     /* §24：箭头是 SVG、无字形可换；展开方向由 CSS 按 aria-expanded 旋转 90° 驱动，此处不再动 .exarrow 内容。 */
     el.setAttribute("aria-expanded",String(!!S.expanded[id]));
   }
@@ -3544,7 +3780,7 @@ document.addEventListener("click",function(e){
     if(fid2==="q-major"){ S.majorQ=inp2?inp2.value:""; runMajorSearch(); }
     else if(inp2){ var key2=fid2.slice(2); S.q[key2]=inp2.value; if(key2.split(":")[1]==="grad") renderGradList(); else renderListZone(); }
   }
-  else if(act==="eucountry"){ S.euCountry=el.getAttribute("data-country"); render(); }
+  else if(act==="eucountry"){ var nc=el.getAttribute("data-country"); if(S.euPin&&euPinLi()&&euPinLi().country!==nc){ S.euPin=null; } S.euCountry=nc; render(); }
   else if(act==="eusys"){ S.euCalcSys=el.getAttribute("data-sys"); render(); }
   else if(act==="euthrgo"){
     var en2=$("in-euthr"), ev=en2?parseFloat(en2.value):NaN, eerr=$("euerr");
@@ -3588,27 +3824,52 @@ document.addEventListener("click",function(e){
   }
   else if(act==="syssel"){ S.thrSys[S.region]=el.getAttribute("data-sys"); render(); }
   else if(act==="estgo"){
+    /* U6（定稿 ChanceForm 逐值）：逐项范围校验——GPA→SAT→ACT→IB 顺序、
+       金字逐条提示、全部通过才测算；空表单提示最后判定。 */
     var gv=function(id){var n=$(id); if(!n||n.value==="")return null; var v=parseFloat(n.value); return isNaN(v)?null:v;};
-    var als=[]; [0,1,2,3].forEach(function(i){var s=$("in-al"+i); if(s&&s.value) als.push(s.value);});
+    var als=[]; [0,1,2,3].forEach(function(i){var sel=$("in-al"+i); if(sel&&sel.value) als.push(sel.value);});
     var inp={gpa:gv("in-gpa"),sat:gv("in-sat"),act:gv("in-act"),ib:gv("in-ib"),aLevels:als};
     var err=$("esterr");
+    var fail=function(msg){ if(err){err.style.display="";err.style.color="var(--gold)";err.textContent=msg;} };
+    if(inp.gpa!=null&&(inp.gpa<0||inp.gpa>4.3)){ fail(L("GPA 请填 0–4.3 之间（4.0 制，未加权）。","Enter a GPA between 0 and 4.3 (4.0 scale, unweighted).")); return; }
+    if(inp.sat!=null&&(inp.sat<400||inp.sat>1600)){ fail(L("SAT 总分请填 400–1600 之间。","Enter an SAT total between 400 and 1600.")); return; }
+    if(inp.act!=null&&(inp.act<1||inp.act>36)){ fail(L("ACT 请填 1–36 之间。","Enter an ACT score between 1 and 36.")); return; }
+    if(inp.ib!=null&&(inp.ib<0||inp.ib>45)){ fail(L("IB 预估分请填 0–45 之间。","Enter an IB predicted score between 0 and 45.")); return; }
     if(inp.gpa==null&&inp.sat==null&&inp.act==null&&inp.ib==null&&!als.length){
-      if(err){err.style.display="";err.textContent=L("请至少填写一项成绩（GPA、SAT、ACT、IB 预估分或 A-Level），才能测算。","Enter at least one score (GPA, SAT, ACT, IB predicted score, or A-Level) to estimate your chances.");}
+      fail(L("先至少填一项成绩（GPA、IB、SAT、ACT 或 A-Level），才能开始测算。","Enter at least one score (GPA, IB, SAT, ACT, or A-Level) to run the estimate."));
       return;
     }
     if(err) err.style.display="none";
+    ["sat","act","ib"].forEach(function(k){ if(inp[k]!=null) inp[k]=Math.round(inp[k]); });
     loadData("us").then(function(){ ESTBAND_IDS.forEach(function(k){ delete S.expanded[k]; }); S.est=estimateChances(inp); renderEstResults(); var z=$("estzone"); if(z) z.scrollIntoView({behavior:"smooth",block:"start"}); });
   }
   else if(act==="thrgo"){
+    /* A5/K5/AU（定稿逐值）：校验文案按体系与地区区分、写进面板内
+       #threrr（金字）；A-Level 读三门下拉并存 S.thrGrades。 */
     var region=S.region, sys=S.thrSys[region], score=null;
+    var terr=$("threrr");
+    var tfail=function(msg){ if(terr){terr.style.display="";terr.textContent=msg;} };
     if(sys==="alevel"&&region!=="au"){
-      var pts={"A*":5,"A":4,"B":3,"C":2,"D":1,"E":0}, sum=0, cnt=0;
-      [0,1,2].forEach(function(i){var s=$("in-tg"+i); if(s&&s.value&&pts[s.value]!=null){ sum+=pts[s.value]; cnt++; }});
-      score=cnt?Math.round((sum/cnt)*100)/100:null;
+      if(!S.thrGrades) S.thrGrades={};
+      var grades=[0,1,2].map(function(i){var sel=$("in-tg"+i); return sel?sel.value:"A";});
+      S.thrGrades[region]=grades;
+      var pts={"A*":5,"A":4,"B":3,"C":2,"D":1,"E":0}, sum=0;
+      grades.forEach(function(g){ sum+=(pts[g]==null?0:pts[g]); });
+      score=Math.round((sum/3)*100)/100;
     } else {
       var n=$("in-thr"); score=n&&n.value!==""?parseFloat(n.value):null;
+      if(score==null||isNaN(score)){
+        if(sys==="ib") tfail(L("请输入 IB 总分（0–45 分）。","Enter your IB total (0–45)."));
+        else if(sys==="cn"&&region==="ca") tfail(L("请输入普高均分（百分制 0–100）。","Enter your senior-high average (percentage, 0–100)."));
+        else if(sys==="cn") tfail(L("请输入高考总分占满分的百分比（0–100）。","Enter your Gaokao total as a percentage of full marks (0–100)."));
+        else if(sys==="alevel") tfail(L("请输入 A-Level 总点数（0–18）。","Enter your A-Level total points (0–18)."));
+        return;
+      }
+      if(sys==="ib"&&(score<0||score>45)){ tfail(L("请输入 IB 总分（0–45 分）。","Enter your IB total (0–45).")); return; }
+      if(sys==="cn"&&(score<0||score>100)){ tfail(region==="ca"?L("请输入普高均分（百分制 0–100）。","Enter your senior-high average (percentage, 0–100)."):L("请输入高考总分占满分的百分比（0–100）。","Enter your Gaokao total as a percentage of full marks (0–100).")); return; }
+      if(sys==="alevel"&&(score<0||score>18)){ tfail(L("请输入 A-Level 总点数（0–18）。","Enter your A-Level total points (0–18).")); return; }
     }
-    if(score==null||isNaN(score)){ var z0=$("thrzone"); if(z0) z0.innerHTML='<div class="notice">'+L("请先输入成绩。","Enter your score first.")+'</div>'; return; }
+    if(terr) terr.style.display="none";
     S.thrScore[region+":"+sys]=score; clearThrBands();
     loadData(region).then(function(){ runThreshold(region); });
   }
@@ -3629,6 +3890,12 @@ document.addEventListener("input",function(e){
 document.addEventListener("change",function(e){
   var t=e.target;
   if(t&&t.getAttribute&&t.getAttribute("data-bind")==="sort"){ S.sort["us:ug"]=t.value; renderListZone(); }
+  if(t&&t.classList&&t.classList.contains("al-grade")){
+    if(!S.thrGrades) S.thrGrades={};
+    var grades=[0,1,2].map(function(i){var sel=$("in-tg"+i); return sel?sel.value:"A";});
+    S.thrGrades[S.region]=grades;
+    var avgEl=$("alavg"); if(avgEl) avgEl.textContent=alAvgText(grades);
+  }
 });
 document.addEventListener("keydown",function(e){
   if(e.key==="Enter"){
