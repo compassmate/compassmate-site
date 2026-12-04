@@ -13,6 +13,7 @@ import * as reminders from "./native/reminders.js";
 import * as checklist from "./native/checklist.js";
 import * as shareCard from "./native/share-card.js";
 import * as widgetBridge from "./native/widget-bridge.js";
+import { getPlugin } from "./native/plugins.js";
 
 var F2S = { ug: "undergrad", grad: "grad" };
 var S2F = { undergrad: "ug", grad: "grad" };
@@ -366,6 +367,30 @@ async function init() {
     recompute();
     if (window.render) render();
   }).catch(function () {});
+  /* 组件/深链唤起（2026-12-03 Lan 定案 B 案）：compassmate:// 一律落
+   * 首页——壳经 App 插件 appUrlOpen 把 URL 递进来时，切回首页 tab 并
+   * 重绘（与底部导航「首页」的动作口径一致）。新 payload 的 deepLink
+   * 已是 compassmate://home；用户手机里旧 payload 的 school 深链点开
+   * 也在这里统一落首页，不再直达该校。冷启动时 S 本就从首页起步，
+   * 无需另处理。此前前端没有 appUrlOpen 监听，组件点开只唤起 App、
+   * 不做任何页内导航（登记的「暂按深链直达该校」与 1.0 实际行为并不
+   * 一致，本监听补齐后 B 案才真正生效）。 */
+  try {
+    var appPlugin = await getPlugin("App");
+    if (appPlugin && appPlugin.addListener) {
+      await appPlugin.addListener("appUrlOpen", function (ev) {
+        var url = ev && ev.url ? String(ev.url) : "";
+        if (url.indexOf("compassmate://") !== 0) return;
+        if (window.S) {
+          S.view = null; S.calcFrom = null;
+          S.compareReturn = false; S.compareFrom = null;
+          S.tab = "home";
+        }
+        window.scrollTo(0, 0);
+        if (window.render) render();
+      });
+    }
+  } catch (e) { /* 深链监听注册失败不挡启动 */ }
   reminders.onNotificationTap(function (extra) {
     if (!extra || !extra.slug || !extra.level) return;
     var favs = storage.getFavorites();

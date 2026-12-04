@@ -16,7 +16,13 @@ import { upcomingEventsForFavorites, getDeadlineTable, daysUntil } from './deadl
 
 export const APP_GROUP_ID = 'group.cn.compassmate.app';
 export const WIDGET_DATA_KEY = 'widgetData';
-export const WIDGET_DEEP_LINK_BASE = 'compassmate://school';
+/* 组件点击落点（2026-12-03 Lan 看样后定案 B 案）：点组件一律打开 App
+ * 首页（申请季卡），不再直达该校。原暂行口径的
+ * compassmate://school/<slug>?level=<level> 已退役。Swift 侧只是透传
+ * payload 的 deepLink（空态本就写死 compassmate://home），改这一处
+ * 模板即小/中号统一落点；App 侧由 cm-bridge 的 appUrlOpen 监听兜底
+ * 路由（旧 payload 的 school 深链点开也落首页）。 */
+export const WIDGET_TAP_URL = 'compassmate://home';
 
 let WidgetBridge = null;
 try {
@@ -40,7 +46,7 @@ export function buildWidgetPayload(eventsWithNames, now = new Date()) {
     date: e.date ?? null,
     month: e.monthOnly ? (e.month ?? null) : null,
     days: e.days ?? daysUntil(e, now),
-    deepLink: `${WIDGET_DEEP_LINK_BASE}/${e.schoolSlug}?level=${e.level}`,
+    deepLink: WIDGET_TAP_URL,
   });
   const upcoming = (eventsWithNames ?? []).slice(0, 3).map(slim);
   return {
