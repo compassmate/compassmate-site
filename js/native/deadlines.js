@@ -14,6 +14,14 @@
  * <node>/snapshot/deadlines.json（本工程内位于 www/snapshot/deadlines.json），
  * 由 loadDeadlineTable() 拉取注入。未加载成功时表为空——绝不用示例日期冒充
  * 真实招生日期生成提醒。本文件末尾的 SAMPLE_DEADLINES 仅作单元测试夹具。
+ *
+ * 2026-12-08 转学板块（加州试点）：表中另有 kind:'transfer' 的转学截止行
+ * （labelCn 以「转学」开头）。直录口径的全部查询（eventsForSchool /
+ * nextEventFor / upcomingEventsForFavorites）一律排除转学行，保证详情页
+ * 下一截止、申请季排序/汇总、桌面组件、分享卡倒计时口径不变；转学行只经
+ * transferEventsForSchool / upcomingTransferEventsForFavorites 查询，
+ * 在申请季中心单独成组展示，提醒由 reminders.js 按同一开关一并安排
+ * （通知标题取 labelCn，自带「转学」字样以便区分）。
  */
 
 let table = null;
@@ -117,7 +125,7 @@ export function daysUntil(event, now = new Date()) {
 
 export function eventsForSchool(slug, level, events = getDeadlineTable(), now = new Date()) {
   return events
-    .filter((e) => e.schoolSlug === slug && e.level === level && isUpcoming(e, now))
+    .filter((e) => e.schoolSlug === slug && e.level === level && e.kind !== 'transfer' && isUpcoming(e, now))
     .sort(compareEvents);
 }
 
@@ -133,7 +141,33 @@ export function nextEventFor(slug, level, events = getDeadlineTable(), now = new
 export function upcomingEventsForFavorites(favorites, events = getDeadlineTable(), now = new Date()) {
   const favByKey = new Map(favorites.map((f) => [`${f.slug}|${f.level}`, f]));
   return events
-    .filter((e) => favByKey.has(`${e.schoolSlug}|${e.level}`) && isUpcoming(e, now))
+    .filter((e) => e.kind !== 'transfer' && favByKey.has(`${e.schoolSlug}|${e.level}`) && isUpcoming(e, now))
+    .map((e) => {
+      const fav = favByKey.get(`${e.schoolSlug}|${e.level}`);
+      return {
+        ...e,
+        nameCn: fav.nameCn,
+        nameEn: fav.nameEn,
+        days: daysUntil(e, now),
+      };
+    })
+    .sort(compareEvents);
+}
+
+/* ---------------- 转学截止（kind:'transfer'，独立口径） ---------------- */
+
+/** 一所大学的未过期转学截止（转学行只有本科层级，按 slug 查）。 */
+export function transferEventsForSchool(slug, events = getDeadlineTable(), now = new Date()) {
+  return events
+    .filter((e) => e.schoolSlug === slug && e.kind === 'transfer' && isUpcoming(e, now))
+    .sort(compareEvents);
+}
+
+/** 一批收藏的全部未过期转学截止（申请季中心「转学截止」组用），形状同 upcomingEventsForFavorites。 */
+export function upcomingTransferEventsForFavorites(favorites, events = getDeadlineTable(), now = new Date()) {
+  const favByKey = new Map(favorites.map((f) => [`${f.slug}|${f.level}`, f]));
+  return events
+    .filter((e) => e.kind === 'transfer' && favByKey.has(`${e.schoolSlug}|${e.level}`) && isUpcoming(e, now))
     .map((e) => {
       const fav = favByKey.get(`${e.schoolSlug}|${e.level}`);
       return {

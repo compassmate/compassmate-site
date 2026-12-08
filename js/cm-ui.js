@@ -350,6 +350,27 @@ function seasonCompareHtml() {
   }
   return h + '</div>';
 }
+/* ---------------- 申请季中心「转学截止」组（2026-12-08 转学板块） ----------------
+ * 转学截止（kind:'transfer'）与直录截止分开成组展示：只列已收藏学校的
+ * 未过期转学截止，不进上方各校卡片的倒计时、不进汇总与桌面组件。
+ * 提醒与该校的截止提醒共用同一个开关（reminders.js 一并安排，
+ * 通知标题带「转学」字样）。无转学截止时整组不出现。 */
+function transferSeasonHtml() {
+  if (!window.CMX || !CMX.transferRows || !CMX.transferRows.length) return "";
+  var h = '<section class="neu-panel season-glass-panel" style="margin-top:24px;border-radius:28px;padding:20px;">';
+  h += '<h2 class="font-brush" style="font-size:18px;letter-spacing:.04em;margin:0;">' + L("转学截止", "Transfer deadlines") + '</h2>';
+  h += '<p class="small" style="color:var(--dim);margin:8px 0 0;line-height:1.65;">' + L("已收藏学校的转学申请截止，与直录截止分开列出；提醒与该校的「截止提醒」开关共用，通知标题会注明「转学」。", "Transfer deadlines for your saved schools, listed separately from direct-admission deadlines. They share each school's reminder switch, and notifications are titled as transfer deadlines.") + '</p>';
+  CMX.transferRows.forEach(function (r) {
+    var name = en() ? r.fav.nameEn : r.fav.nameCn;
+    h += '<div style="border-top:1px solid var(--border);margin-top:14px;padding-top:12px;">' +
+      '<button data-act="school" data-region="' + r.fav.region + '" data-level="' + r.fav.level + '" data-slug="' + esc(r.fav.slug) + '" style="background:none;border:none;padding:0;cursor:pointer;text-align:left;"><span class="font-brush" style="font-size:16px;color:var(--text);">' + esc(name) + ' ›</span></button>' +
+      '<div style="margin-top:4px;font-size:15px;">' + esc(en() ? r.ev.labelEn : r.ev.labelCn) + ' · ' + esc(r.ev.dateText) +
+      (r.days != null ? ' · <b class="' + (r.days <= 7 ? "days-red" : "") + '">' + esc(cmCountdown(r.days)) + '</b>' : '') + '</div>' +
+      (r.ev.entryTerm ? '<div class="small" style="color:var(--dim);margin-top:2px;">' + esc(r.ev.entryTerm) + '</div>' : '') +
+      '</div>';
+  });
+  return h + '</section>';
+}
 function savedHtml() {
   var h = '<div class="season-scope"><div style="padding:0 16px;">';
   if (!window.CMX || !CMX.ready) {
@@ -397,6 +418,7 @@ function savedHtml() {
     h += '</section>';
   }
   h += seasonCompareHtml();
+  h += transferSeasonHtml();
   /* S15：页脚注删除（定稿无）。关片、关页首、关内边距、关作用域。 */
   h += '</div></div></div></div>';
   return h;

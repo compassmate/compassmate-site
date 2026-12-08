@@ -27,7 +27,8 @@
   "index.json",
   "jp.json",
   "uk.json",
-  "us.json"
+  "us.json",
+  "transfer.json"
  ],
  "counts": {
   "usSchools": 426,
@@ -46,7 +47,12 @@
   "hksgSchools": 17,
   "hksgUndergradCourses": 688,
   "hksgGradAllPrograms": 815,
-  "hksgGradFeatured": 34
+  "hksgGradFeatured": 34,
+  "transferUniversities": 36,
+  "transferColleges": 20,
+  "deadlines": {
+   "rows": 2274
+  }
  },
  "deadlines": {
   "file": "deadlines.json",

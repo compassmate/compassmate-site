@@ -20,7 +20,7 @@ import {
   setReminderFired,
   clearReminderFiredForSchool,
 } from './storage.js';
-import { eventsForSchool, effectiveDate, daysUntil, getDeadlineTable } from './deadlines.js';
+import { eventsForSchool, transferEventsForSchool, effectiveDate, daysUntil, getDeadlineTable } from './deadlines.js';
 
 export const REMIND_LEAD_DAYS = 7;
 export const REMIND_HOUR = 9;
@@ -149,7 +149,13 @@ export async function scheduleSchoolReminders(fav, lang = 'cn', events = getDead
     }
   }
   const notifications = [];
-  for (const e of eventsForSchool(fav.slug, fav.level, events)) {
+  /* 2026-12-08 转学板块：本科收藏另把该校转学截止（kind:'transfer'）一并
+     安排进同一开关；通知标题取 labelCn（以「转学」开头）与直录区分。
+     直录事件仍只走 eventsForSchool（已排除转学行），两边不重复。 */
+  const allEvents = fav.level === 'undergrad'
+    ? [...eventsForSchool(fav.slug, fav.level, events), ...transferEventsForSchool(fav.slug, events)]
+    : eventsForSchool(fav.slug, fav.level, events);
+  for (const e of allEvents) {
     const notif = buildNotification(key, fav, e, lang, now);
     if (!notif) continue;
     const natural = naturalFireDate(e);

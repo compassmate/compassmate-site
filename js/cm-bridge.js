@@ -19,7 +19,7 @@ var F2S = { ug: "undergrad", grad: "grad" };
 var S2F = { undergrad: "ug", grad: "grad" };
 
 var CMX = window.CMX || (window.CMX = {
-  ready: false, favs: [], seasonRows: [], summary: { empty: true },
+  ready: false, favs: [], seasonRows: [], transferRows: [], summary: { empty: true },
   remindMsg: {}, widget: null, favCount: 0, checklistCount: 0,
   snapshotDate: null // 「我的」页数据更新块日期：快照 manifest 的 generatedAt（载荷自带时间戳）
 });
@@ -109,6 +109,14 @@ function recompute() {
       progress: season.checklistProgress(cl)
     };
   });
+  /* 2026-12-08 转学板块：转学截止（kind:'transfer'）单独成组，与直录的
+     seasonRows / summary / 组件口径完全分开（deadlines.js 独立查询）。 */
+  CMX.transferRows = (typeof deadlines.upcomingTransferEventsForFavorites === "function")
+    ? deadlines.upcomingTransferEventsForFavorites(favs, table).map(function (e) {
+        var fav = favs.find(function (f) { return f.slug === e.schoolSlug && f.level === e.level; });
+        return fav ? { fav: frontFav(fav), ev: slimEvent(e), days: e.days } : null;
+      }).filter(Boolean)
+    : [];
   var sum = season.seasonSummary(favs, storage.getAllChecklists(), table);
   if (sum.empty) {
     CMX.summary = { empty: true };
