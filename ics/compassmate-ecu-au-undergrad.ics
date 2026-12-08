@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ecu-au-undergrad-Semester 1, 2027 国际学生申请截止（海外申请人，含中国）-2027-01-15@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:伊迪斯考文大学 Semester 1\, 2027 国际学生申请截止（海外申请人，含中国）截止
+DESCRIPTION:Semester 1\, 2027 入学 · 学校级统一截止；录取接受并缴费截止 2027-01-22；2027-02-08 迎新、02-22 开课；ECU 声明逾期不受理
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:伊迪斯考文大学 Semester 1\, 2027 国际学生申请截止（海外申请人，含中国）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ecu-au-undergrad-Semester 1, 2027 国际学生申请截止（现居澳大利亚的学生签证持有人）-2027-01-15@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:伊迪斯考文大学 Semester 1\, 2027 国际学生申请截止（现居澳大利亚的学生签证持有人）截止
+DESCRIPTION:Semester 1\, 2027 入学 · 学校级统一截止；录取接受并缴费截止 2027-01-22；ECU 声明逾期不受理
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:伊迪斯考文大学 Semester 1\, 2027 国际学生申请截止（现居澳大利亚的学生签证持有人）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

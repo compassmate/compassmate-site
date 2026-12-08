@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:acu-grad-Semester 1, 2027 社会工作资格型硕士等直申截止-2027-01-04@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:澳大利亚天主教大学 Semester 1\, 2027 社会工作资格型硕士等直申截止截止
+DESCRIPTION:Semester 1\, 2027 入学 · 研究生直申（含国际生）
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:澳大利亚天主教大学 Semester 1\, 2027 社会工作资格型硕士等直申截止截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:acu-grad-Semester 1, 2027 其余全部直申课程最终截止-2027-02-14@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:澳大利亚天主教大学 Semester 1\, 2027 其余全部直申课程最终截止截止
+DESCRIPTION:Semester 1\, 2027 入学 · FINAL closing date；本科与研究生直申（含国际生），国际生须另预留签证办理时间
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:澳大利亚天主教大学 Semester 1\, 2027 其余全部直申课程最终截止截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR
