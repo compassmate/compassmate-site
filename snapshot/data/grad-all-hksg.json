@@ -215,7 +215,7 @@
       "Master of Finance",
       "金融学硕士",
       "",
-      ""
+      "HKSG-FIN-1"
      ],
      [
       "Master of Finance in Financial Technology",
@@ -353,7 +353,7 @@
       "Master of Science in Computer Science",
       "计算机科学理学硕士",
       "",
-      ""
+      "HKSG-CS-1"
      ],
      [
       "Master of Science in Environmental Management",
@@ -578,7 +578,7 @@
       "MSc in Business Analytics",
       "商业分析理学硕士",
       "",
-      ""
+      "HKSG-BA-1"
      ],
      [
       "MSc in Family Business Management",
@@ -590,7 +590,7 @@
       "MSc in Finance",
       "金融学理学硕士",
       "",
-      ""
+      "HKSG-FIN-2"
      ],
      [
       "MSc in Global Wealth Management",
@@ -890,13 +890,13 @@
     "items": [
      [
       "MSc in Analytical Chemistry",
-      "",
+      "理學碩士（分析化學）",
       "",
       ""
      ],
      [
       "MSc in Biotechnology",
-      "",
+      "理學碩士（生物科技）",
       "",
       ""
      ],
@@ -908,7 +908,7 @@
      ],
      [
       "MSc in Drug Regulatory Affairs and Policy",
-      "",
+      "理學碩士（藥品監管事務及政策）",
       "",
       ""
      ],
@@ -920,13 +920,13 @@
      ],
      [
       "MSc in Mathematics for Educators",
-      "",
+      "理學碩士（教育數學）",
       "",
       ""
      ],
      [
       "MSc in Aeronautical Engineering",
-      "",
+      "理學碩士（航空工程）",
       "",
       ""
      ],
@@ -938,15 +938,15 @@
      ],
      [
       "MSc in Artificial Intelligence",
-      "",
+      "理學碩士（人工智能）",
       "",
       ""
      ],
      [
       "MSc in Big Data Technology",
+      "理學碩士（大數據科技）",
       "",
-      "",
-      ""
+      "HKSG-DS-1"
      ],
      [
       "MSc in Biomolecular Engineering and Health Informatics",
@@ -956,79 +956,79 @@
      ],
      [
       "MSc in Chemical and Energy Engineering",
-      "",
+      "理學碩士（化學工程及能源工程學）",
       "",
       ""
      ],
      [
       "MSc in Civil Infrastructural Engineering and Management",
-      "",
+      "理學碩士（土木基建工程及管理）",
       "",
       ""
      ],
      [
       "MSc in Electronic Engineering",
-      "",
+      "理學碩士（電子工程學）",
       "",
       ""
      ],
      [
       "MSc in Engineering Enterprise Management",
-      "",
+      "理學碩士（工程企業管理）",
       "",
       ""
      ],
      [
       "MSc in Environmental Engineering and Management",
-      "",
+      "理學碩士（環境工程學及管理）",
       "",
       ""
      ],
      [
       "MSc in Financial Technology",
-      "",
+      "理學碩士（金融科技）",
       "",
       ""
      ],
      [
       "MSc in Integrated Circuits",
-      "",
+      "理學碩士（集成電路）",
       "",
       ""
      ],
      [
       "MSc in Information Technology",
-      "",
+      "理學碩士（資訊科技）",
       "",
       ""
      ],
      [
       "MSc in Intelligent Building Technology and Management",
-      "",
+      "理學碩士（智能建築物技術與管理）",
       "",
       ""
      ],
      [
       "MSc in Mechanical Engineering",
-      "",
+      "理學碩士（機械工程學）",
       "",
       ""
      ],
      [
       "MSc in Technology Leadership and Entrepreneurship",
-      "",
+      "理學碩士（科技領導及創業）",
       "",
       ""
      ],
      [
       "MSc in Telecommunications",
-      "",
+      "理學碩士（電信學）",
       "",
       ""
      ],
      [
       "MSc in Accounting",
-      "",
+      "理學碩士（會計學）",
       "",
       ""
      ],
@@ -1040,21 +1040,21 @@
      ],
      [
       "MSc in Economics",
-      "",
+      "理學碩士（經濟學）",
       "",
       ""
      ],
      [
       "MSc in Family Office and Family Business",
-      "",
+      "理學碩士（家族辦公室及家族企業學）",
       "",
       ""
      ],
      [
       "MSc in Finance",
+      "理學碩士（金融學）",
       "",
-      "",
-      ""
+      "HKSG-FIN-3"
      ],
      [
       "MSc in Global Finance (HKUST-NYU Stern)",
@@ -1064,37 +1064,37 @@
      ],
      [
       "MSc in Global Operations",
-      "",
+      "理學碩士（環球運營管理）",
       "",
       ""
      ],
      [
       "MSc in Information and Cyber Security Management",
-      "",
+      "理學碩士（資訊與網路安全管理）",
       "",
       ""
      ],
      [
       "MSc in Information Systems Management",
-      "",
+      "理學碩士（資訊系統管理學）",
       "",
       ""
      ],
      [
       "MSc in Marketing",
-      "",
+      "理學碩士（市場學）",
       "",
       ""
      ],
      [
       "Master of Business Administration (MBA)",
-      "",
+      "工商管理碩士",
       "",
       ""
      ],
      [
       "MA in Chinese Culture",
-      "",
+      "文學碩士（中國文化）",
       "",
       ""
      ],
@@ -1112,37 +1112,37 @@
      ],
      [
       "MA in Social Science",
-      "",
+      "文學碩士（社會科學）",
       "",
       ""
      ],
      [
       "MSc in Global China Studies",
-      "",
+      "理學碩士（環球中國研究）",
       "",
       ""
      ],
      [
       "MSc in Environmental Health and Safety",
-      "",
+      "理學碩士（環境健康及安全）",
       "",
       ""
      ],
      [
       "MSc in Environmental Science and Management",
-      "",
+      "理學碩士（環境科學及管理）",
       "",
       ""
      ],
      [
       "MSc in Global Marine Resources Management",
-      "",
+      "理學碩士（環球海洋資源管理）",
       "",
       ""
      ],
      [
       "Master of Public Management (MPM)",
-      "",
+      "公共管理碩士",
       "",
       ""
      ],
@@ -1154,7 +1154,7 @@
      ],
      [
       "MA in Arts and Machine Creativity",
-      "",
+      "文學碩士（藝術與機器創造力）",
       "",
       ""
      ]
@@ -1315,7 +1315,7 @@
       "Master of Science in Business Analytics",
       "理学硕士（商业分析）",
       "",
-      ""
+      "HKSG-BA-4"
      ],
      [
       "Master of Science in Finance",
@@ -1375,7 +1375,7 @@
       "Master of Computing (General Track)",
       "计算机硕士（通用方向）",
       "",
-      ""
+      "HKSG-CS-4"
      ],
      [
       "Master of Computing (Specialisations)",
@@ -1648,7 +1648,7 @@
       "Master of Science in Artificial Intelligence",
       "人工智能理学硕士",
       "",
-      ""
+      "HKSG-CS-5"
      ],
      [
       "Master of Science in Data Science",
@@ -1678,7 +1678,7 @@
       "Master of Science in Business Analytics",
       "商业分析理学硕士",
       "",
-      ""
+      "HKSG-BA-5"
      ],
      [
       "Master of Science in Finance",
@@ -1987,7 +1987,7 @@
       "Master of Finance (Corporate Finance)",
       "金融學碩士（企業金融）",
       "",
-      ""
+      "HKSG-FIN-4"
      ],
      [
       "Master of Finance (Investment Management)",
@@ -2053,7 +2053,7 @@
       "Master of Science in Business Analytics",
       "",
       "",
-      ""
+      "HKSG-BA-2"
      ],
      [
       "Master of Science in Human Resource Management",
@@ -2398,7 +2398,7 @@
       "MSc Finance",
       "理學碩士(金融學)",
       "",
-      ""
+      "HKSG-FIN-5"
      ],
      [
       "MSc Business Information Systems (Management of Intelligent Systems Stream)",
@@ -2656,7 +2656,7 @@
       "MSc Artificial Intelligence",
       "理學碩士(人工智能)",
       "",
-      ""
+      "HKSG-CS-2"
      ],
      [
       "MSocSc Psychology",
@@ -3007,7 +3007,7 @@
       "Master of Science (MSc) in Finance (FinTech and Financial Analytics)",
       "金融(金融科技及金融分析)理學碩士",
       "",
-      ""
+      "HKSG-FIN-6"
      ],
      [
       "Master of Science (MSc) in Marketing for the Creative Economy",
@@ -3049,7 +3049,7 @@
       "Master of Science (MSc) in AI and Digital Media",
       "人工智能與數碼媒體理學碩士",
       "",
-      ""
+      "HKSG-CS-3"
      ],
      [
       "Master of Science (MSc) in Data Analytics and Artificial Intelligence",
@@ -3172,7 +3172,7 @@
       "Master of Science in Design and Artificial Intelligence for Enterprise",
       "",
       "",
-      ""
+      "HKSG-CS-6"
      ],
      [
       "ZJU-SUTD Dual Masters Programme in AI and Design",
@@ -3214,7 +3214,7 @@
       "Master of Science in Technology and Design (Artificial Intelligence)",
       "",
       "",
-      ""
+      "HKSG-CS-7"
      ],
      [
       "Master of Science in Technology and Design (Cybersecurity)",
@@ -3385,7 +3385,7 @@
       "MSc in Applied Finance (MAF)",
       "",
       "",
-      ""
+      "HKSG-FIN-9"
      ],
      [
       "MSc in Quantitative Finance (MQF)",
@@ -3433,7 +3433,7 @@
       "Master of IT in Business (MITB)",
       "",
       "",
-      ""
+      "HKSG-DS-3"
      ],
      [
       "Juris Doctor (JD)",
@@ -3712,7 +3712,7 @@
       "Master of Science in Finance",
       "",
       "",
-      ""
+      "HKSG-FIN-7"
      ],
      [
       "Master of Science in Human Resource and Organisational Management",
@@ -3796,7 +3796,7 @@
       "Master of Science in Artificial Intelligence and Business Analytics",
       "",
       "",
-      ""
+      "HKSG-BA-3"
      ],
      [
       "Master of Science in Data Science",
@@ -4225,7 +4225,7 @@
       "Master of Arts in Teaching English to Speakers of Other Languages",
       "",
       "",
-      ""
+      "HKSG-EDU-1"
      ],
      [
       "Master of Arts in Visual Arts Education and Creative Practice",
@@ -4261,7 +4261,7 @@
       "Master of Science in Artificial Intelligence and Educational Technology",
       "",
       "",
-      ""
+      "HKSG-EDU-2"
      ],
      [
       "Master of Science in Artificial Intelligence for Executive Professionals",
@@ -4462,7 +4462,7 @@
       "Master of Business Administration",
       "",
       "",
-      ""
+      "HKSG-MGT-1"
      ],
      [
       "Master of Business Administration (in Chinese)",
@@ -4474,7 +4474,7 @@
       "Master of Corporate Governance and Compliance",
       "",
       "",
-      ""
+      "HKSG-MGT-2"
      ],
      [
       "Master of Professional Management in Global Business and Marketing",
@@ -4699,7 +4699,7 @@
       "Master of Science in Marketing and Consumer Psychology",
       "市場學及消費者心理學理學碩士",
       "",
-      ""
+      "HKSG-MGT-3"
      ],
      [
       "Master of Social Sciences in Smart Cultural Tourism",
@@ -4711,7 +4711,7 @@
       "Master of Science in Financial Technology Management",
       "",
       "",
-      ""
+      "HKSG-FIN-8"
      ],
      [
       "Master of Science in Game Development and Management",
@@ -4852,7 +4852,7 @@
       "Master of Science in Data Science and Artificial Intelligence",
       "",
       "",
-      ""
+      "HKSG-DS-2"
      ],
      [
       "Master of Science in Digital Innovation and Technology Management",
@@ -4864,7 +4864,7 @@
       "Master of Science in Global Supply Chain Management",
       "",
       "",
-      ""
+      "HKSG-MGT-4"
      ],
      [
       "Master of Science in Insurance",
@@ -4987,7 +4987,7 @@
       "Master of Health Sciences",
       "",
       "",
-      ""
+      "HKSG-MED-1"
      ],
      [
       "Master of Science in Civil Engineering",
@@ -4999,7 +4999,7 @@
       "Master of Science in Electrical and Electronic Engineering",
       "",
       "",
-      ""
+      "HKSG-EE-1"
      ],
      [
       "Master of Science in Mechanical Engineering",
@@ -5068,7 +5068,7 @@
       "Master of Artificial Intelligence for Business",
       "",
       "",
-      ""
+      "HKSG-BA-6"
      ],
      [
       "Master of Digital Marketing",
@@ -5110,7 +5110,7 @@
       "Master of Science in Data Analytics and Artificial Intelligence",
       "数据分析与人工智能硕士",
       "",
-      ""
+      "HKSG-DS-4"
      ],
      [
       "Master of Science in Financial Technology",

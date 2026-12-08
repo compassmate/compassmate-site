@@ -45,7 +45,8 @@
   "jpGradAllPrograms": 1018,
   "hksgSchools": 17,
   "hksgUndergradCourses": 688,
-  "hksgGradAllPrograms": 815
+  "hksgGradAllPrograms": 815,
+  "hksgGradFeatured": 34
  },
  "deadlines": {
   "file": "deadlines.json",
