@@ -31203,5 +31203,2573 @@
   "total": 50,
   "noteCn": "以官网 Handbook 课程目录全量枚举 Master 与博士层级课程，共 50 项：授课型硕士为主，研究型标 research（含 Master of Research、Doctor of Education、PhD 各形态）。Graduate Certificate / Graduate Diploma 等非硕士学位层级的研究生证书/文凭课程未计入（其名单在 Handbook 同页，属衔接层级）；同一课程重复条目（如 Master of Medical Ultrasound 两代码、MBA (International) 重复出现）已去重、只记一次。课程不按校区/学期拆分。中文名官网未公布，name_cn 留空、未自译。",
   "noteEn": "Master and doctoral courses enumerated in full from the official CQU Handbook catalogue: coursework master's predominate, with research degrees marked as research (Master of Research and the PhD forms). Graduate certificates and graduate diplomas are excluded as non-degree postgraduate levels. Duplicate entries (e.g. two codes for the Master of Medical Ultrasound, repeated MBA (International)) have been removed and counted once. Chinese names: CQU publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "jcu": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Master of Philosophy (Agriculture, Environmental and Related Studies)",
+      "哲学硕士（研究型，农业、环境及相关研究）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Architecture and Building)",
+      "哲学硕士（研究型，建筑学）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Creative Arts)",
+      "哲学硕士（研究型，创意艺术）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Education)",
+      "哲学硕士（研究型，教育）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Engineering and Related Technologies)",
+      "哲学硕士（研究型，工程及相关技术）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Health)",
+      "哲学硕士（研究型，健康）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Indigenous)",
+      "哲学硕士（研究型，原住民研究）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Information Technology)",
+      "哲学硕士（研究型，信息技术）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Management and Commerce)",
+      "哲学硕士（研究型，管理与商贸）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Medical, Molecular and Veterinary Sciences)",
+      "哲学硕士（研究型，医学、分子与兽医学）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Natural and Physical Sciences)",
+      "哲学硕士（研究型，自然与物理科学）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Society and Culture)",
+      "哲学硕士（研究型，社会与文化）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Agriculture, Environmental and Related Studies)",
+      "博士（PhD，研究型，农业、环境及相关研究）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Architecture and Building)",
+      "博士（PhD，研究型，建筑学）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Creative Arts)",
+      "博士（PhD，研究型，创意艺术）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Education)",
+      "博士（PhD，研究型，教育）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Engineering and Related Technologies)",
+      "博士（PhD，研究型，工程及相关技术）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Health)",
+      "博士（PhD，研究型，健康）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Indigenous)",
+      "博士（PhD，研究型，原住民研究）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Information Technology)",
+      "博士（PhD，研究型，信息技术）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Management and Commerce)",
+      "博士（PhD，研究型，管理与商贸）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Medical, Molecular and Veterinary Sciences)",
+      "博士（PhD，研究型，医学、分子与兽医学）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Natural and Physical Sciences)",
+      "博士（PhD，研究型，自然与物理科学）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Society and Culture)",
+      "博士（PhD，研究型，社会与文化）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Education [Research]",
+      "教育博士（研究型）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Health Professional Education [Research]",
+      "卫生专业教育博士（研究型）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Tropical Environmental Management [Research]",
+      "热带环境管理博士（研究型）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Laws (Research)",
+      "法学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Medical Education (Research)",
+      "医学教育博士（研究型）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Public Health (Research)",
+      "公共卫生博士（研究型）",
+      "Doctoral (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Business Administration",
+      "工商管理硕士（MBA）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration [2-year]",
+      "工商管理硕士（两年制 MBA）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration Global",
+      "全球工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration - Master of Conflict Management and Resolution",
+      "工商管理硕士-冲突管理与调解硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Clinical Exercise Physiology",
+      "临床运动生理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Conflict Management and Resolution",
+      "冲突管理与调解硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Data Science",
+      "数据科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Data Science (Professional)",
+      "数据科学硕士（职业型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education - Master of Business Administration",
+      "教育硕士-工商管理硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Management",
+      "工程管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering (Professional)",
+      "工程硕士（职业型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Global Development",
+      "全球发展硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Governance and Leadership",
+      "治理与领导力硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Guidance and Counselling",
+      "指导与咨询硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Health Professional Education",
+      "卫生专业教育硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology",
+      "信息技术硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology - Master of Business Administration",
+      "信息技术硕士-工商管理硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of International Tourism and Hospitality Management",
+      "国际旅游与酒店管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of International Tourism and Hospitality Management - Master of Business Administration",
+      "国际旅游与酒店管理硕士-工商管理硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Lifestyle Medicine",
+      "生活方式医学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Marine Biology",
+      "海洋生物学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Medical Science",
+      "医学科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Nursing",
+      "护理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Pharmaceutical Public Health",
+      "药物公共卫生硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting",
+      "专业会计硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting - Master of Business Administration",
+      "专业会计硕士-工商管理硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Psychology",
+      "专业心理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Psychological Science",
+      "心理科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Psychology (Clinical)",
+      "心理学硕士（临床）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Health",
+      "公共卫生硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Health - Master of Business Administration",
+      "公共卫生硕士-工商管理硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Health - Master of Global Development",
+      "公共卫生硕士-全球发展硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Health and Tropical Medicine",
+      "公共卫生与热带医学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Rehabilitation",
+      "康复学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Rural Generalist Practice",
+      "乡村全科实践硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Science",
+      "理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Science (Professional)",
+      "理学硕士（职业型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social Work (Professional Qualifying)",
+      "社会工作硕士（职业资格型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching and Learning (Primary)",
+      "教学与学习硕士（小学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching and Learning (Secondary)",
+      "教学与学习硕士（中学）",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 71,
+  "noteCn": "以官网 Course and Subject Handbook 2024 研究生课程页为枚举源：授课型硕士41条（Master of Nursing 的 [Double Major Option] 变体未单列、计入 Master of Nursing 一条）、研究型30条（MPhil 与 PhD 按学科领域逐项列出，另含 Doctor of Education、Doctor of Public Health 等研究型博士与 Master of Laws (Research)），共71条；未收 Graduate Certificate/Graduate Diploma 短课程，故标 official-verifiable-subset。官网无官方中文名，中文名为按澳洲存量口径直译。 / Enumerated from the Handbook 2024 postgraduate list: 41 taught master's entries and 30 research entries (field-based MPhil/PhD plus research doctorates); graduate certificates/diplomas are not enumerated. Chinese names are literal translations; JCU publishes no official Chinese names.",
+  "noteEn": "Graduate courses enumerated from the official Handbook graduate lists: 71 entries — 41 coursework and 30 research, with MPhil/PhD places listed individually across 12 discipline fields (the same per-field granularity as the Bond research entries in the first Australian batch). Graduate certificates and diplomas are recorded as listed in the source; short and exit-only courses are excluded. Chinese names: JCU publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "murdoch": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Doctor of Philosophy",
+      "哲学博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy",
+      "哲学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Laws by Research",
+      "研究型法学硕士",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Education (Research)",
+      "教育硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Exercise Science (Research)",
+      "运动科学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Research Masters with Training",
+      "研究型硕士（培训型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Accelerated Research Masters with Training",
+      "加速研究型硕士（培训型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Education",
+      "教育博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Information Technology",
+      "信息技术博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Psychology in Clinical Psychology",
+      "临床心理学博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Veterinary Medical Science",
+      "兽医医学科学博士",
+      "Doctoral (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Applied Psychology in Clinical Psychology",
+      "应用心理学硕士（临床心理学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Development Studies",
+      "发展研究硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Environmental Science",
+      "环境科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Community Development",
+      "社区发展硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Sustainable Development",
+      "可持续发展硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology",
+      "信息技术硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Veterinary Clinical Studies",
+      "兽医临床研究硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Applied Psychology (Professional)",
+      "应用心理学硕士（职业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Biosecurity",
+      "生物安全硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Forensic Science (Professional Practice)",
+      "法医学硕士（职业实践）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Renewable and Sustainable Energy",
+      "可再生与可持续能源硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Communication",
+      "传播学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Forensic Science (Professional Practice and Research)",
+      "法医学硕士（职业实践与研究）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Science in Information Technology",
+      "理学硕士（信息技术）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration / Master of Health Care Management",
+      "工商管理硕士/医疗保健管理硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Creative Arts Therapies",
+      "创意艺术治疗硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Food Security",
+      "粮食安全硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Criminology",
+      "犯罪学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Practice",
+      "工程实践硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Health Care Management (Specialisation)",
+      "医疗保健管理硕士（专科方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Food Science (Industry Practice)",
+      "食品科学硕士（行业实践）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Food Science (Industry Practice and Innovation)",
+      "食品科学硕士（行业实践与创新）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Infectious Disease Surveillance and Control (Advanced Practice)",
+      "传染病监测与控制硕士（高级实践）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Infectious Disease Surveillance and Control (Advanced Practice and Innovation)",
+      "传染病监测与控制硕士（高级实践与创新）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Psychology",
+      "职业心理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Policy",
+      "公共政策硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Counselling",
+      "咨询硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Communication",
+      "职业传播硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration (Global)",
+      "全球工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting (Advanced)",
+      "职业会计硕士（高级）",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 43,
+  "noteCn": "名单口径（中英双语）：授课型硕士以官网《2027 International Fees》学费表M类课程为枚举主干，另补入该表未列国际费、但官网设有独立课程页的Master of Business Administration、Master of Business Administration (Global)与Master of Professional Accounting (Advanced)；研究型学位以官网课程检索（Research类）可核实者为条目。官网无官方中文名，中文名为按存量口径直译。未收类别：Graduate Certificate（C类）与Graduate Diploma（G类）课程未逐一收录；研究型硕士按学科细分者（如Master of Anthropology and Sociology (Research)等）未逐一枚举；学费表中Master of Education出现两个课程代码（M1313与M1367，总费不同），名单只计一条。Taught master's entries follow the M-code courses in Murdoch's official 2027 International Fees schedule plus three coursework masters verified on individual official course pages; research degrees are those verifiable in Murdoch's official course search. Graduate certificates and diplomas are not enumerated.",
+  "noteEn": "Graduate courses enumerated from the official 2027 International Fees schedule: 43 entries — 32 coursework and 11 research; the two Master of Education course codes are merged into one entry. Graduate certificates and diplomas are not enumerated individually. Chinese names: Murdoch publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "cdu": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Doctor of Philosophy",
+      "哲学博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master by Research",
+      "研究型硕士",
+      "Master's (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Certificate",
+    "gCn": "研究生证书",
+    "gEn": "Graduate Certificate",
+    "items": [
+     [
+      "Graduate Certificate of Arts",
+      "文学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Business",
+      "商学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Infectious Disease Prevention and Control",
+      "传染病防控研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Research Methods",
+      "研究方法研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Specialist Education",
+      "专科教育研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of University Learning and Teaching",
+      "大学学习与教学研究生证书",
+      "Graduate Certificate",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Diploma",
+    "gCn": "研究生文凭",
+    "gEn": "Graduate Diploma",
+    "items": [
+     [
+      "Graduate Diploma of Emergency and Disaster Management",
+      "应急与灾害管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Health Research",
+      "健康研究研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Indigenous Policy Development",
+      "原住民政策发展研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Linguistic Studies",
+      "语言学研究研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Public Health",
+      "公共卫生研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Specialist Education",
+      "专科教育研究生文凭",
+      "Graduate Diploma",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Applied Linguistics",
+      "应用语言学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Applied Spatial Science",
+      "应用空间科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Architecture",
+      "建筑学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Arts",
+      "文学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration (Professional Practice)",
+      "工商管理硕士（专业实践）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Clinical Audiology",
+      "临床听力学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Data Science",
+      "数据科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Dietetics",
+      "营养学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Emergency and Disaster Management",
+      "应急与灾害管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering",
+      "工程硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering (3 years)",
+      "工程硕士（三年制）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Environmental Management",
+      "环境管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Health Research",
+      "健康研究硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology (Artificial Intelligence)",
+      "信息技术硕士（人工智能）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology (Cyber Security)",
+      "信息技术硕士（网络安全）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology (Information Systems)",
+      "信息技术硕士（信息系统）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology (Software Engineering)",
+      "信息技术硕士（软件工程）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Medical Laboratory Science",
+      "医学检验科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Nursing Practice (Pre-registration)",
+      "护理实践硕士（注册前）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Occupational Therapy",
+      "职业治疗硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Doctor of Pharmacy",
+      "药学博士（授课型专业博士）",
+      "Doctoral (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting",
+      "专业会计硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting (Professional Practice)",
+      "专业会计硕士（专业实践）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Project Management",
+      "项目管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Health",
+      "公共卫生硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Health/Master of Health Research",
+      "公共卫生硕士/健康研究硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Policy",
+      "公共政策硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social Work (Qualifying)",
+      "社会工作硕士（资格型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Speech Pathology",
+      "言语病理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching Birth to Five Years",
+      "教学硕士（出生至五岁）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching Early Childhood",
+      "教学硕士（幼儿教育）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching Primary",
+      "教学硕士（小学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching Secondary",
+      "教学硕士（中学）",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 49,
+  "noteCn": "名单据同一官网2026国际学费表Postgraduate Courses与Research – Postgraduate Courses两节全量枚举：研究生证书6、研究生文凭6、授课型硕士及专业博士34+Doctor of Pharmacy 1、研究型2（Doctor of Philosophy与Master by Research；表中High Cost/Low Cost与IAS分档为同一学位的不同费率、已去重各计一条），共49条（授课型47、研究型2）。未收：Pathway/Alternative Exit研究生条目（如Graduate Certificate of Public Health退出课程）、VET研究生类与仅本地生课程，故标official-verifiable-subset。Doctor of Pharmacy虽名为Doctor，实为授课型专业博士课程（3年课程2年交付），按taught计。官网无官方中文名，中文名为按澳洲存量口径直译。",
+  "noteEn": "Graduate courses enumerated from the official Higher Education International 2026 Tuition Fee schedule (Version 9.0): 49 entries — 47 coursework (including graduate certificates and diplomas as listed) and 2 research. Excluded: VET/TAFE courses, pathway language courses, alternative-exit awards and domestic-only courses. Chinese names: CDU publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "unisq": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Master of Research",
+      "研究硕士",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy",
+      "哲学博士",
+      "Doctoral (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Certificate",
+    "gCn": "研究生证书",
+    "gEn": "Graduate Certificate",
+    "items": [
+     [
+      "Graduate Certificate of Aviation",
+      "航空研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Business",
+      "商学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Business Administration",
+      "工商管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Workforce Diversity and Inclusion",
+      "劳动力多元与包容研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Editing and Publishing",
+      "编辑与出版研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Professional Communication",
+      "专业传播研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Public Relations",
+      "公共关系研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Early Childhood Education and Care",
+      "幼儿教育与保育研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Education (Special Education)",
+      "教育研究生证书（特殊教育）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Education",
+      "教育研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Education (Guidance and Counselling)",
+      "教育研究生证书（指导与咨询）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Education (TESOL)",
+      "教育研究生证书（对外英语教学）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Engineering Practice",
+      "工程实践研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Professional Engineering",
+      "专业工程研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Spatial Science Technology",
+      "空间科学技术研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Science",
+      "理学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Agricultural Futures",
+      "农业未来研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Science for Primary/Middle School Teaching",
+      "小学／初中教学理学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Counselling",
+      "咨询研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of First Nations Culturally Safe Health Leadership",
+      "原住民文化安全健康领导力研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Nursing",
+      "护理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Public Health",
+      "公共卫生研究生证书",
+      "Graduate Certificate",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Diploma",
+    "gCn": "研究生文凭",
+    "gEn": "Graduate Diploma",
+    "items": [
+     [
+      "Graduate Diploma of Aviation",
+      "航空研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Business",
+      "商学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Business Administration",
+      "工商管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Editing and Publishing",
+      "编辑与出版研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Public Relations",
+      "公共关系研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Early Childhood Education and Care",
+      "幼儿教育与保育研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Education",
+      "教育研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Professional Engineering",
+      "专业工程研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Spatial Science Technology",
+      "空间科学技术研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Information Technology",
+      "信息技术研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Science",
+      "理学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Counselling",
+      "咨询研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Midwifery",
+      "助产研究生文凭",
+      "Graduate Diploma",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Aviation",
+      "航空硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business",
+      "商学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Editing and Publishing",
+      "编辑与出版硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Learning and Teaching (Early Years)",
+      "学习与教学硕士（幼儿）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Learning and Teaching (Primary)",
+      "学习与教学硕士（小学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Learning and Teaching (Secondary)",
+      "学习与教学硕士（中学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Advanced Engineering",
+      "高级工程硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Practice",
+      "工程实践硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Engineering",
+      "专业工程硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Spatial Science Technology",
+      "空间科学技术硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology",
+      "信息技术硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Cyber Security",
+      "网络安全硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Data Science",
+      "数据科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Systems",
+      "信息系统硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Science",
+      "理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Juris Doctor",
+      "法律博士（授课型）",
+      "Juris Doctor",
+      ""
+     ],
+     [
+      "Master of Laws",
+      "法学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Clinical Psychology",
+      "临床心理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Clinical Psychology - Advanced Entry",
+      "临床心理学硕士（高级入学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Counselling",
+      "咨询硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Psychology",
+      "专业心理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social Work (Qualifying)",
+      "社会工作硕士（资格型）",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 61,
+  "noteCn": "枚举来源同本科：Handbook Program search的研究生（taught）与研究型分区，健康类授课项目以官网Health学位页核实补充；研究型Master of Research与Doctor of Philosophy在各学科下重复列示，去重后各计1条。未全量收录：健康学科部分项目、双学位/组合变体、已停招项目与短期课程未计入。官网无官方中文名，中文名为按澳洲存量口径直译。",
+  "noteEn": "Graduate programs enumerated from the UniSQ Handbook program search, deduplicated across disciplines, with health programs cross-checked against the official Health degrees page: 61 entries — 59 coursework and 2 research. Short, non-award and pathway programs are excluded. Chinese names: UniSQ publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "charles-sturt": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Doctor of Business Administration",
+      "工商管理博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Arts and Education)",
+      "哲学博士（艺术与教育）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Arts and Education - by Prior Publication)",
+      "哲学博士（艺术与教育，既往发表成果型）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Business, Justice and Behavioural Sciences - Lab Based)",
+      "哲学博士（商业、司法与行为科学，实验室型）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Business, Justice and Behavioural Sciences - Non Lab Based)",
+      "哲学博士（商业、司法与行为科学，非实验室型）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Science - Lab Based)",
+      "哲学博士（科学，实验室型）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Science - Non Lab Based)",
+      "哲学博士（科学，非实验室型）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Public Safety",
+      "公共安全博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Social Work",
+      "社会工作博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Islamic Studies (Research)",
+      "伊斯兰研究硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Arts and Education)",
+      "哲学硕士（艺术与教育）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Lab Based)",
+      "哲学硕士（实验室型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy (Non Lab Based)",
+      "哲学硕士（非实验室型）",
+      "Master's (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Certificate",
+    "gCn": "研究生证书",
+    "gEn": "Graduate Certificate",
+    "items": [
+     [
+      "Graduate Certificate in Ageing and Health",
+      "老龄与健康研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Agricultural Business Management",
+      "农业企业管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Agriculture",
+      "农业研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Applied Artificial Intelligence",
+      "应用人工智能研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Applied Business",
+      "应用商务研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Applied Data Science",
+      "应用数据科学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Audio Visual Archiving",
+      "视听档案研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Business Administration",
+      "工商管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Business Administration (Computing)",
+      "工商管理研究生证书（计算）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Business Data Analytics",
+      "商业数据分析研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Classical Arabic",
+      "古典阿拉伯语研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Cloud Computing and Virtualisation",
+      "云计算与虚拟化研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Communication",
+      "传播学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Computing (Career Transition)",
+      "计算研究生证书（职业转型）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Critical Care Paramedicine",
+      "重症急救医学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Customs Administration",
+      "海关管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Cyber Security",
+      "网络安全研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Data Management",
+      "数据管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Education",
+      "教育研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Environmental Management",
+      "环境管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Financial Crime",
+      "金融犯罪研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Geostatistics and Spatial Modelling",
+      "地质统计与空间建模研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in GIS and Remote Sensing",
+      "地理信息系统与遥感研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Human Resource Management",
+      "人力资源管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Human Services",
+      "人类服务研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Inclusive Education",
+      "融合教育研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Information Studies",
+      "信息研究研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Information Technology",
+      "信息技术研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Intelligence Analysis",
+      "情报分析研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Intersectionality, Diversity and Inclusion",
+      "交叉性、多元与包容研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Islamic Psychology",
+      "伊斯兰心理学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Islamic Studies",
+      "伊斯兰研究研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Leadership and Management (Policing and Security)",
+      "领导力与管理研究生证书（警务与安全）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Leadership in Human Services",
+      "人类服务领导力研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Mathematics",
+      "数学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Networking and Systems Administration",
+      "网络与系统管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Nursing (Aged Care)",
+      "护理研究生证书（老年护理）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Nursing (Clinical Education)",
+      "护理研究生证书（临床教育）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Nursing (Leadership and Management)",
+      "护理研究生证书（领导力与管理）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Nursing (Rural and Remote Nursing)",
+      "护理研究生证书（乡村与偏远地区护理）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Organisational Change",
+      "组织变革研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Organisational Coaching and Leadership",
+      "组织教练与领导力研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Ornithology",
+      "鸟类学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Professional Accounting",
+      "专业会计研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Project Management",
+      "项目管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Research",
+      "研究研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Social and Organisational Leadership",
+      "社会与组织领导力研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Sustainable Agriculture",
+      "可持续农业研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Terrorism and Security Studies",
+      "恐怖主义与安全研究研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Theological Studies",
+      "神学研究研究生证书",
+      "Graduate Certificate",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Diploma",
+    "gCn": "研究生文凭",
+    "gEn": "Graduate Diploma",
+    "items": [
+     [
+      "Graduate Diploma of Accounting",
+      "会计研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Adult Language, Literacy and Numeracy",
+      "成人语言、读写与算术研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Applied Business",
+      "应用商务研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Business Data Analytics",
+      "商业数据分析研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Classical Arabic",
+      "古典阿拉伯语研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Critical Care Paramedicine",
+      "重症急救医学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Customs Administration",
+      "海关管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Financial Crime",
+      "金融犯罪研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Intelligence Analysis",
+      "情报分析研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Investigations",
+      "调查学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Islamic Studies",
+      "伊斯兰研究研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Leadership and Management (Policing and Security)",
+      "领导力与管理研究生文凭（警务与安全）",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Mathematics",
+      "数学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Organisational Coaching and Leadership",
+      "组织教练与领导力研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Professional Accounting (Professional Practice)",
+      "专业会计研究生文凭（专业实践）",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Professional Information Technology",
+      "专业信息技术研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Project Management",
+      "项目管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Project Management and Leadership",
+      "项目管理与领导力研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Psychology",
+      "心理学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Terrorism and Security Studies",
+      "恐怖主义与安全研究研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Theological Studies",
+      "神学研究研究生文凭",
+      "Graduate Diploma",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Advanced Social Work Practice",
+      "高级社会工作实践硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Ageing and Health",
+      "老龄与健康硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Agricultural Science (with specialisations)",
+      "农业科学硕士（含专业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Agriculture (with specialisations)",
+      "农业硕士（含专业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Applied Business (with specialisations)",
+      "应用商务硕士（含专业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Arts (Theological Studies)",
+      "文学硕士（神学研究）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration (Computing) (with specialisations)",
+      "工商管理硕士（计算）（含专业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration (with specialisations)",
+      "工商管理硕士（含专业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Data Analytics",
+      "商业数据分析硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Classical Arabic",
+      "古典阿拉伯语硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Cloud Computing and Virtualisation",
+      "云计算与虚拟化硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Communication (with specialisations)",
+      "传播学硕士（含专业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Critical Care Paramedicine",
+      "重症急救医学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Customs Administration",
+      "海关管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Cyber Security",
+      "网络安全硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Emergency Management",
+      "应急管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Environmental Management",
+      "环境管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Ethics and Legal Studies",
+      "伦理与法律研究硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Financial Crime",
+      "金融犯罪硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Health Management and Leadership",
+      "健康管理与领导力硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Human Resource Management",
+      "人力资源管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Inclusive Education",
+      "融合教育硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Studies (with specialisations)",
+      "信息研究硕士（含专业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Intelligence Analysis",
+      "情报分析硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Investigations",
+      "调查学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Islamic Studies",
+      "伊斯兰研究硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Leadership and Management (Policing and Security)",
+      "领导力与管理硕士（警务与安全）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Leadership in Human Services",
+      "人类服务领导力硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Ministry",
+      "牧会硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Networking and Systems Administration",
+      "网络与系统管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting",
+      "专业会计硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting (Professional Practice)",
+      "专业会计硕士（专业实践）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Information Technology (with specialisations)",
+      "专业信息技术硕士（含专业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Project Management",
+      "项目管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Project Management and Leadership (Professional Practice)",
+      "项目管理与领导力硕士（专业实践）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Psychological Practice",
+      "心理实践硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social and Organisational Leadership (with specialisations)",
+      "社会与组织领导力硕士（含专业方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social Work (Professional Qualifying)",
+      "社会工作硕士（专业资格型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching (Primary)",
+      "教学硕士（小学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching (Secondary)",
+      "教学硕士（中学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Terrorism and Security Studies",
+      "恐怖主义与安全研究硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Theology",
+      "神学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Postgraduate Diploma of Psychology",
+      "心理学研究生文凭",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 128,
+  "noteCn": "枚举来源同本科：官网2026国际生学费表校内与在线两张价目表合并去重，收录研究生证书、研究生文凭、授课型硕士、研究型硕士与博士。官网无官方中文名，中文名为按澳洲存量口径直译。type口径：PhD、MPhil、专业博士（DBA、公共安全博士、社会工作博士）及明确标注(Research)的硕士为research，其余为taught。未收类别：价目表未列的少数仅限特定合作方/特定人群课程、单科目与非学位课程；同名课程的校内（Professional Practice）与在线版本按价目表分别列名时分别收录（如专业会计硕士两条）。",
+  "noteEn": "Graduate courses enumerated from the official 2026 international course-fee schedules (on-campus and online tables merged and deduplicated): 128 entries — 115 coursework (including graduate certificates and diplomas as listed) and 13 research, with PhD directions and the DBA listed individually. Chinese names: Charles Sturt publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "une-au": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Doctor of Education",
+      "教育博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy",
+      "哲学博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Clinical Psychology)",
+      "哲学博士（临床心理学）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Education (Research)",
+      "研究型教育学硕士",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Environmental Science (Research)",
+      "研究型环境科学硕士",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Laws (Research)",
+      "研究型法学硕士",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy",
+      "哲学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Rural Science",
+      "农村科学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Science",
+      "理学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Applied Linguistics",
+      "应用语言学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Applied Theatre Studies",
+      "应用戏剧研究硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Arts",
+      "文学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Artificial Intelligence",
+      "人工智能硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration (Data and Cyber Management)",
+      "工商管理硕士（数据与网络管理）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration (International)",
+      "工商管理硕士（国际方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Commerce",
+      "商学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Computer Science",
+      "计算机科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Counselling",
+      "咨询硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Cybersecurity",
+      "网络安全硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Data Science",
+      "数据科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Disability Practice",
+      "残障实践硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Economic and Regional Development",
+      "经济与区域发展硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Economics",
+      "经济学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Environmental Science and Management",
+      "环境科学与管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Health Management",
+      "健康管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Health Management (International)",
+      "健康管理硕士（国际方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of History",
+      "历史学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology",
+      "信息技术硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology (Business)",
+      "信息技术硕士（商务方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Laws",
+      "法学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Mental Health Practice",
+      "心理健康实践硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Neuroscience",
+      "神经科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Nursing",
+      "护理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Nursing Practice (Preregistration)",
+      "护理实践硕士（注册前）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Planning and Management of Natural Hazards",
+      "自然灾害规划与管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting",
+      "职业会计硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Psychology",
+      "职业心理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Psychology (Clinical)",
+      "心理学硕士（临床）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Health (One Health)",
+      "公共卫生硕士（同一健康）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Science in Agriculture",
+      "农业理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Scientific Studies",
+      "科学研究硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social Work (Professional Qualifying)",
+      "社会工作硕士（职业资格方向）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Strategic Organisational Development and Human Resource Management",
+      "战略组织发展与人力资源管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching (Primary)",
+      "教学硕士（小学教育）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching (Secondary)",
+      "教学硕士（中学教育）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Urban and Regional Planning",
+      "城市与区域规划硕士",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 48,
+  "noteCn": "名单口径：以UNE官方Course and Unit Catalogue的Postgraduate与Postgraduate Research两节可逐一核实的硕士与博士学位为条目，并补入官网2027课程费表/课程页可核实的新设硕士（如Master of Artificial Intelligence、Master of Cybersecurity、Master of Public Health (One Health)、Master of Nursing Practice现名带(Preregistration)后缀）。未逐一收录Graduate Certificate/Diploma（数量多、属短课程口径），故标official-verifiable-subset。授课型标taught，研究型（含目录Postgraduate Research节所列学位及Doctor of Education、Doctor of Philosophy）标research。官网无官方中文名，中文名为按澳洲存量口径直译。",
+  "noteEn": "Graduate courses enumerated from the official Course and Unit Catalogue and course pages: 48 entries — 39 coursework and 9 research. Graduate certificates and diplomas are not exhaustively enumerated. Chinese names: UNE publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
  }
 }

@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:une-au-grad-Trimester 1, 2027 直申申请截止（多数课程通用，课程页口径）-2027-02-12@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:新英格兰大学 Trimester 1\, 2027 直申申请截止（多数课程通用，课程页口径）截止
+DESCRIPTION:Trimester 1\, 2027 入学 · Trimester 1 开学日 2027-02-22；不同申请通道与课程截止可能不同
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:新英格兰大学 Trimester 1\, 2027 直申申请截止（多数课程通用，课程页口径）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:une-au-grad-Trimester 2, 2027 直申申请截止（多数课程通用，课程页口径）-2027-06-11@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:新英格兰大学 Trimester 2\, 2027 直申申请截止（多数课程通用，课程页口径）截止
+DESCRIPTION:Trimester 2\, 2027 入学 · Trimester 2 开学日 2027-06-21；不同申请通道与课程截止可能不同
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:新英格兰大学 Trimester 2\, 2027 直申申请截止（多数课程通用，课程页口径）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:une-au-grad-Trimester 3, 2027 直申申请截止（多数课程通用，课程页口径）-2027-10-08@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:新英格兰大学 Trimester 3\, 2027 直申申请截止（多数课程通用，课程页口径）截止
+DESCRIPTION:Trimester 3\, 2027 入学 · Trimester 3 开学日 2027-10-18；不同申请通道与课程截止可能不同；仅少数课程在 Trimester 3 招收新生
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:新英格兰大学 Trimester 3\, 2027 直申申请截止（多数课程通用，课程页口径）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

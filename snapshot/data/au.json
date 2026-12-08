@@ -876,6 +876,242 @@
     "https://www.cqu.edu.au"
    ],
    "checked_at": "2026-12-08"
+  },
+  "jcu": {
+   "slug": "jcu",
+   "name_en": "James Cook University",
+   "name_cn": "詹姆斯库克大学",
+   "city": "汤斯维尔 · 昆士兰州",
+   "state": "qld",
+   "tier": "other",
+   "intro_cn": "詹姆斯库克大学 1970 年建校，是昆士兰州第二古老的大学，主校区在汤斯维尔，另有凯恩斯校区。毗邻大堡礁与湿热带雨林，以海洋科学、热带生态、热带医学与兽医见长，多种教学期并行、入学安排灵活。",
+   "intro_en": "Queensland's second-oldest university (est. 1970), based in Townsville with a Cairns campus, next to the Great Barrier Reef. Known for marine science, tropical ecology, tropical medicine and veterinary science.",
+   "majors_cn": "学校不发布校内「强势专业排名」。传统强项集中在海洋科学与海洋生物、热带生态与环境、热带医学与公共卫生、兽医、地质与地球科学；课程按学期、三学期制与 Study Period 多种教学期运行，各课程门槛与费用逐课程页公布。",
+   "majors_en": "JCU publishes no internal ranking of 'strongest majors'. Its traditional strengths are marine science and marine biology, tropical ecology and the environment, tropical medicine and public health, veterinary science, and geology and earth science; requirements and fees are published per course page.",
+   "admissions_cn": "录取率：未公布（澳洲无统一录取率口径，詹姆斯库克大学官网未发布录取率）。须完成相当于澳大利亚12年级的受认可中学学历并达到所选课程的门槛，另须满足课程先修科目要求（如多数课程要求 English (Units 3/4, C)，工程、医学等另有数学与化学等要求）。《2026 International Guide》按国家/学历与课程组别（商法、科学与海洋、工程、教育、兽医、医学牙科等）公布指示性最低门槛，注明为 indicative minimum thresholds，录取还须结合课程特殊要求评估；IB、A-Level 等国际学历均在该表之列。高考直录：官网未公布中国高考（Gaokao）直录分数/百分比线。《2026 International Guide》的国家学历表中，中国申请者对应的是 Senior Secondary School Graduation Certificate（高中毕业证书），其成绩按高中三年级（Year 12）成绩的平均分（grade average）计算，再按课程组别套用指示性最低门槛；该表未单列高考，也未给出百分比或原始分/满分口径的高考切线。故本节只记录『无官网高考线、以高中毕业证书高三平均分评估』，不填任何高考数字。",
+   "admissions_en": "Admission rate: not published (Australia has no unified admission-rate basis, and JCU does not publish one). Undergraduate entry requires a recognised secondary qualification equivalent to Australian Year 12, meeting the threshold for the chosen course plus any prerequisite subjects (many courses require English Units 3/4 at C level; engineering and medicine add mathematics, chemistry and similar). The 2026 International Guide publishes indicative minimum thresholds by country/qualification and course group (business and law, science and marine, engineering, education, veterinary, medicine and dentistry), and IB and A-Level qualifications are in that table. Gaokao: JCU publishes no Gaokao direct-entry cut-off. In the Guide's country table, Chinese applicants are assessed on the Senior Secondary School Graduation Certificate, using the Year 12 (Gao San) grade average against the course-group thresholds; no Gaokao percentage or raw-score line is published.",
+   "language_cn": "本科：IELTS Academic 6.0, no component less than 6.0（Band 1，多数本科课程）；TOEFL iBT 74, no component less than 18（Band 1）。官网按 English Band 分档（《2026 International Guide》p.38）：Band P 为 IELTS 5.5（单项不低于5.0）/ TOEFL 56；Band 1 为 IELTS 6.0（单项不低于6.0）/ TOEFL 74（单项不低于18）/ PTE 52，适用于多数本科；Band 2 为 IELTS 6.5/TOEFL 86；Band 3a 为 IELTS 7.0（单项不低于6.5）/TOEFL 94，Band 3b/3c 为 IELTS 7.0 且单项更高，适用于护理、医学、牙科、言语病理、教育等健康与注册类课程（护理、教育等另有单项细则，见 Guide p.38）。成绩须在开学前两年内、须在认可考点考取，官网明确不接受在家在线考试成绩；IELTS One Skill Retake 可接受。 研究生：IELTS Academic 6.0, no component less than 6.0（Band 1）至 6.5（Band 2），按课程分档；多数授课型硕士为 Band 1 或 Band 2；TOEFL iBT 74, no component less than 18（Band 1）至 86, no component less than 21（Band 2）。研究生语言同样按 English Band 分档（《2026 International Guide》p.38 与各课程页 Band 标注）：商科、IT、全球发展等不少硕士为 Band 1 或 2，健康、教育类更高；Master of Teaching and Learning (Secondary) 等教师注册类课程要求显著更高（Guide p.38 单列：IELTS 7.5、听说不低于8.0、读写不低于7.0）。HDR 竞争性奖学金要求达到 Band 3a（IELTS 7.0，单项不低于6.5）。成绩两年内有效、不接受在家在线考试。",
+   "language_en": "Undergraduate: English requirements are banded by course (2026 International Guide): Band P IELTS 5.5 (no band below 5.0) / TOEFL iBT 56; Band 1 (most bachelor's courses) IELTS 6.0 (no band below 6.0) / TOEFL iBT 74 (no component below 18); higher bands apply to courses such as nursing, education, medicine and veterinary science. Graduate: the same banding applies — most coursework master's sit in Band 1 or Band 2 (IELTS 6.5, TOEFL iBT 86 with no component below 21). The target course's band governs.",
+   "deadline_cn": "JCU 在官网国际申请页按教学期与地区公布学校级申请截止（中国属「其他地区」档），均为硬截止、已进结构化截止表：2027 年入学医学、牙科与兽医学全地区统一截止 2026-06-30；授课型课程 Trimester 1 截止 2026-12-21、Study Period 1 截止 2027-01-04、Trimester 2 截止 2027-04-05、Study Period 2 截止 2027-05-31、Trimester 3 截止 2027-07-19。南亚与非洲地区日期更早，不适用于中国申请者。",
+   "deadline_en": "JCU publishes school-level international application deadlines by teaching period and region on its international application pages (China falls in the 'all other regions' band); all are hard deadlines and are in the structured deadline table: Medicine, Dentistry and Veterinary Science for 2027 entry close 30 June 2026 for all regions; coursework Trimester 1 closes 21 December 2026, Study Period 1 on 4 January 2027, Trimester 2 on 5 April 2027, Study Period 2 on 31 May 2027 and Trimester 3 on 19 July 2027. Earlier dates for South Asia and Africa do not apply to Chinese applicants.",
+   "tuition_cn": "国际生年学费按课程分档、官网 Guide 公布区间为 AUD 34,649–78,989/年：低端为 Bachelor of Arts、Bachelor of Social Work、教育类等 AUD 34,649/年，商科 AUD 35,646–36,899/年，IT 与多数理学 AUD 42,477/年，环境科学与管理 AUD 47,355/年，医学 AUD 71,383/年，兽医与牙科最高，牙科 AUD 78,989/年《2026 International Guide》本科课程与费用表口径：费用为2026年国际生年度课程费，按每年24学分（pro-rata）计算，逐年上调；加速课程一年修读超过24学分时实际年费更高。各课程具体年费见 Guide 本科费用表，此处只给官网表格可核实的区间与代表值，不设全校统一价。",
+   "tuition_en": "International tuition is set per course; the 2026 International Guide range is AUD 34,649–78,989 per year: Arts, Social Work and education courses at AUD 34,649; business AUD 35,646–36,899; IT and most sciences AUD 42,477; environmental science and management AUD 47,355; medicine AUD 71,383; veterinary science and dentistry highest, dentistry at AUD 78,989. Fees are calculated pro-rata on a standard 24-credit-point annual load and rise each year; the offer letter states the exact amount.",
+   "total_cost_cn": "学费（国际生，2026 指南口径）：约 A$34,649–78,989 / 年（因课程差异大）；生活费按澳洲内政部签证资金口径 A$29,710 / 年（2024 年 5 月 10 日起）估算，一年总费用估算约 A$64,359–108,699 / 年，另加海外学生健康保险（OSHC）。此为估算、不是录取承诺；实际以目标课程页与当年签证口径为准。",
+   "total_cost_en": "Tuition (international, 2026 Guide basis): about AUD 34,649–78,989 per year (varying widely by course). Living costs are estimated at the Home Affairs visa financial-requirement figure of AUD 29,710 per year (from 10 May 2024), giving an estimated total of about AUD 64,359–108,699 per year, plus OSHC. This is an estimate, not an offer commitment; check the target course page and the visa basis in force.",
+   "intl_cn": "在校学生 20,308 人（官网 About 页，2022 年注册总数口径）；另一官方口径并列：官网《Council Handbook 2026》称在校生超过 15,000 人（EFTSL 等效全日制口径，非人头数），口径不同、不裁决。国际学生：官网只公布凯恩斯与汤斯维尔校区国际学生占比 16%（2024 年口径），未公布全校绝对人数，不推算。师生比：官网未公布。",
+   "intl_en": "20,308 students (official About page, 2022 enrolments basis). A second official basis is recorded side by side: the Council Handbook 2026 puts enrolments above 15,000 on an EFTSL basis (not a headcount) — different bases, unresolved. International students: JCU publishes only the international share of its Cairns and Townsville campuses (16%, 2024 basis), with no university-wide headcount, and none is estimated. Student-faculty ratio: not published.",
+   "contact_cn": "官网：https://www.jcu.edu.au。国际学生招生、课程要求与费用以官网国际招生页面和各课程页为准。",
+   "contact_en": "Official website: https://www.jcu.edu.au. International admissions, course requirements and fees are as published on the university's international admissions pages and course pages.",
+   "school_url": "https://www.jcu.edu.au",
+   "source_urls": [
+    "https://www.jcu.edu.au/about-jcu",
+    "https://www.jcu.edu.au/__data/assets/pdf_file/0008/2338532/2026-JCU-International-Guide.pdf",
+    "https://www.jcu.edu.au/applying-to-jcu/international/coursework",
+    "https://www.jcu.edu.au/course-and-subject-handbook2/course-and-subject-handbook-2024/courses/undergraduate-courses",
+    "https://www.jcu.edu.au/course-and-subject-handbook-2024/courses/postgraduate-courses",
+    "https://commons.wikimedia.org/wiki/File:James_Cook_University_Cairns.JPG",
+    "https://www.jcu.edu.au"
+   ],
+   "checked_at": "2026-12-08"
+  },
+  "murdoch": {
+   "slug": "murdoch",
+   "name_en": "Murdoch University",
+   "name_cn": "莫道克大学",
+   "city": "珀斯 · 西澳大利亚州",
+   "state": "wa",
+   "tier": "other",
+   "intro_cn": "莫道克大学位于西澳首府珀斯，1975 年首批学生入学，是西澳第二所大学。双专业与双学位组合丰富、强调行业实践，学生支持口碑好；兽医学是招牌，为西澳唯一的兽医项目。",
+   "intro_en": "A public university in Perth, Western Australia (first students 1975). Known for flexible double majors and double degrees, industry practice and student support; its veterinary school is Western Australia's only one.",
+   "majors_cn": "学校不发布校内「强势专业排名」。招牌为兽医学（西澳唯一兽医项目，竞争性入学）；其余强项集中在信息技术（人工智能与数据科学、网络安全等方向）、商科与会计、传媒、心理学、农业与食品科学，各课程要求逐课程页公布。",
+   "majors_en": "Murdoch publishes no internal ranking of 'strongest majors'. Its flagship is veterinary science (the only veterinary program in Western Australia, with competitive entry); other strengths include information technology (AI and data science, cyber security), business and accounting, media, psychology, and agriculture and food science.",
+   "admissions_cn": "录取率：未公布（澳洲无统一录取率口径，莫道克大学官网未发布录取率）。莫道克按课程逐项设入学要求，多数本科课程的最低选拔排名（Minimum Selection Rank）为70（以Bachelor of Business课程页为例）。国际学历示例：IB Diploma总分24分或以上；GCE A-Level以最佳2–3门合计至少5分（A*=6、A=5、B=4、C=3、D=2、E=1，AS按半分计）；其他国家高中学历按官网课程页的国家对照（Overseas Year 12）逐项评估。护理与兽医学为竞争性入学（competitive entry），不适用统一保证排名，须另按课程页要求申请。高考直录：莫道克珀斯主站（murdoch.edu.au）未公布中国高考直录分数线，海外高中学历按官网课程页的国家对照（Overseas Year 12）逐项评估。",
+   "admissions_en": "Admission rate: not published (Australia has no unified admission-rate basis, and Murdoch does not publish one). Entry is set course by course: most bachelor's courses carry a Minimum Selection Rank of 70 (Bachelor of Business course page as an example). International examples: IB Diploma total of 24 or above; GCE A-Level at least 5 points over the best 2–3 subjects (A*=6, A=5, B=4, C=3, D=2, E=1, AS at half value); other national Year 12 qualifications are assessed against the Overseas Year 12 country table on each course page. Nursing and veterinary science are competitive-entry and do not use the standard guaranteed rank. Gaokao: Murdoch's Perth site publishes no Gaokao direct-entry cut-off; Chinese secondary qualifications are assessed under the country table on each course page.",
+   "language_cn": "本科：6.0 overall, no band less than 6.0；60 overall (Reading 13, Writing 21, Speaking 18, Listening 12)。本科标准英语要求（官网English proficiency tests页）：IELTS Academic 6.0（单项不低于6.0）、TOEFL iBT 60（阅读13、写作21、口语18、听力12）、PTE Academic 50、Duolingo 115。注：2023-07-26至2024-05-04期间参加的TOEFL iBT不被接受。部分课程要求更高：官网国际申请指引明确护理、兽医学等课程需更高英语成绩，具体以课程页为准。 研究生：6.0 overall, no band less than 6.0（授课型标准）；研究型学位 6.5 overall, no band less than 6.0；60 overall（授课型标准）；研究型学位 79 overall。研究生标准英语要求与本科同档（官网English proficiency tests页Postgraduate列）：IELTS Academic 6.0（单项不低于6.0）、TOEFL iBT 60（阅读13、写作21、口语18、听力12）、PTE Academic 50。研究型学位更高：IELTS 6.5（单项不低于6.0）、TOEFL iBT 79、PTE 58。部分授课型课程（如护理、教育、心理学类）课程页要求更高，以课程页为准。",
+   "language_en": "Undergraduate standard: IELTS Academic 6.0 (no band below 6.0), TOEFL iBT 60 (Reading 13, Writing 21, Speaking 18, Listening 12), PTE Academic 50, Duolingo 115. Note: TOEFL iBT tests taken between 26 July 2023 and 4 May 2024 are not accepted. Some courses (e.g. nursing, veterinary science) require more. Graduate: coursework standard is the same; research degrees require IELTS 6.5 (no band below 6.0) / TOEFL iBT 79 / PTE 58. Some coursework courses (nursing, education, psychology) require more; the course page governs.",
+   "deadline_cn": "学位申请：莫道克对国际授课型学位申请不设全校统一硬截止，经 MyAdmission 滚动受理，建议尽早递交并预留签证时间。以下日期与学位申请无关、仅在此注明以免误读：游学/交换（Study Abroad/Exchange）项目的非正式申请截止为 Semester 1（2027 年 2 月入学）2026-11-30、Semester 2（2027 年 7 月入学）2027-05-31，逾期仍可个案考虑；学期开始日为 Semester 1 2027-02-22、Semester 2 2027-07-26、暑期学期 2027-11-22（开学日、非申请截止）。三学期制课程（如 MBA 类）2027 年三学期分别于 01-11、05-03、08-23 开始。",
+   "deadline_en": "Degree applications: Murdoch sets no single hard deadline for international coursework degree applications — applications are assessed on a rolling basis through MyAdmission, and applying early (leaving time for the visa) is advised. The following dates are NOT degree application deadlines and are noted only to prevent misreading: the informal deadlines for Study Abroad/Exchange programs are 30 November 2026 for Semester 1 (February 2027 entry) and 31 May 2027 for Semester 2 (July 2027 entry), with late applications considered case by case; teaching periods start on 22 February 2027 (Semester 1), 26 July 2027 (Semester 2) and 22 November 2027 (Summer) — start dates, not deadlines. Trimester-based courses (e.g. the MBA) start on 11 January, 3 May and 23 August 2027.",
+   "tuition_cn": "国际生首年指示学费按课程逐门公布，无全校统一价：多数本科课程约AUD $36,720–$45,000/年，最低为Bachelor of Arts与Bachelor of Global Security $36,720，最高（常规课程）为Bachelor of Agricultural Science $45,000；理学学士/兽医博士本博连读为$71,880/年，属显著高位例外。官网《2027 International Fees》口径：首年指示费按全日制标准修读24个学分点估算，仅含学费，实际费用随所选unit变化；全费国际生学费自第二年起每年按指数调整（indexation）。",
+   "tuition_en": "No single university-wide price: the 2027 International Fees schedule publishes a first-year indicative fee per course on a standard full-time load of 24 credit points per year. Most bachelor's courses sit between AUD 36,720 and 45,000 per year — the lowest are the Bachelor of Arts and Bachelor of Global Security at 36,720, the highest standard course the Bachelor of Agricultural Science at 45,000; the combined Bachelor of Science / Doctor of Veterinary Medicine at 71,880 is a marked exception. Fees are indicative for the first year and are reviewed annually.",
+   "total_cost_cn": "学费（国际生，2027 指示费）：多数本科课程约 A$36,720–45,000 / 年（理学学士/兽医博士连读 A$71,880 为例外）；生活费按澳洲内政部签证资金口径 A$29,710 / 年（2024 年 5 月 10 日起）估算，一年总费用估算约 A$66,430–74,710 / 年（连读项目约 A$101,590），另加海外学生健康保险（OSHC）。此为估算、不是录取承诺；实际以目标课程页与当年签证口径为准。",
+   "total_cost_en": "Tuition (international, 2027 indicative): most bachelor's courses about AUD 36,720–45,000 per year (the combined science/veterinary program at 71,880 is an exception). Living costs are estimated at the Home Affairs visa figure of AUD 29,710 per year (from 10 May 2024), giving an estimated total of about AUD 66,430–74,710 per year (about 101,590 for the combined veterinary program), plus OSHC. This is an estimate, not an offer commitment.",
+   "intl_cn": "在校学生超过 24,000 人（2025 年官方文件口径，统计范围含珀斯、新加坡与迪拜校区）；另一版官网资料包称超过 25,000 人、2020 年官网新闻稿曾称 26,000 人，两源并列、不裁决，本页取较新的 24,000 人口径。国际学生精确人数：官网未公布（仅定性描述）。师生比：官网未公布具体比值。",
+   "intl_en": "More than 24,000 students (2025 official-document basis, covering the Perth, Singapore and Dubai campuses). Another official candidate pack says more than 25,000 and a 2020 news release said 26,000 — recorded side by side, unresolved; this page uses the more recent 24,000 basis. International student headcount: not published (described only qualitatively). Student-faculty ratio: no figure published.",
+   "contact_cn": "官网：https://www.murdoch.edu.au。国际学生招生、课程要求与费用以官网国际招生页面和各课程页为准。",
+   "contact_en": "Official website: https://www.murdoch.edu.au. International admissions, course requirements and fees are as published on the university's international admissions pages and course pages.",
+   "school_url": "https://www.murdoch.edu.au",
+   "source_urls": [
+    "https://www.murdoch.edu.au/careers-docs/pd/Candidate_Pack_Philanthropy_Manager_Engagement.pdf",
+    "https://www.murdoch.edu.au/news/articles/murdoch-university-good-universities-guide-2020",
+    "https://cdn.murdoch.edu.au/course/undergraduate/b1367",
+    "https://www.murdochuniversitydubai.com/apply/academic-entry-requirements-2026/",
+    "https://www.murdoch.edu.au/study/how-to-apply/entry-requirements/english-proficiency-tests",
+    "https://www.murdoch.edu.au/study/how-to-apply/entry-requirements",
+    "https://cdn.murdoch.edu.au/study/fees/course-fees/2027-fees",
+    "https://www.murdoch.edu.au/study/international-students/study-abroad-and-exchange/how-to-apply",
+    "https://www.murdoch.edu.au/mymurdoch/support-advice/student-admin/key-dates/teaching-periods",
+    "https://www.murdoch.edu.au"
+   ],
+   "checked_at": "2026-12-08"
+  },
+  "cdu": {
+   "slug": "cdu",
+   "name_en": "Charles Darwin University",
+   "name_cn": "查尔斯达尔文大学",
+   "city": "达尔文 · 北领地",
+   "state": "nt",
+   "tier": "other",
+   "intro_cn": "查尔斯达尔文大学 2003 年合并成立，是北领地唯一总部设于当地的大学，主校区在达尔文。澳洲首所双部门大学（高等教育＋职业教育并行），在线与远程教育经验逾 30 年，以小班与研究生就业成果见长。",
+   "intro_en": "Formed in 2003 and headquartered in Darwin — the Northern Territory's own university, and Australia's first dual-sector university (higher education plus VET), with 30+ years of online education and small classes.",
+   "majors_cn": "学校不发布校内「强势专业排名」。强项集中在健康与护理、教育、信息技术、工程、环境科学与原住民研究；课程与北领地产业衔接紧密，含大量实习与工作整合学习，各课程要求逐课程页公布。",
+   "majors_en": "CDU publishes no internal ranking of 'strongest majors'. Strengths include health and nursing, education, information technology, engineering, environmental science and Indigenous studies, with courses closely tied to Northern Territory industries and substantial work-integrated learning.",
+   "admissions_cn": "录取率：未公布（澳洲无统一录取率口径，查尔斯达尔文大学官网未发布录取率）。国际生本科最低学术要求为完成被大学认定等同澳大利亚Year 12的学历，并可能须满足课程特定的最低总分或先修要求。官网通用入口：完成认可大学1年高等教育学习，或完成认可的预科（foundation）课程；IB Diploma最低24分（6科）；GCE A-Level 3科总分最低6分（A*=6、A=5、B=4、C=3、D=2、E=1，AS为半分）。高考直录：官网公布中国高考（Gaokao/NCEE）直录线，同时给出百分比与原始分数、满分750分：60%（450/750）适用于商科、会计、文学、社会工作、人文与教育类；70%（525/750）适用于法律、健康科学/营养、言语病理、职业治疗与工程荣誉类。另有高中Year 12口径：前一类最低70%、后一类最低80%。具体课程另有先修与选拔要求，以课程页为准。",
+   "admissions_en": "Admission rate: not published (Australia has no unified admission-rate basis, and CDU does not publish one). The undergraduate minimum is a qualification recognised as equivalent to Australian Year 12, with possible course-specific minimum scores or prerequisites. Published general routes include one year of higher education at a recognised university or a recognised foundation program; IB Diploma minimum 24 (six subjects); GCE A-Level minimum total of 6 points over three subjects (A*=6, A=5, B=4, C=3, D=2, E=1). Gaokao direct entry is published with both a percentage and a raw score out of 750: 60% (450/750) for business, accounting, arts, social work, humanities and education; 70% (525/750) for law, health science and nutrition, speech pathology, occupational therapy and engineering honours.",
+   "language_cn": "本科：6.0（单项不低于6.0）；60（写作不低于21）。本科标准要求（IELTS Academic）；护理与助产等课程要求更高（如IELTS总分7.0）。另接受PTE Academic 50（单项不低于50）、CAE 169、Duolingo 110（至2027-08-14）及CDU ELICOS EAP003结业。 研究生：6.5（单项不低于6.0）；79（写作不低于21）。研究生（含授课型与HDR）标准要求（IELTS Academic）；HDR官网亦明确最低IELTS 6.5、单项不低于6.0。护理等注册类课程要求更高。另接受PTE Academic 58（单项不低于50）、CAE 176、Duolingo 120（至2027-08-14）及CDU ELICOS EAP004结业。",
+   "language_en": "Undergraduate standard (IELTS Academic): 6.0 with no band below 6.0; TOEFL iBT 60 (Writing at least 21). Nursing and midwifery require more (e.g. IELTS 7.0 overall). Also accepted: PTE Academic 50 (no band below 50), CAE 169, Duolingo 110 (until 14 August 2027) and completion of CDU ELICOS EAP003. Graduate standard (coursework and HDR): IELTS 6.5 with no band below 6.0; TOEFL iBT 79 (Writing at least 21); PTE Academic 58 (no band below 50), CAE 176, Duolingo 120 (until 14 August 2027), or ELICOS EAP004.",
+   "deadline_cn": "CDU 在官网申请页按学期公布高等教育国际生申请截止（硬截止、已进结构化截止表）：Semester 1 2026 境外 2026-01-23、境内 2026-02-20；Semester 2 2026 境外 2026-06-12、境内 2026-07-10；Semester 3 2026 境外 2026-10-09、境内 2026-11-06。中国申请者多为境外递交，适用境外日期。开学日（非申请截止）：Semester 1 2026-03-02、Semester 2 2026-07-20、Semester 3 2026-11-16。",
+   "deadline_en": "CDU publishes higher-education international application deadlines by semester on its application pages (hard deadlines, in the structured table): Semester 1 2026 — offshore 23 January 2026, onshore 20 February 2026; Semester 2 2026 — offshore 12 June 2026, onshore 10 July 2026; Semester 3 2026 — offshore 9 October 2026, onshore 6 November 2026. Most Chinese applicants apply offshore. Teaching start dates (not application deadlines): 2 March, 20 July and 16 November 2026.",
+   "tuition_cn": "国际生全日制年费 AUD 29,800–40,808/年。国际生全日制年费区间，出自官网《Higher Education International 2026 Tuition Fee》表（Version 9.0，2026-06-30）：最低Bachelor of Arts与Bachelor of Humanitarian Aid and Development AUD 29,800/年，商科/会计/数字企业多为31,208，教育类31,432，IT/计算机34,856，护理38,720，工程荣誉39,392，工程科学学士/工程硕士组合最高40,808；按课程逐项标价、非全校统一价，年费按年上调。文凭类29,800-39,392、副学士31,728-39,392亦在该表内。",
+   "tuition_en": "International full-time annual fees from the official Higher Education International 2026 Tuition Fee schedule (Version 9.0, 30 June 2026) range from AUD 29,800 to 40,808: the lowest are the Bachelor of Arts and Bachelor of Humanitarian Aid and Development at 29,800; business, accounting and digital enterprise mostly 31,208; education 31,432; IT and computing 34,856; nursing 38,720; engineering honours at the top of the range. Fees are per course as listed in the schedule and rise each year.",
+   "total_cost_cn": "学费（国际生，2026 学费表口径）：约 A$29,800–40,808 / 年；生活费按澳洲内政部签证资金口径 A$29,710 / 年（2024 年 5 月 10 日起）估算，一年总费用估算约 A$59,510–70,518 / 年，另加海外学生健康保险（OSHC）。此为估算、不是录取承诺；实际以目标课程页与当年签证口径为准。",
+   "total_cost_en": "Tuition (international, 2026 schedule basis): about AUD 29,800–40,808 per year. Living costs are estimated at the Home Affairs visa figure of AUD 29,710 per year (from 10 May 2024), giving an estimated total of about AUD 59,510–70,518 per year, plus OSHC. This is an estimate, not an offer commitment; check the target course page and the visa basis in force.",
+   "intl_cn": "在校学生 21,716 人（2024 年报口径，为双部门合计：高等教育 12,846 人＋TAFE/VET 8,870 人，双部门学生跨部门各计一次；课程注册 28,535 人次）；官网 Counselling Guide 2025 称约 22,000 人、官网宣传页称逾 24,000 人，两源并列、不裁决。国际学生约 3,500 人（官网 2024 年 9 月新闻口径；Guide 2025 称逾 3,000 人/60 多国，年报仅给占比 14.7% 无绝对值，并列）。师生比：官网未公布。",
+   "intl_en": "21,716 students (2024 Annual Report, a dual-sector total: 12,846 higher education + 8,870 TAFE/VET, with dual-sector students counted once in each sector; 28,535 course enrolments). The Counselling Guide 2025 says about 22,000 and a university page says over 24,000 — recorded side by side, unresolved. International students: about 3,500 (September 2024 official news basis; Guide 2025 says over 3,000 from 60+ countries; the Annual Report gives only a 14.7% share — side by side). Student-faculty ratio: not published.",
+   "contact_cn": "官网：https://www.cdu.edu.au。国际学生招生、课程要求与费用以官网国际招生页面和各课程页为准。",
+   "contact_en": "Official website: https://www.cdu.edu.au. International admissions, course requirements and fees are as published on the university's international admissions pages and course pages.",
+   "school_url": "https://www.cdu.edu.au",
+   "source_urls": [
+    "https://www.cdu.edu.au/files/2025-06/cdu-annual-report-2024.pdf",
+    "https://www.cdu.edu.au/cdu-uni-news/all-editions/2024-09/cdu-welcomes-certainty-international-students",
+    "https://www.cdu.edu.au/international/how-apply/entry-requirements",
+    "https://www.cdu.edu.au/study/essentials/study-pathways/english-language-proficiency",
+    "https://www.cdu.edu.au/research-and-innovation/apply-higher-degree-research",
+    "https://www.cdu.edu.au/files/2025-08/2026-he-international-annual-tuition-fees.pdf",
+    "https://www.cdu.edu.au/international/how-apply",
+    "https://commons.wikimedia.org/wiki/File:CDU_library,_Casuarina.jpg",
+    "https://www.cdu.edu.au"
+   ],
+   "checked_at": "2026-12-08"
+  },
+  "unisq": {
+   "slug": "unisq",
+   "name_en": "University of Southern Queensland",
+   "name_cn": "南昆士兰大学",
+   "city": "图文巴 · 昆士兰州",
+   "state": "qld",
+   "tier": "other",
+   "intro_cn": "南昆士兰大学 1992 年正式成为大学，主校区在图文巴，另有 Springfield、Ipswich 校区。一年三学期，40 多年来持续提供在线与灵活学习、小班教学，毕业生起薪与全职就业表现突出，强项在农业、工程与健康。",
+   "intro_en": "A university since 1992, based in Toowoomba with Springfield and Ipswich campuses. Three trimesters a year, a long record in online, flexible study, and graduate starting salaries among Australia's best.",
+   "majors_cn": "学校不发布校内「强势专业排名」。强项集中在农业与环境、工程、健康与护理、教育、商科与信息技术；多数课程提供在线与校内两种修读方式，各学位门槛与先修要求逐学位页公布。",
+   "majors_en": "UniSQ publishes no internal ranking of 'strongest majors'. Strengths include agriculture and environment, engineering, health and nursing, education, business and information technology; most courses are offered both online and on campus, with requirements published per degree page.",
+   "admissions_cn": "录取率：未公布（澳洲无统一录取率口径，南昆士兰大学官网未发布录取率）。本科申请按与澳大利亚Year 12相当的学历评估；各学位另有先修科目与更高要求，须逐学位查看。官网明载：IB Diploma总分至少24分等同于澳大利亚Year 12、Selection ATAR Rank 65，满足UniSQ标准本科入学要求；GCE A Level按最佳三科聚合换算（A*=6、A=5、B=4等）。未列出资格也可递交申请由学校评估。中国高中/高考的具体换算在官网国家选择器中动态呈现，本次抓取未取得可核实的中国条目原文（见mainland_gaokao说明与gaps）。高考直录：UniSQ 本科入学页未公布中国高考直录分数线，中国学历按与澳大利亚 Year 12 相当的等值学历逐学位评估。",
+   "admissions_en": "Admission rate: not published (Australia has no unified admission-rate basis, and UniSQ does not publish one). Undergraduate applications are assessed on qualifications equivalent to Australian Year 12, with prerequisites and higher requirements varying by degree. UniSQ states that an IB Diploma total of at least 24 is equivalent to Australian Year 12 at Selection ATAR Rank 65 and meets its standard undergraduate entry requirement; GCE A Levels are converted on the best three subjects (A*=6). Gaokao: UniSQ's international entry pages publish no Gaokao direct-entry cut-off; Chinese qualifications are assessed as equivalents degree by degree.",
+   "language_cn": "本科：IELTS (Academic) 总分6.5、单项不低于6.0为官网英语要求页所载‘多数学位’通用标准；但多个本科学位页（如理学学士、信息技术学士）明载总分6.0、单项不低于5.5，护理、教育、联合健康、心理学等学位另有更高/专门要求，须以目标学位页为准；TOEFL iBT 总分80、单项不低于19（官网Study Abroad/Exchange页对应IELTS 6.0档的换算）；官网通用英语页本次抓取未直接列出与6.5档对应的TOEFL分数，不推算填补。通用标准与学位级标准并存且不一致：英语要求页称6.5/6.0适用于majority of degrees，同时注明Education、Allied Health、Psychology、Nursing不适用该档；学位页6.0/5.5实例已核实。申请时以目标学位页为准。 研究生：因学位而异：商学硕士、专业工程硕士等为IELTS (Academic)总分6.5、单项不低于6.0；信息系统硕士、信息技术硕士等为总分6.0、单项不低于5.5；教育、健康、心理学等专业学位更高，须逐学位核对；TOEFL iBT 总分80、单项不低于19（官网对应IELTS 6.0档的换算）；6.5档学位的TOEFL对应分官网通用页本次未直接列出，不推算。研究生无单一语言线，以上为已核实学位页的两个常见档位；目标学位页为准。",
+   "language_en": "Undergraduate: UniSQ's English requirements page gives a general standard for 'most degrees' of IELTS (Academic) 6.5 overall with no band below 6.0, while many individual bachelor's pages (e.g. Bachelor of Science, Bachelor of Information Technology) state 6.0 overall with no band below 5.5; nursing, education, allied health and psychology carry higher or specific requirements. The target degree page governs. TOEFL iBT 80 with no band below 19 is the published equivalent for the 6.0 band; no TOEFL equivalent for the 6.5 band was published on the general page and none is inferred. Graduate: varies by degree — e.g. Master of Business and Master of Professional Engineering at IELTS 6.5 (no band below 6.0); Master of Information Systems and Master of Information Technology at 6.0 (no band below 5.5); education, health and psychology degrees higher.",
+   "deadline_cn": "UniSQ 两页口径并列：官网 Key dates 页列学校级「申请截止日」与开学日同日（硬口径、已进结构化截止表）——Trimester 1 2027 为 2027-02-15、Trimester 2 为 2027-05-31、Trimester 3 为 2027-09-13；国际申请页另列「建议最晚申请日」（与签证处理时间对齐，逾期可能被延后或改选学期）——Trimester 1 为 2026-12-07、Trimester 2 为 2027-03-22、Trimester 3 为 2027-07-05。国际生实际递交请以建议最晚申请日为准。",
+   "deadline_en": "Two official bases are shown side by side. The Key dates page lists school-level application closing dates that fall on the same day as the term start (hard basis, in the structured table): Trimester 1 2027 — 15 February 2027; Trimester 2 — 31 May 2027; Trimester 3 — 13 September 2027. The international application page separately gives a 'recommended last date to apply' aligned with visa processing times (late applications may be deferred to a later term): Trimester 1 — 7 December 2026; Trimester 2 — 22 March 2027; Trimester 3 — 5 July 2027. International applicants should work to the recommended dates.",
+   "tuition_cn": "国际生指示性年费（2027）：以商学学士为例 AUD 30,520/年。国际生指示性年费，以商学学士（Bachelor of Business，国际生页）为例：AUD 30,520/年，按第一年8个unit的全日制负荷估算，不含教材等附加费用与Student Services and Amenities Fee；各学位年费不同（如航空学士同为30,520、商学与信息技术双学位32,060），实际按所选课程在注册时计算，学校每年复核可能上调。官网另按单门课程（per unit）公布2026国际学费表，本科学位年费以学位页2027指示性年费为本条口径。",
+   "tuition_en": "Indicative international annual fee, illustrated by the Bachelor of Business on the international pages: AUD 30,520 per year for 2027, estimated on a first-year load of 8 units, excluding textbooks and the Student Services and Amenities Fee. Fees differ by degree (e.g. the Bachelor of Aviation is also 30,520; the Business and IT double degree 32,060) and are calculated on the units actually enrolled in, reviewed annually. UniSQ also publishes a 2026 per-unit international fee schedule.",
+   "total_cost_cn": "学费（国际生，2027 指示性年费样本）：以商学学士 A$30,520 / 年为样本口径（各学位不同）；生活费按澳洲内政部签证资金口径 A$29,710 / 年（2024 年 5 月 10 日起）估算，一年总费用估算约 A$60,230 / 年起（样本口径），另加学生服务与设施费及海外学生健康保险（OSHC）。此为估算、不是录取承诺；实际以目标学位页与当年签证口径为准。",
+   "total_cost_en": "Tuition (international, 2027 indicative sample): from about AUD 30,520 per year on the Bachelor of Business sample (fees differ by degree). Living costs are estimated at the Home Affairs visa figure of AUD 29,710 per year (from 10 May 2024), giving an estimated total from about AUD 60,230 per year (sample basis), plus the Student Services and Amenities Fee and OSHC. This is an estimate, not an offer commitment.",
+   "intl_cn": "在校学生 21,217 人（2025 年官方文件口径：国内 18,910＋国际 2,307）；2024 年报称 20,288 人、官网概括称 20,000 以上/21,200，两源并列、不裁决，本页取较新的 21,217 人口径。国际学生 2,307 人（同一 2025 年官方文件口径）。师生比：官网未公布。",
+   "intl_en": "21,217 students (2025 official-document basis: 18,910 domestic + 2,307 international). The 2024 Annual Report says 20,288 and university pages say 'over 20,000 / 21,200' — recorded side by side, unresolved; this page uses the more recent 21,217 basis. International students: 2,307 (same 2025 basis). Student-faculty ratio: not published.",
+   "contact_cn": "官网：https://www.unisq.edu.au。国际学生招生、课程要求与费用以官网国际招生页面和各课程页为准。",
+   "contact_en": "Official website: https://www.unisq.edu.au. International admissions, course requirements and fees are as published on the university's international admissions pages and course pages.",
+   "school_url": "https://www.unisq.edu.au",
+   "source_urls": [
+    "https://www.unisq.edu.au/-/media/unisq/about/contributing-to-communities/modern-slavery/unisq-modern-slavery-statement-2025-colour-approved-22062026.ashx?rev=d055ce92fa134a4ab0246abea9257590",
+    "https://www.unisq.edu.au/study/why-unisq",
+    "https://www.unisq.edu.au/international/apply/entry-requirements",
+    "https://www.unisq.edu.au/study/apply/entry-requirements/english-language-requirements",
+    "https://www.unisq.edu.au/study/degrees-and-courses/master-of-business?studentType=international",
+    "https://www.unisq.edu.au/study/degrees-and-courses/bachelor-of-business?studentType=international",
+    "https://www.unisq.edu.au/study/key-dates",
+    "https://www.unisq.edu.au/international/apply",
+    "https://www.unisq.edu.au/handbook/2023/filter-programs.html",
+    "https://commons.wikimedia.org/wiki/File:University_of_Southern_Queensland,_Toowoomba_campus,_2024,_14.jpg",
+    "https://www.unisq.edu.au"
+   ],
+   "checked_at": "2026-12-08"
+  },
+  "charles-sturt": {
+   "slug": "charles-sturt",
+   "name_en": "Charles Sturt University",
+   "name_cn": "查尔斯史都华大学",
+   "city": "新南威尔士州（多校区）",
+   "state": "nsw",
+   "tier": "other",
+   "intro_cn": "查尔斯史都华大学 1989 年成立，是澳洲最大的地区性大学之一，校区遍布新州多地并设悉尼、墨尔本学习中心。一年三学期，在线学习规模居澳洲前列，以职业导向课程与地区产业衔接见长。",
+   "intro_en": "Established in 1989, one of Australia's largest regional universities, with campuses across New South Wales plus Sydney and Melbourne study centres, three sessions a year and a very large online cohort.",
+   "majors_cn": "学校不发布校内「强势专业排名」。强项集中在兽医与动物科学、农业、护理与健康、教育、信息技术、警务与国境安全；悉尼、墨尔本学习中心的专业信息技术硕士、专业会计硕士是国际生热门，各课程要求逐课程页公布。",
+   "majors_en": "Charles Sturt publishes no internal ranking of 'strongest majors'. Strengths include veterinary and animal science, agriculture, nursing and health, education, information technology, and policing and border security; the Master of Professional Information Technology and Master of Professional Accounting at the Sydney and Melbourne study centres are popular with international students.",
+   "admissions_cn": "录取率：未公布（澳洲无统一录取率口径，查尔斯史都华大学官网未发布录取率）。国际生须满足课程学术与英语要求，海外学历按官网《International Admissions Matrix》（V27112026）逐国逐课程评估、个案审核。本科一般以ATAR（含调整分）为基准，各课程门槛不同：如商业研究学士55、商学/传播与媒体/信息技术等60、农业与护理等65、药学75、物理治疗80（最低线、竞争性录取），牙科与兽医为最低线加额外标准。中国学历通道见高考一节；另可凭认可预科、IB等资格申请，具体以矩阵为准。高考直录：官网《International Admissions Matrix》（V27112026）中国条目公布三条通道之一为高考直录：成功完成高考（National Higher Education Entrance Examination / Gaokao），成绩达到所在省份高考总满分的60%（百分比口径，非固定原始分；如满分750分的省份即450分）。另两条通道：完成认可大学本科一年级，或完成高三（Gao San / Senior Middle 3）且成绩达到75%。个别高门槛课程另有更高或额外要求，以课程页为准。",
+   "admissions_en": "Admission rate: not published (Australia has no unified admission-rate basis, and Charles Sturt does not publish one). International qualifications are assessed case by case under the official International Admissions Matrix (V27112026). Undergraduate thresholds are benchmarked to ATAR (including adjustment factors) and differ by course — e.g. business studies 55; business, communication and media, and information technology 60; agriculture and nursing 65; pharmacy 75; physiotherapy 80 (minimum line, competitive entry); dentistry and veterinary science carry a minimum line plus additional criteria. Gaokao direct entry is one of three published China routes: completion of the Gaokao with at least 60% of the home province's total marks (a percentage basis — 450 out of 750 where the total is 750). The other routes are one year of a recognised bachelor's degree, or Gao San (Senior Middle 3) at 75%.",
+   "language_cn": "本科：6.0（总分，单项不低于5.5，Academic，2年内有效；部分课程更高，如教育、护理、健康类另有标准）；60（iBT总分；此为UAC公布的查尔斯史都华大学一般本科标准，写作不低于16、其余单项不低于14，2年内有效。官网现行Sydney/Melbourne英语要求页只列IELTS等值，未列TOEFL分数，故以UAC官方院校页为准并在此注明）。一般本科标准；健康、教育等课程要求更高（如教育类可达IELTS 7.5），须逐课程核对。成绩须在开课前2年内取得。 研究生：6.0（授课型：总分6.0、单项不低于6.0，Academic，2年内有效；研究型HDR：总分6.5、单项不低于6.0。个别课程更高，如社会工作资格型硕士要求总分7.0、单项不低于7.0）；90（研究型HDR：iBT总分90、写作不低于24，出自官网HDR录取程序；授课型研究生的TOEFL等值未在官网现行英语要求页单列，官网只公布IELTS标准与『或同等资格』，故授课型不另填TOEFL数字）。授课型与研究型口径不同，已分别注明；更高要求的课程以课程页为准。",
+   "language_en": "Undergraduate general standard: IELTS (Academic) 6.0 overall with no band below 5.5, taken within two years; some courses require more (education, nursing and health courses carry higher standards, education up to IELTS 7.5). TOEFL iBT 60 is the general undergraduate standard published on the university's UAC institution page (Writing at least 16, other bands at least 14); the university's current English requirements page lists IELTS equivalents only. Graduate: coursework IELTS 6.0 overall with no band below 6.0; research (HDR) IELTS 6.5 with no band below 6.0 and TOEFL iBT 90 (Writing at least 24); some courses require more (e.g. Master of Social Work (Qualifying) IELTS 7.0 in every band). No separate coursework TOEFL figure is published on the current English page.",
+   "deadline_cn": "查尔斯史都华在官网按 Session 公布国际生申请截止（硬截止、已进结构化截止表）：Session 1 2027 校内就读（境外申请）国际申请页列 2027-01-15、申请日期总表列 2027-01-29，两源并列、不裁决；Session 1 2027 在线学习 2027-02-12；Session 2 2027 校内 2027-06-11、在线 2027-06-25；Session 3 2027 在线 2027-10-29。开学日（非申请截止）：Session 1 2027-03-01（部分课程页作 2027-02-28，差一日并列）、Session 2 2027-07-12、Session 3 2027-11-15。官网注明校内截止组日期为预留签证办理时间的指引。",
+   "deadline_en": "Charles Sturt publishes international application deadlines by session (hard deadlines, in the structured table): Session 1 2027 on-campus (offshore applicants) — 15 January 2027 on the international application page and 29 January 2027 on the application-dates page; both are recorded side by side, unresolved. Session 1 2027 online — 12 February 2027; Session 2 2027 on-campus — 11 June 2027, online — 25 June 2027; Session 3 2027 online — 29 October 2027. Start dates (not deadlines): Session 1 — 1 March 2027 (some course pages show 28 February, a one-day difference, recorded side by side), Session 2 — 12 July 2027, Session 3 — 15 November 2027. The university notes the on-campus dates are a guide allowing time for visa processing.",
+   "tuition_cn": "国际生校内就读年费 AUD 24,560–72,240/年。国际生校内就读年费（官网2026国际生学费表）：官网按每门8学分科目标价，年费按全年8门科目（64学分）全日制负荷换算。最低为神学类AUD 24,560/年（每科目3,070），多数课程27,920–40,400/年（如传播27,920、会计32,000、信息技术33,600、护理34,640、物理治疗40,400），最高为牙科科学72,240/年、兽医双学位72,080/年。在线就读费率另列（多数更低，如文学24,560/年）。另须缴SSAF每科目46澳元（首学期）及OSHC。",
+   "tuition_en": "On-campus international annual fees (2026 schedule): priced per 8-credit-point subject, with the annual figure converted at a full-time load of eight subjects (64 credit points). The range is AUD 24,560–72,240 per year: theology courses lowest at 24,560 (3,070 per subject); most courses 27,920–40,400 (communication 27,920; accounting 32,000; information technology 33,600; nursing 34,640; physiotherapy 40,400); dental science highest at 72,240 and the veterinary double degree 72,080. Online rates are listed separately (mostly lower, e.g. arts 24,560). The Student Services and Amenities Fee is extra.",
+   "total_cost_cn": "学费（国际生，2026 校内口径）：约 A$24,560–72,240 / 年（因课程差异大，牙科与兽医最高）；生活费按澳洲内政部签证资金口径 A$29,710 / 年（2024 年 5 月 10 日起）估算，一年总费用估算约 A$54,270–101,950 / 年，另加学生服务与设施费及海外学生健康保险（OSHC）。此为估算、不是录取承诺；实际以目标课程页与当年签证口径为准。",
+   "total_cost_en": "Tuition (international, 2026 on-campus basis): about AUD 24,560–72,240 per year (varying widely by course; dentistry and veterinary science highest). Living costs are estimated at the Home Affairs visa figure of AUD 29,710 per year (from 10 May 2024), giving an estimated total of about AUD 54,270–101,950 per year, plus the Student Services and Amenities Fee and OSHC. This is an estimate, not an offer commitment.",
+   "intl_cn": "在校学生 36,677 人（官网《At a Glance 2025》：本科 26,119＋研究生 9,199＋非学位 1,359；在线 24,435 人、校内 12,242 人）；官网旧版 Handbook 曾称逾 43,000 人，并列、不裁决。国际学生 4,294 人为按学生所在地统计的 Overseas 口径（约占 12%），并非持学生签证在澳就读口径，官网未另行公布签证口径总数。师生比：官网未公布（仅公布教职员 FTE 总数）。",
+   "intl_en": "36,677 students (At a Glance 2025: 26,119 undergraduate + 9,199 postgraduate + 1,359 non-award; 24,435 online and 12,242 on campus). An older Handbook figure of over 43,000 is recorded side by side, unresolved. International students: the 4,294 figure is an 'Overseas' count by student location (about 12%), not a student-visa headcount; no visa-basis total is published. Student-faculty ratio: not published (only total staff FTE).",
+   "contact_cn": "官网：https://www.csu.edu.au。国际学生招生、课程要求与费用以官网国际招生页面和各课程页为准。",
+   "contact_en": "Official website: https://www.csu.edu.au. International admissions, course requirements and fees are as published on the university's international admissions pages and course pages.",
+   "school_url": "https://www.csu.edu.au",
+   "source_urls": [
+    "https://about.csu.edu.au/our-university/charles-sturt-at-a-glance",
+    "https://cdn.csu.edu.au/__data/assets/pdf_file/0004/4140319/International-Admissions-Matrix.pdf",
+    "https://sydneymelbourne.csu.edu.au/how-apply/international-students/journey/english-requirements",
+    "https://study.csu.edu.au/international/course-fees",
+    "https://study.csu.edu.au/international/how-to-apply/application-process",
+    "https://study.csu.edu.au/apply/application-dates",
+    "https://sydneymelbourne.csu.edu.au/wp-content/uploads/csusyd-miniguide.pdf",
+    "https://sydneymelbourne.csu.edu.au/future-students/essential-information/important-dates",
+    "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Charles_Sturt_University_in_Wagga_Wagga.jpg",
+    "https://www.csu.edu.au"
+   ],
+   "checked_at": "2026-12-08"
+  },
+  "une-au": {
+   "slug": "une-au",
+   "name_en": "University of New England",
+   "name_cn": "新英格兰大学",
+   "city": "阿米代尔 · 新南威尔士州",
+   "state": "nsw",
+   "tier": "other",
+   "intro_cn": "新英格兰大学 1954 年独立建校，是澳洲第一所设在首府城市之外的大学，主校区在新州北部高地的阿米代尔。一年三学期，是澳洲远程与在线教育的先行者，八成以上学生在线学习，教学质量口碑常年获五星评价。",
+   "intro_en": "Independent since 1954, Australia's first university outside a capital city, based in Armidale in the New England highlands. A pioneer of distance and online education — over 80% of students study online.",
+   "majors_cn": "学校不发布校内「强势专业排名」。强项集中在农业与农村科学、动物科学、环境科学、教育、护理与健康、计算机与人工智能；多数课程在线修读，各课程门槛与先修要求逐课程页公布。",
+   "majors_en": "UNE publishes no internal ranking of 'strongest majors'. Strengths include agriculture and rural science, animal science, environmental science, education, nursing and health, and computing and artificial intelligence; most courses can be studied online, with requirements published per course page.",
+   "admissions_cn": "录取率：未公布（澳洲无统一录取率口径，新英格兰大学官网未发布录取率）。本科直录须完成被认定为至少等同于澳大利亚Year 12（高中毕业）的学历资格；具体课程可能有更高标准或先修要求，须查所报课程在Course Catalogue/课程页的入学要求。国际申请人须年满18岁（录取政策口径，特殊情况可酌情）。高考直录：UNE 官网国际学术要求页未公布中国高考分数；非官网转载件流传的「高考总分 65%」无法在 une.edu.au 原文核实、未采信，中国学历按等值学历逐课程评估。",
+   "admissions_en": "Admission rate: not published (Australia has no unified admission-rate basis, and UNE does not publish one). Direct undergraduate entry requires a qualification recognised as at least equivalent to Australian Year 12; individual courses may set higher standards or prerequisites, published in the Course and Unit Catalogue and on course pages. International applicants must be at least 18 years old (admissions policy, exceptions considered case by case). Gaokao: UNE's international academic requirements pages publish no Chinese Gaokao score; a '65% of the Gaokao total' figure circulating in non-official republications could not be verified on une.edu.au and is not used here.",
+   "language_cn": "本科：6.0 overall, no sub-band less than 5.5（大学标准最低要求）；79 (TOEFL iBT), no less than 22 in the written component（另接受机考213分口径）。本科与全校统一的标准最低英语要求相同：IELTS Academic总分至少6.0（单项不低于5.5）、TOEFL iBT至少79（写作不低于22）、PTE Academic至少57（单项不低于50）；成绩须在申请前2年内取得，在家/在线版IELTS、TOEFL、PTE不接受。部分课程要求更高：经NSW教育标准局认证的教育类课程IELTS 7.5（听说8.0、读写7.0），法学类IELTS 7.0（写作7.0、其他不低于6.5），可注册护士资格的护理类课程另有更高要求（见官网Higher than Minimum Annex）。另官网提示：内政部Genuine Student评估可能要求更高英语证据。 研究生：6.0 overall, no sub-band less than 5.5（大学标准最低要求，研究生不另设更高统一标准）；79 (TOEFL iBT), no less than 22 in the written component。UNE的英语规则为全校统一标准最低要求，本科与研究生同口径，并未为研究生单设更高的统一门槛；高于标准最低要求的课程以官网Annex为准，如教育类（认证课程）IELTS 7.5（听说8.0、读写7.0）、法学类IELTS 7.0、护理注册类课程另有专门要求。成绩2年有效，在家/在线版考试不接受。",
+   "language_en": "One university-wide standard minimum applies to both undergraduate and graduate study: IELTS Academic 6.0 overall with no sub-band below 5.5; TOEFL iBT 79 (written component at least 22; a paper/computer-based equivalent of 213 is also listed); PTE Academic 57 with no band below 57 as published. UNE sets no higher university-wide graduate threshold; courses above the standard minimum follow the official Annex — e.g. education (accredited courses) IELTS 7.5 (Speaking and Listening 8.0, Reading and Writing 7.0). The target course governs.",
+   "deadline_cn": "UNE 多数授课型课程的直申截止按课程页口径（硬截止、已进结构化截止表）：Trimester 1 2027 为 2027-02-12（开学 2027-02-22）、Trimester 2 为 2027-06-11（开学 2027-06-21）、Trimester 3 为 2027-10-08（开学 2027-10-18，仅少数课程在该学期招收新生）；不同申请通道与课程截止可能不同，须查对应申请网站。国际学生指引另建议（非硬截止）：Trimester 1 于前一年 11 月底前、Trimester 2 于 5 月底前提交申请，逾期会尽可能考虑。",
+   "deadline_en": "For most coursework courses, direct-application closing dates follow the course pages (hard deadlines, in the structured table): Trimester 1 2027 — 12 February 2027 (term starts 22 February); Trimester 2 — 11 June 2027 (starts 21 June); Trimester 3 — 8 October 2027 (starts 18 October; only a minority of courses admit new students in Trimester 3). Closing dates can differ by application channel and course — check the relevant application site. International guidance additionally recommends (not a hard deadline) applying by the end of November for Trimester 1 and by the end of May for Trimester 2; late applications are considered where possible.",
+   "tuition_cn": "国际生按课程逐门公布，无全校统一价。2027年样本（首年估算）：Bachelor of Arts AUD $31,632/年、Bachelor of Business AUD $33,216/年、Bachelor of Agriculture AUD $37,152/年。官网口径：课程页/2027国际课程费表所列为典型第一年48学分（8门课、两个全日制学期）的估算学费，仅含学费、不含教材住宿生活费，实际随所选unit变化，录取信列明准确金额；全日制学生另有设施费（amenities fee）2027年估算AUD $384/年。另有精选课程向在澳境外在线学习的国际生提供AUD $20,000/年的优惠年费（官网International Online Programs页），与在校口径不同，未混用。国际生助学金（International Bursary）最高可减免公布年费的20%（课程页口径）。",
+   "tuition_en": "No university-wide price — fees are published per course. 2027 first-year estimates (a typical 48 credit points over two full-time trimesters): Bachelor of Arts AUD 31,632 per year; Bachelor of Business 33,216; Bachelor of Agriculture 37,152. The estimates cover tuition only (not textbooks, accommodation or living costs) and vary with the units chosen; the offer letter states the exact amount. Full-time students also pay a facilities (Student Services and Amenities) fee of AUD 384 per year.",
+   "total_cost_cn": "学费（国际生，2027 首年估算样本）：约 A$31,632–37,152 / 年（样本口径）；生活费按澳洲内政部签证资金口径 A$29,710 / 年（2024 年 5 月 10 日起）估算，一年总费用估算约 A$61,342–66,862 / 年，另加设施费 A$384 / 年与海外学生健康保险（OSHC）。此为估算、不是录取承诺；实际以目标课程页与当年签证口径为准。",
+   "total_cost_en": "Tuition (international, 2027 first-year estimate samples): about AUD 31,632–37,152 per year (sample basis). Living costs are estimated at the Home Affairs visa figure of AUD 29,710 per year (from 10 May 2024), giving an estimated total of about AUD 61,342–66,862 per year, plus the AUD 384 facilities fee and OSHC. This is an estimate, not an offer commitment; check the target course page and the visa basis in force.",
+   "intl_cn": "在校学生 21,057 人（《2024 Annual Report》口径，其中在线学习 84.1%、在校 15.9%，构成已分开）；官网 About 页称约 21,000 人（约数、无年份），并列、不裁决。国际学生：年报仅给占比 5.7%，未给绝对人数，不换算填充。师生比：官网未公布。",
+   "intl_en": "21,057 students (2024 Annual Report basis, of whom 84.1% study online and 15.9% on campus — the composition is published separately). The About page says about 21,000 (approximate, no year) — recorded side by side, unresolved. International students: the Annual Report gives only a 5.7% share with no headcount, and none is derived. Student-faculty ratio: not published.",
+   "contact_cn": "官网：https://www.une.edu.au。国际学生招生、课程要求与费用以官网国际招生页面和各课程页为准。",
+   "contact_en": "Official website: https://www.une.edu.au. International admissions, course requirements and fees are as published on the university's international admissions pages and course pages.",
+   "school_url": "https://www.une.edu.au",
+   "source_urls": [
+    "https://www.parliament.nsw.gov.au/tp/files/191060/UNE annual report.pdf",
+    "https://www.une.edu.au/about-une",
+    "https://www.une.edu.au/international/apply/eligibility/academic-requirements",
+    "https://www.une.edu.au/international/apply/eligibility/english-language-requirements",
+    "https://www.une.edu.au/international/fees-and-scholarships/course-fees-2027",
+    "https://www.une.edu.au/study/courses/master-of-neuroscience/",
+    "https://www.une.edu.au/international/apply/important-dates",
+    "https://my.une.edu.au/courses/",
+    "https://www.une.edu.au"
+   ],
+   "checked_at": "2026-12-08"
   }
  },
  "thr": {
@@ -2376,6 +2612,200 @@
     "note_en": "",
     "text_en": "The undergraduate entry routes published in CQU's international guide include completion of Australian Year 12 or equivalent, an AQF Certificate IV or equivalent, or a recognised foundation studies program; individual courses add prerequisite subjects and Selection Rank requirements, checked per course on the official academic requirements page and in the Handbook.",
     "source_urls": "[\"https://d1vcqlflm6aitx.cloudfront.net/files/original/1771375393-pub_bk_2605_int-web-(resized).pdf\", \"https://delivery-cqucontenthub.stylelabs.cloud/api/public/content/2024-annual-report-1207708\", \"https://delivery-cqucontenthub.stylelabs.cloud/api/public/content/english-language-proficiency-requirements-622359.pdf?v=7c275810%22\", \"https://handbook.cqu.edu.au/he/courses/results\", \"https://commons.wikimedia.org/wiki/File:CQU_Library.jpg\", \"https://www.cqu.edu.au\"]"
+   }
+  ],
+  "jcu": [
+   {
+    "system": "cn",
+    "status": "structural",
+    "min_value": null,
+    "max_value": null,
+    "label_cn": "官网未公布高考直录线（按高中毕业证高三平均分＋课程组别门槛评估）",
+    "note_cn": "",
+    "text_cn": "JCU《2026 International Guide》国家学历表未单列中国高考，也未给出百分比或原始分切线：中国申请者以高中毕业证书的高三（Year 12）成绩平均分，按课程组别（商法、科学与海洋、工程、教育、兽医、医学牙科等）套用指示性最低门槛。本行据此只记口径、不填分数",
+    "label_en": "No published Gaokao cut-off (assessed on the Senior Secondary Certificate Year 12 average against course-group thresholds)",
+    "note_en": "",
+    "text_en": "JCU's 2026 International Guide country table does not list the Gaokao separately and gives no percentage or raw-score line: Chinese applicants are assessed on the grade average of the Senior Secondary School Graduation Certificate (Year 12), against the indicative minimum thresholds for their course group (business and law, science and marine, engineering, education, veterinary, medicine and dentistry). This row records the basis only, with no score filled in.",
+    "source_urls": "[\"https://www.jcu.edu.au/about-jcu\", \"https://www.jcu.edu.au/__data/assets/pdf_file/0008/2338532/2026-JCU-International-Guide.pdf\", \"https://www.jcu.edu.au/applying-to-jcu/international/coursework\", \"https://www.jcu.edu.au/course-and-subject-handbook2/course-and-subject-handbook-2024/courses/undergraduate-courses\", \"https://www.jcu.edu.au/course-and-subject-handbook-2024/courses/postgraduate-courses\", \"https://commons.wikimedia.org/wiki/File:James_Cook_University_Cairns.JPG\", \"https://www.jcu.edu.au\"]"
+   },
+   {
+    "system": "foundation",
+    "status": "structural",
+    "min_value": null,
+    "max_value": null,
+    "label_cn": "等值学历逐课程评估（IB、A-Level 在官网指南对照表内）",
+    "note_cn": "",
+    "text_cn": "官网指南按国家/学历与课程组别公布指示性最低门槛，IB、A-Level 等国际学历均在该表之列，录取还须结合课程先修科目等特殊要求评估；未达直录者按官网衔接课程口径另行评估",
+    "label_en": "Equivalent qualifications assessed per course (IB and A-Level appear in the Guide's country table)",
+    "note_en": "",
+    "text_en": "The Guide publishes indicative minimum thresholds by country/qualification and course group, with IB, A-Level and other international qualifications in the table; admission also depends on course-specific prerequisites. Applicants below direct entry are assessed under the university's published pathway arrangements.",
+    "source_urls": "[\"https://www.jcu.edu.au/about-jcu\", \"https://www.jcu.edu.au/__data/assets/pdf_file/0008/2338532/2026-JCU-International-Guide.pdf\", \"https://www.jcu.edu.au/applying-to-jcu/international/coursework\", \"https://www.jcu.edu.au/course-and-subject-handbook2/course-and-subject-handbook-2024/courses/undergraduate-courses\", \"https://www.jcu.edu.au/course-and-subject-handbook-2024/courses/postgraduate-courses\", \"https://commons.wikimedia.org/wiki/File:James_Cook_University_Cairns.JPG\", \"https://www.jcu.edu.au\"]"
+   }
+  ],
+  "murdoch": [
+   {
+    "system": "ib",
+    "status": "range",
+    "min_value": 24,
+    "max_value": null,
+    "label_cn": "IB Diploma 总分 24 或以上",
+    "note_cn": "",
+    "text_cn": "官网课程页口径：IB Diploma 总分 24 分或以上（国际学历示例口径，逐课程以课程页为准）",
+    "label_en": "IB Diploma total of 24 or above",
+    "note_en": "",
+    "text_en": "Official course-page basis: an IB Diploma total of 24 or above (published international-qualification example; the target course page governs).",
+    "source_urls": "[\"https://www.murdoch.edu.au/careers-docs/pd/Candidate_Pack_Philanthropy_Manager_Engagement.pdf\", \"https://www.murdoch.edu.au/news/articles/murdoch-university-good-universities-guide-2020\", \"https://cdn.murdoch.edu.au/course/undergraduate/b1367\", \"https://www.murdochuniversitydubai.com/apply/academic-entry-requirements-2026/\", \"https://www.murdoch.edu.au/study/how-to-apply/entry-requirements/english-proficiency-tests\", \"https://www.murdoch.edu.au/study/how-to-apply/entry-requirements\", \"https://cdn.murdoch.edu.au/study/fees/course-fees/2027-fees\", \"https://www.murdoch.edu.au/study/international-students/study-abroad-and-exchange/how-to-apply\", \"https://www.murdoch.edu.au/mymurdoch/support-advice/student-admin/key-dates/teaching-periods\", \"https://www.murdoch.edu.au\"]"
+   },
+   {
+    "system": "alevel",
+    "status": "range",
+    "min_value": 5,
+    "max_value": null,
+    "label_cn": "GCE A-Level 最佳 2–3 门合计至少 5 分（A*=6 制）",
+    "note_cn": "",
+    "text_cn": "官网课程页口径：GCE A-Level 以最佳 2–3 门合计至少 5 分（A*=6、A=5、B=4、C=3、D=2、E=1，AS 按半分计）",
+    "label_en": "GCE A-Level total of at least 5 points over the best 2–3 subjects (A*=6 scale)",
+    "note_en": "",
+    "text_en": "Official course-page basis: GCE A-Level at least 5 points over the best 2–3 subjects (A*=6, A=5, B=4, C=3, D=2, E=1, with AS subjects at half value).",
+    "source_urls": "[\"https://www.murdoch.edu.au/careers-docs/pd/Candidate_Pack_Philanthropy_Manager_Engagement.pdf\", \"https://www.murdoch.edu.au/news/articles/murdoch-university-good-universities-guide-2020\", \"https://cdn.murdoch.edu.au/course/undergraduate/b1367\", \"https://www.murdochuniversitydubai.com/apply/academic-entry-requirements-2026/\", \"https://www.murdoch.edu.au/study/how-to-apply/entry-requirements/english-proficiency-tests\", \"https://www.murdoch.edu.au/study/how-to-apply/entry-requirements\", \"https://cdn.murdoch.edu.au/study/fees/course-fees/2027-fees\", \"https://www.murdoch.edu.au/study/international-students/study-abroad-and-exchange/how-to-apply\", \"https://www.murdoch.edu.au/mymurdoch/support-advice/student-admin/key-dates/teaching-periods\", \"https://www.murdoch.edu.au\"]"
+   },
+   {
+    "system": "cn",
+    "status": "structural",
+    "min_value": null,
+    "max_value": null,
+    "label_cn": "官网（珀斯主站）未公布高考直录线（按国家对照逐项评估）",
+    "note_cn": "",
+    "text_cn": "莫道克珀斯主站课程页未公布中国高考直录分数线，仅称海外高中学历按国家对照（Overseas Year 12）逐项评估。本行据此只记口径、不填分数",
+    "label_en": "No Gaokao cut-off published on the Perth site (assessed under the country table)",
+    "note_en": "",
+    "text_en": "Murdoch's Perth course pages publish no Gaokao direct-entry cut-off; overseas Year 12 qualifications are assessed against the Overseas Year 12 country table on each course page. This row records the basis only, with no score filled in.",
+    "source_urls": "[\"https://www.murdoch.edu.au/careers-docs/pd/Candidate_Pack_Philanthropy_Manager_Engagement.pdf\", \"https://www.murdoch.edu.au/news/articles/murdoch-university-good-universities-guide-2020\", \"https://cdn.murdoch.edu.au/course/undergraduate/b1367\", \"https://www.murdochuniversitydubai.com/apply/academic-entry-requirements-2026/\", \"https://www.murdoch.edu.au/study/how-to-apply/entry-requirements/english-proficiency-tests\", \"https://www.murdoch.edu.au/study/how-to-apply/entry-requirements\", \"https://cdn.murdoch.edu.au/study/fees/course-fees/2027-fees\", \"https://www.murdoch.edu.au/study/international-students/study-abroad-and-exchange/how-to-apply\", \"https://www.murdoch.edu.au/mymurdoch/support-advice/student-admin/key-dates/teaching-periods\", \"https://www.murdoch.edu.au\"]"
+   }
+  ],
+  "cdu": [
+   {
+    "system": "cn",
+    "status": "range",
+    "min_value": 60,
+    "max_value": null,
+    "label_cn": "高考总分 60%（450/750）起，法律/健康科学/工程荣誉类 70%（525/750）",
+    "note_cn": "",
+    "text_cn": "官网公布中国高考直录线，同时给出百分比与原始分数（满分 750）：60%（450 分）适用于商科、会计、文学、社会工作、人文与教育类；70%（525 分）适用于法律、健康科学/营养、言语病理、职业治疗与工程荣誉类。另有高中 Year 12 口径：前一类最低 70%、后一类更高（见正文）",
+    "label_en": "Gaokao total of 60% (450/750), rising to 70% (525/750) for law, health science and engineering honours",
+    "note_en": "",
+    "text_en": "CDU publishes a Gaokao direct-entry line in both percentage and raw-score terms (out of 750): 60% (450) for business, accounting, arts, social work, humanities and education; 70% (525) for law, health science and nutrition, speech pathology, occupational therapy and engineering honours. A separate Year 12 basis also applies (70% minimum for the first group, higher for the second — see the main text).",
+    "source_urls": "[\"https://www.cdu.edu.au/files/2025-06/cdu-annual-report-2024.pdf\", \"https://www.cdu.edu.au/cdu-uni-news/all-editions/2024-09/cdu-welcomes-certainty-international-students\", \"https://www.cdu.edu.au/international/how-apply/entry-requirements\", \"https://www.cdu.edu.au/study/essentials/study-pathways/english-language-proficiency\", \"https://www.cdu.edu.au/research-and-innovation/apply-higher-degree-research\", \"https://www.cdu.edu.au/files/2025-08/2026-he-international-annual-tuition-fees.pdf\", \"https://www.cdu.edu.au/international/how-apply\", \"https://commons.wikimedia.org/wiki/File:CDU_library,_Casuarina.jpg\", \"https://www.cdu.edu.au\"]"
+   },
+   {
+    "system": "ib",
+    "status": "range",
+    "min_value": 24,
+    "max_value": null,
+    "label_cn": "IB Diploma 最低 24 分（6 科）",
+    "note_cn": "",
+    "text_cn": "官网通用入口口径：IB Diploma 最低 24 分（6 科）",
+    "label_en": "IB Diploma minimum of 24 (six subjects)",
+    "note_en": "",
+    "text_en": "Official general-entry basis: an IB Diploma minimum of 24 points over six subjects.",
+    "source_urls": "[\"https://www.cdu.edu.au/files/2025-06/cdu-annual-report-2024.pdf\", \"https://www.cdu.edu.au/cdu-uni-news/all-editions/2024-09/cdu-welcomes-certainty-international-students\", \"https://www.cdu.edu.au/international/how-apply/entry-requirements\", \"https://www.cdu.edu.au/study/essentials/study-pathways/english-language-proficiency\", \"https://www.cdu.edu.au/research-and-innovation/apply-higher-degree-research\", \"https://www.cdu.edu.au/files/2025-08/2026-he-international-annual-tuition-fees.pdf\", \"https://www.cdu.edu.au/international/how-apply\", \"https://commons.wikimedia.org/wiki/File:CDU_library,_Casuarina.jpg\", \"https://www.cdu.edu.au\"]"
+   },
+   {
+    "system": "alevel",
+    "status": "range",
+    "min_value": 6,
+    "max_value": null,
+    "label_cn": "GCE A-Level 3 科总分最低 6 分（A*=6 制）",
+    "note_cn": "",
+    "text_cn": "官网通用入口口径：GCE A-Level 3 科总分最低 6 分（A*=6、A=5、B=4、C=3、D=2、E=1）",
+    "label_en": "GCE A-Level minimum total of 6 points over three subjects (A*=6 scale)",
+    "note_en": "",
+    "text_en": "Official general-entry basis: a GCE A-Level minimum total of 6 points over three subjects (A*=6, A=5, B=4, C=3, D=2, E=1).",
+    "source_urls": "[\"https://www.cdu.edu.au/files/2025-06/cdu-annual-report-2024.pdf\", \"https://www.cdu.edu.au/cdu-uni-news/all-editions/2024-09/cdu-welcomes-certainty-international-students\", \"https://www.cdu.edu.au/international/how-apply/entry-requirements\", \"https://www.cdu.edu.au/study/essentials/study-pathways/english-language-proficiency\", \"https://www.cdu.edu.au/research-and-innovation/apply-higher-degree-research\", \"https://www.cdu.edu.au/files/2025-08/2026-he-international-annual-tuition-fees.pdf\", \"https://www.cdu.edu.au/international/how-apply\", \"https://commons.wikimedia.org/wiki/File:CDU_library,_Casuarina.jpg\", \"https://www.cdu.edu.au\"]"
+   }
+  ],
+  "unisq": [
+   {
+    "system": "ib",
+    "status": "range",
+    "min_value": 24,
+    "max_value": null,
+    "label_cn": "IB Diploma 总分至少 24（等同 Year 12、Selection ATAR Rank 65）",
+    "note_cn": "",
+    "text_cn": "官网明载：IB Diploma 总分至少 24 分等同于澳大利亚 Year 12、Selection ATAR Rank 65，满足 UniSQ 标准本科入学要求",
+    "label_en": "IB Diploma total of at least 24 (equivalent to Year 12 at Selection ATAR Rank 65)",
+    "note_en": "",
+    "text_en": "UniSQ states that an IB Diploma total of at least 24 is equivalent to Australian Year 12 at Selection ATAR Rank 65 and meets its standard undergraduate entry requirement.",
+    "source_urls": "[\"https://www.unisq.edu.au/-/media/unisq/about/contributing-to-communities/modern-slavery/unisq-modern-slavery-statement-2025-colour-approved-22062026.ashx?rev=d055ce92fa134a4ab0246abea9257590\", \"https://www.unisq.edu.au/study/why-unisq\", \"https://www.unisq.edu.au/international/apply/entry-requirements\", \"https://www.unisq.edu.au/study/apply/entry-requirements/english-language-requirements\", \"https://www.unisq.edu.au/study/degrees-and-courses/master-of-business?studentType=international\", \"https://www.unisq.edu.au/study/degrees-and-courses/bachelor-of-business?studentType=international\", \"https://www.unisq.edu.au/study/key-dates\", \"https://www.unisq.edu.au/international/apply\", \"https://www.unisq.edu.au/handbook/2023/filter-programs.html\", \"https://commons.wikimedia.org/wiki/File:University_of_Southern_Queensland,_Toowoomba_campus,_2024,_14.jpg\", \"https://www.unisq.edu.au\"]"
+   },
+   {
+    "system": "cn",
+    "status": "structural",
+    "min_value": null,
+    "max_value": null,
+    "label_cn": "官网未公布高考直录线（按等值学历逐学位评估）",
+    "note_cn": "",
+    "text_cn": "UniSQ 本科入学页的中国资格条目未公布高考直录分数，中国学历按与澳大利亚 Year 12 相当的等值学历逐学位评估，各学位另有先修科目与更高要求。本行据此只记口径、不填分数",
+    "label_en": "No published Gaokao cut-off (Chinese qualifications assessed as equivalents, per degree)",
+    "note_en": "",
+    "text_en": "UniSQ's undergraduate entry pages publish no Gaokao direct-entry score for China; Chinese qualifications are assessed as equivalents of Australian Year 12 degree by degree, with prerequisites and higher requirements varying by degree. This row records the basis only, with no score filled in.",
+    "source_urls": "[\"https://www.unisq.edu.au/-/media/unisq/about/contributing-to-communities/modern-slavery/unisq-modern-slavery-statement-2025-colour-approved-22062026.ashx?rev=d055ce92fa134a4ab0246abea9257590\", \"https://www.unisq.edu.au/study/why-unisq\", \"https://www.unisq.edu.au/international/apply/entry-requirements\", \"https://www.unisq.edu.au/study/apply/entry-requirements/english-language-requirements\", \"https://www.unisq.edu.au/study/degrees-and-courses/master-of-business?studentType=international\", \"https://www.unisq.edu.au/study/degrees-and-courses/bachelor-of-business?studentType=international\", \"https://www.unisq.edu.au/study/key-dates\", \"https://www.unisq.edu.au/international/apply\", \"https://www.unisq.edu.au/handbook/2023/filter-programs.html\", \"https://commons.wikimedia.org/wiki/File:University_of_Southern_Queensland,_Toowoomba_campus,_2024,_14.jpg\", \"https://www.unisq.edu.au\"]"
+   }
+  ],
+  "charles-sturt": [
+   {
+    "system": "cn",
+    "status": "range",
+    "min_value": 60,
+    "max_value": null,
+    "label_cn": "高考达到所在省份总满分的 60%（如 750 分制为 450 分）",
+    "note_cn": "",
+    "text_cn": "官网《International Admissions Matrix》（V27112026）中国条目：高考直录为三条通道之一，成绩达到所在省份高考总满分的 60%（百分比口径；满分 750 分的省份折合 450 分）。另两条通道：完成认可大学本科一年级，或高三成绩达到 75%。个别高门槛课程另有更高或额外要求",
+    "label_en": "Gaokao at 60% of the home province's total marks (450 out of 750 where applicable)",
+    "note_en": "",
+    "text_en": "The official International Admissions Matrix (V27112026) lists Gaokao direct entry as one of three China routes: at least 60% of the home province's total Gaokao marks (a percentage basis — 450 where the total is 750). The other routes are one year of a recognised bachelor's degree, or Gao San at 75%. High-threshold courses may add higher or additional requirements.",
+    "source_urls": "[\"https://about.csu.edu.au/our-university/charles-sturt-at-a-glance\", \"https://cdn.csu.edu.au/__data/assets/pdf_file/0004/4140319/International-Admissions-Matrix.pdf\", \"https://sydneymelbourne.csu.edu.au/how-apply/international-students/journey/english-requirements\", \"https://study.csu.edu.au/international/course-fees\", \"https://study.csu.edu.au/international/how-to-apply/application-process\", \"https://study.csu.edu.au/apply/application-dates\", \"https://sydneymelbourne.csu.edu.au/wp-content/uploads/csusyd-miniguide.pdf\", \"https://sydneymelbourne.csu.edu.au/future-students/essential-information/important-dates\", \"https://commons.wikimedia.org/wiki/File:Aerial_view_of_Charles_Sturt_University_in_Wagga_Wagga.jpg\", \"https://www.csu.edu.au\"]"
+   },
+   {
+    "system": "ib",
+    "status": "structural",
+    "min_value": null,
+    "max_value": null,
+    "label_cn": "IB 等国际学历按官网招生矩阵逐课程评估",
+    "note_cn": "",
+    "text_cn": "官网《International Admissions Matrix》对 IB 等国际学历按课程逐项评估、个案审核，未公布全校统一总分线；本科一般以 ATAR（含调整分）为基准、各课程门槛不同。本行据此只记口径、不填分数",
+    "label_en": "IB and other international qualifications assessed per course under the Admissions Matrix",
+    "note_en": "",
+    "text_en": "The International Admissions Matrix assesses IB and other international qualifications course by course, case by case, with no single university-wide total; undergraduate thresholds are benchmarked to ATAR (including adjustment factors) and differ by course. This row records the basis only, with no score filled in.",
+    "source_urls": "[\"https://about.csu.edu.au/our-university/charles-sturt-at-a-glance\", \"https://cdn.csu.edu.au/__data/assets/pdf_file/0004/4140319/International-Admissions-Matrix.pdf\", \"https://sydneymelbourne.csu.edu.au/how-apply/international-students/journey/english-requirements\", \"https://study.csu.edu.au/international/course-fees\", \"https://study.csu.edu.au/international/how-to-apply/application-process\", \"https://study.csu.edu.au/apply/application-dates\", \"https://sydneymelbourne.csu.edu.au/wp-content/uploads/csusyd-miniguide.pdf\", \"https://sydneymelbourne.csu.edu.au/future-students/essential-information/important-dates\", \"https://commons.wikimedia.org/wiki/File:Aerial_view_of_Charles_Sturt_University_in_Wagga_Wagga.jpg\", \"https://www.csu.edu.au\"]"
+   }
+  ],
+  "une-au": [
+   {
+    "system": "cn",
+    "status": "structural",
+    "min_value": null,
+    "max_value": null,
+    "label_cn": "官网未公布高考直录线（非官网转载的 65% 未在官网核实、不采信）",
+    "note_cn": "",
+    "text_cn": "UNE 官网国际学术要求页未公布中国高考分数；非官网转载件流传的「高考总分 65%」无法在 une.edu.au 原文核实，未采信。本行据此只记口径、不填分数",
+    "label_en": "No Gaokao cut-off published (a 65% figure in non-official republications is unverified and not used)",
+    "note_en": "",
+    "text_en": "UNE's international academic requirements pages publish no Chinese Gaokao score; a '65% of the Gaokao total' figure circulating in non-official republications could not be verified on une.edu.au and is not used. This row records the basis only, with no score filled in.",
+    "source_urls": "[\"https://www.parliament.nsw.gov.au/tp/files/191060/UNE annual report.pdf\", \"https://www.une.edu.au/about-une\", \"https://www.une.edu.au/international/apply/eligibility/academic-requirements\", \"https://www.une.edu.au/international/apply/eligibility/english-language-requirements\", \"https://www.une.edu.au/international/fees-and-scholarships/course-fees-2027\", \"https://www.une.edu.au/study/courses/master-of-neuroscience/\", \"https://www.une.edu.au/international/apply/important-dates\", \"https://my.une.edu.au/courses/\", \"https://www.une.edu.au\"]"
+   },
+   {
+    "system": "foundation",
+    "status": "structural",
+    "min_value": null,
+    "max_value": null,
+    "label_cn": "等值学历逐课程评估（须至少等同澳大利亚 Year 12）",
+    "note_cn": "",
+    "text_cn": "本科直录须完成被认定为至少等同于澳大利亚 Year 12 的学历资格，具体课程可能有更高标准或先修要求，须查所报课程在 Course Catalogue/课程页的入学要求",
+    "label_en": "Equivalent qualifications assessed per course (at least equivalent to Australian Year 12)",
+    "note_en": "",
+    "text_en": "Direct undergraduate entry requires a qualification recognised as at least equivalent to Australian Year 12; individual courses may set higher standards or prerequisites, published in the Course Catalogue and on course pages.",
+    "source_urls": "[\"https://www.parliament.nsw.gov.au/tp/files/191060/UNE annual report.pdf\", \"https://www.une.edu.au/about-une\", \"https://www.une.edu.au/international/apply/eligibility/academic-requirements\", \"https://www.une.edu.au/international/apply/eligibility/english-language-requirements\", \"https://www.une.edu.au/international/fees-and-scholarships/course-fees-2027\", \"https://www.une.edu.au/study/courses/master-of-neuroscience/\", \"https://www.une.edu.au/international/apply/important-dates\", \"https://my.une.edu.au/courses/\", \"https://www.une.edu.au\"]"
    }
   ]
  },
@@ -25384,6 +25814,2178 @@
    "total": 76,
    "noteCn": "以官网 Handbook 课程目录（检索时共 256 门课程，含各层级）全量枚举其中 Bachelor 层级课程，共 76 项；课程不按校区/学期拆分，CQU 一年三学期（Term 1/2/3）、同一课程只记一次，重复条目（如 Bachelor of Business 同代码重复出现）已去重。只收高等教育学位课程：Associate Degree、Diploma、Undergraduate Certificate 及全部 VET/TAFE 与短课程未收。含双学位与 Bachelor+Diploma/Graduate Diploma/Master 衔接组合课程，均按 Handbook 原名记录。中文名：官网只有英文名，name_cn 留空、未自译（照港新批次口径）。",
    "noteEn": "Bachelor-level courses enumerated in full from the official CQU Handbook course catalogue (256 courses across all levels at the time of search). Associate degrees, diplomas, undergraduate certificates and all VET/TAFE and short courses are excluded. Double degrees and Bachelor-plus-Diploma/Graduate Diploma/Master packaged courses are recorded under their Handbook names; duplicate entries have been removed. CQU runs three terms a year and each course is counted once. Chinese names: CQU publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+  },
+  "jcu": {
+   "groups": [
+    {
+     "g": "",
+     "gCn": "",
+     "gEn": "",
+     "items": [
+      [
+       "Bachelor of Advanced Science",
+       "高级科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts",
+       "文学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts - Bachelor of Business",
+       "文学学士-商学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts - Bachelor of Laws",
+       "文学学士-法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts - Bachelor of Science",
+       "文学学士-理学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Biomedical Sciences",
+       "生物医学科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business",
+       "商学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business and Environmental Science",
+       "商学与环境科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business - Bachelor of Laws",
+       "商学学士-法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business - Bachelor of Psychological Science",
+       "商学学士-心理科学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Commerce",
+       "商贸学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Cybersecurity",
+       "网络安全学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Dental Surgery",
+       "牙科外科学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Economics",
+       "经济学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Early Childhood Education)",
+       "教育学士（幼儿教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Primary)",
+       "教育学士（小学教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Secondary)",
+       "教育学士（中学教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering (Honours)",
+       "工程学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering (Honours) - Bachelor of Information Technology",
+       "工程学士（荣誉）-信息技术学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering (Honours) - Bachelor of Science",
+       "工程学士（荣誉）-理学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Environmental Science and Management",
+       "环境科学与管理学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Geology",
+       "地质学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Information Technology",
+       "信息技术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws",
+       "法学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Marine Science",
+       "海洋科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Medicine, Bachelor of Surgery",
+       "医学学士、外科学士（MBBS）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Nursing Science",
+       "护理科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Nursing Science - Bachelor of Midwifery",
+       "护理科学学士-助产学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Occupational Therapy (Honours)",
+       "职业治疗学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Pharmacy (Honours)",
+       "药学学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Physiotherapy",
+       "物理治疗学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychological Science",
+       "心理科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science",
+       "理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science - Bachelor of Laws",
+       "理学学士-法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Social Work",
+       "社会工作学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Speech Pathology (Honours)",
+       "言语病理学学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Sport and Exercise Science",
+       "体育与运动科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Tourism, Hospitality and Events",
+       "旅游、酒店与会展学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Veterinary Science (Honours)",
+       "兽医学学士（荣誉）",
+       "",
+       "course"
+      ]
+     ]
+    }
+   ],
+   "total": 39,
+   "noteCn": "以官网 Course and Subject Handbook 2024 本科课程页 Bachelor (AQF Level 7) and Bachelor Honours (AQF Level 8) 主列表为枚举源，共39条（含列表中的双学位组合）；未收：Diploma 通道课程、Advanced Diploma/Associate Degree、Exit only 课程，以及 End-on 荣誉学位（如 Bachelor of Arts (Honours) [End-on] 等后续荣誉年），故标 official-verifiable-subset。官网无官方中文名，中文名为按澳洲存量口径直译。 / Enumerated from the Handbook 2024 undergraduate Bachelor list (39 entries, including the double degrees in that list); diplomas/pathways, exit-only awards and end-on honours degrees are not enumerated. Chinese names are literal translations; JCU publishes no official Chinese names.",
+   "noteEn": "Undergraduate courses enumerated from the Bachelor (AQF Level 7) and Bachelor Honours (AQF Level 8) lists in the official JCU Course and Subject Handbook 2024 — 39 entries including the double-degree combinations shown in those lists. Excluded: diploma pathway courses, advanced diplomas and associate degrees, exit-only courses, end-on honours degrees and short courses. Chinese names: JCU publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+  },
+  "murdoch": {
+   "groups": [
+    {
+     "g": "",
+     "gCn": "",
+     "gEn": "",
+     "items": [
+      [
+       "Bachelor of Laws (LLB) - Graduate Entry",
+       "法学学士（毕业生入学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Communication",
+       "传播学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Creative Media",
+       "创意媒体学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Communication / Bachelor of Creative Media",
+       "传播学学士/创意媒体学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Criminology",
+       "犯罪学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws / Bachelor of Criminology",
+       "法学学士/犯罪学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Sport and Exercise Science",
+       "体育与运动科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws / Bachelor of Communication",
+       "法学学士/传播学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts",
+       "文学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Criminology / Bachelor of Communication",
+       "犯罪学学士/传播学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Global Security",
+       "全球安全学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws / Bachelor of Global Security",
+       "法学学士/全球安全学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Criminology / Bachelor of Global Security",
+       "犯罪学学士/全球安全学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business",
+       "商学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Secondary Teaching)",
+       "教育学士（中学教学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws / Bachelor of Business",
+       "法学学士/商学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws / Bachelor of Arts",
+       "法学学士/文学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laboratory Medicine",
+       "检验医学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Information Technology and Business",
+       "信息技术与商学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Food Science and Nutrition",
+       "食品科学与营养学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Information Technology",
+       "信息技术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agricultural Science",
+       "农业科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agricultural Science / Bachelor of Business",
+       "农业科学学士/商学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business / Bachelor of Entrepreneurship and Innovation",
+       "商学学士/创业与创新学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws",
+       "法学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws / Bachelor of Information Technology",
+       "法学学士/信息技术学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science (Environmental and Conservation Sciences)",
+       "理学学士（环境与保护科学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Sport and Exercise Science / Master of Clinical Exercise Physiology",
+       "体育与运动科学学士/临床运动生理学硕士（本硕连读）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science / Doctor of Veterinary Medicine",
+       "理学学士/兽医博士（本博连读）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Primary Teaching)",
+       "教育学士（小学教学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Early Childhood and Primary Teaching)",
+       "教育学士（幼儿与小学教学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Primary, 1-10 Health and Physical Education)",
+       "教育学士（小学，1-10年级健康与体育教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering Technology",
+       "工程技术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science (Mathematical Science)",
+       "理学学士（数学科学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science (Physical Sciences)",
+       "理学学士（物理科学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychology",
+       "心理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Sport and Exercise Science / Bachelor of Psychology",
+       "体育与运动科学学士/心理学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychology / Bachelor of Criminology",
+       "心理学学士/犯罪学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Nursing",
+       "护理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Forensic Science",
+       "法医学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Biomedical Science",
+       "生物医学科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Data Analytics",
+       "数据分析学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Health Science / Master of Clinical Chiropractic",
+       "健康科学学士/临床脊骨神经医学硕士（本硕连读）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Forensic Science / Master of Forensic Science",
+       "法医学学士/法医学硕士（本硕连读）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Biomedical Science / Master of Infectious Disease Surveillance and Control",
+       "生物医学科学学士/传染病监测与控制硕士（本硕连读）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Food Science and Nutrition / Master of Food Science",
+       "食品科学与营养学学士/食品科学硕士（本硕连读）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws / Bachelor of Forensic Science",
+       "法学学士/法医学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws / Bachelor of Biomedical Science",
+       "法学学士/生物医学科学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Sport and Exercise Science / Bachelor of Business",
+       "体育与运动科学学士/商学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts Honours",
+       "文学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science Honours",
+       "理学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Law Honours",
+       "法学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Communication Honours",
+       "传播学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Creative Media Honours",
+       "创意媒体荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Criminology Honours",
+       "犯罪学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering Honours",
+       "工程荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychology Honours",
+       "心理学荣誉学士",
+       "",
+       "course"
+      ]
+     ]
+    }
+   ],
+   "total": 57,
+   "noteCn": "名单口径（中英双语）：以莫道克官网《2027 International Fees》学费表逐项列出的本科课程（B类与H类课程代码）为枚举来源，共57条，含双学位与本硕/本博连读组合课程；学位内的majors（专业方向）不逐条拆列。官网无官方中文名，中文名为按存量口径直译。未收类别：Graduate Certificate/Diploma等研究生证书课程（归研究生口径亦未逐一收）、文凭与预科等非学位课程、仅在境外校区开设的课程，以及未列入2027国际学费表的个别课程。Course entries are the undergraduate awards listed course-by-course in Murdoch's official 2027 International Fees schedule; majors within a degree are not listed separately, and diploma/foundation and offshore-only courses are not enumerated.",
+   "noteEn": "Undergraduate courses enumerated course by course from the official 2027 International Fees schedule (B- and H-coded courses) — 57 entries including double degrees and combined bachelor-master / bachelor-doctorate programs; majors within a degree are not split out. Excluded: graduate certificates and diplomas (also not enumerated individually at graduate level), diplomas, foundation and other non-degree courses. Chinese names: Murdoch publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+  },
+  "cdu": {
+   "groups": [
+    {
+     "g": "",
+     "gCn": "",
+     "gEn": "",
+     "items": [
+      [
+       "Associate Degree of Engineering",
+       "工程副学士",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Network Engineering",
+       "网络工程副学士",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Information and Communication Technology",
+       "信息与通信技术副学士",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Legal Studies",
+       "法律研究副学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Accounting",
+       "会计学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Accounting/Diploma of Digital Enterprise",
+       "会计学学士/数字企业文凭",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Accounting/Diploma of Laws",
+       "会计学学士/法律文凭",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Architectural Design",
+       "建筑设计学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts",
+       "文学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts Honours",
+       "文学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Biomedical Science",
+       "生物医学科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business",
+       "商学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Computer Science",
+       "计算机科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Creative Arts",
+       "创意艺术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Digital Enterprise",
+       "数字企业学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education Birth to Five Years",
+       "教育学学士（出生至五岁）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education in Early Childhood Teaching (Birth-12 Years)",
+       "教育学学士（幼儿教学，出生至12岁）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education Primary",
+       "教育学学士（小学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education Secondary",
+       "教育学学士（中学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering Honours",
+       "工程荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering Science",
+       "工程科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering Science/Master of Engineering",
+       "工程科学学士/工程硕士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Environmental Science",
+       "环境科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Exercise and Sport Science",
+       "运动与体育科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Health Science",
+       "健康科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Health Science/Master of Occupational Therapy",
+       "健康科学学士/职业治疗硕士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Health Science/Master of Physiotherapy",
+       "健康科学学士/物理治疗硕士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Health Science/Master of Speech Pathology",
+       "健康科学学士/言语病理学硕士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Health Services Management",
+       "健康服务管理学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Humanitarian Aid and Development",
+       "人道主义援助与发展学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Information Technology",
+       "信息技术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws",
+       "法学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws (Graduate Entry)",
+       "法学学士（毕业生入学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws Honours",
+       "法学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Medical Laboratory Science Honours",
+       "医学检验科学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Midwifery",
+       "助产学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Nursing",
+       "护理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Nutrition",
+       "营养学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Oral Health Therapy",
+       "口腔健康治疗学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Paramedicine",
+       "急救医学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Primary Education/Master of Secondary Teaching",
+       "小学教育学士/中学教学硕士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychological Science",
+       "心理科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychological Science (Graduate Entry)",
+       "心理科学学士（毕业生入学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychological Science Honours",
+       "心理科学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Public Health",
+       "公共卫生学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science",
+       "理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science Honours",
+       "理学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Social Work",
+       "社会工作学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Software Engineering Honours",
+       "软件工程荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Arts",
+       "文学文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Business Studies",
+       "商业研究文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Counselling",
+       "心理咨询文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Digital Enterprise",
+       "数字企业文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Engineering",
+       "工程文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Health Science",
+       "健康科学文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Information Technology",
+       "信息技术文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Laws",
+       "法律文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Psychology",
+       "心理学文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Science",
+       "科学文凭",
+       "",
+       "course"
+      ]
+     ]
+    }
+   ],
+   "total": 59,
+   "noteCn": "名单据官网《Higher Education International 2026 Tuition Fee》表（Version 9.0）Undergraduate Courses一节全量枚举：含副学士4、学士45（含组合/双衔接学位如Bachelor of Engineering Science/Master of Engineering、Bachelor of Health Science/Master of Occupational Therapy等，按表列独立CRICOS课程各计一条）、高等教育文凭10，共59条；该表为国际生（CRICOS）课程口径。未收：该表Pathway Courses（EAP语言课程）、Alternative Exit Courses（中途退出证书课程）、TAFE/VET证书与文凭、非CRICOS的仅本地生课程、短期/非学位课程，故标official-verifiable-subset。官网无官方中文名，中文名为按澳洲存量口径直译。",
+   "noteEn": "Undergraduate courses enumerated in full from the Undergraduate Courses section of the official Higher Education International 2026 Tuition Fee schedule (Version 9.0): 59 entries including associate degrees and diplomas as listed in that schedule, bachelor's degrees and combined/pathway double degrees. Excluded: VET/TAFE courses, pathway language courses, alternative-exit awards and domestic-only courses. Chinese names: CDU publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+  },
+  "unisq": {
+   "groups": [
+    {
+     "g": "",
+     "gCn": "",
+     "gEn": "",
+     "items": [
+      [
+       "Associate Degree of Business",
+       "工商副学士学位",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Aviation",
+       "航空学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Accounting",
+       "会计学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business",
+       "商学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Information Technology",
+       "信息技术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business and Bachelor of Information Technology",
+       "商学学士与信息技术学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business and Bachelor of Science or Bachelor of Business and Bachelor of Science (Psychology)",
+       "商学学士与理学学士／商学学士与理学学士（心理学）（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Arts",
+       "文科文凭",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts",
+       "文学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Communication and Media",
+       "传播与媒体学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Creative Arts and Community Wellbeing",
+       "创意艺术与社区福祉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Design and Interactive Technologies",
+       "设计与交互技术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Film and Screen Production",
+       "电影与屏幕制作学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Music",
+       "音乐学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Television and Radio Production",
+       "电视与广播制作学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Theatre",
+       "戏剧学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Visual Art",
+       "视觉艺术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts (Honours)",
+       "文学学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Creative Arts (Honours)",
+       "创意艺术学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts and Bachelor of Laws",
+       "文学学士与法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Early Childhood",
+       "幼儿教育学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Early Childhood)",
+       "教育学学士（幼儿教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Primary)",
+       "教育学学士（小学教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Secondary)",
+       "教育学学士（中学教育）",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Construction",
+       "建筑副学士学位",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Engineering",
+       "工程副学士学位",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Surveying",
+       "测量副学士学位",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering Technology",
+       "工程技术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Surveying Technology",
+       "测量技术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Construction (Honours)",
+       "建筑学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Engineering (Honours)",
+       "工程学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Surveying (Honours)",
+       "测量学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Urban and Regional Planning (Honours)",
+       "城市与区域规划学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Professional Communication",
+       "专业传播文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Professional Photography",
+       "专业摄影文凭",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of General Studies",
+       "通识研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts and Bachelor of Business",
+       "文学学士与商学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Cyber Security",
+       "网络安全学士",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Criminology and Criminal Justice",
+       "犯罪学与刑事司法副学士学位",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws",
+       "法学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws (Honours)",
+       "法学学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business and Bachelor of Laws",
+       "商学学士与法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Science",
+       "理学文凭",
+       "",
+       "course"
+      ],
+      [
+       "Diploma of Wine",
+       "葡萄酒文凭",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science or Bachelor of Science (Psychology)",
+       "理学学士／理学学士（心理学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science (Honours) or Bachelor of Science (Honours) (Psychology)",
+       "理学学士（荣誉）／理学学士（荣誉）（心理学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agricultural Technology and Management",
+       "农业技术与管理学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Environmental Science",
+       "环境科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Allied Health",
+       "联合健康副学士学位",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Biomedical Sciences",
+       "生物医学科学副学士学位",
+       "",
+       "course"
+      ],
+      [
+       "Associate Degree of Medical Laboratory Science",
+       "医学实验室科学副学士学位",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Biomedical Sciences",
+       "生物医学科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Clinical Exercise Physiology (Honours)",
+       "临床运动生理学学士（荣誉）",
+       "",
+       "course"
+      ]
+     ]
+    }
+   ],
+   "total": 53,
+   "noteCn": "枚举来源：UniSQ Handbook Program search（按学科分本科/研究生/研究型列示）为主，健康类以官网Health学位页搜索结果核实的项目补充；跨学科重复列示的项目已去重（如文学学士、法学双学位在多个学科下重复出现只计一次）。未全量收录：Handbook中健康与社区学科在本次抓取中未完整呈现、部分双学位组合变体（如理学/心理学组合的不同写法）、短期/非学位与衔接项目（Pathway、英语语言项目）未计入本名单。官网无官方中文名，中文名为按澳洲存量口径直译。",
+   "noteEn": "Undergraduate programs enumerated from the UniSQ Handbook program search (by discipline, undergraduate / postgraduate / research), deduplicated across disciplines, with health programs cross-checked against the official Health degrees page: 64 entries. Not fully covered: the Health and Community discipline was not completely rendered in this collection, some double-degree combination variants, and short, non-award and pathway programs (excluded). Chinese names: UniSQ publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+  },
+  "charles-sturt": {
+   "groups": [
+    {
+     "g": "",
+     "gCn": "",
+     "gEn": "",
+     "items": [
+      [
+       "Bachelor of Accounting",
+       "会计学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agricultural Business Management",
+       "农业企业管理学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agricultural Science",
+       "农业科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agriculture",
+       "农业学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Animal Science",
+       "动物科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Applied Research (Honours)",
+       "应用研究学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts",
+       "文学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts and Social Science (Honours)",
+       "文学与社会科学学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Border Management",
+       "边境管理学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Border Management (Customs)",
+       "边境管理学士（海关）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business",
+       "商学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business Studies",
+       "商业研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Communication",
+       "传播学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Computer Science",
+       "计算机科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Criminal Justice",
+       "刑事司法学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Criminology",
+       "犯罪学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Dental Science",
+       "牙科科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Birth to 5 Years)",
+       "教育学士（0至5岁）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Educational Studies",
+       "教育研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Emergency Management",
+       "应急管理学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Environmental Science and Management (with specialisations)",
+       "环境科学与管理学士（含专业方向）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Equine Science (with specialisation)",
+       "马科学学士（含专业方向）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Geospatial Science",
+       "地理空间科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Horticulture",
+       "园艺学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Human Services (with specialisations)",
+       "人类服务学士（含专业方向）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Information Studies",
+       "信息研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Information Technology (with specialisations)",
+       "信息技术学士（含专业方向）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Islamic Studies",
+       "伊斯兰研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Islamic Studies (Honours)",
+       "伊斯兰研究学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Medical Laboratory Science (Pathology)",
+       "医学实验室科学学士（病理学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Medical Radiation Science (Diagnostic Radiography)",
+       "医学放射科学学士（诊断放射学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Medical Radiation Science (Nuclear Medicine and Molecular Imaging)",
+       "医学放射科学学士（核医学与分子影像）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Medical Radiation Science in Radiation Therapy",
+       "医学放射科学学士（放射治疗）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Nursing",
+       "护理学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Occupational Therapy",
+       "职业治疗学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Oral Health (Therapy - Hygiene)",
+       "口腔健康学士（治疗与卫生）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Paramedicine",
+       "急救医学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Pharmacy",
+       "药学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Physiotherapy",
+       "物理治疗学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Policing",
+       "警务学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Policing (Investigations)",
+       "警务学士（调查）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychology",
+       "心理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science",
+       "理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science (Honours)",
+       "理学学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Social Science (Psychology)",
+       "社会科学学士（心理学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Social Science (Psychology) (Honours)",
+       "社会科学学士（心理学）（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Social Work",
+       "社会工作学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Theology",
+       "神学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Theology (Honours)",
+       "神学学士（荣誉）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Veterinary Biology / Bachelor of Veterinary Science",
+       "兽医生物学学士／兽医学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Viticulture",
+       "葡萄栽培学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Wine Business",
+       "葡萄酒商务学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Wine Science",
+       "葡萄酒科学学士",
+       "",
+       "course"
+      ]
+     ]
+    }
+   ],
+   "total": 53,
+   "noteCn": "枚举来源：官网 2026 国际生学费表（校内就读与在线就读两张价目表）合并去重后逐条收录本科层级学位课程。官网无官方中文名，中文名为按澳洲存量口径直译。未收类别：本科证书（Undergraduate Certificate）等短证书课程、双学位组合（兽医双学位已作为一条收录，其余组合未逐一展开）、单科目学习、非学位/衔接课程（如 Pathway、文凭衔接课）。",
+   "noteEn": "Undergraduate degree courses enumerated from the official 2026 international course-fee schedules (on-campus and online tables merged and deduplicated). Excluded under the current ruling: Undergraduate Certificates and other short certificate courses, most double-degree combinations (the veterinary double degree is kept as one entry), single-subject study and non-award/pathway courses (e.g. pathway and diploma articulation courses). Chinese names: Charles Sturt publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+  },
+  "une-au": {
+   "groups": [
+    {
+     "g": "",
+     "gCn": "",
+     "gEn": "",
+     "items": [
+      [
+       "Bachelor of Accounting",
+       "会计学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agribusiness",
+       "农业企业学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agricultural and Resource Economics",
+       "农业与资源经济学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agricultural Production and Management",
+       "农业生产与管理学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agriculture",
+       "农业学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agriculture/Bachelor of Business",
+       "农业学士/商学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agriculture/Bachelor of Laws",
+       "农业学士/法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Animal Science",
+       "动物科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts",
+       "文学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts/Bachelor of Business",
+       "文学学士/商学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts/Bachelor of Laws",
+       "文学学士/法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts/Bachelor of Science",
+       "文学学士/理学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Audiometry",
+       "听力测定学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Biomedical Science",
+       "生物医学科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business",
+       "商学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business/Bachelor of Economics",
+       "商学学士/经济学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Business/Bachelor of Laws",
+       "商学学士/法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Clinical Exercise Physiology",
+       "临床运动生理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Commerce (Financial Planning)",
+       "商学学士（金融规划）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Community Services",
+       "社区服务学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Computer Science",
+       "计算机科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Computer Science/Bachelor of Laws",
+       "计算机科学学士/法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Criminology",
+       "犯罪学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Criminology/Bachelor of Laws",
+       "犯罪学学士/法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Digital Marketing",
+       "数字营销学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Economics",
+       "经济学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Economics/Bachelor of Laws",
+       "经济学学士/法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Early Childhood and Primary)",
+       "教育学士（幼儿与小学教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Early Childhood Teaching)",
+       "教育学士（幼儿教学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (In-service Conversion)",
+       "教育学士（在职转换）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (K-12 Teaching)",
+       "教育学士（K-12教学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (K-6 Teaching)",
+       "教育学士（K-6教学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Pacific Focus)",
+       "教育学士（太平洋方向）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Secondary Arts)",
+       "教育学士（中学文科教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Secondary Mathematics)",
+       "教育学士（中学数学教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Secondary Music)",
+       "教育学士（中学音乐教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Secondary Science)",
+       "教育学士（中学科学教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Education (Secondary STEM)",
+       "教育学士（中学STEM教育）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Educational Studies",
+       "教育研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Environmental Science",
+       "环境科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Environmental Science/Bachelor of Laws",
+       "环境科学学士/法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Exercise and Sports Science",
+       "运动与体育科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of GeoScience",
+       "地球科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Historical Inquiry and Practice",
+       "历史探究与实践学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Information Technology",
+       "信息技术学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of International and Language Studies",
+       "国际与语言研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of International Studies",
+       "国际研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Languages",
+       "语言学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Languages and International Business",
+       "语言与国际商务学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws (3 Years)",
+       "法学学士（3年制）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Laws (4 Years)",
+       "法学学士（4年制）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Legal Studies",
+       "法律研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Media and Communications",
+       "媒体与传播学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Medical Science",
+       "医学科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Medical Science and Doctor of Medicine",
+       "医学科学学士与医学博士（本博连读）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Music",
+       "音乐学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Nursing",
+       "护理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Organisational Leadership",
+       "组织领导力学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Pharmacy with Honours",
+       "药学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychological Science",
+       "心理科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Psychology with Honours",
+       "心理学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Rural Science",
+       "农村科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science",
+       "理学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science/Bachelor of Laws",
+       "理学学士/法学学士（双学位）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Scientific Studies",
+       "科学研究学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Social Science",
+       "社会科学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Social Work",
+       "社会工作学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Special and Inclusive Education (Primary)",
+       "特殊与融合教育学士（小学）",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Sustainability",
+       "可持续发展学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Theatre and Performance",
+       "戏剧与表演学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Training and Development",
+       "培训与发展学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Urban and Regional Planning",
+       "城市与区域规划学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Zoology",
+       "动物学学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Agribusiness with Honours",
+       "农业企业荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Arts with Honours",
+       "文学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Clinical Exercise Physiology with Honours",
+       "临床运动生理学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Computer Science with Honours",
+       "计算机科学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Criminology with Honours",
+       "犯罪学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Economics with Honours",
+       "经济学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Exercise and Sports Science with Honours",
+       "运动与体育科学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of International Studies with Honours",
+       "国际研究荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Media and Communications with Honours",
+       "媒体与传播荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Medical Science with Honours",
+       "医学科学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Music with Honours",
+       "音乐荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Nursing with Honours",
+       "护理学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Science with Honours",
+       "理学荣誉学士",
+       "",
+       "course"
+      ],
+      [
+       "Bachelor of Social Science with Honours",
+       "社会科学荣誉学士",
+       "",
+       "course"
+      ]
+     ]
+    }
+   ],
+   "total": 87,
+   "noteCn": "名单口径：以UNE官方Course and Unit Catalogue（my.une.edu.au/courses）Browse Courses的Undergraduate与Bachelor Honours两节可逐一核实的学士学位（含双学位与荣誉学士）为条目，并补入官网2027课程页/国际在线课程页可核实的新设学士（如Bachelor of Digital Marketing、Bachelor of Information Technology、Bachelor of Education (Secondary STEM)）。未收录文凭/副学士/高级文凭等非学士课程（Diploma、Advanced Diploma、Associate Degree）、基础/衔接课程及学位内的majors，故标official-verifiable-subset。官网无官方中文名，中文名为按澳洲存量口径直译。Course entries are bachelor degrees verified against UNE's official Course and Unit Catalogue browse list and 2027 course pages; diplomas, associate degrees, pathway courses and majors within degrees are not listed separately.",
+   "noteEn": "Undergraduate courses enumerated from the Undergraduate and Bachelor Honours sections of the official Course and Unit Catalogue (my.une.edu.au/courses) — every bachelor's degree (including double degrees and honours degrees) that could be individually verified there — plus new bachelor's degrees verifiable on the official 2027 course pages and international online course pages (e.g. Bachelor of Digital Marketing). Chinese names: UNE publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
   }
  }
 }
