@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cal-poly-pomona-undergrad-非受冲击专业延长截止-2027-03-01@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:加州州立理工大学波莫纳分校 非受冲击专业延长截止截止
+DESCRIPTION:2027 秋季入学 · CPP 官网新生页：非 impacted 专业在优先期后继续接受申请至 2027-03-01，个别专业满额可提前关闭；CSU 申请状态通知另载 Accounting、Finance\, Real Estate\, and Law、Psychology 三专业于 2027-01-06 关闭（经 CSU Application Dates & Deadlines 通知转引）
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:加州州立理工大学波莫纳分校 非受冲击专业延长截止截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR
