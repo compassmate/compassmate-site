@@ -1,0 +1,1918 @@
+{
+ "hku": {
+  "total": 88,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Architecture",
+      "建筑学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Architecture (Design)",
+      "建筑学硕士（设计）",
+      "",
+      ""
+     ],
+     [
+      "Master of Digital Urban Management",
+      "数字城市管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Housing Management",
+      "房屋管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Landscape Architecture",
+      "园境建筑硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Advanced Architectural Design",
+      "高级建筑设计理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Conservation",
+      "文物保护理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Construction Project Management",
+      "建筑项目管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Digital Management of Built Assets",
+      "建筑资产数字管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Real Estate",
+      "房地产理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Sustainable Environmental Design",
+      "可持续环境设计理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Urban Analytics",
+      "城市分析理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Urban Design and Transport",
+      "城市设计与交通理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Urban Planning",
+      "城市规划理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Urban Design",
+      "城市设计硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Urban Studies and Housing Management",
+      "城市研究与房屋管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Applied Linguistics",
+      "应用语言学文学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in the field of AI, Ethics and Society",
+      "文学硕士（人工智能、伦理与社会）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in the field of Art History",
+      "文学硕士（艺术史）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in the field of Chinese Historical Studies",
+      "文学硕士（中国历史研究）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in the field of Chinese Language and Literature",
+      "文学硕士（中国语言及文学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in the field of English Studies",
+      "文学硕士（英语研究）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in the field of Linguistics",
+      "文学硕士（语言学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in the field of Literary and Cultural Studies",
+      "文学硕士（文学与文化研究）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in the field of Translation",
+      "文学硕士（翻译）",
+      "",
+      ""
+     ],
+     [
+      "Master of Buddhist Studies",
+      "佛学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Buddhist Counselling",
+      "佛法辅导硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Accounting",
+      "会计学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Accounting Analytics",
+      "会计分析硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Artificial Intelligence in Business",
+      "商业人工智能硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Business Administration",
+      "高级工商管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Economics",
+      "经济学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Family Wealth Management",
+      "家族财富管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Finance",
+      "金融学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Finance in Financial Technology",
+      "金融学硕士（金融科技）",
+      "",
+      ""
+     ],
+     [
+      "Master of Global Management",
+      "全球管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Business Analytics",
+      "商业分析理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Marketing",
+      "市场营销理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Sustainable Accounting and Finance",
+      "可持续会计与金融硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Wealth Management",
+      "财富管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Dental Surgery in Endodontics",
+      "牙髓病学牙科硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Dental Surgery in Implant Dentistry",
+      "植齿科牙科硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Dental Surgery in Oral and Maxillofacial Surgery",
+      "口腔颌面外科牙科硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Dental Surgery in Orthodontics and Dentofacial Orthopaedics",
+      "正畸与牙面矫形牙科硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Dental Surgery in Paediatric Dentistry",
+      "儿童牙科硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Dental Surgery in Periodontology",
+      "牙周病学牙科硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Teaching English to Speakers of Other Languages",
+      "英语教学文学硕士（TESOL）",
+      "",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Audiology",
+      "听力学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology, Design and Leadership for Learning",
+      "科技、设计与学习领导力理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Library and Information Management",
+      "图书馆与信息管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Laws",
+      "法学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Advanced Pharmacy",
+      "高级药剂学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Data Science",
+      "数据科学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Statistics",
+      "统计学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Artificial Intelligence",
+      "人工智能理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Computer Science",
+      "计算机科学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Environmental Management",
+      "环境管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Integrative Marine Ecology and Conservation",
+      "综合海洋生态与保育理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in the field of Food Safety and Toxicology",
+      "理学硕士（食品安全与毒理学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in the field of Food Industry: Management and Marketing",
+      "理学硕士（食品工业：管理与市场营销）",
+      "",
+      ""
+     ],
+     [
+      "Master of China Development Studies",
+      "中国发展研究硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Climate Governance and Risk Management",
+      "气候治理与风险管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Transport Policy and Planning",
+      "运输政策与规划硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Expressive Arts Therapy",
+      "表达艺术治疗硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of International and Public Affairs",
+      "国际与公共事务硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Journalism",
+      "新闻学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Public Administration",
+      "公共行政硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Geospatial Data Science",
+      "地理空间数据科学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Behavioral Health",
+      "社会科学硕士（行为健康）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Clinical Psychology",
+      "社会科学硕士（临床心理学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Counselling",
+      "社会科学硕士（辅导）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Criminology",
+      "社会科学硕士（犯罪学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Educational Psychology",
+      "社会科学硕士（教育心理学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Gerontology",
+      "社会科学硕士（老年学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Media, Culture and Creative Cities",
+      "社会科学硕士（媒体、文化与创意城市）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Mental Health",
+      "社会科学硕士（心理健康）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Nonprofit Management",
+      "社会科学硕士（非营利管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Population and Policy Analysis",
+      "社会科学硕士（人口与政策分析）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Psychology",
+      "社会科学硕士（心理学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Social Data Analytics",
+      "社会科学硕士（社会数据分析）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Sociology",
+      "社会科学硕士（社会学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Social Service Management",
+      "社会科学硕士（社会服务管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in the field of Sustainability Leadership and Governance",
+      "社会科学硕士（可持续领导力与治理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Work",
+      "社会工作硕士",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Philosophy (MPhil)",
+      "哲学硕士（研究型）",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (PhD)",
+      "哲学博士（研究型）",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "港大授课型研究生课程逾百个，含大量专修变体与文凭/证书课程，官网无单一完整清单；本表 88 条为可从官网逐页核实的授课型硕士子集加研究型学位类型 2 条，文凭/证书课程未收。研究型 MPhil/PhD 遍布各学院，不按专业逐一枚举。",
+  "noteEn": "HKU offers well over 100 taught postgraduate curricula, including many specialisation variants and diploma/certificate programmes, and publishes no single complete list. The 88 entries here are the officially verifiable subset of taught master’s plus the two research degree types; diploma/certificate programmes are not included. Research MPhil/PhD degrees are offered across faculties and are not enumerated by field."
+ },
+ "cuhk": {
+  "total": 53,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Accountancy",
+      "会计学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Actuarial Science and Insurance Analytics",
+      "精算科学与保险分析理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Aviation Management",
+      "航空管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Business Analytics",
+      "商业分析理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Family Business Management",
+      "家族企业管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Finance",
+      "金融学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Global Wealth Management",
+      "环球财富管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Information and Technology Management",
+      "信息与科技管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Information Science and Technology Management",
+      "信息科学与科技管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Leadership for Experience Economy",
+      "体验经济领导力理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Management",
+      "管理学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Marketing",
+      "市场营销理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Real Estate",
+      "房地产理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Sports Business Management",
+      "体育商业管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Sustainable Global Business",
+      "可持续环球商业理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MBA",
+      "工商管理硕士",
+      "",
+      ""
+     ],
+     [
+      "MBA in Finance",
+      "金融工商管理硕士",
+      "",
+      ""
+     ],
+     [
+      "MBA in Technology and Innovation (offered in Shenzhen)",
+      "科技与创新工商管理硕士（深圳授课）",
+      "",
+      ""
+     ],
+     [
+      "Executive MBA",
+      "行政人员工商管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Executive MBA (Chinese)",
+      "行政人员工商管理硕士（中文班）",
+      "",
+      ""
+     ],
+     [
+      "Juris Doctor/MBA",
+      "法律博士—工商管理硕士双学位",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Professional Accountancy (offered in Shanghai)",
+      "专业会计行政硕士（上海授课）",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Business Administration (Chinese)",
+      "工商管理博士（中文班，授课型博士）",
+      "",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育学硕士",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Education",
+      "教育博士（授课型专业博士）",
+      "",
+      ""
+     ],
+     [
+      "MA in Chinese Language Education",
+      "中国语言教育文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in Early Childhood Education",
+      "幼儿教育文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in English Language Teaching",
+      "英语教育文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in Professional Educational Psychology",
+      "专业教育心理学文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in School Guidance and Counselling",
+      "学校辅导文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in Teaching English to Speakers of Other Languages",
+      "对外英语教学文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in School Improvement and Leadership",
+      "学校改进与领导文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Mathematics Education",
+      "数学教育理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Sports Science and Physical Activity",
+      "运动科学与体育活动理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in AI Humanities",
+      "人工智能人文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in Anthropology",
+      "人类学文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in Global Communication",
+      "环球传播文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MA in Journalism",
+      "新闻学文学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Artificial Intelligence and Communication",
+      "人工智能与传播理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in New Media",
+      "新媒体理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSSc in Advertising",
+      "广告社会科学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSSc in Corporate Communication",
+      "企业传播社会科学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in GeoInformation Science and Smart Cities",
+      "地球信息科学与智慧城市理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Sustainable Urban Planning",
+      "可持续城市规划理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Architecture",
+      "建筑学硕士",
+      "",
+      ""
+     ],
+     [
+      "Juris Doctor",
+      "法律博士（授课型）",
+      "",
+      ""
+     ],
+     [
+      "Postgraduate Certificate in Laws",
+      "法学专业证书",
+      "",
+      ""
+     ],
+     [
+      "MSc in Artificial Intelligence",
+      "人工智能理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Information Engineering",
+      "信息工程理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Data Science and Business Statistics",
+      "数据科学与商业统计理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Public Health",
+      "公共卫生硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Pharmaceutical Sciences and Drug Development",
+      "制药科学与药物开发理学硕士",
+      "",
+      ""
+     ],
+     [
+      "MSc in Accreditation Chemistry",
+      "认可化学理学硕士",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "中大研究生院课程总表为动态检索页，官网无单一可枚举完整清单；本表 53 条全为授课型硕士，为可从官网逐页核实的子集（商学院 23 条、教育学院 11 条、余据研究生院课程页）。研究型 MPhil/PhD 未纳入本表。",
+  "noteEn": "The Graduate School’s programme list is a dynamic search page and there is no single enumerable official list. These 53 entries are all taught master’s — the officially verifiable subset (23 from the Business School, 11 from the Faculty of Education, the rest from Graduate School programme pages). Research MPhil/PhD programmes are not included."
+ },
+ "hkust": {
+  "total": 47,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "MSc in Analytical Chemistry",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Biotechnology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Data-Driven Modeling",
+      "理學碩士（數據建模）",
+      "",
+      ""
+     ],
+     [
+      "MSc in Drug Regulatory Affairs and Policy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Financial Mathematics",
+      "理學碩士（金融數學）",
+      "",
+      ""
+     ],
+     [
+      "MSc in Mathematics for Educators",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Aeronautical Engineering",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in AI and Entrepreneurship",
+      "理學碩士（人工智能與創業）",
+      "",
+      ""
+     ],
+     [
+      "MSc in Artificial Intelligence",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Big Data Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Biomolecular Engineering and Health Informatics",
+      "理學碩士（生物分子工程與健康信息學）",
+      "",
+      ""
+     ],
+     [
+      "MSc in Chemical and Energy Engineering",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Civil Infrastructural Engineering and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Electronic Engineering",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Engineering Enterprise Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Environmental Engineering and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Financial Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Integrated Circuits",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Information Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Intelligent Building Technology and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Mechanical Engineering",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Technology Leadership and Entrepreneurship",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Telecommunications",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Accounting",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Business Analytics",
+      "理學碩士（商業分析）",
+      "",
+      ""
+     ],
+     [
+      "MSc in Economics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Family Office and Family Business",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Finance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Global Finance (HKUST-NYU Stern)",
+      "理學碩士（環球金融）",
+      "",
+      ""
+     ],
+     [
+      "MSc in Global Operations",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Information and Cyber Security Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Information Systems Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Marketing",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Administration (MBA)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MA in Chinese Culture",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MA in International Language Education (Teaching Chinese as a Second Language)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MA in International Language Education (Teaching English as a Second Language)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MA in Social Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Global China Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Environmental Health and Safety",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Environmental Science and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Global Marine Resources Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Public Management (MPM)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Public Policy (MPP)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MA in Arts and Machine Creativity",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "MPhil programs (research, by field — not enumerated)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD programs (research, by field — not enumerated)",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本表 45 条授课型硕士据研究生院（FYTGS）两张官方名单合并核实，为官网可核实子集（官网动态目录无法一次枚举全量，招生简章称含研究型在内全校研究生课程逾百）。研究型 MPhil/PhD 遍布理、工、商、人文社会科学及跨学科领域，按总量记录、不按专业枚举。多数项目中文名未逐页核实，未核实者留空。",
+  "noteEn": "The 45 taught master’s entries are the union of two official FYTGS lists — an officially verifiable subset (the live catalogue is a dynamic browse page; the admission flyer indicates 100+ postgraduate programmes in total including research degrees). Research MPhil/PhD degrees span Science, Engineering, Business & Management, Humanities & Social Science and interdisciplinary areas and are recorded in aggregate, not enumerated by field. Most programmes’ Chinese names were not verified page by page and are left blank where unverified."
+ },
+ "nus": {
+  "total": 72,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Arts (Chinese Culture and Language)",
+      "文学硕士（中国文化与语言）",
+      "",
+      ""
+     ],
+     [
+      "Master of Economics",
+      "经济学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (English Language and Linguistics)",
+      "文学硕士（英语语言与语言学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (Literary Studies)",
+      "文学硕士（文学研究）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (Theatre and Performance Studies)",
+      "文学硕士（戏剧与表演研究）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Applied Geographic Information Systems)",
+      "理学硕士（应用地理信息系统）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Climate Change & Sustainability)",
+      "理学硕士（气候变化与可持续）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (Applied and Public History)",
+      "文学硕士（应用与公共史）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (Asian and Global History)",
+      "文学硕士（亚洲与全球史）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (Japanese Visual Cultures)",
+      "文学硕士（日本视觉文化）",
+      "",
+      ""
+     ],
+     [
+      "Master of Psychology (Clinical)",
+      "心理学硕士（临床）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Work",
+      "社会工作硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (Contemporary Southeast Asia)",
+      "文学硕士（当代东南亚）",
+      "",
+      ""
+     ],
+     [
+      "Master of Communication",
+      "传播学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (Arts and Cultural Entrepreneurship)",
+      "文学硕士（艺术与文化创业）",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences (Geopolitics of South Asia)",
+      "社会科学硕士（南亚地缘政治）",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Administration (The NUS MBA)",
+      "工商管理硕士（NUS MBA）",
+      "",
+      ""
+     ],
+     [
+      "The NUS Executive MBA",
+      "NUS 高级工商管理硕士（EMBA）",
+      "",
+      ""
+     ],
+     [
+      "UCLA-NUS Executive MBA",
+      "UCLA-NUS 高级工商管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Accounting",
+      "理学硕士（会计）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Business Analytics",
+      "理学硕士（商业分析）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Finance",
+      "理学硕士（金融）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Human Capital Management and Analytics",
+      "理学硕士（人力资本管理与分析）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Management",
+      "理学硕士（管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Marketing Analytics and Insights",
+      "理学硕士（营销分析与洞察）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Real Estate",
+      "理学硕士（房地产）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Strategic Analysis and Innovation",
+      "理学硕士（战略分析与创新）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Sustainable and Green Finance",
+      "理学硕士（可持续与绿色金融）",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Science in Investments and Portfolio Risk Management (EMIR)",
+      "高级理学硕士（投资与投资组合风险管理）",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Science in Management (EMIM)",
+      "高级理学硕士（管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Computing (General Track)",
+      "计算机硕士（通用方向）",
+      "",
+      ""
+     ],
+     [
+      "Master of Computing (Specialisations)",
+      "计算机硕士（专业方向）",
+      "",
+      ""
+     ],
+     [
+      "Master of Computing in Artificial Intelligence",
+      "计算机硕士（人工智能）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Digital FinTech / Digital Financial Technology)",
+      "理学硕士（数字金融科技）",
+      "",
+      ""
+     ],
+     [
+      "Master of Architecture",
+      "建筑学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Urban Planning",
+      "城市规划硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (Architectural Conservation)",
+      "文学硕士（建筑保护）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (Urban Design)",
+      "文学硕士（城市设计）",
+      "",
+      ""
+     ],
+     [
+      "Master of Landscape Architecture",
+      "景观建筑硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Integrated Sustainable Design)",
+      "理学硕士（综合可持续设计）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Building Performance and Sustainability)",
+      "理学硕士（建筑性能与可持续）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Project Management)",
+      "理学硕士（项目管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Biomedical Engineering)",
+      "理学硕士（生物医学工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Chemical Engineering)",
+      "理学硕士（化学工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Energy Systems)",
+      "理学硕士（能源系统）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Safety, Health & Environmental Technology)",
+      "理学硕士（安全、健康与环境技术）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Civil Engineering)",
+      "理学硕士（土木工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Environmental Engineering)",
+      "理学硕士（环境工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Engineering Design and Innovation)",
+      "理学硕士（工程设计与创新）",
+      "",
+      ""
+     ],
+     [
+      "Master of Cities",
+      "城市硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Electrical Engineering)",
+      "理学硕士（电气工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Computer Engineering)",
+      "理学硕士（计算机工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Semiconductor Technology and Operations)",
+      "理学硕士（半导体技术与运营）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Industrial & Systems Engineering)",
+      "理学硕士（工业与系统工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Management of Technology)",
+      "理学硕士（技术管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Maritime Technology & Management)",
+      "理学硕士（海事技术与管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Supply Chain Management)",
+      "理学硕士（供应链管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Design in Integrated Design",
+      "设计硕士（综合设计）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Materials Science & Engineering)",
+      "理学硕士（材料科学与工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Mechanical Engineering)",
+      "理学硕士（机械工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Robotics)",
+      "理学硕士（机器人）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Environmental Management)",
+      "理学硕士（环境管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Financial Engineering)",
+      "理学硕士（金融工程）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Venture Creation)",
+      "理学硕士（创业创投）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Quantitative Finance)",
+      "理学硕士（量化金融）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Statistics)",
+      "理学硕士（统计学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in AI for Science",
+      "理学硕士（AI for Science / 科学智能）",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Forensic Science",
+      "理学硕士（法医学）",
+      "",
+      ""
+     ],
+     [
+      "Master of Laws (LLM)",
+      "法学硕士（LLM）",
+      "",
+      ""
+     ],
+     [
+      "Master of Dental Surgery (Endodontics / Oral & Maxillofacial Surgery / Orthodontics / Paediatric Dentistry / Periodontology / Prosthodontics)",
+      "牙外科硕士（各专科）",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Doctor of Philosophy (PhD) — by research, across faculties/schools",
+      "哲学博士（研究型，各学院）",
+      "",
+      ""
+     ],
+     [
+      "Master's degrees by research (MA / MSc / MSSc) — across faculties/schools",
+      "研究型硕士（各学院）",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本表 72 条以授课型硕士为主干，据国大官网研究生联系名录（2025 年 12 月 26 日版）等官方来源枚举，为官网可核实子集；学校自称共有 174 个硕士、博士与研究生文凭项目，研究型学位遍布各院系、官网无单一可枚举总目录，未穷尽。",
+  "noteEn": "These 72 entries are mainly coursework master’s, enumerated from official sources led by the university’s Graduate Faculty/School Contact List (26 Dec 2025 version) — an officially verifiable subset. NUS states it offers 174 master’s, doctoral and graduate diploma programmes in total; research degrees run across all faculties with no single enumerable catalogue, so they are not exhausted here."
+ },
+ "ntu": {
+  "total": 43,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Science in Artificial Intelligence",
+      "人工智能理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Data Science",
+      "数据科学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Cyber Security",
+      "网络安全理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Computing in Applied Artificial Intelligence",
+      "应用人工智能计算硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Blockchain",
+      "区块链理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Business Analytics",
+      "商业分析理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Finance",
+      "金融理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Financial Engineering",
+      "金融工程理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Accountancy",
+      "会计学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Actuarial and Risk Analytics",
+      "精算与风险分析理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Marketing Science",
+      "营销科学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Asset and Wealth Management",
+      "资产与财富管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master in Management",
+      "管理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Nanyang MBA",
+      "南洋 MBA",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Analytics",
+      "分析学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Biomedical Data Science",
+      "生物医学数据科学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Chemical Sciences and Instrumentation",
+      "化学科学与仪器理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Precision Scientific Instrumentation",
+      "精密科学仪器理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Nanotechnology and Nanoscience",
+      "纳米技术与纳米科学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Communications Engineering",
+      "通信工程理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Computer Control and Automation",
+      "计算机控制与自动化理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Electronics",
+      "电子学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Mechanical Engineering",
+      "机械工程理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Civil Engineering",
+      "土木工程理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Materials Science and Engineering",
+      "材料科学与工程理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Maritime Studies",
+      "海事研究理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in International Construction Management",
+      "国际建筑管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Project Management",
+      "项目管理理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Smart Manufacturing",
+      "智能制造理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Supply Chain Engineering",
+      "供应链工程理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Applied Economics",
+      "应用经济学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Information Studies",
+      "信息研究理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Information Systems",
+      "信息系统理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Media and Communication",
+      "媒体与传播硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Asian Studies)",
+      "亚洲研究理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (International Relations)",
+      "国际关系理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (International Political Economy)",
+      "国际政治经济学理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Strategic Studies)",
+      "战略研究理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Translation and Interpretation",
+      "翻译与口译文学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (Artificial Intelligence in Medicine)",
+      "医学人工智能理学硕士",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Engineering (by Research)",
+      "工程硕士(研究型)",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (by Research)",
+      "理学硕士(研究型)",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (PhD)",
+      "哲学博士(研究型)",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本表 43 条以授课型为主，据研究生学院项目检索页、授课型申请指南、南洋商学院与计算与数据科学学院页面及 AY2026-27 官方在学项目名录交叉核实，为官网可核实子集；南洋理工授课型硕士总数远超此数，官网检索页为动态加载、无法一次枚举全量。",
+  "noteEn": "These 43 entries are mainly coursework programmes, cross-checked across the Graduate College programme search, the Coursework Admission Guide, the Business School and computing college pages, and the official AY2026-27 programme register — an officially verifiable subset. NTU’s coursework master’s total is far larger; the official search page loads dynamically and cannot be enumerated in one pass."
+ }
+}

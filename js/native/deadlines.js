@@ -33,9 +33,24 @@ export function getDeadlineTable() {
  * 失败保留现有表并返回 false（不抛错，不阻塞其他功能；表为空时提醒/组件自然不出现）。
  */
 export async function loadDeadlineTable(baseUrl = '', fetchImpl = globalThis.fetch) {
+  const url = `${baseUrl}/snapshot/deadlines.json`;
+  /* §36：页面环境优先走 CMPayload 取数（明文/加密信封双形态，密钥经原生桥，
+     见 frontend/js/cm-crypto.js）；无 CMPayload（Node 测试等）落回直拉。 */
+  const payload = globalThis.CMPayload;
+  if (payload && typeof payload.fetchJson === 'function') {
+    try {
+      const data = await payload.fetchJson(url);
+      if (Array.isArray(data)) {
+        setDeadlineTable(data);
+        return true;
+      }
+    } catch {
+      /* 解密/网络失败：落回直拉再试一次 */
+    }
+  }
   if (typeof fetchImpl !== 'function') return false;
   try {
-    const res = await fetchImpl(`${baseUrl}/snapshot/deadlines.json`, { cache: 'no-cache' });
+    const res = await fetchImpl(url, { cache: 'no-cache' });
     if (!res.ok) return false;
     const data = await res.json();
     if (Array.isArray(data)) {

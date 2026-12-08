@@ -374,16 +374,17 @@ function savedHtml() {
       '<p style="margin:0;line-height:1.65;">' + L("还没有收藏的学校。在学校卡片或详情页点「收藏」就能加进来。", "No saved schools yet. Tap “Save” on a school card or detail page to add it.") + '</p>' +
       '<div style="margin-top:16px;"><button class="neu-key font-brush" data-act="nav" data-tab="schools" style="min-height:44px;border-radius:999px;padding:0 24px;letter-spacing:.05em;">' + L("去选校", "Browse schools") + '</button></div></div>';
   } else {
-    /* S4：地区键恒显 7 键——定稿 9f841dc FavoritesPage 的 filterKeys
-     * 是写死的 7 项数组（全部/美国/加拿大/英国/澳大利亚/欧洲/日本）
+    /* S4：地区键恒显——定稿 9f841dc FavoritesPage 的 filterKeys
+     * 是写死的数组（全部/美国/加拿大/英国/澳大利亚/欧洲/日本）
      * 并以 .map 无条件渲染，与收藏内容无关；本版照此（键序与英文短名
      * 按定稿，REGIONS 顺序与全名不同、不用它拼）。原「只显有收藏的
-     * 地区＋筛选失效自动回全部」的逻辑随之删除。 */
+     * 地区＋筛选失效自动回全部」的逻辑随之删除。
+     * 2026-12-08：港新板块上线，末尾加「港新」键（共 8 键）。 */
     var keys = [
       { key: "all", zh: "全部", en: "All" }, { key: "us", zh: "美国", en: "US" },
       { key: "ca", zh: "加拿大", en: "Canada" }, { key: "uk", zh: "英国", en: "UK" },
       { key: "au", zh: "澳大利亚", en: "Australia" }, { key: "eu", zh: "欧洲", en: "Europe" },
-      { key: "jp", zh: "日本", en: "Japan" }
+      { key: "jp", zh: "日本", en: "Japan" }, { key: "hksg", zh: "港新", en: "HK & SG" }
     ];
     h += '<section class="neu-panel season-panel season-glass-panel"><div class="season-filter" role="group" aria-label="' + L("按国家筛选收藏学校", "Filter saved schools by country") + '">' +
       keys.map(function (k) {
@@ -406,7 +407,7 @@ function openChecklist(region, level, slug) {
   if (window.CM && CM.ready) CM.ensureChecklist(region, level, slug);
   S.clFrom = S.view ? { view: S.view } : { tab: S.tab || "saved" };
   S.view = { type: "checklist", region: region, level: level, slug: slug };
-  window.scrollTo(0, 0);
+  cmScrollTop();
   render();
 }
 function checklistHtml(region, level, slug) {
@@ -699,7 +700,7 @@ document.addEventListener("click", function (e) {
     if (S.clFrom && S.clFrom.view) { S.view = S.clFrom.view; }
     else { S.view = null; S.tab = (S.clFrom && S.clFrom.tab) || "saved"; }
     S.clFrom = null;
-    window.scrollTo(0, 0);
+    cmScrollTop();
     render();
   } else if (act === "cl-toggle" || act === "cl-up" || act === "cl-down" || act === "cl-del" || act === "cl-edit") {
     if (!window.CM || !CM.ready) return;

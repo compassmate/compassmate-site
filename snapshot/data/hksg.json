@@ -1,0 +1,1890 @@
+{
+ "schools": {
+  "hku": {
+   "slug": "hku",
+   "name_en": "The University of Hong Kong",
+   "name_cn": "香港大学",
+   "city": "香港 · 薄扶林",
+   "country": "hk",
+   "intro_cn": "香港大学创立于 1911 年，是香港历史最悠久的大学，位于港岛薄扶林。设 10 个学院，医学、法律、商科与建筑等学科实力突出，内地招生走独立的内地本科生入学计划。",
+   "intro_en": "Founded in 1911, HKU is Hong Kong’s oldest university, on a hillside campus in Pok Fu Lam. Its ten faculties include leading schools of medicine, law, business and architecture.",
+   "majors_cn": "",
+   "majors_en": "",
+   "admissions_cn": "内地高考：经港大「内地本科生入学计划」独立招生，不占统招志愿、可与强基计划等同时申请，面向 31 个省市、不限文理科与科目组合。学校不公布固定高考分数线，按高考总分与英语成绩、面试表现（如入围）和综合素质择优；高考生只需提交高考英语成绩，无需另考雅思/托福。申请费 2027 入学为 HK$780，录取结果于 6 月下旬至 7 月 7 日在系统公布，接受录取即退出内地统招。\n国际课程：IB 须完成完整文凭（含 CAS、TOK 与 EE），多数专业预期下限 34 分起（建筑 34、商科约 38、医学最高 43，以 2027 招生指南为准）；A-Level 至少 3 门（不计指定科目），常见下限 1A*2A 起；SAT/AP 为至少 3 门 AP 加 SAT 或另 2 门 AP，常见下限 SAT 1380＋3 门 AP 3 分以上。达到下限不保证录取，另看面试、个人陈述与推荐。\n研究生：授课型须持荣誉学士学位或同等资格，学校不公布全校统一 GPA 门槛，部分课程另有要求或面试；研究型（MPhil/PhD）按学位与学院定最低要求，商学院研究型申请须提交 5 年内 GMAT/GRE 成绩。",
+   "admissions_en": "Mainland Gaokao: HKU runs its own Mainland Undergraduate Admissions Scheme, independent of the unified admission system (you may also join schemes such as the Strong Foundation Plan); it covers 31 provinces with no arts/science or subject-combination restriction. No fixed Gaokao cut-off is published — selection weighs the Gaokao total and English score, interview performance where shortlisted, and overall achievements. Gaokao applicants submit only their Gaokao English score (no separate IELTS/TOEFL). The application fee is HK$780 for 2027 entry; offers appear in the system from late June to 7 July, and accepting an offer means withdrawing from Mainland admission.\nInternational qualifications: IB requires the full Diploma (CAS, TOK, EE); expected lower boundaries start at 34 for many programmes (Architecture 34, Business around 38, Medicine up to 43, per the 2027 guide). A-Level: at least 3 subjects (excluding specified ones), commonly from 1A*2A. SAT/AP: at least 3 AP subjects plus SAT or 2 further APs, commonly SAT 1380 + 3 APs at Grade 3+. Meeting a boundary does not guarantee admission; interview, personal statement and references also count.\nGraduate: taught programmes require a Bachelor’s degree with honours or an equivalent qualification; no university-wide GPA cut-off is published, and some programmes add requirements or interviews. Research degrees (MPhil/PhD) set minimums by degree and faculty; Business and Economics research applicants must present GMAT or GRE scores taken within 5 years.",
+   "teach_lang_cn": "本科与研究生课程以英语授课为主。",
+   "teach_lang_en": "Undergraduate and postgraduate programmes are taught mainly in English.",
+   "language_cn": "本科（国际课程）：IELTS Academic 总分 6.5（单次考试）或 TOEFL iBT 93（单次考试），成绩须在入学年开学前 2 年内取得；不接受 IELTS Indicator/Online 与 TOEFL ITP/Home Edition。个别专业要求更高。高考路径以高考英语成绩为准。\n研究生：授课型全校最低 IELTS 6.0（单项不低于 5.5）或 TOEFL iBT 80，不少课程更高（如 LLM 要求 IELTS 7.0 / TOEFL 100）；研究型（MPhil/PhD）一般 TOEFL iBT 85、IELTS 文学院 7.0（单项不低于 6）、其他学院 6.5（单项不低于 6）。",
+   "language_en": "Undergraduate (international route): IELTS Academic overall 6.5 in one sitting, or TOEFL iBT 93 in one sitting, taken within 2 years before the admissions year; IELTS Indicator/Online and TOEFL ITP/Home Edition are not accepted. Some programmes require more. Gaokao-route applicants use their Gaokao English score.\nGraduate: the taught-postgraduate university minimum is IELTS 6.0 (no subtest below 5.5) or TOEFL iBT 80, and many programmes require more (e.g. the LLM asks for IELTS 7.0 / TOEFL 100). Research degrees (MPhil/PhD) generally require TOEFL iBT 85, with IELTS 7.0 (all sub-scores 6+) for the Faculty of Arts and 6.5 (all sub-scores 6+) for other faculties.",
+   "deadline_cn": "本科内地招生（2027 入学）：多元卓越入学计划第一轮 2026 年 12 月 31 日截止、最终 2027 年 3 月 22 日截止；内地本科生入学计划 2027 年 6 月 28 日中午 12:00 前须在系统填妥高考号（申请截止）。本科国际课程（2027 入学）：首轮评估截止 2026 年 11 月 25 日（其后滚动评估），申请关闭 2027 年 8 月 25 日，均为香港时间中午 12:00。\n研究生：授课型硕士各课程截止不一，以课程页为准。研究型（MPhil/PhD，2027/28）：主轮 2026 年 12 月 1 日截止（学校强烈建议主轮申请），第一轮补录 2027 年 4 月 30 日、第二轮补录 2027 年 8 月 31 日截止，补录仅在有空缺时考虑。",
+   "deadline_en": "Undergraduate, Mainland scheme (2027 entry): Multi-faceted Excellence Scheme first round closes 31 Dec 2026, final round 22 Mar 2027; the Mainland Undergraduate Admissions Scheme closes 28 Jun 2027 (Gaokao number must be completed in the system by 12:00 noon HKT). Undergraduate, international qualifications (2027 entry): first-round evaluation deadline 25 Nov 2026 (rolling thereafter), applications close 25 Aug 2027, both at 12:00 noon Hong Kong Time.\nGraduate: taught master’s deadlines vary by programme — see each programme page. Research degrees (MPhil/PhD, 2027/28): Main Round closed 1 Dec 2026 (HKU strongly encourages the Main Round); 1st Clearing Round closes 30 Apr 2027 and 2nd Clearing Round 31 Aug 2027, considered only if vacancies remain.",
+   "tuition_cn": "本科（非本地生，2026-27 学年）：非 STEM 学院（建筑、文、商经、教育、法律、社会科学等）HK$224,000/年，STEM 学院（牙医、工程、医学、理学等）HK$249,000/年。2025-26 入学队列为非 STEM HK$198,000 / STEM HK$218,000。\n研究生：政府资助授课型硕士非本地生 HK$224,000/年；多数授课型硕士为自资项目、按整个课程收费、差异很大（如建筑学硕士（设计）全程 HK$724,500、理学硕士（文物保护）全程 HK$248,800），无全校统一年费，以课程页为准。研究型学位按资助费率（如全日制博士 2027-28 为 HK$49,500/年）。",
+   "tuition_en": "Undergraduate (non-local, 2026-27): HK$224,000 per year for non-STEM faculties (Architecture, Arts, Business and Economics, Education, Law, Social Sciences and others) and HK$249,000 per year for STEM faculties (Dentistry, Engineering, Medicine, Science and others). The 2025-26 cohort pays HK$198,000 (non-STEM) / HK$218,000 (STEM).\nGraduate: government-funded taught master’s cost non-local students HK$224,000 per year. Most taught master’s are self-funded and charged for the whole programme, with wide variation (e.g. Master of Architecture (Design) HK$724,500 per programme; MSc (Conservation) HK$248,800 per programme) — there is no single annual figure, so check the programme page. Research degrees follow the funded rate (e.g. full-time PhD HK$49,500 per year for 2027-28).",
+   "total_cost_cn": "",
+   "total_cost_en": "",
+   "intl_cn": "在校学生共 39,166 人（2023-24 学年，含本科 18,491、授课型研究生 16,541、研究型研究生 4,134）。港大官方以「非本地生」口径统计：非本地生 19,145 人（按国籍，其中内地 16,144 人），约占全校 48.9%（《2024 年报》）。学校未公布师生比。",
+   "intl_en": "There are 39,166 students in total (2023-24: 18,491 undergraduates, 16,541 taught postgraduates, 4,134 research postgraduates). HKU reports “non-local” students rather than “international”: 19,145 non-local students by nationality (16,144 from Mainland China), about 48.9% of enrolment (Annual Report 2024). No student-faculty ratio is published.",
+   "city_text": "香港 · 薄扶林（港岛西）",
+   "city_text_en": "Pok Fu Lam, Hong Kong Island",
+   "contact_cn": "",
+   "contact_en": "",
+   "school_url": "https://www.hku.hk",
+   "source_urls": [
+    "https://gradsch.hku.hk/prospective_students/application/admission_requirement",
+    "https://admissions.hku.hk/sites/default/files/2026-10/HKU%20International%20Admissions%202027%20eBrochure.pdf",
+    "https://admissions.hku.hk/node/2209",
+    "https://admissions.hku.hk/zh-hans/apply/mainland",
+    "https://ug.hkubs.hku.hk/admission-key-date/non-jupas",
+    "https://www.arch.hku.hk/programmes/design/bachelor-of-arts-sciences-in-design-plus/admissions/",
+    "https://gradsch.hku.hk/prospective_students/application/application_period",
+    "https://cdqa.hku.hk/tpg-plos.php",
+    "https://annualreport.hku.hk/2024/the-university-profile.html",
+    "https://commons.wikimedia.org/wiki/File:Main_Building_of_the_University_of_Hong_Kong_and_clock_tower.JPG",
+    "https://handbook.hku.hk/tpg/pdf/2026/2026_PG_FEES_COMPOSITION%20FEES_final%202.pdf",
+    "https://www4.hku.hk/pubunit/drcd/files/pgdr2026-27/fees.pdf",
+    "https://admissions.hku.hk/sites/default/files/2025-11/HKU%20A4%20Programme%20Leaflet_2026.pdf"
+   ],
+   "checked_at": "2026-12-08"
+  },
+  "cuhk": {
+   "slug": "cuhk",
+   "name_en": "The Chinese University of Hong Kong",
+   "name_cn": "香港中文大学",
+   "city": "香港 · 沙田",
+   "country": "hk",
+   "intro_cn": "香港中文大学 1963 年成立，位于新界沙田，校园依山临吐露港。香港唯一实行书院制的大学，九所书院与学院教育并行，行中英双语、融会中西，设文、商、教育、工程、法律、医、理、社会科学八个学院。",
+   "intro_en": "Founded in 1963 in Sha Tin, CUHK is Hong Kong’s only university with a collegiate system — nine colleges alongside eight faculties. It is bilingual in Chinese and English, blending Chinese and Western traditions.",
+   "majors_cn": "",
+   "majors_en": "",
+   "admissions_cn": "内地高考：经全国普通高校统一招生计划（统招）提前批次录取（国标码 81002），考生无需直接向学校申请，出分后在提前批次填报志愿即可。不设面试，以高考成绩（不含加分）择优、分数优先、无专业志愿级差；统考成绩须达本科批/特殊类型录取控制分数线或以上，英语（150 分制）须达 120 分。招生分人文、理科、工科、商科四个大类（另设半免学费奖学金类），历史组可报人文及商科，物理组/综合类可报四类。\n国际课程（一般最低要求，仅供指引、达标不保证录取，另须满足课程特定要求）：IB 30/45；GCE A-Level / IAL 为 3 门 AL 或 2 门 AL＋2 门 AS；SAT/ACT＋AP 为高中毕业文凭＋SAT 1190/1600 或 ACT 24＋2 门 AP 各 3 分。\n研究生：硕士课程一般要求毕业于认可大学并取得学士学位，通常荣誉不低于二等，或本科平均成绩不低于 B；研究型课程（MPhil/PhD）另有相应要求，各课程可设额外特定要求。",
+   "admissions_en": "Mainland Gaokao: CUHK admits through the national unified admission scheme (early batch; national code 81002) — no direct application to the university; file CUHK in the early batch after results are released. There is no interview: admission is by Gaokao score (excluding bonus points), score-first, with no preference-level penalty. Scores must reach the undergraduate / special-type control line, and English (out of 150) must reach 120. Places are offered in four broad categories — Humanities, Science, Engineering, Business (plus a half-fee scholarship category); History-track candidates may choose Humanities and Business, Physics-track / comprehensive candidates all four.\nInternational qualifications (general minimums, for guidance only — meeting them does not guarantee admission, and programme-specific requirements also apply): IB 30/45; GCE A-Level / IAL: 3 AL passes, or 2 AL + 2 AS passes; SAT/ACT + AP: a high-school diploma plus SAT 1190/1600 or ACT 24, and 2 AP subjects at Grade 3.\nGraduate: a master’s generally requires a Bachelor’s degree from a recognised university, normally with honours not lower than Second Class, or an average grade not lower than “B”. Research degrees (MPhil/PhD) carry their own requirements, and programmes may add specific ones.",
+   "teach_lang_cn": "中英双语授课，具体比例视学院与课程而定。",
+   "teach_lang_en": "Bilingual teaching in Chinese and English, with the balance varying by faculty and programme.",
+   "language_cn": "本科（国际课程）：IELTS Academic 总分 6.0（不接受 One Skill Retake / Indicator / Online）或 TOEFL iBT 80（2026 年 1 月 21 日前考试）/ 4.5（其后新计分），不接受 Home Edition 与 Best Scores。高考生英语要求见招生要求（150 分制须达 120 分）。\n研究生：全校最低 IELTS Academic 6.5 或 TOEFL 79（旧制）/ 4.5（新制），成绩两年有效；个别课程更高（如 MA in TESOL 要求 IELTS 7.0 且写作 7.0、TOEFL 94）。",
+   "language_en": "Undergraduate (international route): IELTS Academic overall 6.0 (One Skill Retake / Indicator / Online not accepted), or TOEFL iBT 80 (tests before 21 Jan 2026) / 4.5 (new scale thereafter); Home Edition and Best Scores are not accepted. Gaokao applicants follow the Gaokao English requirement (120 out of 150).\nGraduate: the university minimum is IELTS Academic 6.5, or TOEFL 79 (old scale) / 4.5 (new scale); scores are valid for two years. Some programmes require more (e.g. MA in TESOL: IELTS 7.0 with Writing 7.0, or TOEFL 94).",
+   "deadline_cn": "本科国际课程（2027 入学）：Advance Offer Round 已于 2026 年 11 月 12 日截止，Regular Round 2027 年 1 月 7 日截止。本科内地高考经统招提前批填报志愿，具体日期以各省考试院公布为准，官网未另设日期。\n研究生：授课型硕士各课程截止不一（示例：MA in TESOL 2027 年 2 月 28 日、建筑学硕士第二轮 2027 年 3 月 31 日），以课程页为准。研究型（MPhil/PhD，2027 年 9 月入学）：主轮已于 2026 年 12 月 1 日截止（含 HKPFS 博士），补录轮 2027 年 3 月 31 日截止、仅在有空缺时考虑。",
+   "deadline_en": "Undergraduate, international route (2027 entry): the Advance Offer Round closed on 12 Nov 2026; the Regular Round closes on 7 Jan 2027. Mainland Gaokao admission runs through the national early batch — dates follow each province’s examination authority, and CUHK publishes no separate date.\nGraduate: taught master’s deadlines vary by programme (examples: MA in TESOL closes 28 Feb 2027; Master of Architecture Round 2 closes 31 Mar 2027) — see the programme page. Research degrees (MPhil/PhD, September 2027 entry): the Main Round closed on 1 Dec 2026 (including HKPFS); the Clearing Round closes on 31 Mar 2027 and is considered only if vacancies remain.",
+   "tuition_cn": "本科（非本地生）：2027-28 学年入学 HK$230,000/年（该队列其后每年调整上限 3%/年）；按入学年份分档并列：2026-27 入学 HK$214,000/年、2025-26 入学 HK$178,000/年、更早队列 HK$145,000/年。另须缴保证金 HK$450。\n研究生：按课程收费，无全校统一年费。政府资助研究型 2026-27 为 HK$47,000/年（2027-28 为 HK$49,500/年）；自资授课型多按整个课程收费（如会计学硕士全日制全程 HK$395,000、金融学理学硕士全程 HK$450,000、商业分析理学硕士全程 HK$380,000）。",
+   "tuition_en": "Undergraduate (non-local): HK$230,000 per year for the 2027-28 entry cohort (adjustments for that cohort are capped at 3% per year). Cohorts differ: 2026-27 entry pays HK$214,000 per year, 2025-26 entry HK$178,000, earlier cohorts HK$145,000. A caution money deposit of HK$450 also applies.\nGraduate: fees are set per programme, with no university-wide annual figure. Government-funded research degrees cost HK$47,000 per year in 2026-27 (HK$49,500 in 2027-28); self-funded taught master’s are mostly charged for the whole programme (e.g. Master of Accountancy, full-time, HK$395,000 in total; MSc in Finance HK$450,000; MSc in Business Analytics HK$380,000).",
+   "total_cost_cn": "",
+   "total_cost_en": "",
+   "intl_cn": "学生总数官网有两种口径并列：招生页称全校学生 23,000+（未注明日期）；《Facts and Figures 2024/25》（截至 2024 年 9 月 30 日，只计政府资助课程）为 23,088 人（本科 18,438＋研究生 4,650），《2024-2025 年报》（截至 2024 年 12 月 31 日，同口径）为 22,895 人。国际生招生页称 5,600+；Facts and Figures 的非本地生（政府资助口径）为 5,647 人（本科 2,696＋研究生 2,951）——两者定义不同（非本地生含内地生），并列备查。学校未公布师生比。",
+   "intl_en": "CUHK publishes two totals side by side: the admissions pages state 23,000+ students (no date given), while Facts and Figures 2024/25 (as at 30 Sep 2024, government-funded programmes only) counts 23,088 (18,438 undergraduates + 4,650 postgraduates) and the Annual Report 2024-2025 (as at 31 Dec 2024, same basis) counts 22,895. For international students the admissions pages state 5,600+; Facts and Figures counts 5,647 non-local students on the funded basis (2,696 undergraduate + 2,951 postgraduate) — a different definition (non-local includes Mainland students), shown alongside. No student-faculty ratio is published.",
+   "city_text": "香港 · 新界沙田",
+   "city_text_en": "Sha Tin, New Territories, Hong Kong",
+   "contact_cn": "",
+   "contact_en": "",
+   "school_url": "https://www.cuhk.edu.hk",
+   "source_urls": [
+    "https://www.pharmacy.cuhk.edu.hk/1/education/tpg/mscpsdd/?target=programme+requirements",
+    "https://mscgis.grm.cuhk.edu.hk/en/admission.html",
+    "https://www.cuhk.edu.hk/adm/nonjupas/docs/Admission_Requirements.pdf",
+    "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local- international-team/requirements",
+    "https://admission.cuhk.edu.hk/sc/application/mainland-gaokao/admission/",
+    "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/",
+    "https://www.gs.cuhk.edu.hk/admissions/application-deadline",
+    "https://www.gs.cuhk.edu.hk/programmes/education/ma-teaching-english-speakers-other-languages",
+    "https://www.gs.cuhk.edu.hk/programmes/social-science/master-architecture",
+    "https://www.gs.cuhk.edu.hk/programmes/business-administration",
+    "https://www.cuhk.edu.hk/english/admissions/admissions.html?utm_source=FB&utm_medium=alwayson&utm_id=202425",
+    "https://commons.wikimedia.org/wiki/File:Pavilion_of_harmony.jpg",
+    "https://www.fno.cuhk.edu.hk/student/student-fees/others/",
+    "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/",
+    "https://admission.cuhk.edu.hk/programmes/undergraduate-programmes/"
+   ],
+   "checked_at": "2026-12-08"
+  },
+  "hkust": {
+   "slug": "hkust",
+   "name_en": "The Hong Kong University of Science and Technology",
+   "name_cn": "香港科技大学",
+   "city": "香港 · 清水湾",
+   "country": "hk",
+   "intro_cn": "香港科技大学 1991 年创校，位于清水湾半岛，校园依山面海。以理工见长，理、工、商并重，近年大力发展人工智能与数据科学；教学以英语为主，国际化程度突出，校园创业氛围浓厚。",
+   "intro_en": "Founded in 1991 on the Clear Water Bay peninsula, HKUST is a young research university strong in science, engineering and business, now investing heavily in AI and data science. Teaching is in English.",
+   "majors_cn": "",
+   "majors_en": "",
+   "admissions_cn": "内地高考：在内地独立招生，不参加统招、不占统招志愿，各省市及科类名额不设上下限，择优录取。申请人须参加应届高考（含复读生）；出分后学校参考各省一批线及内地重点大学分数线，按学院订定面试分数线，达线者参加全英语面试，通过面试即可录取。高考外语语种须为英语（非英语者须提交达标的英语考试成绩），并须满足所选志愿的学科类别要求。官网未公布统一高考总分最低分。2027 入学申请 2026 年 10 月 2 日开放、2027 年 6 月 10 日截止。\n国际课程：须高中毕业并满足一般入学要求、学院/专业特定要求与英语要求。一般口径（2027 入学官方材料）：IB 须持 IB 文凭（官网未公布全校统一总分最低分，另有学院科目要求）；GCE A-Level / IAL 至少 3 门 AL 合格；美国体系 SAT 总分 1,190 以上或 ACT 综合 24 以上（单次），并须 AP 两科各 3 分以上或五科各 4 分以上。\n研究生：硕士/研究生文凭须持认可院校学士学位或同等资格；博士须学士学位且成绩表现突出，或有至少一年全日制（或两年兼读）研究生学习并表现满意。学校不公布全校统一 GPA 门槛，部分项目另有要求。",
+   "admissions_en": "Mainland Gaokao: HKUST recruits independently in the Mainland — it does not join the national unified scheme and does not use its quotas; there are no per-province caps and admission is on merit. Applicants must sit the current-year Gaokao (repeat candidates included). After results, the university sets interview lines by school with reference to each province’s first-tier line and Mainland key universities’ lines; those who reach their school’s line attend an all-English interview, and passing it means admission. The Gaokao foreign language must be English (otherwise a qualifying English test score is required), and subject-category requirements for the chosen programme must be met. No university-wide Gaokao minimum is published. For 2027 entry, applications opened on 2 Oct 2026 and close on 10 Jun 2027.\nInternational qualifications: a high-school diploma plus the General Admissions Requirements, school/programme-specific requirements and English requirements. General basis (official 2027 materials): IB Diploma (no university-wide IB total minimum is published; school subject requirements apply); GCE A-Level / IAL: passes in at least three Advanced Level subjects; American pattern: SAT total 1,190+ or ACT composite 24+ in one sitting, plus either two AP subjects at Grade 3+ or five AP subjects at Grade 4+.\nGraduate: master’s / postgraduate diploma applicants need a Bachelor’s degree from a recognised institution or an approved equivalent; doctoral applicants need a Bachelor’s degree with a proven record of outstanding performance, or satisfactory postgraduate work (at least one year full-time or two years part-time). No university-wide GPA minimum is published; some programmes add requirements.",
+   "teach_lang_cn": "以英语授课为主（本科与研究生）。",
+   "teach_lang_en": "Programmes are taught mainly in English, at both undergraduate and postgraduate levels.",
+   "language_cn": "本科：IELTS Academic 总分 6.0，或 TOEFL iBT 80（2026 年 1 月 21 日前考试，单次）/ 4.5（其后新计分）；另接受多邻国 125、IB English A 4 分 / English B HL 5 分 / SL 5 分、GCE AS/A-Level 英语 E 级、SAT 阅读写作 590 等。\n研究生：IELTS Academic 总分 6.5 且单项不低于 5.5（单次考试，不接受在家考）或 TOEFL iBT 80（旧制）/ 4.5（新制）；母语为英语或学士学位由英语授课院校颁发者可豁免。",
+   "language_en": "Undergraduate: IELTS Academic overall 6.0, or TOEFL iBT 80 in one sitting (tests before 21 Jan 2026) / 4.5 on the new scale thereafter. Also accepted, among others: Duolingo 125; IB English A Grade 4 / English B HL Grade 5 / SL Grade 5; GCE AS/A-Level English Grade E; SAT Evidence-Based Reading and Writing 590.\nGraduate: IELTS Academic overall 6.5 with all sub-scores at least 5.5 (single attempt; test-at-home not accepted), or TOEFL iBT 80 (old scale) / 4.5 (new scale). Exemption applies if your first language is English or your Bachelor’s degree was awarded by an institution where the medium of instruction was English.",
+   "deadline_cn": "本科国际课程（2027 入学）：优先轮已于 2026 年 11 月 25 日截止（其后滚动录取），申请 2027 年 6 月 30 日关闭。本科内地高考（2027 入学）：2027 年 6 月 10 日截止，出分后于 6 月下旬面试、6 月下旬至 7 月初发录取。\n研究生：各项目截止不一，学校不设全校统一日期，须查各项目 timeline（fytgs.hkust.edu.hk/timeline）。研究型博士经 HKPFS 申请（2027-28 秋季入学）已于 2026 年 12 月 1 日截止。",
+   "deadline_en": "Undergraduate, international qualifications (2027 entry): the Priority Round closed on 25 Nov 2026 (rolling admission thereafter); applications close on 30 Jun 2027. Undergraduate, Mainland Gaokao (2027 entry): applications close on 10 Jun 2027; interviews follow in late June after results, with offers from late June to early July.\nGraduate: closing dates are programme-specific and there is no university-wide date — check each programme’s timeline (fytgs.hkust.edu.hk/timeline). Research PhD applications via the Hong Kong PhD Fellowship Scheme (Fall 2027-28) closed on 1 Dec 2026.",
+   "tuition_cn": "本科（非本地生）：2026-27 入学队列 HK$215,000/年；2025-26 入学队列 HK$185,000/年（按入学年份分档并列）。本地生 2026-27 为 HK$47,000/年（对照）。\n研究生：研究型（MPhil/PhD）2026-27 为 HK$47,000/年（2027-28 招生简章列 HK$49,500/年，并列备查）；授课型各项目收费不同、多按整个课程计（如生物科技理学硕士全程 HK$142,000、金融学理学硕士全程 HK$448,800），无统一年费。",
+   "tuition_en": "Undergraduate (non-local): HK$215,000 per year for the 2026-27 entry cohort; the 2025-26 cohort pays HK$185,000 per year (cohorts shown side by side). Local students pay HK$47,000 per year in 2026-27, for reference.\nGraduate: research degrees (MPhil/PhD) cost HK$47,000 per year in 2026-27 (the 2027-28 Prospectus lists HK$49,500, shown alongside). Taught programmes set their own fees, mostly for the whole programme (e.g. MSc in Biotechnology HK$142,000 in total; MSc in Finance HK$448,800 in total) — there is no unified annual rate.",
+   "total_cost_cn": "",
+   "total_cost_en": "",
+   "intl_cn": "在校学生共 21,985 人（2026 年 9 月，Facts & Figures：本科 12,216＋研究生 9,769）。科大以「非本地生」口径统计：非本地生共 11,356 人（本科 3,239、研究型研究生 2,978、授课型研究生 5,139）；2026-27 本科新生中非本地生占 30%、研究生新生中占 88%。学校只公布教员人数、未公布师生比，此处不推算。",
+   "intl_en": "There are 21,985 students in total (September 2026, Facts & Figures: 12,216 undergraduates + 9,769 postgraduates). HKUST reports “non-local” students: 11,356 in total (3,239 undergraduate, 2,978 research postgraduate, 5,139 taught postgraduate). Non-local students make up 30% of the 2026-27 undergraduate intake and 88% of the postgraduate intake. The university publishes faculty headcounts but no student-faculty ratio, so none is estimated here.",
+   "city_text": "香港 · 西贡清水湾",
+   "city_text_en": "Clear Water Bay, Sai Kung, Hong Kong",
+   "contact_cn": "",
+   "contact_en": "",
+   "school_url": "https://hkust.edu.hk",
+   "source_urls": [
+    "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/admission-requirements",
+    "https://join.hkust.edu.hk/admissions/international-qualifications",
+    "https://join.hkust.edu.hk/oas/elar.pdf",
+    "https://join.hkust.edu.hk/zh-hant/admissions/gaokao/application-procedures",
+    "https://ebookshelf.hkust.edu.hk/flippingbook/G23842_AdmissionFlyer/",
+    "https://fytgs.hkust.edu.hk/scholarship/asian-future-leaders-scholarship-program/aflsp-participating-tpg-programs",
+    "https://hkust.edu.hk/facts-figures?cn=1",
+    "https://commons.wikimedia.org/wiki/File:HKUST_Sundial.JPG",
+    "https://ebookshelf.hkust.edu.hk/flippingbook/G23589_AdmissionFlyer/",
+    "https://registry.hkust.edu.hk/resource-library/tuition-rates-ug",
+    "https://prog-crs.hkust.edu.hk/ugprog"
+   ],
+   "checked_at": "2026-12-08"
+  },
+  "nus": {
+   "slug": "nus",
+   "name_en": "National University of Singapore",
+   "name_cn": "新加坡国立大学",
+   "city": "新加坡 · 肯特岗",
+   "country": "sg",
+   "intro_cn": "新加坡国立大学是新加坡的旗舰大学，1905 年由一所医学院起家。有肯特岗、武吉知马、欧南三个校区，设 15 个学院，计算机、工程、商科、医学、法学与公共政策是传统强项，教学以英语进行。",
+   "intro_en": "Singapore’s flagship university, founded in 1905 as a medical school. Across three campuses and 15 schools, its strengths include computing, engineering, business, medicine, law and public policy.",
+   "majors_cn": "",
+   "majors_en": "",
+   "admissions_cn": "内地高考：接受高考申请。已完成高考者须提交高考成绩，最低申请要求为高考良好通过（a good pass），并须提交标化成绩（AP、ACT with Writing 或 SAT，见官网 Notes）与英语成绩。尚未完成高考者可以高二下学期成绩申请，须在当年 6 月高考取得良好通过，且不可申请牙医、法律、医学、护理；参加当年高考者须在官网规定日期前经申请门户提交实际高考成绩。参加过至少 3 门 AST（含英语与数学）者可另交 AST 成绩供参考。官网未公布高考分数线等数字门槛。\n国际课程：按学历类型分别设要求，官网未公布统一分数切线。IB 为受认可学历，须满足所报专业的科目先修（如商科须 HL/SL 数学达标、法律须 SL/HL 英语至少 5 分等），官网未公布 IB 总分最低线；国际 A-Level 须至少 3 门 AL 科目良好通过（不少申请者提交 4 门），未取得最终成绩者不可申请牙医、法律、医学。各专业另有先修要求，录取为竞争性择优。\n研究生：由各学院按项目自定，无全校统一分数线。研究生院一般表述为须持有至少良好的学士学位且学科对口，部分项目另要求工作经验；工程、计算机、医学、科学方向建议有良好 GRE，商科建议 GRE 或 GMAT。",
+   "admissions_en": "Mainland Gaokao: NUS accepts Gaokao applications. Candidates who have completed the Gaokao must submit their results — the minimum is a good pass — plus standardised test scores (AP, ACT with Writing, or SAT; see the official Notes) and English scores. Candidates who have not yet sat the Gaokao may apply with Senior Middle 2 Semester 2 results, must achieve a good pass in that June’s Gaokao, and cannot apply for Dentistry, Law, Medicine or Nursing; actual Gaokao results must be submitted through the Applicant Portal by the date the university specifies. AST scores (at least 3 subjects including English and Mathematics) may be added as a reference. No numeric Gaokao threshold is published.\nInternational qualifications: requirements are set by qualification type, with no single published cut-off. The IB Diploma is recognised subject to each programme’s subject prerequisites (e.g. Business requires the stated HL/SL Mathematics; Law requires at least Grade 5 in SL/HL English); no minimum IB total is published. International A-Level requires good passes in at least 3 Advanced Level subjects (many applicants present 4); candidates without final results cannot apply for Dentistry, Law or Medicine. Admission is competitive throughout.\nGraduate: each faculty and programme sets its own requirements and there is no university-wide cut-off. The Graduate School’s general wording is at least a good Bachelor’s degree in a relevant discipline; some programmes also require work experience. A good GRE is recommended for Engineering, Computing, Medicine and Science, and GRE or GMAT for Business.",
+   "teach_lang_cn": "全部课程以英语授课。",
+   "teach_lang_en": "All programmes are taught in English.",
+   "language_cn": "本科：被要求提交英语成绩者（高考申请者属此类）须 IELTS 6.5（读写 6.5）或 TOEFL iBT 92–93；另接受 C1 Advanced 180、PTE Academic 62（读写 62）。成绩有效期 2 年；不接受 IELTS Indicator，TOEFL 只接受单次考试成绩（不接受 MyBest）。法律专业门槛更高（示例 IELTS 7.0 或 TOEFL 100）。\n研究生：无全校统一口径，按学院/项目自定（示例：设计与工程学院授课型硕士一般 TOEFL 85 或 IELTS 6.0，建筑/景观/城市设计等为 TOEFL 92 或 IELTS 6.5；理学院 TOEFL 85 或 IELTS 6.0；法律 LLM 更高）。母语或本科授课语言非英语者须提交成绩，全英文授课学位者可按学院细则申请豁免。",
+   "language_en": "Undergraduate: applicants required to submit English scores (Gaokao applicants are in this group) need IELTS 6.5 (with 6.5 in Reading and Writing) or TOEFL iBT 92–93; C1 Advanced 180 and PTE Academic 62 (Reading/Writing 62) are also accepted. Scores are valid for 2 years; IELTS Indicator is not accepted, and TOEFL must be a single sitting (no MyBest). Law sets a higher bar (e.g. IELTS 7.0 or TOEFL 100).\nGraduate: there is no university-wide standard — faculties and programmes set their own (examples: College of Design and Engineering taught master’s generally TOEFL 85 or IELTS 6.0, with Architecture / Landscape / Urban Design at TOEFL 92 or IELTS 6.5; Faculty of Science TOEFL 85 or IELTS 6.0; the Law LLM is higher). If your first language or undergraduate medium of instruction was not English you must submit scores; holders of fully English-taught degrees may seek a waiver under faculty rules.",
+   "deadline_cn": "本科国际学历（含高考、IB，AY2027/28 入学）：申请期 2026 年 12 月 16 日至 2027 年 2 月 17 日，结果多于 2027 年 7 月前公布。（上一周期 AY2026/27 高考专页所载截止为 2026 年 2 月 23 日，与本周期窗口为不同周期，并列备查。）\n研究生：无全校统一截止，各项目窗口各异，须查项目页（示例：设计与工程学院 MSc (Project Management) 2027 年 8 月入学窗口为 2026 年 10 月 1 日至 2027 年 2 月 28 日）。",
+   "deadline_en": "Undergraduate, international qualifications including Gaokao and IB (AY2027/28 entry): the application window runs from 16 Dec 2026 to 17 Feb 2027, with most outcomes released by July 2027. (The previous cycle’s Gaokao page listed a closing date of 23 Feb 2026 for AY2026/27 — a different cycle, recorded alongside.)\nGraduate: there is no university-wide deadline; each programme sets its own window — check the programme page (example: the College of Design and Engineering’s MSc (Project Management), August 2027 intake, runs 1 Oct 2026 to 28 Feb 2027).",
+   "tuition_cn": "本科（国际生、非东盟，AY2026/27 新入学者，含 9% GST）：获教育部学费补助（MOE Tuition Grant）后多数专业 S$21,400/年，商科 S$22,200/年，法律 S$30,450/年；医学（非护理）S$87,800/年、牙科 S$84,550/年、音乐 S$56,850/年为高价例外。未获补助多数专业 S$33,400–44,450/年，医学/牙科 S$190,150/年。获补助须签服务义务：毕业后为新加坡注册机构工作 3 年；补助名额竞争性、非自动获得。东盟学生补助后费率更低（如多数专业 S$18,050/年）。\n研究生：分项目差异大，无单一数字。政府补助类项目有官方费率表（研究型国际生获补助并履行服务义务）；自费授课型项目按项目总费收费、不带补助与服务义务，以项目页为准。",
+   "tuition_en": "Undergraduate (international, non-ASEAN, new entrants in AY2026/27, including 9% GST): with the MOE Tuition Grant, most programmes cost S$21,400 per year; Business S$22,200; Law S$30,450. Medicine (non-Nursing) S$87,800, Dentistry S$84,550 and Music S$56,850 are high-fee exceptions. Without the grant, most programmes cost S$33,400–44,450 per year and Medicine/Dentistry S$190,150. The grant carries a service obligation — three years working for a Singapore-registered organisation after graduation — and places are competitive, not automatic. ASEAN students pay lower grant rates (e.g. S$18,050 per year for most programmes).\nGraduate: fees vary widely by programme and there is no single figure. Government-subsidised programmes follow the official fee tables (subsidised international research students also carry the service obligation); self-funded taught programmes charge a total programme fee with no grant or obligation — see the programme page.",
+   "total_cost_cn": "",
+   "total_cost_en": "",
+   "intl_cn": "学生总数官网有两组口径并列：About 页（2025/26 学年）称约 45,700 人（本科约 29,300＋研究生约 16,400）；Registrar 统计另载本科在学 31,827 人（2023/24）与研究生在学 21,765 人（2025/26），统计时点与口径不同，未裁决、并列备查。国际生总数官网未公布，About 页仅称学生来自约 100 个国家。学校未公布师生比。",
+   "intl_en": "Two totals are published side by side: the About page (AY2025/26) states about 45,700 students (about 29,300 undergraduates + 16,400 postgraduates), while Registrar statistics separately list 31,827 undergraduates (2023/24) and 21,765 postgraduates (2025/26) — different dates and bases, recorded alongside without adjudication. No international-student total is published; the About page says only that students come from about 100 countries. No student-faculty ratio is published.",
+   "city_text": "新加坡 · 肯特岗（另有武吉知马、欧南校区）",
+   "city_text_en": "Kent Ridge, Singapore (also Bukit Timah and Outram campuses)",
+   "contact_cn": "",
+   "contact_en": "",
+   "school_url": "https://www.nus.edu.sg",
+   "source_urls": [
+    "https://nusgs.nus.edu.sg/admissions/faq/",
+    "https://cde.nus.edu.sg/graduate/graduate-programmes-by-coursework/admission-requirement/",
+    "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf?sfvrsn=4a0b7c43_8",
+    "https://www.nus.edu.sg/oam/docs/default-source/international-qualifications/english-test-scores.pdf",
+    "https://nus.edu.sg/oam/admissions/international-qualifications/international-qualifications/gao-kao-or-prc-national-college-entrance-examination/",
+    "https://www.nus.edu.sg/oam/admissions/important-dates",
+    "https://cde.nus.edu.sg/dbe/graduate/msc-project-management/",
+    "https://www.nus.edu.sg/CourseReg/docs/GDFac_Contacts.pdf",
+    "https://www.nus.edu.sg/about",
+    "https://commons.wikimedia.org/wiki/File:University_Town_Skyline_from_Northwest_Kent_Ridge_Campus,_National_University_of_Singapore,_February_2020.jpg",
+    "https://www.nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/gdtuitioncurrent.pdf?sfvrsn=c1095ee4_66",
+    "https://www.nus.edu.sg/registrar/docs/info/administrative-policies-procedures/ugtuitioncurrent.pdf?shortlink=c3555dc2&",
+    "https://nuscollege.nus.edu.sg/applying-to-nusc-majors/"
+   ],
+   "checked_at": "2026-12-08"
+  },
+  "ntu": {
+   "slug": "ntu",
+   "name_en": "Nanyang Technological University",
+   "name_cn": "南洋理工大学",
+   "city": "新加坡 · 云南园",
+   "country": "sg",
+   "intro_cn": "南洋理工大学是新加坡的研究型公立大学，以工程、计算机与数据科学、商科见长，设有南洋商学院和李光前医学院。主校区云南园占地 200 公顷，是新加坡最大的大学校园，课程以英语授课。",
+   "intro_en": "A research-intensive public university in Singapore, strong in engineering, computing, data science and business. Its 200-hectare Yunnan Garden campus is Singapore’s largest, and programmes are taught in English.",
+   "majors_cn": "",
+   "majors_en": "",
+   "admissions_cn": "内地高考：须达高考总分至少 80%，并提交学信网（CHSI）出具的 CSSD 验证报告。高三在读生可先以高一、高二成绩申请，出分后 3 天内须提交正式高考成绩，入围者 7 月参加入学面试、按面试表现定最终录取；未参加高考者可用高中毕业成绩申请、个案评估。AST（至少英语、数学加 1 科）与 AP（至少 5 门、每门 4 或 5 分）为可选加分材料，须与高考或高一高二成绩单一并提交。满足最低要求不保证录取。\n国际课程：英国 A-Level 须同一次考试至少 4 门 AL 科目取得良好通过（国际生仅 3 门者须有杰出成就、个案评估；5–6 月考试、8 月出分者当年不受理、须次年申请）。IB 须满足各专业的高阶（HL）科目要求（如工程类须 HL 数学加 HL 物理/化学/生物/计算机之一）；官网 IB 专页本次未能直读，全校统一 IB 总分口径未采集到，各专业另有最低科目要求。\n研究生：授课型硕士学校层面一般要求至少良好的学士学位，应届生可用临时学位证明与在读成绩申请；具体背景、成绩、GRE/GMAT 与工作经验要求多由各项目/学院自定，无全校统一 GPA 数字口径。",
+   "admissions_en": "Mainland Gaokao: a Gaokao total of at least 80% is required, together with a CSSD Verification Report issued via CHSI. Senior-3 students may first apply with Senior 1–2 results, must submit official Gaokao results within 3 days of release, and shortlisted candidates attend an admission interview in July, with final decisions based on interview performance. Those who did not sit the Gaokao may apply with high-school graduation results for individual assessment. AST (at least English, Mathematics + 1 subject) and AP (at least 5 subjects at Grade 4 or 5) are optional supporting materials, submitted with the Gaokao or Senior 1–2 transcript. Meeting the minimum does not guarantee admission.\nInternational qualifications: UK A-Level requires good passes in at least 4 Advanced Level subjects in one sitting (international applicants with only 3 subjects need outstanding achievements and are assessed individually; May–June sittings with August results are not accepted for that year’s intake). IB applicants must meet each programme’s Higher Level subject requirements (e.g. Engineering requires HL Mathematics plus one of HL Physics/Chemistry/Biology/Computer Science); the university’s IB page could not be read directly in this pass, so no university-wide IB total is recorded. Each programme also publishes minimum subject requirements.\nGraduate: the school-level requirement for coursework master’s is at least a good Bachelor’s degree; final-year students may apply with a provisional degree certificate and current transcripts. Specific background, grades, GRE/GMAT and work-experience requirements are mostly set by each programme or college, with no university-wide GPA figure.",
+   "teach_lang_cn": "全部课程以英语授课。",
+   "teach_lang_en": "All programmes are taught in English.",
+   "language_cn": "本科：IELTS 6.5（写作、口语 6.5）或 TOEFL iBT 90；另接受 PTE Academic 55（口语 55、写作 59）、C1 Advanced 170、SAT 1250、ACT with Writing 综合 30、AST 英语 220。IELTS/TOEFL/PTE/C1/AST 须在申请截止前 2 年内取得。此为理工/计算类一般口径，部分竞争激烈或非理工专业要求更高。\n研究生：无单一统一值，按学院分列——多数工科/理科学院 IELTS 6.0 / TOEFL 85，商学院、计算与数据科学学院、传播学院等 IELTS 6.5 / TOEFL 100，RSIS 及部分人文项目 IELTS 7.0 / TOEFL 100（TOEFL 为旧 0–120 制，2026 年 1 月 21 日起新制对应 4.5–5.5）。无成绩者仍可申请，但可能被要求面试或加试。",
+   "language_en": "Undergraduate: IELTS 6.5 (Writing and Speaking 6.5) or TOEFL iBT 90; also accepted: PTE Academic 55 (Speaking 55, Writing 59), C1 Advanced 170, SAT 1250, ACT with Writing composite 30, AST English 220. IELTS/TOEFL/PTE/C1/AST scores must be obtained within 2 years before the application deadline. This is the general Science/Engineering/Computing basis; some competitive or non-STEM programmes require more.\nGraduate: there is no single value — requirements are set by college: most Engineering/Science colleges ask for IELTS 6.0 / TOEFL 85; the Business School, College of Computing and Data Science and the communication school ask for IELTS 6.5 / TOEFL 100; RSIS and some humanities programmes ask for IELTS 7.0 / TOEFL 100 (TOEFL on the old 0–120 scale; from 21 Jan 2026 the new scale equivalents are 4.5–5.5). You may apply without scores, but may then be asked to attend an interview or a further test.",
+   "deadline_cn": "本科国际生（含 IB、高考，AY2027 入学）：申请期 2026 年 10 月 15 日至 2027 年 3 月 19 日；英国 A-Level 同窗口、2027 年 3 月 19 日截止。\n研究生：授课型 2027-28 学年 8 月入学窗口按学院分列（多数学院 2026 年 9 月 1 日或 10 月 1 日开放，2027 年 1 月 31 日、2 月 15 日或 3 月 31 日截止；南洋商学院与国立教育学院另有独立流程与日期）；仅设 1 月或 11 月入学的项目窗口为 2027 年 3 月 1 日至 5 月 31 日。学校层面窗口如此，具体以学院/项目页为准。",
+   "deadline_en": "Undergraduate, international applicants including IB and Gaokao (AY2027 entry): the window runs from 15 Oct 2026 to 19 Mar 2027; UK A-Level applicants share the same window, closing 19 Mar 2027.\nGraduate: coursework August-intake windows for AY2027-28 are set by college (most colleges open 1 Sep or 1 Oct 2026 and close 31 Jan, 15 Feb or 31 Mar 2027; Nanyang Business School and the National Institute of Education run separate processes and dates). Programmes with only January or November intakes run 1 Mar to 31 May 2027. These are school-level windows — the college/programme page governs.",
+   "tuition_cn": "本科（国际生、非东盟，AY2026/27，含 9% GST）：获教育部学费补助后多数专业 S$21,400/年，会计/商科类 S$21,800/年，医学 S$91,250/年，文艺复兴工程 S$32,000/年；不享补助多数专业 S$36,350（非实验室）/ S$40,600（实验室）/年，会计商科 S$45,600/年。入学年费率整个学程固定；接受补助须签协议、毕业后为新加坡实体工作 3 年。东盟学生补助后更低（多数专业 S$18,050/年）。\n研究生：逐项目公布。少数项目仍有教育部补助（2020-21 起授课型硕士服务义务已取消）；多数热门授课型硕士为自费项目、按全程总费分期缴（如补助类授课型非实验室国际生约 S$15,800/年、自费项目全程总费示例 S$47,611–63,220）。校友读自费授课型硕士另有 10% 学费回扣。",
+   "tuition_en": "Undergraduate (international, non-ASEAN, AY2026/27, including 9% GST): with the MOE Tuition Grant, most programmes cost S$21,400 per year; Accountancy/Business S$21,800; Medicine S$91,250; Renaissance Engineering S$32,000. Without the grant, most programmes cost S$36,350 (non-laboratory) / S$40,600 (laboratory) per year, and Accountancy/Business S$45,600. The entry-year rate is fixed for the whole course; accepting the grant means signing the agreement and working for a Singapore entity for 3 years after graduation. ASEAN students pay lower grant rates (S$18,050 per year for most programmes).\nGraduate: fees are published per programme. A few programmes still carry an MOE subsidy (the coursework service obligation was removed from 2020-21); most popular coursework master’s are self-financed, charged as a total programme fee in instalments (examples: subsidised non-laboratory coursework for international students about S$15,800 per year; self-financed total programme fees S$47,611–63,220). NTU alumni receive a 10% rebate on self-financed coursework master’s.",
+   "total_cost_cn": "",
+   "total_cost_en": "",
+   "intl_cn": "学生总数两源并列：官网 About Us 现行页称全校学生 35,000 人；《NTU at a Glance 2023》（截至 2022 年 9 月 5 日）为本科 24,630＋研究生 9,770＝34,400 人，年份与口径不同、并列备查。国际生总数/占比官网未公布现行统一数字，仅知学生来自 76 个国家（2023 版口径）。学校未公布师生比。",
+   "intl_en": "Two totals stand side by side: the current About Us page states 35,000 students, while NTU at a Glance 2023 (figures as at 5 Sep 2022) counts 24,630 undergraduates + 9,770 graduates = 34,400 — different dates and bases, recorded alongside. No current university-wide international-student total or share is published; students are known to come from 76 countries (2023 basis). No student-faculty ratio is published.",
+   "city_text": "新加坡 · 西部云南园校区",
+   "city_text_en": "Yunnan Garden campus, western Singapore",
+   "contact_cn": "",
+   "contact_en": "",
+   "school_url": "https://www.ntu.edu.sg",
+   "source_urls": [
+    "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide",
+    "https://www.ntu.edu.sg/admissions/undergraduate/admissions/general-admission-requirements/international-qualifications/uk-a-level-certificates-cambridge-pre-u",
+    "https://www.ntu.edu.sg/admissions/undergraduate/admissions/undergraduate/admission-guide/international-qualifications/prc-gaokao",
+    "https://www.ntu.edu.sg/admissions/undergraduate/important-links",
+    "https://www.ntu.edu.sg/graduate-college/admissions/programme/graduate-programmes?listingKeyword=master&page=2&programmelevels=all&programmetypes=all",
+    "https://www.ntu.edu.sg/docs/default-source/corporate-ntu/isu/ntuataglance2023.pdf?sfvrsn=dcf90d54_3\"",
+    "https://www.ntu.edu.sg/education/inspire/ai-for-education-singapore/about-us",
+    "https://commons.wikimedia.org/wiki/Category:Nanyang_Technological_University",
+    "https://www.ntu.edu.sg/media/docs/default-source/graduate-admissions/coursework/fees/ay2026-2027coursework-fees.pdf?sfvrsn=a85bcafb_1",
+    "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
+    "https://www.ntu.edu.sg/education/degree-programmes"
+   ],
+   "checked_at": "2026-12-08"
+  }
+ },
+ "thr": {},
+ "lists": {
+  "hku": {
+   "groups": [
+    {
+     "g": "Undergraduate programmes",
+     "gCn": "本科课程（官网完整名单）",
+     "gEn": "Undergraduate programmes (full official list)",
+     "items": [
+      [
+       "Bachelor of Arts in Architectural Studies",
+       "建筑学文学士",
+       ""
+      ],
+      [
+       "Bachelor of Science in Surveying",
+       "测量学理学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts in Landscape Studies",
+       "园境学文学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts in Urban Studies",
+       "城市研究文学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts and Sciences in Design+",
+       "设计+ 文理学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts",
+       "文学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts in Global Creative Industries",
+       "全球创意产业文学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts in Humanities and Digital Technologies",
+       "人文与数字科技文学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts and Bachelor of Engineering in Artificial Intelligence and Data Science",
+       "文学士及工学士（人工智能与数据科学）双学位",
+       ""
+      ],
+      [
+       "HKU-Sciences Po Dual Degree Programme (Bachelor of Arts)",
+       "港大—巴黎政治大学双学位（文学士）",
+       ""
+      ],
+      [
+       "HKU-University of California, Berkeley Dual Degree Programme (Bachelor of Arts)",
+       "港大—加州大学伯克利分校双学位（文学士）",
+       ""
+      ],
+      [
+       "Bachelor of Business Administration",
+       "工商管理学士",
+       ""
+      ],
+      [
+       "Bachelor of Economics / Bachelor of Economics and Finance",
+       "经济学学士／经济金融学学士",
+       ""
+      ],
+      [
+       "Bachelor of Business Administration in Accounting and Finance / Bachelor of Business Administration in Accounting Data Analytics",
+       "工商管理学士（会计与财务）／工商管理学士（会计数据分析）",
+       ""
+      ],
+      [
+       "Bachelor of Business Administration (Business Analytics)",
+       "工商管理学士（商业分析）",
+       ""
+      ],
+      [
+       "Bachelor of Business Administration (Law) and Bachelor of Laws",
+       "工商管理学士（法学）及法学士双学位",
+       ""
+      ],
+      [
+       "Bachelor of Science in Marketing Analytics and Technology",
+       "市场营销分析与科技理学士",
+       ""
+      ],
+      [
+       "Bachelor of Finance in Asset Management and Private Banking",
+       "资产管理与私人银行金融学士",
+       ""
+      ],
+      [
+       "Bachelor of Science in Quantitative Finance",
+       "计量金融理学士",
+       ""
+      ],
+      [
+       "Bachelor of Business Administration in International Business and Global Management",
+       "工商管理学士（国际商业与全球管理）",
+       ""
+      ],
+      [
+       "HKU (Bachelor of Economics and Finance)-Peking University 'Future Leaders' Dual Bachelor's Degree in Economics, Finance and Management",
+       "港大—北大「未来领袖」双学士（经济学、金融学与管理学）",
+       ""
+      ],
+      [
+       "HKU-University of British Columbia Dual Degree Programme",
+       "港大—英属哥伦比亚大学双学位",
+       ""
+      ],
+      [
+       "HKU-Sciences Po Dual Degree Programme (Business Administration)",
+       "港大—巴黎政治大学双学位（工商管理）",
+       ""
+      ],
+      [
+       "Bachelor of Global Leadership, Innovation, and Society",
+       "全球领导力、创新与社会学士（自资课程）",
+       ""
+      ],
+      [
+       "Bachelor of Dental Surgery",
+       "牙医学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts and Bachelor of Education in Language Education – English",
+       "文学士及教育学士（语文教育—英文）双学位",
+       ""
+      ],
+      [
+       "Bachelor of Arts and Bachelor of Education in Language Education – Chinese",
+       "文学士及教育学士（语文教育—中文）双学位",
+       ""
+      ],
+      [
+       "Bachelor of Education in Early Childhood Education and Special Education",
+       "幼儿教育与特殊教育教育学士",
+       ""
+      ],
+      [
+       "Bachelor of Education and Bachelor of Science",
+       "教育学士及理学士双学位",
+       ""
+      ],
+      [
+       "Bachelor of Science in Speech-Language Pathology",
+       "言语语言病理学理学士",
+       ""
+      ],
+      [
+       "Bachelor of Engineering Elite Programme",
+       "工学士精英课程",
+       ""
+      ],
+      [
+       "Bachelor of Engineering in Data and Systems Engineering",
+       "数据与系统工程工学士",
+       ""
+      ],
+      [
+       "Bachelor of Engineering in Mechanical Engineering",
+       "机械工程工学士",
+       ""
+      ],
+      [
+       "Bachelor of Engineering in Civil Engineering",
+       "土木工程工学士",
+       ""
+      ],
+      [
+       "Bachelor of Engineering and Master of Science in Engineering in Artificial Intelligence in Engineering",
+       "工学士及工学理学硕士（工程人工智能）",
+       ""
+      ],
+      [
+       "Global Engineering and Business Programme",
+       "环球工程与商业课程",
+       ""
+      ],
+      [
+       "Bachelor of Engineering in Computer Engineering / Electrical Engineering / Electronic Engineering",
+       "工学士（计算机工程／电机工程／电子工程）",
+       ""
+      ],
+      [
+       "Bachelor of Engineering in Robotics Engineering",
+       "机器人工程工学士",
+       ""
+      ],
+      [
+       "HKU-University of Cambridge Undergraduate Recruitment Scheme (Engineering)",
+       "港大—剑桥大学本科招生计划（工程）",
+       ""
+      ],
+      [
+       "Bachelor of Arts and Bachelor of Laws",
+       "文学士及法学士双学位",
+       ""
+      ],
+      [
+       "Bachelor of Laws",
+       "法学士",
+       ""
+      ],
+      [
+       "HKU-Peking University Dual Degree Programme in Law",
+       "港大—北大法律双学位",
+       ""
+      ],
+      [
+       "HKU-University College London Dual Degree Programme in Law",
+       "港大—伦敦大学学院法律双学位",
+       ""
+      ],
+      [
+       "Bachelor of Arts and Sciences in Global Health and Development",
+       "全球卫生与发展文理学士",
+       ""
+      ],
+      [
+       "Bachelor of Nursing Advanced Leadership Track",
+       "护理学学士（菁英领袖培育专修）",
+       ""
+      ],
+      [
+       "Bachelor of Medicine and Bachelor of Surgery",
+       "内外全科医学士",
+       ""
+      ],
+      [
+       "Bachelor of Nursing",
+       "护理学学士",
+       ""
+      ],
+      [
+       "Bachelor of Chinese Medicine",
+       "中医全科学士",
+       ""
+      ],
+      [
+       "Bachelor of Pharmacy",
+       "药剂学学士",
+       ""
+      ],
+      [
+       "Bachelor of Biomedical Sciences",
+       "生物医学学士",
+       ""
+      ],
+      [
+       "Science Master Class",
+       "理学大师课程",
+       ""
+      ],
+      [
+       "Bachelor of Science and Bachelor of Laws",
+       "理学士及法学士双学位",
+       ""
+      ],
+      [
+       "Bachelor of Science",
+       "理学士",
+       ""
+      ],
+      [
+       "Bachelor of Psychology",
+       "心理学学士",
+       ""
+      ],
+      [
+       "Bachelor of Social Sciences",
+       "社会科学学士",
+       ""
+      ],
+      [
+       "Bachelor of Social Work",
+       "社会工作学学士",
+       ""
+      ],
+      [
+       "Bachelor of Social Sciences (Government and Laws) and Bachelor of Laws",
+       "社会科学学士（政治学与法学）及法学士双学位",
+       ""
+      ],
+      [
+       "Bachelor of Journalism, Media and Artificial Intelligence",
+       "新闻、媒体与人工智能学士",
+       ""
+      ],
+      [
+       "HKU-Peking University Dual Degree Programme in Politics, Philosophy and Economics",
+       "港大—北大双学位（政治、哲学与经济学）",
+       ""
+      ],
+      [
+       "HKU-Sciences Po Dual Degree Programme (Bachelor of Social Sciences)",
+       "港大—巴黎政治大学双学位（社会科学）",
+       ""
+      ],
+      [
+       "HKU-UC Berkeley Dual Degree Programme (Bachelor of Social Sciences)",
+       "港大—加州大学伯克利分校双学位（社会科学）",
+       ""
+      ],
+      [
+       "Bachelor of Engineering in Biomedical Engineering",
+       "生物医学工程工学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts and Sciences in Applied Artificial Intelligence",
+       "应用人工智能文理学士",
+       ""
+      ],
+      [
+       "Bachelor of Arts and Sciences in Financial Technology",
+       "金融科技文理学士",
+       ""
+      ],
+      [
+       "Bachelor of Science in Actuarial Science",
+       "精算学理学士",
+       ""
+      ],
+      [
+       "Statistical Decision Sciences",
+       "统计决策科学",
+       ""
+      ],
+      [
+       "Computing and Data Science",
+       "计算与数据科学",
+       ""
+      ],
+      [
+       "Bachelor of Science in Innovation and Technology",
+       "创新与科技理学士",
+       ""
+      ]
+     ]
+    }
+   ],
+   "total": 68,
+   "noteCn": "本名单据港大招生办官方课程单张（2025 年 10 月，2026 入学）与各学院课程页枚举，共 68 个本科课程，为官网完整名单；双学位课程按港大列法单列，学校合并公布为一个代码的课程（如 BEcon/BEcon&Fin）按一条计。",
+   "noteEn": "Enumerated from the Admissions Office programme leaflet (October 2025, for 2026 entry) and faculty programme pages: 68 undergraduate programmes, the full official list. Dual degrees are listed separately as HKU lists them; combinations HKU publishes under one code (e.g. BEcon/BEcon&Fin) count as one entry."
+  },
+  "cuhk": {
+   "groups": [
+    {
+     "g": "Undergraduate programmes",
+     "gCn": "本科课程（官网完整名单）",
+     "gEn": "Undergraduate programmes (full official list)",
+     "items": [
+      [
+       "Anthropology",
+       "人类学",
+       ""
+      ],
+      [
+       "Bimodal Bilingual Studies",
+       "双语研究",
+       ""
+      ],
+      [
+       "China Studies",
+       "中国研究",
+       ""
+      ],
+      [
+       "Chinese Language and Literature",
+       "中国语言及文学",
+       ""
+      ],
+      [
+       "English",
+       "英国语文研究",
+       ""
+      ],
+      [
+       "Fine Arts",
+       "艺术",
+       ""
+      ],
+      [
+       "History",
+       "历史",
+       ""
+      ],
+      [
+       "Japanese Studies",
+       "日本研究",
+       ""
+      ],
+      [
+       "Linguistics",
+       "语言学",
+       ""
+      ],
+      [
+       "Music",
+       "音乐",
+       ""
+      ],
+      [
+       "Philosophy",
+       "哲学",
+       ""
+      ],
+      [
+       "Public History",
+       "公众史学",
+       ""
+      ],
+      [
+       "Public Humanities",
+       "公共人文",
+       ""
+      ],
+      [
+       "Religious Studies",
+       "宗教研究",
+       ""
+      ],
+      [
+       "Theology",
+       "神学",
+       ""
+      ],
+      [
+       "Translation",
+       "翻译",
+       ""
+      ],
+      [
+       "BBA(IBBA)-JD Double Degree Programme",
+       "工商管理学士（综合工商管理）—法律博士双学位课程",
+       ""
+      ],
+      [
+       "Biotechnology, Entrepreneurship and Healthcare Management",
+       "生物科技、创业与医疗管理",
+       ""
+      ],
+      [
+       "Global Business Studies",
+       "环球商业学",
+       ""
+      ],
+      [
+       "Global Economics and Finance",
+       "环球经济与金融跨学科课程",
+       ""
+      ],
+      [
+       "Hospitality and Real Estate",
+       "酒店与房地产",
+       ""
+      ],
+      [
+       "Insurance, Financial and Actuarial Analysis",
+       "保险、金融与精算学",
+       ""
+      ],
+      [
+       "Integrated Bachelor of Business Administration Programme",
+       "综合工商管理",
+       ""
+      ],
+      [
+       "Interdisciplinary Data Analytics & X Double Major Programme",
+       "跨学科数据分析与X双主修课程",
+       ""
+      ],
+      [
+       "Professional Accountancy",
+       "专业会计学",
+       ""
+      ],
+      [
+       "Quantitative Finance",
+       "计量金融学",
+       ""
+      ],
+      [
+       "Quantitative Finance and Risk Management Science",
+       "计量金融学及风险管理科学",
+       ""
+      ],
+      [
+       "Chinese Language Studies (BA) and Chinese Language Education (BEd)",
+       "中国语言研究（文学士）及中国语言教育（教育学士）",
+       ""
+      ],
+      [
+       "Early Childhood Education",
+       "幼儿教育",
+       ""
+      ],
+      [
+       "Early Childhood Education (BA)",
+       "幼儿教育（文学士）",
+       ""
+      ],
+      [
+       "English Studies (BA) and English Language Education (BEd)",
+       "英国语文研究（文学士）及英国语文教育（教育学士）",
+       ""
+      ],
+      [
+       "Exercise Science and Health Education",
+       "运动科学与健康教育",
+       ""
+      ],
+      [
+       "Human Movement Science and Health Studies",
+       "人体运动科学与健康研究",
+       ""
+      ],
+      [
+       "Learning Design and Technology",
+       "学习设计与科技",
+       ""
+      ],
+      [
+       "Mathematics and Mathematics Education",
+       "数学及数学教育",
+       ""
+      ],
+      [
+       "Physical Education, Exercise Science and Health",
+       "健康与体育运动科学",
+       ""
+      ],
+      [
+       "Aerospace Science and Earth Informatics & X Double Major Programme",
+       "航空航天科学与地球信息学与X双主修课程",
+       ""
+      ],
+      [
+       "Artificial Intelligence: Systems and Technologies",
+       "人工智能：系统与科技",
+       ""
+      ],
+      [
+       "Biomedical Engineering",
+       "生物医学工程学",
+       ""
+      ],
+      [
+       "Computational Data Science",
+       "计算数据科学",
+       ""
+      ],
+      [
+       "Computer Engineering",
+       "计算机工程学",
+       ""
+      ],
+      [
+       "Computer Science",
+       "计算机科学",
+       ""
+      ],
+      [
+       "Computer Science and Engineering",
+       "计算机科学与工程",
+       ""
+      ],
+      [
+       "Electronic Engineering",
+       "电子工程学",
+       ""
+      ],
+      [
+       "Energy and Environmental Engineering",
+       "能源与环境工程学",
+       ""
+      ],
+      [
+       "Financial Technology",
+       "金融科技学",
+       ""
+      ],
+      [
+       "Information Engineering",
+       "信息工程学",
+       ""
+      ],
+      [
+       "Materials Science and Engineering",
+       "材料科学与工程学",
+       ""
+      ],
+      [
+       "Mathematics and Information Engineering",
+       "数学与信息工程学",
+       ""
+      ],
+      [
+       "Mechanical and Automation Engineering",
+       "机械与自动化工程学",
+       ""
+      ],
+      [
+       "Robotics",
+       "机器人学",
+       ""
+      ],
+      [
+       "Systems Engineering and Engineering Management",
+       "系统工程与工程管理学",
+       ""
+      ],
+      [
+       "Bachelor of Laws",
+       "法学士",
+       ""
+      ],
+      [
+       "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+       "内外全科医学士",
+       ""
+      ],
+      [
+       "Bachelor of Medicine and Bachelor of Surgery – Global Physician-Leadership Stream (MBChB-GPS)",
+       "内外全科医学士—环球医学领袖培训专修组别",
+       ""
+      ],
+      [
+       "Biomedical Sciences",
+       "生物医学",
+       ""
+      ],
+      [
+       "Chinese Medicine",
+       "中医学",
+       ""
+      ],
+      [
+       "Community Health Practice",
+       "社区健康",
+       ""
+      ],
+      [
+       "Gerontology",
+       "老年学",
+       ""
+      ],
+      [
+       "Nursing",
+       "护理学",
+       ""
+      ],
+      [
+       "Pharmacy",
+       "药剂学",
+       ""
+      ],
+      [
+       "Public Health",
+       "公共卫生",
+       ""
+      ],
+      [
+       "Earth and Environmental Sciences",
+       "地球与环境科学",
+       ""
+      ],
+      [
+       "Enrichment Mathematics",
+       "数学精研",
+       ""
+      ],
+      [
+       "Enrichment Stream in Theoretical Physics",
+       "理论物理精研",
+       ""
+      ],
+      [
+       "Natural Sciences",
+       "自然科学",
+       ""
+      ],
+      [
+       "Risk Management Science",
+       "风险管理科学",
+       ""
+      ],
+      [
+       "Science",
+       "理学（大类招生，含生物化学、生物学、细胞及分子生物学、化学、地球与环境科学、食品及营养科学、数学、分子生物技术学、物理、统计学等主修）",
+       ""
+      ],
+      [
+       "Architectural Studies",
+       "建筑学",
+       ""
+      ],
+      [
+       "Data Science and Policy Studies",
+       "数据科学及政策研究",
+       ""
+      ],
+      [
+       "Diplomacy and International Studies",
+       "外交与国际研究",
+       ""
+      ],
+      [
+       "Economics",
+       "经济学",
+       ""
+      ],
+      [
+       "Economics (CUHK-Tsinghua University Dual Undergraduate Degree Programme)",
+       "经济学（中大—清华大学双本科课程）",
+       ""
+      ],
+      [
+       "Gender Studies",
+       "性别研究",
+       ""
+      ],
+      [
+       "Geography and Resource Management",
+       "地理与资源管理学",
+       ""
+      ],
+      [
+       "Global Communication",
+       "环球传播",
+       ""
+      ],
+      [
+       "Global Studies",
+       "环球研究",
+       ""
+      ],
+      [
+       "Government and Public Administration",
+       "政治与行政学",
+       ""
+      ],
+      [
+       "Journalism and Communication",
+       "新闻与传播学",
+       ""
+      ],
+      [
+       "Psychology",
+       "心理学",
+       ""
+      ],
+      [
+       "Social Science (Broad-based)",
+       "社会科学（大类招生）",
+       ""
+      ],
+      [
+       "Social Work",
+       "社会工作",
+       ""
+      ],
+      [
+       "Society and Sustainable Development",
+       "社会与可持续发展",
+       ""
+      ],
+      [
+       "Sociology",
+       "社会学",
+       ""
+      ],
+      [
+       "Urban Studies",
+       "城市研究",
+       ""
+      ]
+     ]
+    }
+   ],
+   "total": 85,
+   "noteCn": "本名单据中大官网本科课程总表逐项枚举去重，共 85 个课程，为官网完整名单；含仅设高年级入学的课程，跨学院重复列出的课程只计一次。个别新课程中文名为意译，后续与中文版课程表逐一复核。",
+   "noteEn": "Enumerated and de-duplicated from CUHK’s official undergraduate programme list: 85 programmes, the full official list, including senior-year-entry-only programmes; programmes listed by more than one faculty are counted once. A few new programmes’ Chinese names are working translations, to be verified against the Chinese programme list."
+  },
+  "hkust": {
+   "groups": [
+    {
+     "g": "Undergraduate programmes",
+     "gCn": "本科课程（官网可核实子集）",
+     "gEn": "Undergraduate programmes (officially verifiable subset)",
+     "items": [
+      [
+       "BSc in Chemistry",
+       "",
+       ""
+      ],
+      [
+       "BSc in Biochemistry and Cell Biology",
+       "",
+       ""
+      ],
+      [
+       "BSc in Biotechnology",
+       "",
+       ""
+      ],
+      [
+       "BSc in Biotechnology and Business",
+       "",
+       ""
+      ],
+      [
+       "BSc in Biomedical and Health Sciences",
+       "",
+       ""
+      ],
+      [
+       "BSc in Data Analytics and Artificial Intelligence in Science",
+       "",
+       ""
+      ],
+      [
+       "BSc in Data Science and Technology",
+       "",
+       ""
+      ],
+      [
+       "BSc in Mathematics",
+       "",
+       ""
+      ],
+      [
+       "BSc in Mathematics and Economics",
+       "",
+       ""
+      ],
+      [
+       "BSc in Ocean Science and Technology",
+       "",
+       ""
+      ],
+      [
+       "BSc in Physics",
+       "",
+       ""
+      ],
+      [
+       "BEng in Bioengineering",
+       "",
+       ""
+      ],
+      [
+       "BEng in Chemical Engineering",
+       "",
+       ""
+      ],
+      [
+       "BEng in Energy and Environmental Engineering",
+       "",
+       ""
+      ],
+      [
+       "BEng in Civil Engineering",
+       "",
+       ""
+      ],
+      [
+       "BEng in Civil and Environmental Engineering",
+       "",
+       ""
+      ],
+      [
+       "BEng in Computer Engineering",
+       "",
+       ""
+      ],
+      [
+       "BEng in Artificial Intelligence",
+       "",
+       ""
+      ],
+      [
+       "BEng in Computer Science",
+       "",
+       ""
+      ],
+      [
+       "BSc in Computer Science",
+       "",
+       ""
+      ],
+      [
+       "BEng in Electronic Engineering",
+       "",
+       ""
+      ],
+      [
+       "BEng in Microelectronics and Integrated Circuits",
+       "",
+       ""
+      ],
+      [
+       "BEng in Decision Analytics",
+       "",
+       ""
+      ],
+      [
+       "BEng in Industrial Engineering and Engineering Management",
+       "",
+       ""
+      ],
+      [
+       "BEng in Aerospace Engineering",
+       "",
+       ""
+      ],
+      [
+       "BEng in Mechanical Engineering",
+       "",
+       ""
+      ],
+      [
+       "BBA in Eurasian Business",
+       "",
+       ""
+      ],
+      [
+       "BBA in General Business Management",
+       "",
+       ""
+      ],
+      [
+       "BBA in Global Business",
+       "",
+       ""
+      ],
+      [
+       "BSc in Sustainable and Green Finance",
+       "",
+       ""
+      ],
+      [
+       "BBA in Professional Accounting",
+       "",
+       ""
+      ],
+      [
+       "BBA in Economics",
+       "",
+       ""
+      ],
+      [
+       "BSc in Economics and Finance",
+       "",
+       ""
+      ],
+      [
+       "BBA in Finance",
+       "",
+       ""
+      ],
+      [
+       "BSc in Quantitative Finance",
+       "",
+       ""
+      ],
+      [
+       "BBA in Information Systems",
+       "",
+       ""
+      ],
+      [
+       "BBA in Operations Management",
+       "",
+       ""
+      ],
+      [
+       "BSc in Risk Management and Business Intelligence",
+       "",
+       ""
+      ],
+      [
+       "BBA in Management",
+       "",
+       ""
+      ],
+      [
+       "BBA in Marketing",
+       "",
+       ""
+      ],
+      [
+       "BBA in World Business (World Bachelor in Business)",
+       "",
+       ""
+      ],
+      [
+       "BSc in Global China Studies",
+       "",
+       ""
+      ],
+      [
+       "BSc in Quantitative Social Analysis",
+       "",
+       ""
+      ],
+      [
+       "BSc in Individualized Interdisciplinary Major",
+       "",
+       ""
+      ],
+      [
+       "BSc in Environmental Management and Technology",
+       "",
+       ""
+      ],
+      [
+       "BSc in Innovation, Design and Technology",
+       "",
+       ""
+      ],
+      [
+       "Dual Degree Program in Technology and Management (BEng/BSc & BBA)",
+       "",
+       ""
+      ]
+     ]
+    }
+   ],
+   "total": 47,
+   "noteCn": "本名单据科大 Program & Course Catalog 本科课程目录（2026-27）枚举，共 47 个主修，为官网可核实子集：不含辅修（Minor）与 Extended Major 附加方向（非独立主修）；人文社会科学学院 2 个主修据该学院官网与 2027 JUPAS 官方文件补入。学院制招生选择（如理科 A/B 组）为招生路径、不计作主修。多数主修的中文授位名未逐页核实，未核实者中文名留空、不以翻译填充。",
+   "noteEn": "Enumerated from HKUST’s Program & Course Catalog undergraduate listings (2026-27): 47 majors, an officially verifiable subset. Minors and Extended Major add-ons (not standalone majors) are excluded; two majors of the School of Humanities and Social Science were added from the school’s site and the official 2027 JUPAS document. School-based admission choices (e.g. Science Group A/B) are admission pathways, not majors. Most majors’ Chinese award titles were not verified page by page in this pass; unverified Chinese names are left blank rather than translated."
+  },
+  "nus": {
+   "groups": [
+    {
+     "g": "Undergraduate programmes",
+     "gCn": "本科课程（官网可核实子集）",
+     "gEn": "Undergraduate programmes (officially verifiable subset)",
+     "items": [
+      [
+       "Biomedical Engineering",
+       "生物医学工程",
+       ""
+      ],
+      [
+       "Chemical Engineering",
+       "化学工程",
+       ""
+      ],
+      [
+       "Civil Engineering",
+       "土木工程",
+       ""
+      ],
+      [
+       "Computer Engineering",
+       "计算机工程",
+       ""
+      ],
+      [
+       "Electrical Engineering",
+       "电气工程",
+       ""
+      ],
+      [
+       "Engineering Science",
+       "工程科学",
+       ""
+      ],
+      [
+       "Environmental & Sustainability Engineering",
+       "环境与可持续工程",
+       ""
+      ],
+      [
+       "Industrial & Systems Engineering",
+       "工业与系统工程",
+       ""
+      ],
+      [
+       "Infrastructure & Project Management",
+       "基础设施与项目管理",
+       ""
+      ],
+      [
+       "Materials Science & Engineering",
+       "材料科学与工程",
+       ""
+      ],
+      [
+       "Mechanical Engineering",
+       "机械工程",
+       ""
+      ],
+      [
+       "Robotics & Machine Intelligence",
+       "机器人与机器智能",
+       ""
+      ],
+      [
+       "Architecture",
+       "建筑学",
+       ""
+      ],
+      [
+       "Industrial Design",
+       "工业设计",
+       ""
+      ],
+      [
+       "Landscape Architecture",
+       "景观建筑",
+       ""
+      ],
+      [
+       "Anthropology",
+       "人类学",
+       ""
+      ],
+      [
+       "Chinese Language",
+       "中文（语言）",
+       ""
+      ],
+      [
+       "Chinese Studies",
+       "中国研究",
+       ""
+      ],
+      [
+       "Communications & New Media",
+       "传播与新媒体",
+       ""
+      ],
+      [
+       "Economics",
+       "经济学",
+       ""
+      ],
+      [
+       "English Language & Linguistics",
+       "英语语言与语言学",
+       ""
+      ],
+      [
+       "English Literature",
+       "英国文学",
+       ""
+      ],
+      [
+       "Geography",
+       "地理学",
+       ""
+      ],
+      [
+       "Global Studies",
+       "全球研究",
+       ""
+      ],
+      [
+       "History",
+       "历史学",
+       ""
+      ],
+      [
+       "Japanese Studies",
+       "日本研究",
+       ""
+      ],
+      [
+       "Malay Studies",
+       "马来研究",
+       ""
+      ],
+      [
+       "Philosophy",
+       "哲学",
+       ""
+      ],
+      [
+       "Political Science",
+       "政治学",
+       ""
+      ],
+      [
+       "Psychology",
+       "心理学",
+       ""
+      ],
+      [
+       "Social Work",
+       "社会工作",
+       ""
+      ],
+      [
+       "Sociology",
+       "社会学",
+       ""
+      ],
+      [
+       "South Asian Studies",
+       "南亚研究",
+       ""
+      ],
+      [
+       "Southeast Asian Studies",
+       "东南亚研究",
+       ""
+      ],
+      [
+       "Theatre & Performance Studies",
+       "戏剧与表演研究",
+       ""
+      ],
+      [
+       "Chemistry",
+       "化学",
+       ""
+      ],
+      [
+       "Data Science & Analytics",
+       "数据科学与分析",
+       ""
+      ],
+      [
+       "Food Science & Technology",
+       "食品科学与技术",
+       ""
+      ],
+      [
+       "Life Sciences",
+       "生命科学",
+       ""
+      ],
+      [
+       "Mathematics",
+       "数学",
+       ""
+      ],
+      [
+       "Physics",
+       "物理学",
+       ""
+      ],
+      [
+       "Quantitative Finance",
+       "量化金融",
+       ""
+      ],
+      [
+       "Statistics",
+       "统计学",
+       ""
+      ],
+      [
+       "Pharmaceutical Sciences",
+       "制药科学",
+       ""
+      ],
+      [
+       "Data Science & Economics",
+       "数据科学与经济学",
+       ""
+      ],
+      [
+       "Environmental Studies",
+       "环境研究",
+       ""
+      ],
+      [
+       "Geospatial Intelligence",
+       "地理空间智能",
+       ""
+      ],
+      [
+       "Philosophy, Politics & Economics (PPE)",
+       "哲学、政治学与经济学",
+       ""
+      ],
+      [
+       "Artificial Intelligence",
+       "人工智能",
+       ""
+      ],
+      [
+       "Computer Science",
+       "计算机科学",
+       ""
+      ],
+      [
+       "Information Security",
+       "信息安全",
+       ""
+      ],
+      [
+       "Business Analytics",
+       "商业分析",
+       ""
+      ],
+      [
+       "Business Artificial Intelligence Systems",
+       "商业人工智能系统",
+       ""
+      ],
+      [
+       "Information Systems",
+       "信息系统",
+       ""
+      ],
+      [
+       "Accountancy",
+       "会计学",
+       ""
+      ],
+      [
+       "Applied Business Analytics",
+       "应用商业分析",
+       ""
+      ],
+      [
+       "Business Economics",
+       "商业经济学",
+       ""
+      ],
+      [
+       "Finance",
+       "金融学",
+       ""
+      ],
+      [
+       "Innovation & Entrepreneurship",
+       "创新与创业",
+       ""
+      ],
+      [
+       "Leadership & Human Capital Management",
+       "领导力与人力资本管理",
+       ""
+      ],
+      [
+       "Marketing",
+       "市场营销",
+       ""
+      ],
+      [
+       "Operations & Supply Chain Management",
+       "运营与供应链管理",
+       ""
+      ],
+      [
+       "Real Estate",
+       "房地产",
+       ""
+      ],
+      [
+       "Law",
+       "法学",
+       ""
+      ],
+      [
+       "Music",
+       "音乐",
+       ""
+      ],
+      [
+       "Medicine",
+       "医学",
+       ""
+      ],
+      [
+       "Dentistry",
+       "牙医学",
+       ""
+      ],
+      [
+       "Pharmacy",
+       "药学",
+       ""
+      ],
+      [
+       "Nursing",
+       "护理学",
+       ""
+      ]
+     ]
+    }
+   ],
+   "total": 69,
+   "noteCn": "本名单以 NUS College 官网可搭配主修全表为枚举主源，另补入医学、牙科、药学、护理 4 个专业，共 69 条，为官网可核实子集：该表为「主修」口径而非学位项目口径，双学位/第二主修/联合学位组合未逐一枚举。",
+   "noteEn": "Built mainly from the official NUS College majors list, plus Medicine, Dentistry, Pharmacy and Nursing: 69 entries, an officially verifiable subset. The source lists majors rather than degree programmes, and double-degree / second-major / joint combinations are not enumerated individually."
+  },
+  "ntu": {
+   "groups": [
+    {
+     "g": "Undergraduate programmes",
+     "gCn": "本科课程（官网可核实子集）",
+     "gEn": "Undergraduate programmes (officially verifiable subset)",
+     "items": [
+      [
+       "Accountancy",
+       "会计学",
+       ""
+      ],
+      [
+       "Accountancy (Sustainability Management and Analytics)",
+       "会计学(可持续管理与分析)",
+       ""
+      ],
+      [
+       "Aerospace Engineering",
+       "航空航天工程",
+       ""
+      ],
+      [
+       "Applied Computing in Finance",
+       "金融应用计算",
+       ""
+      ],
+      [
+       "Art, Design and Media",
+       "艺术、设计与媒体",
+       ""
+      ],
+      [
+       "Artificial Intelligence and Society",
+       "人工智能与社会",
+       ""
+      ],
+      [
+       "Bioengineering",
+       "生物工程",
+       ""
+      ],
+      [
+       "Biological Sciences",
+       "生物科学",
+       ""
+      ],
+      [
+       "Business",
+       "商学",
+       ""
+      ],
+      [
+       "Business (Actuarial Data Science)",
+       "商学(精算数据科学)",
+       ""
+      ],
+      [
+       "Business (Business Analytics)",
+       "商学(商业分析)",
+       ""
+      ],
+      [
+       "Business (Finance)",
+       "商学(金融)",
+       ""
+      ],
+      [
+       "Business (Human Resource Consulting)",
+       "商学(人力资源咨询)",
+       ""
+      ],
+      [
+       "Business (International Trading)",
+       "商学(国际贸易)",
+       ""
+      ],
+      [
+       "Business (Marketing)",
+       "商学(市场营销)",
+       ""
+      ],
+      [
+       "Business (Risk Analytics)",
+       "商学(风险分析)",
+       ""
+      ],
+      [
+       "Chemical and Biomolecular Engineering",
+       "化学与生物分子工程",
+       ""
+      ],
+      [
+       "Chemistry and Biological Chemistry",
+       "化学与生物化学",
+       ""
+      ],
+      [
+       "Chinese",
+       "中文",
+       ""
+      ],
+      [
+       "Chinese Medicine",
+       "中医学",
+       ""
+      ],
+      [
+       "Civil Engineering",
+       "土木工程",
+       ""
+      ],
+      [
+       "Communication Studies",
+       "传播学",
+       ""
+      ],
+      [
+       "Computer Engineering",
+       "计算机工程",
+       ""
+      ],
+      [
+       "Computer Science",
+       "计算机科学",
+       ""
+      ],
+      [
+       "Computing (Bachelor of Technology in Computing, part-time work-study)",
+       "计算(技术学士, 在职学习)",
+       ""
+      ],
+      [
+       "Data Science and Artificial Intelligence",
+       "数据科学与人工智能",
+       ""
+      ],
+      [
+       "Economics",
+       "经济学",
+       ""
+      ],
+      [
+       "Economics and Data Science",
+       "经济学与数据科学",
+       ""
+      ],
+      [
+       "Electrical and Electronic Engineering",
+       "电气与电子工程",
+       ""
+      ],
+      [
+       "English",
+       "英语",
+       ""
+      ],
+      [
+       "Environmental Earth Systems Science",
+       "环境地球系统科学",
+       ""
+      ],
+      [
+       "Environmental Engineering",
+       "环境工程",
+       ""
+      ],
+      [
+       "History",
+       "历史学",
+       ""
+      ],
+      [
+       "Information Engineering and Media",
+       "信息工程与媒体",
+       ""
+      ],
+      [
+       "Linguistics and Multilingual Studies",
+       "语言学与多语研究",
+       ""
+      ],
+      [
+       "Maritime Studies",
+       "海事研究",
+       ""
+      ],
+      [
+       "Materials Engineering",
+       "材料工程",
+       ""
+      ],
+      [
+       "Mathematical Sciences",
+       "数学科学",
+       ""
+      ],
+      [
+       "Mechanical Engineering",
+       "机械工程",
+       ""
+      ],
+      [
+       "Medicine",
+       "医学(内外科)",
+       ""
+      ],
+      [
+       "Physics and Applied Physics",
+       "物理与应用物理",
+       ""
+      ],
+      [
+       "Philosophy",
+       "哲学",
+       ""
+      ],
+      [
+       "Philosophy, Politics, and Economics",
+       "哲学、政治与经济学",
+       ""
+      ],
+      [
+       "Psychology",
+       "心理学",
+       ""
+      ],
+      [
+       "Public Policy and Global Affairs",
+       "公共政策与全球事务",
+       ""
+      ],
+      [
+       "Robotics",
+       "机器人学",
+       ""
+      ],
+      [
+       "Sociology",
+       "社会学",
+       ""
+      ],
+      [
+       "Sport Science and Management",
+       "体育科学与管理",
+       ""
+      ]
+     ]
+    }
+   ],
+   "total": 48,
+   "noteCn": "本名单据南洋理工大学官网 Degree Programmes 页（AY2026）主名单的单一主修专业（含商科各专修方向分列），共 48 条，为官网可核实子集；同页的双主修、双学位、国立教育学院教育类组合与第二主修未计入。",
+   "noteEn": "From the main single-major list on NTU’s official Degree Programmes page (AY2026), with Business specialisations listed separately: 48 entries, an officially verifiable subset. Double majors, double degrees, National Institute of Education combinations and second majors on the same page are not counted."
+  }
+ }
+}

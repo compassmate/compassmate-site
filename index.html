@@ -43,17 +43,29 @@
         }
       }
       * { box-sizing: border-box; }
-      html { -webkit-text-size-adjust: 100%; }
+      html { -webkit-text-size-adjust: 100%; height: 100%; overflow: hidden; overscroll-behavior: none; }
       body {
-        margin: 0; background: var(--bg); color: var(--text);
+        margin: 0; height: 100%; overflow: hidden; overscroll-behavior: none;
+        background: var(--bg); color: var(--text);
         font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
         font-size: 16px; line-height: 1.55;
+      }
+      /* §34 外壳式布局（1.1，2026-12-07）：文档本体不滚，#app 为唯一滚动
+         容器——原 body 的安全区与底部导航预留迁到 #app；overscroll-behavior:
+         none 切断滚动链，原生层再关 WKWebView bounces（MainViewController），
+         底部导航条不再随橡皮筋回弹晃动。固定层（.bottomnav / #cardmodal /
+         #cmtoast / #cmpbar 均为 body 直接子元素；.cmp-board / .back-bottombar
+         虽渲染在 #app 内，其祖先链无 transform/filter，fixed 仍锚视口）不受
+         容器滚动影响。 */
+      #app {
+        position: fixed; inset: 0; overflow-y: auto; overscroll-behavior: none;
+        -webkit-overflow-scrolling: touch;
         padding-top: env(safe-area-inset-top);
         padding-bottom: calc(76px + env(safe-area-inset-bottom));
       }
       /* L1（总对照纠正第五组，2026-12-03）：清单页全屏承载——body.cl-full
          时去底部导航预留，导航与对比悬浮条由 render() 同步隐藏。 */
-      body.cl-full { padding-bottom: env(safe-area-inset-bottom); }
+      body.cl-full #app { padding-bottom: env(safe-area-inset-bottom); }
       .serif { font-family: "Noto Serif SC", "Songti SC", serif; }
       .tnum { font-variant-numeric: tabular-nums; }
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
@@ -1092,6 +1104,7 @@
     <div id="cardmodal" style="display:none"></div>
     <div id="cmtoast" role="status" aria-live="polite"></div>
     <div id="cmpbar"><p id="cmpnotice" role="status" style="display:none"></p><button id="cmpgobar" class="btn-gold" data-act="cmpopen" style="display:none;border-radius:999px;padding:8px 24px;font-weight:500;"></button></div>
+<script src="js/cm-crypto.js"></script>
 <script>
 "use strict";
 /* ================= helpers ================= */
@@ -1101,12 +1114,18 @@ function fmtN(n){return n==null?"—":Number(n).toLocaleString("en-US");}
 function money(n){return n==null?"暂无":"$"+Number(n).toLocaleString("en-US");}
 function pct(r){return r==null?"暂无":(Math.round(r*1000)/10)+"%";}
 function $(id){return document.getElementById(id);}
+/* §34（1.1）：外壳式布局下文档不滚，回顶 = 滚 #app 容器到顶；window.scrollTo
+   保留作无容器环境兜底。cm-ui.js / cm-bridge.js 的回顶同走本函数（两文件均
+   在本脚本之后加载、调用发生在页面就绪后）。 */
+function cmScrollTop(){ var a=document.getElementById("app"); if(a) a.scrollTop=0; window.scrollTo(0,0); }
 var DATA={};
 function loadData(name){
   if(DATA[name]) return Promise.resolve(DATA[name]);
   if(!loadData.p) loadData.p={};
   if(loadData.p[name]) return loadData.p[name];
-  loadData.p[name]=fetch("snapshot/data/"+name+".json").then(function(r){return r.json();}).then(function(j){DATA[name]=j;return j;});
+  /* §36：取数统一走 CMPayload（明文/加密信封双形态，见 js/cm-crypto.js）；
+     cm-crypto 缺失时回落原始 fetch（行为与加密前一致）。 */
+  loadData.p[name]=(window.CMPayload?CMPayload.fetchJson("snapshot/data/"+name+".json"):fetch("snapshot/data/"+name+".json").then(function(r){return r.json();})).then(function(j){DATA[name]=j;return j;});
   return loadData.p[name];
 }
 /* ================= state ================= */
@@ -1174,7 +1193,8 @@ var REGIONS=[
   {key:"uk",zh:"英国",en:"United Kingdom"},
   {key:"eu",zh:"欧洲",en:"Europe"},
   {key:"jp",zh:"日本",en:"Japan"},
-  {key:"au",zh:"澳大利亚",en:"Australia"}
+  {key:"au",zh:"澳大利亚",en:"Australia"},
+  {key:"hksg",zh:"港新",en:"Hong Kong & Singapore"}
 ];
 /* Japan: groups & regions (same labels as main app) */
 var JP_GROUPS=[
@@ -1269,8 +1289,14 @@ var UK_REG={"england":["英格兰","England"],"scotland":["苏格兰","Scotland"
 function ukRegLabel(code){var v=UK_REG[code];return v?(en()?v[1]:v[0]):(code||"");}
 var AU_ST={"nsw":["新州","New South Wales"],"vic":["维州","Victoria"],"qld":["昆州","Queensland"],"wa":["西澳","Western Australia"],"sa":["南澳","South Australia"],"act":["首都领地","Australian Capital Territory"],"tas":["塔州","Tasmania"]};
 function auStateLabel(code){var v=AU_ST[code];return v?(en()?v[1]:v[0]):(code||"");}
-var REGION_ZH={us:"美国",ca:"加拿大",uk:"英国",au:"澳大利亚",eu:"欧洲",jp:"日本"};
-var REGION_EN={us:"United States",ca:"Canada",uk:"United Kingdom",au:"Australia",eu:"Europe",jp:"Japan"};
+var REGION_ZH={us:"美国",ca:"加拿大",uk:"英国",au:"澳大利亚",eu:"欧洲",jp:"日本",hksg:"港新"};
+var REGION_EN={us:"United States",ca:"Canada",uk:"United Kingdom",au:"Australia",eu:"Europe",jp:"Japan",hksg:"Hong Kong & Singapore"};
+/* 港新：板块内分香港 / 新加坡（index 条目 country 字段 hk / sg） */
+var HKSG_AREAS=[
+  {key:"hk",zh:"香港",en:"Hong Kong"},
+  {key:"sg",zh:"新加坡",en:"Singapore"}
+];
+function hksgAreaLabel(key){for(var i=0;i<HKSG_AREAS.length;i++)if(HKSG_AREAS[i].key===key)return en()?HKSG_AREAS[i].en:HKSG_AREAS[i].zh;return key||"";}
 var US_CATS=["全部","藤校","私立名校","公立名校","UC 加州大学","文理学院","艺术院校","其他公立学校","其他私立学校"];
 var US_CAT_EN={"全部":"All","藤校":"Ivy League","私立名校":"Top Private","公立名校":"Top Public","UC 加州大学":"UC System","文理学院":"Liberal Arts","艺术院校":"Arts Schools","其他公立学校":"Other Public Universities","其他私立学校":"Other Private Universities"};
 var DISCIPLINES=[
@@ -1941,13 +1967,13 @@ function openCompare(){
   if(S.view&&S.view.type==="compare") return;
   S.compareFrom=S.view?{view:S.view}:{tab:S.tab||"schools"};
   S.view={type:"compare"};
-  window.scrollTo(0,0); render();
+  cmScrollTop(); render();
 }
 function closeCompare(){
   var cf=S.compareFrom; S.compareFrom=null;
   if(cf&&cf.view&&cf.view.type!=="compare"){ S.view=cf.view; }
   else { S.view=null; S.tab=(cf&&cf.tab)||"schools"; }
-  window.scrollTo(0,0); render();
+  cmScrollTop(); render();
 }
 /* 对比悬浮条＋跨地区提示丸（定稿 App 级浮层口径）：已选 ≥2 且不在对比
    页/收藏页（收藏页内有对比区、不重复悬浮）时显示金钮；提示丸独立于
@@ -2029,6 +2055,12 @@ function ugCardHtml(u){
       +rowStatsHtml(cellsJ,cellsJ.length)
       +rowKeysHtml("jp",li.s)+'</article>';
   }
+  if(region==="hksg"){
+    var curLab=li.country==="sg"?L("国际生学费（新加坡元 SGD）","International tuition (SGD)"):L("非本地生学费（港元 HKD）","Non-local tuition (HKD)");
+    return '<article class="srow">'+rowHeadHtml(li,"hksg",hksgAreaLabel(li.country),sub+" · "+li.city)
+      +rowStatsHtml([[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),curLab]],1)
+      +rowKeysHtml("hksg",li.s)+'</article>';
+  }
   /* eu */
   var langTag=teachRaw?euLangTagText(teachRaw,en()):"";
   var cellsE=[[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("学费","Tuition")]];
@@ -2047,6 +2079,7 @@ function gradSchoolCardHtml(li){
   else if(S.region==="ca"&&li.prov) place+=" · "+li.prov;
   else if(S.region==="uk"&&li.reg) place+=" · "+ukRegLabel(li.reg);
   else if(S.region==="eu"&&li.country) place+=" · "+euCountryLabel(li.country);
+  else if(S.region==="hksg"&&li.country) place+=" · "+hksgAreaLabel(li.country);
   else if(S.region==="jp"&&li.area) place+=" · "+jpRegionLabel(li.area);
   var caps="";
   if(li.ap>0) caps='<span class="capsule">'+L("全部项目 ","")+'<b>'+li.ap+'</b>'+L(" 个 · 热门详解 "," programs in total · ")+'<b>'+(li.fp||0)+'</b>'+L(" 个"," featured in detail")+'</span>';
@@ -2084,6 +2117,7 @@ function schoolsIntroHtml(){
   if(S.region==="au") return '<p class="page-intro">'+L("共 "+n+" 所学校：八大名校 "+cnt(function(li){return li.tier==="go8";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="go8";})+" 所，可按州/领地筛选，点学校卡片进详情页。",n+" universities in total: "+cnt(function(li){return li.tier==="go8";})+" Group of Eight and "+cnt(function(li){return li.tier!=="go8";})+" Other Universities, with a state/territory filter. Tap a school card to open its detail page.")+'</p>';
   if(S.region==="jp") return '<p class="page-intro">'+L("共 "+n+" 所学校：旧帝大 "+cnt(function(li){return li.grp==="imperial";})+"、其他国立大学 "+cnt(function(li){return li.grp==="national";})+"、私立名校 "+cnt(function(li){return li.grp==="private";})+"，可按分组与地区筛选，点学校卡片进详情页。",n+" universities in total — "+cnt(function(li){return li.grp==="imperial";})+" former imperial universities, "+cnt(function(li){return li.grp==="national";})+" other national universities, "+cnt(function(li){return li.grp==="private";})+" private universities — filterable by group and region. Tap a school card to open its detail page.")+'</p>';
   var byC=function(k){ return cnt(function(li){return li.country===k;}); };
+  if(S.region==="hksg") return '<p class="page-intro">'+L("共 "+n+" 所学校：香港 "+byC("hk")+" 所、新加坡 "+byC("sg")+" 所，可按地区筛选，点学校卡片进详情页。",n+" universities in total: "+byC("hk")+" in Hong Kong and "+byC("sg")+" in Singapore — filterable by place. Tap a school card to open its detail page.")+'</p>';
   return '<p class="page-intro">'+L("共 "+n+" 所学校：德国 "+byC("de")+"、荷兰 "+byC("nl")+"、法国 "+byC("fr")+"、爱尔兰 "+byC("ie")+"、瑞士 "+byC("ch")+"，可按国家筛选，点学校卡片进详情页。",n+" universities in total — Germany "+byC("de")+", Netherlands "+byC("nl")+", France "+byC("fr")+", Ireland "+byC("ie")+", Switzerland "+byC("ch")+" — filterable by country. Tap a school card to open its detail page.")+'</p>';
 }
 /* 研究生入口三张大卡（定稿 GradHome 逐值，2026-12-03 定稿纠正轮 A17）：
@@ -2105,7 +2139,7 @@ function gradEntryCardsHtml(){
   var cards=[
     {k:"school",t:L("按学校找","By school"),d:L("有研究生项目的 "+withProg+" 所学校的研究生概况：在读人数、国际生占比、学校统一价学费、研究生院与学院名单、招生联系方式，下面还有该校的热门项目。","Graduate overviews for the "+withProg+" schools with graduate programs — enrollment, international-student share, school-wide tuition, graduate schools & colleges, admissions contacts — plus each school's featured programs.")},
     {k:"major",t:L("按专业找","By Major"),d:L("输入中文或英文专业名——比如「数据科学」或「Data Science」——一次看全哪些学校开设这个专业。数据来自 "+tt.schools+" 所学校全部 "+fmtN(tt.total)+" 个研究生项目的完整名单。","Type a major or program name in Chinese or English — say “Data Science” or “数据科学” — and see every school that offers it, drawn from the full catalog of "+fmtN(tt.total)+" graduate programs at "+tt.schools+" schools.")},
-    {k:"popular",t:L("热门项目推荐","Popular Programs"),d:L("先选学科——"+discList+"——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Start from a discipline — "+discList+" — and compare "+fT+" featured graduate programs side by side.")}
+    {k:"popular",t:L("热门项目推荐","Popular Programs"),d:S.region==="hksg"?L("港新各校的热门项目详解正在按项目官网逐个核对，完成后上线；先用「按专业找」查全部研究生项目。","Featured-program deep-dives for Hong Kong & Singapore are being checked against official sites and will appear here once ready — start with By Major to search all graduate programmes."):L("先选学科——"+discList+"——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Start from a discipline — "+discList+" — and compare "+fT+" featured graduate programs side by side.")}
   ];
   return grpLabelHtml("研究生入口","Graduate entry points")
     +'<h2 class="font-brush" style="font-size:20px;margin:10px 0 0;">'+L("找研究生项目","Find a graduate program")+'</h2>'
@@ -2214,6 +2248,11 @@ function searchPanelHtml(){
     h+=filterGroupHtml("欧洲国家","European countries",
       chipBtn("filter",'data-kind="area" data-val="全部"',L("全部","All"),curC==="全部")
       + EU_COUNTRIES.map(function(c){return chipBtn("filter",'data-kind="area" data-val="'+c.key+'"',L(c.zh,c.en),curC===c.key);}).join(""));
+  } else if(S.region==="hksg"){
+    var curH=S.filt["hksg:ug"]||"全部";
+    h+=filterGroupHtml("地区","Place",
+      chipBtn("filter",'data-kind="area" data-val="全部"',L("全部","All"),curH==="全部")
+      + HKSG_AREAS.map(function(c){return chipBtn("filter",'data-kind="area" data-val="'+c.key+'"',L(c.zh,c.en),curH===c.key);}).join(""));
   }
   h+='</section>';
   return h;
@@ -2224,6 +2263,7 @@ function countLineHtml(n){
   if(S.region==="uk") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：顶尖名校（G5）5 所、罗素集团 19 所、其他大学 8 所，可按地区筛选，点学校卡片进详情页。",n+" schools: 5 top (G5), 19 Russell Group and 8 others — filter by region, tap a card for details.")+'</p>';
   if(S.region==="eu"){ var tot=lightList("eu","ug").length; return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+tot+" 所学校：德国 10、荷兰 10、法国 10、爱尔兰 8、瑞士 8，可按国家筛选，点学校卡片进详情页。",tot+" universities in total — Germany 10, Netherlands 10, France 10, Ireland 8, Switzerland 8 — filterable by country. Tap a school card to open its detail page.")+'</p>'; }
   if(S.region==="jp") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：旧帝大 7 所、其他国立 5 所、私立名校 14 所，可按地区（关东 / 关西 / 其他）筛选，点学校卡片进详情页。",n+" universities: 7 former imperial universities, 5 other national universities and 14 private universities — filter by region (Kanto / Kansai / other), tap a card for details.")+'</p>';
+  if(S.region==="hksg") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：香港 3 所、新加坡 2 所，可按地区筛选，点学校卡片进详情页。",n+" universities: 3 in Hong Kong and 2 in Singapore — filter by place, tap a card for details.")+'</p>';
   return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：八大名校 8 所、其他大学 14 所，可按州/领地筛选，点学校卡片进详情页。",n+" schools: 8 Group of Eight and 14 others — filter by state/territory, tap a card for details.")+'</p>';
 }
 function renderListZone(){
@@ -2239,7 +2279,7 @@ function renderListZone(){
     if(srt==="tuiAsc") list=list.slice().sort(function(a,b){return (a.tout||9e9)-(b.tout||9e9);});
     if(srt==="tuiDesc") list=list.slice().sort(function(a,b){return (b.tout||0)-(a.tout||0);});
   } else {
-    var field=S.region==="ca"?"prov":S.region==="uk"?"reg":S.region==="eu"?"country":S.region==="jp"?"area":"st";
+    var field=S.region==="ca"?"prov":S.region==="uk"?"reg":S.region==="eu"?"country":S.region==="hksg"?"country":S.region==="jp"?"area":"st";
     var f=S.filt[S.region+":ug"]||"全部";
     if(f!=="全部") list=list.filter(function(li){return li[field]===f;});
     var tier=S.filt[S.region+":tier"];
@@ -2269,6 +2309,7 @@ function renderListZone(){
     :S.region==="uk"?L("说明：英国大学不公布统一口径的录取率，本板块不显示录取率。学费为英镑（GBP）、按课程公布；录取要求按课程公布，学校页为典型区间，具体以课程页为准。","Note: UK universities do not publish admission rates on a unified basis, so this section shows none. Tuition is in British pounds (GBP) and set per course; entry requirements are published per course — the school pages show typical ranges, and the course page governs.")
     :S.region==="au"?L("说明：澳洲无全澳统一录取率口径，本板块不显示录取率。学费为澳元（AUD）、按课程公布；录取要求按课程公布，学校页为学校层面的典型区间或最低值，具体以课程页为准。","Note: Australia has no unified published admission rate, so this section shows none. Tuition is in Australian dollars (AUD) and set per course; entry requirements are published per course — the school pages show school-level figures, and the course page governs.")
     :S.region==="jp"?L("说明：日本大学不公布统一口径的留学生录取率，本板块不显示录取率。录取数据只用各校留学生特别选考的官方数字（带选拔名与年份）；学费为日元、逐校按入学年份与层级标注。申请前请在学校页确认授课语言与各学部要求的 EJU 科目。","Note: no Japanese university publishes a unified admission rate for international students, so this section shows none. Admission figures come only from each school's international-student special selection (name and year stated); tuition is in yen, per school, with its entry-year and level basis — check the language of instruction and each faculty's EJU subjects on the school page before applying.")
+    :S.region==="hksg"?L("说明：香港与新加坡的大学不公布统一口径的录取率，本板块不显示录取率。学费分地区计：香港为港元（HKD）、新加坡为新加坡元（SGD），均按各校官网公布的国际生/非本地生口径；新加坡公立大学的学费补助（MOE Tuition Grant）附毕业后 3 年服务义务，逐校口径见学校页。","Note: universities in Hong Kong and Singapore do not publish admission rates on a unified basis, so this section shows none. Fees are in Hong Kong dollars (HKD) for Hong Kong and Singapore dollars (SGD) for Singapore, on each university's published international / non-local basis; Singapore's MOE Tuition Grant carries a 3-year post-graduation service obligation — see each school page for its basis.")
     :L("说明：欧洲五国均无统一录取率口径，本板块不显示录取率。授课语言逐国逐层差异很大——德国、法国、瑞士的本科多为本国语言授课——每所学校页都显著标注，先看语言再看学校。","Note: none of the five countries publishes a unified admission rate, so this section shows none. Teaching language differs sharply by country and level — German, French and Swiss bachelor's degrees are mostly taught in the local language — and is stated prominently on every school page."))+'</p>';
   /* 页底返回（定稿选校页底部固定返回栏：固定居中、回首页；2026-12-03
      恢复——此前本科名单页没有任何页底返回钮，Lan 真机指出缺失）。 */
@@ -2345,6 +2386,7 @@ function popularIntroHtml(){
   if(S.region==="au") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured Australian graduate programs on requirements, tuition and deadlines.");
   if(S.region==="eu") return L("先选学科，再横向比较"+euCountryInfo(S.euCountry).zh+"的 "+euCountryProgramCount(S.euCountry)+" 个精选研究生项目的要求、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+euCountryInfo(S.euCountry).en+"'s "+euCountryProgramCount(S.euCountry)+" featured graduate programs side by side — requirements, tuition and deadlines, all from the programs' official pages.");
   if(S.region==="jp") return L("精选 "+fT+" 个研究生项目（理工 25 + 商科社科 25），全部按项目官网核对：先选学科，再横向比较要求、学费与截止。注意「研究生」是非学位预备身份、不是硕士——每所学校的研究生页有专节说明。",fT+" featured graduate programs (25 STEM + 25 business & social sciences), each checked against the program's official site: pick a discipline, then compare requirements, tuition and deadlines. Note that a kenkyusei is a non-degree preparatory status, not a master's student — every school's graduate page has a dedicated section on it.");
+  if(S.region==="hksg") return L("港新各校的热门项目详解正在按项目官网逐个核对，完成后上线。现在可以先用「按专业找」查这 5 所学校的全部研究生项目，或在每所学校的研究生页看完整项目名单。","Featured-program deep-dives for Hong Kong & Singapore are being checked programme by programme against official sites and will appear here once ready. Meanwhile, use By Major to search all graduate programmes at these 5 universities, or open a school's graduate page for its full list.");
   return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured UK graduate programs on requirements, tuition and deadlines.");
 }
 function gradPopularBodyHtml(){
@@ -2359,7 +2401,7 @@ function gradPopularBodyHtml(){
   h+='<p class="small dim" style="line-height:1.6;margin:0 0 14px;">'+popularIntroHtml()+'</p>';
   h+=gradDiscs(S.region).map(function(d){
     var n=gd.programs.filter(function(p){return p.disc===d.key&&inScope(p);}).length;
-    if(S.region==="eu"&&n===0) return "";
+    if((S.region==="eu"||S.region==="hksg")&&n===0) return "";
     var phdN=gd.programs.filter(function(p){return p.disc===d.key&&p.phd&&inScope(p);}).length;
     return '<button class="neu-panel" data-act="graddisc" data-disc="'+d.key+'" aria-label="'+esc(L("打开"+d.zh+"项目列表","Open "+d.en+" programs"))+'" style="display:block;width:100%;text-align:left;padding:20px;margin-bottom:12px;cursor:pointer;">'
       +'<span style="display:flex;align-items:center;justify-content:space-between;gap:10px;"><span class="font-brush" style="font-size:20px;font-weight:900;">'+esc(en()?d.en:d.zh)+'</span>'
@@ -2916,18 +2958,20 @@ function regionDetailHtml(region,slug){
   var s=rd.schools[slug], li=lightBySlug(region,"ug",slug);
   if(!s||!li) return '<div class="wrap" style="padding-top:16px;">'+backBtnHtml()+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所学校。","School not found.")+'</div>'+backBarHtml(backBtnHtml())+'</div>';
   var name=en()?li.en:li.cn, sub=en()?li.cn:li.en;
-  var cur=region==="ca"?L("加元 CAD","CAD"):region==="uk"?L("英镑 GBP","GBP"):L("澳元 AUD","AUD");
+  var cur=region==="ca"?L("加元 CAD","CAD"):region==="uk"?L("英镑 GBP","GBP"):region==="hksg"?(li.country==="sg"?L("新加坡元 SGD","SGD"):L("港元 HKD","HKD")):L("澳元 AUD","AUD");
   var h='<div class="wrap">'+detailHeadHtml(L("返回学校列表","Back to school list"),favLangHtml(region,"ug",slug));
   h+=detailPhotoHtml(li);
   var metaLine;
   if(region==="ca") metaLine=esc(sub)+' · '+esc(li.city)+", "+esc(li.prov||"")+' · '+L("公立大学","Public university")+' · '+esc(thrTierLabel("ca",li.tier));
   else if(region==="uk") metaLine=esc(sub)+' · '+esc(li.city)+", "+esc(ukRegLabel(li.reg))+' · '+esc(thrTierLabel("uk",li.tier));
+  else if(region==="hksg") metaLine=esc(sub)+' · '+esc(li.city)+' · '+esc(hksgAreaLabel(li.country));
   else metaLine=esc(sub)+' · '+esc(li.city)+' · '+esc(thrTierLabel("au",li.tier));
   h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+metaLine+'</p>';
   if(li.lang==="fr") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("法语授课为主","Mainly French-taught")+'</span></p>';
   if(region==="uk"&&li.reg==="scotland") h+='<p style="margin-top:8px;"><span class="tag gold">'+L("苏格兰 · 荣誉学位通常四年制","Scotland · 4-year honours degree")+'</span></p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("输入你的成绩，逐校对照各校官网公布的门槛。是对照门槛，不是录取概率。","Enter your score and compare it with each school's officially published threshold. A threshold check, not an admission probability.")+'</p><button class="btn-gold" data-act="thrfor" data-region="'+region+'" data-slug="'+slug+'">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
+  /* 港新本轮不纳入测算/门槛对照（各校按课程与学历类型公布要求、无全校统一数值门槛口径），不显示对照卡，避免误导。 */
+  if(region!=="hksg") h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的门槛","Check this school's thresholds")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("输入你的成绩，逐校对照各校官网公布的门槛。是对照门槛，不是录取概率。","Enter your score and compare it with each school's officially published threshold. A threshold check, not an admission probability.")+'</p><button class="btn-gold" data-act="thrfor" data-region="'+region+'" data-slug="'+slug+'">'+L("去测算页做门槛对照","Go to the Threshold Check")+'</button></div>';
   
   /* overview */
   var ov="";
@@ -3821,6 +3865,12 @@ function calcHtml(){
     h+='<div class="notice" style="margin-top:18px;text-align:center;padding:30px 16px;">'+L("即将上线，敬请期待","Coming soon — stay tuned.")+'</div>'+backBottom+'</div>';
     return h;
   }
+  if(S.region==="hksg"){
+    /* 港新本轮不纳入测算/门槛对照：两地大学按课程与学历类型公布要求，
+       无统一录取率可算概率、无全校统一数值门槛可对照；明示并指回学校页。 */
+    h+='<h1 class="calc-h1 calc-title">'+L("港新暂不提供测算与门槛对照","No estimator or threshold check for Hong Kong & Singapore")+'</h1><p class="calc-intro">'+L("香港与新加坡的大学按课程、专业与学历类型分别公布录取要求：没有统一录取率可做概率测算，也没有全校统一的数值门槛可供对照。各校的高考、国际课程与语言要求都写在学校页的「招生要求」里，请逐校看。","Universities in Hong Kong and Singapore publish their entry requirements by programme and qualification type: there is no unified admission rate to estimate chances from, and no university-wide numeric threshold to check against. Each school's Gaokao, international-qualification and language requirements are on its school page under Admission requirements — please check school by school.")+'</p>'+backBottom+'</div>';
+    return h;
+  }
   h+=calcTitleHtml();
   if(S.level==="grad"){
     if(S.region==="eu") h+='<div style="margin-top:20px;">'+euCountryChipsHtml()+'</div>';
@@ -3926,25 +3976,25 @@ function openSchool(region,level,slug){
   S.compareReturn=false;
   S.fromTab=S.view?S.fromTab:(S.tab||"schools");
   S.view={type:"school",region:region,level:level,slug:slug};
-  window.scrollTo(0,0); render();
+  cmScrollTop(); render();
 }
 function openProgram(region,code){
   S.calcFrom=null;
   S.compareReturn=false;
   S.fromTab=S.view?S.fromTab:(S.tab||"schools");
   S.view={type:"program",region:region,code:code};
-  window.scrollTo(0,0); render();
+  cmScrollTop(); render();
 }
 document.addEventListener("click",function(e){
   var el=e.target.closest?e.target.closest("[data-act]"):null;
   if(!el) return;
   var act=el.getAttribute("data-act");
-  if(act==="nav"){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); window.scrollTo(0,0); render(); }
+  if(act==="nav"){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); cmScrollTop(); render(); }
   else if(act==="lang"){ S.lang=el.getAttribute("data-lang"); saveUiLang(S.lang); render(); }
   else if(act==="region"){ if(S.thrPinRegion&&el.getAttribute("data-region")!==S.thrPinRegion) clearThrPin(); S.region=el.getAttribute("data-region"); S.est=null; noteLastVisit(); render(); }
   else if(act==="level"){ if(el.getAttribute("data-level")!=="ug") clearThrPin(); S.level=el.getAttribute("data-level"); S.est=null; noteLastVisit(); render(); }
-  else if(act==="goregion"){ S.region=el.getAttribute("data-region"); S.view=null; S.tab="schools"; noteLastVisit(); window.scrollTo(0,0); render(); }
-  else if(act==="lastvisit"){ var lv=lastVisit(); if(lv){ S.region=lv.region; S.level=lv.level; } S.view=null; S.tab="schools"; window.scrollTo(0,0); render(); }
+  else if(act==="goregion"){ S.region=el.getAttribute("data-region"); S.view=null; S.tab="schools"; noteLastVisit(); cmScrollTop(); render(); }
+  else if(act==="lastvisit"){ var lv=lastVisit(); if(lv){ S.region=lv.region; S.level=lv.level; } S.view=null; S.tab="schools"; cmScrollTop(); render(); }
   else if(act==="fav"){ toggleFav(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
   else if(act==="compare"){
     var cmpRes=(window.CM&&CM.toggleCompare)?CM.toggleCompare(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")):null;
@@ -3960,14 +4010,14 @@ document.addEventListener("click",function(e){
   else if(act==="back"){
     if(S.compareReturn){
       /* 从对比表点进的详情：返回重开对比页（定稿 compareReturnRef 口径） */
-      S.compareReturn=false; S.view={type:"compare"}; window.scrollTo(0,0); render();
+      S.compareReturn=false; S.view={type:"compare"}; cmScrollTop(); render();
     }
     else if(!S.view&&S.tab==="calc"&&S.calcFrom){
       var cf=S.calcFrom; S.calcFrom=null;
       if(cf.view){ S.view=cf.view; } else { S.tab=cf.tab||"schools"; }
-      window.scrollTo(0,0); render();
+      cmScrollTop(); render();
     }
-    else { S.view=null; S.tab=S.fromTab||"schools"; window.scrollTo(0,0); render(); }
+    else { S.view=null; S.tab=S.fromTab||"schools"; cmScrollTop(); render(); }
   }
   else if(act==="expand"){
     var id=el.getAttribute("data-id"); S.expanded[id]=!S.expanded[id];
@@ -3977,8 +4027,8 @@ document.addEventListener("click",function(e){
     /* §24：箭头是 SVG、无字形可换；展开方向由 CSS 按 aria-expanded 旋转 90° 驱动，此处不再动 .exarrow 内容。 */
     el.setAttribute("aria-expanded",String(!!S.expanded[id]));
   }
-  else if(act==="catgo"){ S.filt["us:ug"]=el.getAttribute("data-cat"); S.tab="schools"; S.view=null; window.scrollTo(0,0); render(); }
-  else if(act==="tiergo"){ S.filt[S.region+":tier"]=el.getAttribute("data-tier"); S.filt[S.region+":ug"]="全部"; S.tab="schools"; S.view=null; window.scrollTo(0,0); render(); }
+  else if(act==="catgo"){ S.filt["us:ug"]=el.getAttribute("data-cat"); S.tab="schools"; S.view=null; cmScrollTop(); render(); }
+  else if(act==="tiergo"){ S.filt[S.region+":tier"]=el.getAttribute("data-tier"); S.filt[S.region+":ug"]="全部"; S.tab="schools"; S.view=null; cmScrollTop(); render(); }
   else if(act==="filter"){
     var kind=el.getAttribute("data-kind"), val=el.getAttribute("data-val");
     /* 纠正轮：分类（板块）与地区/省份为两组独立筛选（定稿同构），互不清空。 */
@@ -3988,9 +4038,9 @@ document.addEventListener("click",function(e){
     else { S.filt[S.region+":ug"]=val; }
     render();
   }
-  else if(act==="gradtab"){ S.gradTab=el.getAttribute("data-gtab"); S.tab="schools"; S.view=null; S.region=S.region; window.scrollTo(0,0); render(); }
-  else if(act==="gradhub"){ S.fromTab="schools"; S.view={type:"gradhub",page:el.getAttribute("data-page"),region:S.region}; window.scrollTo(0,0); render(); }
-  else if(act==="graddisc"){ S.discMode="all"; S.view={type:"graddisc",disc:el.getAttribute("data-disc"),region:S.region}; window.scrollTo(0,0); render(); }
+  else if(act==="gradtab"){ S.gradTab=el.getAttribute("data-gtab"); S.tab="schools"; S.view=null; S.region=S.region; cmScrollTop(); render(); }
+  else if(act==="gradhub"){ S.fromTab="schools"; S.view={type:"gradhub",page:el.getAttribute("data-page"),region:S.region}; cmScrollTop(); render(); }
+  else if(act==="graddisc"){ S.discMode="all"; S.view={type:"graddisc",disc:el.getAttribute("data-disc"),region:S.region}; cmScrollTop(); render(); }
   else if(act==="discmode"){ S.discMode=el.getAttribute("data-mode"); render(); }
   else if(act==="clearq"){
     var fid=el.getAttribute("data-for"), inp=$(fid);
@@ -4025,8 +4075,8 @@ document.addEventListener("click",function(e){
     S.jpScore=jv; clearThrBands();
     loadData("jp").then(function(){ runJpThreshold(); var z=$("jpzone"); if(z) z.scrollIntoView({behavior:"smooth",block:"start"}); });
   }
-  else if(act==="gocalc"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"home"}; clearThrPin(); S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
-  else if(act==="calcfor"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"schools"}; S.calcPin=el.getAttribute("data-slug"); ESTBAND_IDS.forEach(function(k){ delete S.expanded[k]; }); S.region="us"; S.level="ug"; S.view=null; S.tab="calc"; window.scrollTo(0,0); render(); }
+  else if(act==="gocalc"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"home"}; clearThrPin(); S.view=null; S.tab="calc"; cmScrollTop(); render(); }
+  else if(act==="calcfor"){ S.calcFrom=S.view?{view:S.view}:{tab:S.tab||"schools"}; S.calcPin=el.getAttribute("data-slug"); ESTBAND_IDS.forEach(function(k){ delete S.expanded[k]; }); S.region="us"; S.level="ug"; S.view=null; S.tab="calc"; cmScrollTop(); render(); }
   else if(act==="unpin"){ S.calcPin=null; if(S.tab==="calc"&&S.region==="us"&&S.level==="ug"){ render(); if(S.est) renderEstResults(); } else render(); }
   /* §27 与 calcfor 同构：详情页「去测算页做门槛对照」带入来源学校；欧洲连国家一并锁定 */
   else if(act==="thrfor"){
@@ -4035,7 +4085,7 @@ document.addEventListener("click",function(e){
     S.thrPin=tsl; S.thrPinRegion=trgn; clearThrBands();
     S.region=trgn; S.level="ug";
     if(trgn==="eu"){ var tli=lightBySlug("eu","ug",tsl); if(tli&&tli.country) S.euCountry=tli.country; }
-    S.view=null; S.tab="calc"; window.scrollTo(0,0); render();
+    S.view=null; S.tab="calc"; cmScrollTop(); render();
   }
   else if(act==="thrunpin"){
     clearThrPin(); clearThrBands(); render();

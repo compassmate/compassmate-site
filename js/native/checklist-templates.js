@@ -145,6 +145,27 @@ const T = {
     '出愿书类备齐',
     { t: '在留资格与签证材料', tag: 'coc' },
   ],
+  'hksg-undergrad': [
+    { t: '确认内地招生通道（中大经统招提前批，港大、科大等为独立招生）', country: 'HK' },
+    { t: '确认申请窗口与轮次（各校系统开放与关闭日期不同）', country: 'SG' },
+    '成绩单（或高考成绩）准备',
+    '语言成绩送分（IELTS/TOEFL 等）',
+    '面试准备（如获邀）',
+    { t: '确认是否接受 MOE 学费补助及 3 年服务义务', country: 'SG' },
+    '收到录取后缴留位费/押金',
+    '学生签证/入境许可材料准备',
+  ],
+  'hksg-grad': [
+    '确认项目截止（各项目自定，无全校统一日期）',
+    '成绩单与学位证明',
+    '语言成绩送分',
+    '推荐信',
+    '个人陈述定稿',
+    '简历定稿',
+    { t: '联系导师并获回复（研究型）', tag: 'research' },
+    '录取后缴留位费/押金',
+    '学生签证/入境许可材料准备',
+  ],
 };
 
 /** 英文表：与 T 逐条一一对应（同顺序、同 country/notCountry/tag/first 条件）。 */
@@ -269,6 +290,27 @@ const T_EN = {
     'Prepare language scores (English/Japanese, by program)',
     'Prepare all application documents',
     { t: 'Certificate of Eligibility and visa documents', tag: 'coc' },
+  ],
+  'hksg-undergrad': [
+    { t: 'Confirm the Mainland admission channel (CUHK via the national early batch; HKU, HKUST and others recruit independently)', country: 'HK' },
+    { t: 'Confirm the application window and rounds (opening and closing dates differ by university)', country: 'SG' },
+    'Prepare transcripts (or Gaokao results)',
+    'Send language scores (IELTS/TOEFL, etc.)',
+    'Prepare for the interview (if invited)',
+    { t: 'Decide whether to accept the MOE Tuition Grant and its 3-year service obligation', country: 'SG' },
+    'Pay the acceptance fee/deposit after receiving an offer',
+    'Prepare student visa / entry permit documents',
+  ],
+  'hksg-grad': [
+    'Confirm the programme deadline (set by each programme; no university-wide date)',
+    'Transcripts and degree certificate',
+    'Send language scores',
+    'Recommendation letters',
+    'Finalize the personal statement',
+    'Finalize the CV',
+    { t: 'Contact your prospective supervisor and obtain a reply (research degrees)', tag: 'research' },
+    'Pay the acceptance fee/deposit after receiving an offer',
+    'Prepare student visa / entry permit documents',
   ],
 };
 

@@ -387,7 +387,7 @@ async function init() {
           S.compareReturn = false; S.compareFrom = null;
           S.tab = "home";
         }
-        window.scrollTo(0, 0);
+        cmScrollTop();
         if (window.render) render();
       });
     }

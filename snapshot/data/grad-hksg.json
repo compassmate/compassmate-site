@@ -1,0 +1,65 @@
+{
+ "schools": {
+  "hku": {
+   "enrollment_text": "研究生分项（2023-24）：授课型 16,541 人、研究型 4,134 人；全校学生共 39,166 人（《2024 年报》口径）。",
+   "enrollment_text_en": "Graduate enrolment (2023-24): 16,541 taught postgraduates and 4,134 research postgraduates, out of 39,166 students university-wide (Annual Report 2024).",
+   "intl_text": "研究生层面的非本地生分项未公布。全校非本地生 19,145 人（2023-24，按国籍，其中内地 16,144 人）。",
+   "intl_text_en": "A graduate-level breakdown of non-local students is not published. University-wide there are 19,145 non-local students (2023-24, by nationality; 16,144 from Mainland China).",
+   "tuition_text": "政府资助授课型硕士非本地生 HK$224,000/年；多数授课型硕士为自资、按整个课程收费（如建筑学硕士（设计）全程 HK$724,500），以课程页为准。研究型学位按资助费率（如全日制博士 2027-28 HK$49,500/年）。",
+   "tuition_text_en": "Government-funded taught master’s: HK$224,000 per year for non-local students. Most taught master’s are self-funded and charged per programme (e.g. Master of Architecture (Design) HK$724,500 for the whole programme) — see the programme page. Research degrees follow the funded rate (e.g. full-time PhD HK$49,500 per year for 2027-28).",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "cuhk": {
+   "enrollment_text": "研究生人数（政府资助口径，Facts and Figures 2024/25，截至 2024 年 9 月 30 日）4,650 人；年报口径（2024 年 12 月 31 日）为 4,594 人。自资授课型硕士人数不在上述口径内。",
+   "enrollment_text_en": "Graduate enrolment on the government-funded basis: 4,650 (Facts and Figures 2024/25, as at 30 Sep 2024); the Annual Report basis (31 Dec 2024) gives 4,594. Self-funded taught master’s students are outside these figures.",
+   "intl_text": "研究生非本地生 2,951 人（政府资助口径，截至 2024 年 9 月 30 日）；全校非本地生共 5,647 人。招生页另称全校国际生 5,600+，定义与非本地生不同。",
+   "intl_text_en": "Non-local graduate students number 2,951 (government-funded basis, as at 30 Sep 2024), out of 5,647 non-local students university-wide. The admissions pages separately state 5,600+ international students, under a different definition.",
+   "tuition_text": "按课程收费：政府资助研究型 2026-27 HK$47,000/年、2027-28 HK$49,500/年；自资授课型多按整个课程收费（如会计学硕士全程 HK$395,000、金融学理学硕士全程 HK$450,000），以课程页为准。",
+   "tuition_text_en": "Fees are per programme: government-funded research degrees cost HK$47,000 per year in 2026-27 and HK$49,500 in 2027-28; self-funded taught master’s are mostly charged for the whole programme (e.g. Master of Accountancy HK$395,000 in total; MSc in Finance HK$450,000) — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "hkust": {
+   "enrollment_text": "研究生在读 9,769 人（2026 年 9 月，Facts & Figures），其中研究型在读含 MPhil 716 人、PhD 2,882 人。",
+   "enrollment_text_en": "Graduate enrolment is 9,769 (September 2026, Facts & Figures), including 716 MPhil and 2,882 PhD students on research degrees.",
+   "intl_text": "研究生非本地生共 8,117 人（研究型 2,978＋授课型 5,139，2026 年 9 月）；2026-27 研究生新生中非本地生占 88%。",
+   "intl_text_en": "Non-local graduate students number 8,117 (2,978 research + 5,139 taught, September 2026); non-local students make up 88% of the 2026-27 postgraduate intake.",
+   "tuition_text": "研究型（MPhil/PhD）2026-27 HK$47,000/年（2027-28 简章列 HK$49,500/年）；授课型按项目收费、多为全程总费（如金融学理学硕士全程 HK$448,800），无统一年费。",
+   "tuition_text_en": "Research degrees (MPhil/PhD): HK$47,000 per year in 2026-27 (the 2027-28 Prospectus lists HK$49,500). Taught programmes set their own fees, mostly as a total programme fee (e.g. MSc in Finance HK$448,800 in total) — no unified annual rate.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "nus": {
+   "enrollment_text": "研究生人数两口径并列：About 页（2025/26）约 16,400 人；Registrar 统计（2025/26）为 21,765 人（授课型 16,673＋研究型 5,092），口径不同、并列备查。",
+   "enrollment_text_en": "Graduate enrolment is published on two bases: about 16,400 (About page, 2025/26) and 21,765 in Registrar statistics (2025/26: 16,673 coursework + 5,092 research) — different bases, shown alongside.",
+   "intl_text": "研究生层面的国际生数官网未公布；全校口径亦未公布国际生总数，仅称学生来自约 100 个国家。",
+   "intl_text_en": "No graduate-level international figure is published; university-wide, no international-student total is published either — only that students come from about 100 countries.",
+   "tuition_text": "分项目差异大：政府补助类项目按官方费率表收费（获补助的国际生须履行毕业后 3 年服务义务）；自费授课型项目按全程总费收费、无补助与服务义务，以项目页为准。",
+   "tuition_text_en": "Fees vary widely by programme: government-subsidised programmes follow the official fee tables (subsidised international students carry a three-year post-graduation service obligation); self-funded taught programmes charge a total programme fee with no grant or obligation — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "ntu": {
+   "enrollment_text": "研究生人数：About Us 现行页只给全校总数 35,000 人；《NTU at a Glance 2023》（2022 年 9 月）列研究生 9,770 人。两口径并列备查。",
+   "enrollment_text_en": "Graduate numbers: the current About Us page gives only the university total of 35,000; NTU at a Glance 2023 (September 2022) lists 9,770 graduate students. The two bases are shown alongside.",
+   "intl_text": "研究生层面的国际生数官网未公布；全校仅知学生来自 76 个国家（2023 版口径）。",
+   "intl_text_en": "No graduate-level international figure is published; university-wide, students are known to come from 76 countries (2023 basis).",
+   "tuition_text": "逐项目公布：少数项目仍有教育部补助（补助类授课型非实验室国际生约 S$15,800/年）；多数热门授课型硕士为自费、按全程总费分期缴（示例 S$47,611–63,220）。校友读自费授课型硕士有 10% 回扣。",
+   "tuition_text_en": "Fees are per programme: a few programmes still carry an MOE subsidy (subsidised non-laboratory coursework for international students is about S$15,800 per year); most popular coursework master’s are self-financed, charged as a total programme fee in instalments (examples S$47,611–63,220). Alumni receive a 10% rebate on self-financed coursework master’s.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  }
+ },
+ "programs": []
+}
