@@ -23036,5 +23036,170 @@
   "monthOnly": false,
   "entryTerm": "2027 年入学",
   "sourceNote": "课程级截止，以目标课程页为准"
+ },
+ {
+  "schoolSlug": "jp-hirosaki",
+  "level": "undergrad",
+  "programScope": "私费外国人留学生入试（文系・教育：人文社会科学部・教育学部）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2027-02-03",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "JPSS／弘前大学入试信息（2027 年度）：出願 2027年1月25日–2月3日必着"
+ },
+ {
+  "schoolSlug": "jp-iwate",
+  "level": "undergrad",
+  "programScope": "私费外国人留学生选拔（人文社会科学部・農学部・獣医学部等）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2027-01-22",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "令和9年度私費外国人留学生選抜要项：出願期間 2027年1月20日–22日"
+ },
+ {
+  "schoolSlug": "jp-akita",
+  "level": "undergrad",
+  "programScope": "私费外国人留学生入试（教育文化学部等）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2026-12-18",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "JPSS／秋田大学入试信息（2027 年度）：出願 2026年12月16日–18日必着、考试 2027年1月22日"
+ },
+ {
+  "schoolSlug": "jp-akita",
+  "level": "undergrad",
+  "programScope": "国際資源学部 私费外国人留学生入试（12月回）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2026-12-18",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "秋田大学入试信息（2027 年度）：出願 2026年12月16日–18日、在线面试 2027年1月22日"
+ },
+ {
+  "schoolSlug": "jp-yamagata",
+  "level": "undergrad",
+  "programScope": "人文社会科学部 私费外国人留学生入试",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2026-09-04",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "山形大学入试信息（2027 年度）：出願 2026年9月1日–4日、Zoom 面试 2026年10月3日或4日"
+ },
+ {
+  "schoolSlug": "jp-fukushima",
+  "level": "undergrad",
+  "programScope": "私費外国人留学生選抜（政经・理工・食农学部）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2026-12-03",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "2027年度私費外国人留学生選抜：出願期間 2026年11月30日–12月3日（大学入試日程・JPSS 公表と一致）"
+ },
+ {
+  "schoolSlug": "jp-utsunomiya",
+  "level": "undergrad",
+  "programScope": "私費外国人留学生選抜（国际・农・地域设计科学・工学部）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2027-01-06",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "令和9年度私費外国人留学生選抜学生募集要項：出願期間 2027年1月4日–6日（郵送必着）"
+ },
+ {
+  "schoolSlug": "jp-wakayama",
+  "level": "undergrad",
+  "programScope": "私费外国人留学生选拔（经济学部・系统工学部・观光学部）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2026-09-09",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "令和9年度私費外国人留学生選抜学生募集要項：出願期間 2026年8月21日–9月9日"
+ },
+ {
+  "schoolSlug": "jp-tottori",
+  "level": "undergrad",
+  "programScope": "私费外国人留学生选拔（地域学部・工学部）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2027-02-03",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "2027年度私費外国人留学生選抜要项／JPSS：出願期間 2027年1月25日–2月3日"
+ },
+ {
+  "schoolSlug": "jp-shimane",
+  "level": "undergrad",
+  "programScope": "私费外国人留学生选拔（法文学部・人間科学部・総合理工学部・材料エネルギー学部・生物資源科学部）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2026-09-02",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "2027年度学生募集要項（私費外国人留学生選抜）：出願期間 2026年8月24日–9月2日"
+ },
+ {
+  "schoolSlug": "jp-miyazaki",
+  "level": "grad",
+  "programScope": "農学研究科修士課程 私費外国人留学生入試（2027年度4月入学・第2次募集）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2026-12-04",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "宫崎大学官网农学研究科入试页：令和9年度4月入学第2次募集出願期間 2026年12月1日–12月4日（募集人員若干名）"
+ },
+ {
+  "schoolSlug": "jp-uec",
+  "level": "undergrad",
+  "programScope": "一般選抜（私費外国人留学生）情报理工学域 I・II・III 类",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2027-01-20",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "2027年度学生募集要項（私費外国人留学生）：出願期間 2027年1月18日–20日（必着、郵送のみ）"
+ },
+ {
+  "schoolSlug": "jp-tumst",
+  "level": "undergrad",
+  "programScope": "私費外国人留学生特別入試（全学部）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2027-02-03",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "令和9年度私費外国人留学生特別入試学生募集要項：出願期間 2027年1月25日–2月3日（必着）"
+ },
+ {
+  "schoolSlug": "jp-otaru",
+  "level": "undergrad",
+  "programScope": "私费外国人留学生入试（昼间课程，商学部）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2027-01-21",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "2027年度私費外国人留学生入試要项：出願期間 2027年1月14日–21日（必着）"
+ },
+ {
+  "schoolSlug": "jp-otaru",
+  "level": "grad",
+  "programScope": "大学院現代商学専攻 後期入試（博士前期・博士後期）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2026-12-07",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "小樽商科大学受験生サイト公式通知：2027年度大学院現代商学専攻後期入試出願期間 2026年11月24日–12月7日（必着）"
  }
 ]
