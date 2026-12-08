@@ -2911,7 +2911,7 @@ function ccDetailHtml(slug){
     +statCell(L("在校人数","Students enrolled"),(c.enrollment&&c.enrollment.value!=null)?fmtN(c.enrollment.value):L("未公布","Not published"))
     +'</div>';
   if(c.enrollment&&c.enrollment.value!=null&&c.enrollment.scope) h+='<p class="small dim" style="margin:6px 2px 0;line-height:1.65;">'+L("在校人数口径：","Enrollment basis: ")+esc(c.enrollment.scope)+'</p>';
-  if(c.tuition.basis) h+='<p class="small dim" style="margin:4px 2px 0;line-height:1.65;">'+L("学费口径（"+(c.tuition.year||"")+"）：","Tuition basis ("+(c.tuition.year||")+"): ")+esc(c.tuition.basis)+'</p>';
+  if(c.tuition.basis) h+='<p class="small dim" style="margin:4px 2px 0;line-height:1.65;">'+L("学费口径（"+(c.tuition.year||"")+"）：","Tuition basis ("+(c.tuition.year||"")+"): ")+esc(c.tuition.basis)+'</p>';
   /* UC 去向表 */
   h+='<h2 class="sec-title">'+L("转入 UC 去向（"+(c.ucYear||"2024-25")+" 学年 · 秋季口径）","Transfers into UC ("+(c.ucYear||"2024-25")+", fall intake)")+'</h2>';
   h+='<div style="overflow-x:auto;"><table class="data"><tr><th>'+L("UC 校区","UC campus")+'</th><th>'+L("申请","Applied")+'</th><th>'+L("录取","Admitted")+'</th><th>'+L("入读","Enrolled")+'</th><th>'+L("录取率（计算）","Admit rate (calc.)")+'</th><th>'+L("该校区整体录取 GPA","Campus-wide admitted GPA")+'</th></tr>';
