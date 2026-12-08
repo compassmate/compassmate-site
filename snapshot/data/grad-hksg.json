@@ -119,6 +119,90 @@
    "colleges_text_en": "",
    "contact_text": "",
    "contact_text_en": ""
+  },
+  "lingnan": {
+   "enrollment_text": "研究生约 3,600 人（校长 2025 年毕业礼讲辞口径）；《Corporate Brochure 2025》口径为修课式研究生 3,507 人、研究型研究生 152 人（截至 2024 年 9 月），两口径并列。",
+   "enrollment_text_en": "About 3,600 graduate students (President’s 2025 congregation address); the Corporate Brochure 2025 counts 3,507 taught and 152 research postgraduates (as of September 2024) — both bases are shown.",
+   "intl_text": "研究生层面的非本地生分项未公布，全校亦未公布非本地生总数。",
+   "intl_text_en": "No graduate-level non-local breakdown is published, and no whole-university non-local total either.",
+   "tuition_text": "研究型（全日制、资助）HK$47,000/年（2026-27，2027-28 升至 49,500）；授课型按整个课程收费、项目间差异大，以课程页为准。",
+   "tuition_text_en": "Research degrees (full-time, funded): HK$47,000 per year (2026-27, rising to HK$49,500 in 2027-28). Taught programmes are charged per programme and vary — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "eduhk": {
+   "enrollment_text": "研究生共 1,587 人（授课型 1,397＋研究型 190，官网 Student Enrolment 页，截至 2026 年 9 月 30 日，仅教资会资助课程口径）。",
+   "enrollment_text_en": "1,587 graduate students (1,397 taught and 190 research; official Student Enrolment page, as of 30 Sep 2026, UGC-funded programmes only).",
+   "intl_text": "研究生层面的非本地生只有新生口径：2024-25 高学位一年级非本地生 235 人（27%），无在校总数。",
+   "intl_text_en": "At graduate level only an intake figure is published: 235 non-local first-year research-degree students (27%) in 2024-25; no enrolment total.",
+   "tuition_text": "资助研究型 PhD/MPhil HK$47,000/年、自资研究型 HK$94,000/年；授课型多按整个课程收费，以课程页为准。",
+   "tuition_text_en": "Funded research PhD/MPhil: HK$47,000 per year; self-financed research degrees: HK$94,000 per year. Taught programmes are mostly charged per programme — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "hkmu": {
+   "enrollment_text": "全日制研究生 2,696 人（2025/26 官网 At a Glance 口径；另有兼读研究生 838 人）。",
+   "enrollment_text_en": "2,696 full-time postgraduate students (2025/26, official At a Glance; a further 838 study part-time).",
+   "intl_text": "学校未公布研究生层面的非本地生分项。",
+   "intl_text_en": "No graduate-level non-local breakdown is published.",
+   "tuition_text": "按学分收费、逐课程不同（2027/28 示例：应用文化研究文学硕士每学分 HK$4,105、工商管理硕士每学分 HK$12,370），以课程页为准。",
+   "tuition_text_en": "Charged per credit, varying by programme (2027/28 examples: MA in Applied Cultural Studies HK$4,105 per credit; MBA HK$12,370 per credit) — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "syu": {
+   "enrollment_text": "学校未公布研究生在学人数。",
+   "enrollment_text_en": "Graduate enrolment numbers are not published.",
+   "intl_text": "学校未公布研究生层面的非本地生分项。",
+   "intl_text_en": "No graduate-level non-local breakdown is published.",
+   "tuition_text": "按课程收全程总学费，授课型示例区间 HK$129,000–319,000；MPhil/PhD 为 HK$69,000/年。",
+   "tuition_text_en": "Charged as a whole-programme total (taught examples HK$129,000–319,000); MPhil/PhD cost HK$69,000 per year.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "hsuhk": {
+   "enrollment_text": "全校全日制学生约 9,000 人为本科与研究生合计口径（官网现行介绍页），研究生分项未公布。",
+   "enrollment_text_en": "The roughly 9,000 full-time students are a combined undergraduate and postgraduate figure (current Introduction page); no graduate breakdown is published.",
+   "intl_text": "学校未公布研究生层面的非本地生分项。",
+   "intl_text_en": "No graduate-level non-local breakdown is published.",
+   "tuition_text": "分课程按学分收费（2026-27 非本地生每学分 HK$4,980–10,000），个别课程有全程总费，以课程页为准。",
+   "tuition_text_en": "Charged per credit, varying by programme (non-local reference range for 2026-27: HK$4,980–10,000 per credit); some programmes publish a whole-programme total — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "sit": {
+   "enrollment_text": "研究生共 270 人（授课型 204＋研究型 66，《Annual Report 2025》，截至 2025 年 3 月 31 日）。",
+   "enrollment_text_en": "270 postgraduate students (204 taught and 66 research; Annual Report 2025, as of 31 Mar 2025).",
+   "intl_text": "学校未公布研究生层面的国际生分项。",
+   "intl_text_en": "No graduate-level international breakdown is published.",
+   "tuition_text": "授课型按学分收费（60 学分），国际生按未补助费率（如工程硕士 S$641.47/学分、健康科学 S$738.48/学分）；研究型国际生获补助 S$6,590/学期、未补助 S$11,537.65/学期。",
+   "tuition_text_en": "Taught programmes are charged per credit (60 credits) at the unsubsidised rate for international students (e.g. MSc Engineering S$641.47 per credit; Health Sciences S$738.48). Research students pay S$6,590 per trimester subsidised or S$11,537.65 unsubsidised.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "suss": {
+   "enrollment_text": "全校学生 19,000+ 人为全日制与兼读合计口径，研究生分项人数未公布。",
+   "enrollment_text_en": "The 19,000+ total combines full-time and part-time students; no graduate breakdown is published.",
+   "intl_text": "学校未公布研究生层面的国际生分项。",
+   "intl_text_en": "No graduate-level international breakdown is published.",
+   "tuition_text": "非补助授课型硕士多为 S$38,016/全程起（未含 GST）；研究型分获补助 S$13,300/年与未补助 S$32,700/年等口径，以项目页为准。",
+   "tuition_text_en": "Unsubsidised taught master’s programmes commonly start from S$38,016 per programme (before GST); research degrees are quoted at S$13,300 per year subsidised or S$32,700 unsubsidised — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
   }
  },
  "programs": []

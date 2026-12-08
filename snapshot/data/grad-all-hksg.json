@@ -3609,5 +3609,1634 @@
   ],
   "noteCn": "本表 42 条据新管大官网研究生课程总表单一枚举（授课型硕士 18、PhD 12、研究型硕士 4、专业博士 8），为官网可核实子集；年鉴在学名单中的双学位变体与 SMU Academy 的行业文凭/硕士未收。项目中文名官网未提供、留空。",
   "noteEn": "The 42 entries are enumerated from SMU’s official postgraduate programme list (18 taught master’s, 12 PhDs, 4 research master’s and 8 professional doctorates) — an officially verifiable subset. Double-degree variants in the enrolment yearbook and SMU Academy’s industry diploma/master’s programmes are not included. Chinese programme names are not published by SMU and are left blank."
+ },
+ "lingnan": {
+  "total": 63,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Arts in Artificial Intelligence and the Future",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Chinese",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Creative and Media Industries",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Curating and Art History",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Digital English Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Chinese History and Digital Humanities",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Language, Communication, and Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Cultural Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Business Administration in Global Digital Economy and Governance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Business Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Accountancy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Arts Technology and Business",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Business Innovation and Entrepreneurship",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in eBusiness and Supply Chain Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Environmental, Social, and Governance Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Finance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Human Resource and Organisational Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Marketing and International Business",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Risk, Insurance and Actuarial Analytics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in International Affairs",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in International and Development Economics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in International Banking and Finance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Work and Organisational Psychology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Applied Psychology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Comparative Social Policy (International)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Organisational Psychology and Education Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Sociology and Data Analytics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Artificial Intelligence Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Agentic AI Systems",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Artificial Intelligence and Business Analytics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Data Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Industrial Data Analytics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Innovative Design and Artificial Intelligence",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Smart City Technologies and Applications",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Policy Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Arts and Cultural Heritage Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in International Higher Education and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Social Entrepreneurship and Innovation Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of China and Regional Development Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Cities and Governance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Health Analytics and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Smart Ageing and Gerontology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Comparative Public Administration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Health and Social Services Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Smart Manufacturing",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Liberal Sciences",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Research in Advanced Data Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Chinese",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Cultural Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in English",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Film and Visual Arts",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in History",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Philosophy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Translation",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Business",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Data Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Environmental Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Sustainability",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Economics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Government and International Affairs",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Psychology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Sociology and/or Social Policy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MPhil/PhD in Urban Studies",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "岭大授课型研究生据研究生院 2027/28 目录全量枚举 46 条；研究型按 MPhil/PhD 学科聚合 17 条。与内地院校合办的双学位/联培博士项目未逐一展开，本表共 63 条，为官方可核实子集。研究生项目中文名官网未逐项提供、留空。",
+  "noteEn": "Taught programmes are enumerated in full from the School of Graduate Studies 2027/28 directory (46 entries); research programmes are aggregated by MPhil/PhD discipline (17 entries). Joint dual-degree/joint-supervision doctorates with Mainland partners are not expanded item by item, so the 63 entries form an officially verifiable subset. Chinese programme names are not published item by item and are left blank."
+ },
+ "eduhk": {
+  "total": 62,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Doctor of Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Education (Chinese)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Arts in International Educational Leadership and Change",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Public Administration and Leadership",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Belt and Road Business Communication and Administration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Child and Family Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Chinese Studies (Language Education)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Chinese Values-Based Leadership Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Comparative Education and Collaborative Innovation",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Cultural Heritage Education and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Digital Human Resource Management and Organisational Marketing",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Digital Humanities for Cultural Professionals / Medium of Instruction: English",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Digital Humanities for Cultural Professionals / Medium of Instruction: Chinese (mainly Putonghua)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Digital Marketing and E-Commerce",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in E-Sports Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Education for Sustainability",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Educational Counselling",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Emerging Technology for Future Workforce",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Global Higher Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Global Histories of Education / Medium of Instruction: English",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Global Histories of Education / Medium of Instruction: Chinese (mainly Putonghua)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Global Studies in Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Inclusive Early Childhood Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Intercultural Communication and Translation",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Mathematics and Pedagogy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Mindfulness and Life Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Music Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in New Media and Social Media",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Personal Finance Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Positive Psychology in Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Science and Robotics Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in STEM Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Teaching Chinese as an International Language",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Teaching English to Speakers of Other Languages",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Visual Arts Education and Creative Practice",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Laws in Digital Governance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Laws in National Security Law",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Public Policy and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Applied Data Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Artificial Intelligence and Educational Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Artificial Intelligence for Executive Professionals",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Artificial Intelligence for Executive Professionals / Medium of Instruction: Chinese (mainly Putonghua)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Education Policy and Management / Medium of Instruction: English",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Education Policy and Management / Medium of Instruction: Chinese (mainly Putonghua)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Educational Neuroscience",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Educational Speech-Language Pathology and Learning Disabilities",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Environmental, Social and Governance for Sustainable Development",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Learning Sciences and Smart Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Educational Psychology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Psychology (Schools and Community Settings)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Sports Coaching and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Therapeutic Play and Well-Being",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Teaching / Medium of Instruction: English",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Teaching / Medium of Instruction: Chinese (mainly Putonghua)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Occupational Therapy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Postgraduate Diploma in Education (Primary)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Postgraduate Diploma in Education (Secondary)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Postgraduate Diploma in Education (Early Childhood Education)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Postgraduate Diploma in Education (Professional and Vocational Education)",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Doctor of Philosophy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Philosophy",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本名单据教大 Registry Calendar 课程表跨六个单位去重枚举，共 62 条（授课型 60、研究型 2），全日制与兼读制同名课程只计一次、授课语言版本分列，为官方可核实子集；含教育博士与学士后教育文凭，均已在名称中注明性质。专业中文名未逐一核实、留空。",
+  "noteEn": "Enumerated from EdUHK’s Registry Calendar programme table across six units with duplicates removed: 62 entries (60 taught, 2 research). Full-time and part-time versions of the same programme count once, while different teaching-language versions are listed separately — an officially verifiable subset. The EdD and PGDE are included and labelled by nature. Chinese programme names were not individually verified and are left blank."
+ },
+ "hkmu": {
+  "total": 43,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Arts in Applied Cultural Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Applied English Linguistics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Cross-cultural Communication and Advanced Translation",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Creative Industries and Cultural Assets",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Cultural and Heritage Tourism",
+      "文化及保育旅遊文學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Chinese Literature",
+      "中國文學文學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Creative Writing",
+      "創意寫作文學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Administration (in Chinese)",
+      "工商管理碩士（中文）",
+      "",
+      ""
+     ],
+     [
+      "Master of Corporate Governance and Compliance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Professional Management in Global Business and Marketing",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Professional Management in Wealth Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Professional Management in AI-Powered Global Creative Marketing (in Chinese)",
+      "人工智能驅動環球創意營銷專業管理碩士（中文）",
+      "",
+      ""
+     ],
+     [
+      "Master of Professional Management in Artificial Intelligence and Data Assets Management (in Chinese)",
+      "人工智能及數據資產管理專業管理碩士（中文）",
+      "",
+      ""
+     ],
+     [
+      "Master of Professional Management in Global Sports Business (in Chinese)",
+      "環球運動商業專業管理碩士（中文）",
+      "",
+      ""
+     ],
+     [
+      "Master of Professional Management in Photonic Engineering (in Chinese)",
+      "光電工程專業管理碩士（中文）",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Teaching English to Speakers of Other Languages",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Education in Teaching Chinese as an International Language",
+      "國際中文教學教育碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Speech Sciences and Childhood Language Disorders",
+      "言語科學及兒童語言障礙理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Applied Science in Medical Laboratory Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Nursing (with specialization in Advanced Renal Care)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Nursing (with specialization in Advanced Respiratory Nursing)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Nursing (with specialization in Management and Leadership)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Nursing (with specialization in Palliative Care)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Nursing (with specialization in Chinese Medicinal Nursing)",
+      "護理學碩士（專研：中醫護理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Nursing (with specialization in Executive Administration)",
+      "護理學碩士（專研：高級行政管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of Chinese Medicinal Pharmacy",
+      "中藥藥劑學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Adaptive Sports",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Smart Ageing and Gerontology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Applied Science in Intelligent Construction and Building Information Modelling",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Intelligent Construction and Building Information Modelling",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Computing",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Global Environmental Management for Sustainable Development",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Scientific Research",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Chinese Environmental Studies",
+      "中國環保研究理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Cosmetic Technology and Management",
+      "化妝品技術與管理理學碩士",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Philosophy (MPhil)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (PhD)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Business Administration (DBA)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Clinical Science (DCSc)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Education (EdD)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Engineering (DEng)",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "授课型据都大 2027/28 研究生小册子中列有全日制模式的课程枚举 37 条（同一课程的不同入学途径不重复计数，深造文凭未计，纯兼读课程未收）；研究型按学位聚合 6 条。本表为官方可核实子集。",
+  "noteEn": "Taught programmes are enumerated from HKMU’s 2027/28 postgraduate prospectus, taking only programmes offered full-time: 37 entries (alternative entry routes of the same programme are not double-counted; postgraduate diplomas and part-time-only programmes are excluded). Research degrees are aggregated by degree (6 entries). Together they form an officially verifiable subset."
+ },
+ "syu": {
+  "total": 13,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Arts in Chinese Language, Literature and Teaching",
+      "中國語言文學與教學文學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Marketing and Consumer Psychology",
+      "市場學及消費者心理學理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Smart Cultural Tourism",
+      "智慧文化旅遊社會科學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Financial Technology Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Game Development and Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Psychology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Counselling Psychology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Play Therapy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Adversity and Trauma Psychology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Work",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Psychology in Counselling Psychology",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Philosophy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本名单据树仁研究院学费页与招生手册课程表两源对齐完整枚举 13 条（授课型 11、研究型 2）；仅 3 个课程有官网中文名，其余留空、未自译。",
+  "noteEn": "Enumerated in full from two official sources — the Graduate School fee page and the admissions guidebook programme table: 13 entries (11 taught, 2 research). Only three programmes have official Chinese names; the rest are left blank rather than translated."
+ },
+ "hsuhk": {
+  "total": 29,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Business Administration (in Chinese)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Entrepreneurial Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Global Finance and FinTech",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Global Marketing",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Global Strategic Management (in Chinese)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in International Corporate Governance with Sustainability",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Digital Media for Online Communication",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Entertainment Media Management and Communication",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Strategic Communication",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Data Science and Artificial Intelligence",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Digital Innovation and Technology Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Global Supply Chain Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Insurance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Risk Analytics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Intelligent Internet of Things",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Art Business",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Creative Humanities",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Chinese",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Cultural Heritage Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in English Language Teaching and Assessment",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Global English Literary and Cultural Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Theatre Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Public Policy and Risk Governance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Social Sustainability",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences in Global Affairs and International Relations",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Translation (Business and Legal)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Translation (Computer-Aided Translation)",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Doctor of Decision Analytics",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本名单据恒生研究生院课程总表完整枚举 29 条（授课型硕士 28、专业博士 1，后者按博士层级归研究型并在此注明其专业博士性质）；总表只有英文名，中文名留空、未自译。",
+  "noteEn": "Enumerated in full from the Graduate School’s programme table: 29 entries (28 taught master’s degrees and 1 professional doctorate, grouped at research level here given its doctoral nature). The table gives English names only; Chinese names are left blank rather than translated."
+ },
+ "sit": {
+  "total": 8,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Health Sciences",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Civil Engineering",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Electrical and Electronic Engineering",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Mechanical Engineering",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Clinical Research in Health Sciences",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Engineering",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Clinical Research in Health Sciences",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Engineering",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本名单据 SIT 官网研究生招生总表完整枚举 8 条（授课型 4、研究型 4），与《Annual Report 2025》所载 SIT 自授研究生项目 4+4 口径吻合；中文名官网未提供、留空。",
+  "noteEn": "Enumerated in full from SIT’s official postgraduate admissions table: 8 entries (4 by coursework, 4 by research), matching the Annual Report 2025 count of SIT-conferred postgraduate programmes (4 + 4). Chinese names are not published and are left blank."
+ },
+ "suss": {
+  "total": 29,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Analytics and Artificial Intelligence",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Artificial Intelligence for Business",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Digital Marketing",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Finance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of IP and Innovation Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Sustainability Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Business Administration",
+      "高级管理人员工商管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in AI Enabled Digital Marketing and Communication",
+      "人工智能营销和传媒硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Data Analytics and Artificial Intelligence",
+      "数据分析与人工智能硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Financial Technology",
+      "金融科技学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Management",
+      "管理学硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Management (Education)",
+      "管理学硕士(教育学方向)",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Strategic IP and Innovation Management",
+      "知识产权策略与创新管理硕士",
+      "",
+      ""
+     ],
+     [
+      "Master of Counselling",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Work",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Applied Linguistics (TESOL)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Global Security and Strategy",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Psychology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Psychology (Clinical)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Education",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Built Environment",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Applied Research in Social Sciences",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Engineering",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Business Administration",
+      "工商管理博士",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Gerontology)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (Engineering)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本名单据 SUSS 官网国际生研究生手册（截至 2026 年 11 月）枚举 29 条（授课型 23、研究型/博士 6）；官网国际生网页只列商学院项目，范围小于手册，本表以手册为据，为官方可核实子集。中文名仅录官网公布者，其余留空。",
+  "noteEn": "Enumerated from SUSS’s official graduate handbook for international students (as of November 2026): 29 entries (23 taught, 6 research/doctoral). The international-students web page lists only School of Business programmes — a narrower scope than the handbook — so this list follows the handbook and is an officially verifiable subset. Chinese names are recorded only where officially published."
  }
 }
