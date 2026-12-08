@@ -33771,5 +33771,1901 @@
   "total": 48,
   "noteCn": "名单口径：以UNE官方Course and Unit Catalogue的Postgraduate与Postgraduate Research两节可逐一核实的硕士与博士学位为条目，并补入官网2027课程费表/课程页可核实的新设硕士（如Master of Artificial Intelligence、Master of Cybersecurity、Master of Public Health (One Health)、Master of Nursing Practice现名带(Preregistration)后缀）。未逐一收录Graduate Certificate/Diploma（数量多、属短课程口径），故标official-verifiable-subset。授课型标taught，研究型（含目录Postgraduate Research节所列学位及Doctor of Education、Doctor of Philosophy）标research。官网无官方中文名，中文名为按澳洲存量口径直译。",
   "noteEn": "Graduate courses enumerated from the official Course and Unit Catalogue and course pages: 48 entries — 39 coursework and 9 research. Graduate certificates and diplomas are not exhaustively enumerated. Chinese names: UNE publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "southern-cross": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Doctor of Philosophy",
+      "哲学博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master by Thesis",
+      "论文型硕士",
+      "Master's (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Certificate",
+    "gCn": "研究生证书",
+    "gEn": "Graduate Certificate",
+    "items": [
+     [
+      "Graduate Certificate in Advanced Naturopathic Medicine",
+      "高级自然疗法医学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Business",
+      "商学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Business Law",
+      "商法研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Circular Economy",
+      "循环经济研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Diabetes Education and Management",
+      "糖尿病教育与管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Early Childhood Education Leadership",
+      "幼儿教育领导力研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Education",
+      "教育研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Educational Inclusion and Diversity",
+      "教育包容与多元研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Educational Wellbeing",
+      "教育福祉研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Healthcare Leadership",
+      "医疗领导力研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Information Technology",
+      "信息技术研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Lifestyle Medicine",
+      "生活方式医学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Management",
+      "管理学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Mental Health",
+      "心理健康研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Mental Health Nursing",
+      "心理健康护理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Neurodiversity",
+      "神经多样性研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Project Management",
+      "项目管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Small Business Management",
+      "小企业管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Social Sciences for Social Work",
+      "社会工作社会科学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Business in Global Hotel Leadership",
+      "全球酒店领导力商学研究生证书",
+      "Graduate Certificate",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Diploma",
+    "gCn": "研究生文凭",
+    "gEn": "Graduate Diploma",
+    "items": [
+     [
+      "Graduate Diploma of Business",
+      "商学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Business in Global Hotel Leadership",
+      "全球酒店领导力商学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Education (Early Childhood)",
+      "教育研究生文凭（幼儿教育）",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Information Technology",
+      "信息技术研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Mental Health",
+      "心理健康研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Mental Health Nursing",
+      "心理健康护理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Project Management",
+      "项目管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Teaching - A pathway to the Master of Teaching",
+      "教学研究生文凭（衔接教学硕士）",
+      "Graduate Diploma",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Advanced Naturopathic Medicine",
+      "高级自然疗法医学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Law",
+      "商法硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business in Global Hotel Leadership",
+      "全球酒店领导力商学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering",
+      "工程硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Management",
+      "工程管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Healthcare Leadership",
+      "医疗领导力硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology",
+      "信息技术硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Integrative Medicine",
+      "整合医学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Lifestyle Medicine",
+      "生活方式医学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Management",
+      "管理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Mental Health",
+      "心理健康硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Mental Health Nursing",
+      "心理健康护理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Naturopathic Medicine",
+      "自然疗法医学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Nursing (Graduate Entry)",
+      "护理硕士（毕业生入学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Osteopathic Medicine",
+      "整骨医学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Psychology",
+      "专业心理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Project Management",
+      "项目管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social Work (Professional Qualifying)",
+      "社会工作硕士（专业资格型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching",
+      "教学硕士",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 51,
+  "noteCn": "名单据同一Handbook 2026总表Postgraduate一节全量枚举并去重（Graduate Certificate in Business与Graduate Diploma of Business在表中各出现两次、Master of Business Administration含在线版各计一条）：研究生证书20、研究生文凭8、授课型硕士21，共授课型49条；研究型2条据官网Graduate School（该校研究学位只有Master by Thesis与Doctor of Philosophy两种，Handbook总表未单列HDR课程）。未收：Professional Certificate in Teaching Mathematics等非学位证书、仅衔接/退出性质条目，故标official-verifiable-subset。官网无官方中文名，中文名为按澳洲存量口径直译。",
+  "noteEn": "Graduate courses enumerated in full from the Postgraduate section of the same official Handbook 2026 course table, deduplicated (the Graduate Certificate in Business and the Graduate Diploma of Business each appear twice in the table and are counted once; the MBA including its online variant is counted once): 49 coursework entries — 20 graduate certificates, 8 graduate diplomas and 21 coursework master's — plus 2 research entries from the Graduate School (the university's only research degrees are the Master by Thesis and the Doctor of Philosophy, which the Handbook table does not list separately). Excluded: non-award professional certificates and exit-only entries. Chinese names: SCU publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "federation": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Master of Applied Science (Research)",
+      "应用科学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Applied Science (Psychology)",
+      "应用科学硕士（心理学，研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Arts (Research)",
+      "文学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Business (Research)",
+      "商学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Computing (Research)",
+      "计算硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Education (Research)",
+      "教育硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Engineering Science (Research)",
+      "工程科学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Health Research",
+      "健康研究硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Human Movement (Research)",
+      "人体运动硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Mathematical Sciences (Research)",
+      "数学科学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Nursing (Research)",
+      "护理硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy",
+      "哲学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy",
+      "哲学博士",
+      "Doctoral (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Certificate",
+    "gCn": "研究生证书",
+    "gEn": "Graduate Certificate",
+    "items": [
+     [
+      "Graduate Certificate in Social & Community Services",
+      "社会与社区服务研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Maintenance Management",
+      "维护管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Reliability Engineering",
+      "可靠性工程研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Research",
+      "研究研究生证书",
+      "Graduate Certificate",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Diploma",
+    "gCn": "研究生文凭",
+    "gEn": "Graduate Diploma",
+    "items": [
+     [
+      "Graduate Diploma of Engineering Maintenance Management",
+      "工程维护管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Mining",
+      "采矿研究生文凭",
+      "Graduate Diploma",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Teaching (Early Childhood)",
+      "教学硕士（幼儿教育）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching (Secondary)",
+      "教学硕士（中学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social Work (Qualifying)",
+      "社会工作硕士（资格型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Psychology (Clinical)",
+      "心理学硕士（临床）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Psychology",
+      "专业心理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting",
+      "专业会计硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Digital Business Transformation",
+      "数字商业转型硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Forensic Cyber Security",
+      "法证网络安全硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Applied Cyber Security",
+      "应用网络安全硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Data Science",
+      "数据科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Technology (Enterprise Systems and Business Analytics)",
+      "技术硕士（企业系统与商业分析）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Technology (Software Engineering)",
+      "技术硕士（软件工程）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Maintenance and Reliability Engineering",
+      "维护与可靠性工程硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Project Management",
+      "工程项目管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Technology (Civil)",
+      "工程技术硕士（土木）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Technology (Renewable Energy and Electrical Power Systems)",
+      "工程技术硕士（可再生能源与电力系统）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Technology (Mechanical)",
+      "工程技术硕士（机械）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Technology (Mining)",
+      "工程技术硕士（采矿）",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 37,
+  "noteCn": "名单据同一官网2026国际学费表Postgraduate Coursework与Higher Degrees by Research两节枚举，并补《International Course Guide 2027》另列的Master of Teaching (Secondary) 1条：授课型24条（研究生证书4、研究生文凭2、授课型硕士18），研究型13条（具名研究型硕士11、Master of Philosophy 1、Doctor of Philosophy 1），共37条。研究型说明：2026学费表中Master of Philosophy与Doctor of Philosophy按学科/学院分列多个课程代码（如PhD分Business、Education、Engineering等12个CRICOS条目及新版4年制多条），实为同一学位的不同学科费率/代码，已去重各计一条；具名研究型硕士按表列学位名各计一条。未收：Non-award研究生单科、Study Abroad/Exchange、Pathway课程、TAFE/VET研究生类与仅本地生课程，故标official-verifiable-subset。官网无官方中文名，中文名为按澳洲存量口径直译。",
+  "noteEn": "Graduate courses enumerated from the Postgraduate Coursework and Higher Degrees by Research sections of the same official 2026 international fee schedule, plus the Master of Teaching (Secondary) listed in the International Course Guide 2027: 37 entries — 24 coursework (4 graduate certificates, 2 graduate diplomas, 18 coursework master's) and 13 research (11 named research master's, the Master of Philosophy and the Doctor of Philosophy). The schedule lists the MPhil and PhD under multiple discipline/faculty course codes (e.g. 12 CRICOS entries for the PhD) — these are one degree at different discipline fee rates and are deduplicated to one entry each; named research master's are counted individually as listed. Excluded: non-award graduate single subjects, Study Abroad/Exchange, pathway courses, TAFE/VET graduate courses and domestic-only courses. Chinese names: Federation publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "unisc": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Doctor of Philosophy",
+      "哲学博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy",
+      "哲学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Certificate",
+    "gCn": "研究生证书",
+    "gEn": "Graduate Certificate",
+    "items": [
+     [
+      "Graduate Certificate in Applied Support Work",
+      "应用支持工作研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Business Administration",
+      "工商管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Business Intelligence and Analytics",
+      "商业智能与分析研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Business Research",
+      "商业研究研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Civil Engineering",
+      "土木工程研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Cognitive Behaviour Therapy",
+      "认知行为治疗研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Cyber Forensics",
+      "网络取证研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Cyber Security",
+      "网络安全研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Data Science",
+      "数据科学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Education",
+      "教育研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Education Research",
+      "教育研究研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Engineering Project Management",
+      "工程项目管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Gerontology",
+      "老年学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Health Promotion",
+      "健康促进研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in ICT",
+      "信息与通信技术研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Management",
+      "管理学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Marine Science",
+      "海洋科学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Mechanical Engineering",
+      "机械工程研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Mental Health and Neuroscience",
+      "心理健康与神经科学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Nursing",
+      "护理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Public Health",
+      "公共卫生研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Renewable Energy Engineering",
+      "可再生能源工程研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Steiner Education",
+      "华德福教育研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Urgent Care",
+      "紧急护理研究生证书",
+      "Graduate Certificate",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Diploma",
+    "gCn": "研究生文凭",
+    "gEn": "Graduate Diploma",
+    "items": [
+     [
+      "Graduate Diploma in Business Administration",
+      "工商管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma in Business Intelligence and Analytics",
+      "商业智能与分析研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma in Civil Engineering",
+      "土木工程研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma in Engineering Project Management",
+      "工程项目管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma in Environmental Health",
+      "环境健康研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma in Health Promotion",
+      "健康促进研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma in Mechanical Engineering",
+      "机械工程研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma in Mental Health and Neuroscience",
+      "心理健康与神经科学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma in Midwifery",
+      "助产学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma in Renewable Energy Engineering",
+      "可再生能源工程研究生文凭",
+      "Graduate Diploma",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Business Administration (Extended)",
+      "工商管理硕士（扩展）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration / Master of Business Intelligence and Analytics",
+      "工商管理硕士/商业智能与分析硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration / Master of International Business",
+      "工商管理硕士/国际商务硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration MBA",
+      "工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Intelligence and Analytics",
+      "商业智能与分析硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Cyber Security and Forensics",
+      "网络安全与取证硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Dietetics (Sports Nutrition)",
+      "营养学硕士（运动营养）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering (Professional)",
+      "工程硕士（专业型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering (Professional) (Civil)",
+      "工程硕士（专业型，土木）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering (Professional) (Mechanical)",
+      "工程硕士（专业型，机械）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering (Professional) (Renewable Energy)",
+      "工程硕士（专业型，可再生能源）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Project Management",
+      "工程项目管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Health Promotion",
+      "健康促进硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information and Communications Technology",
+      "信息与通信技术硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of International Business",
+      "国际商务硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Management",
+      "管理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Mental Health and Neuroscience",
+      "心理健康与神经科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Nursing (Clinical Leadership)",
+      "护理硕士（临床领导力）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting MPA",
+      "专业会计硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Psychology",
+      "专业心理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Psychology (Clinical)",
+      "心理学硕士（临床）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social Work (Qualifying)",
+      "社会工作硕士（资格型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching (Primary)",
+      "教学硕士（小学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching (Secondary)",
+      "教学硕士（中学）",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 60,
+  "noteCn": "名单据同一官网国际生视图《list of all programs》页Postgraduate节全量枚举：研究生证书24条、研究生文凭10条、授课型硕士24条（含3条MBA组合学位）、研究型2条（Doctor of Philosophy与Master of Philosophy，官网Higher Degree by Research节仅列此两条通用学位，各学科研究硕士/博士未在该页分列），共60条（授课型58、研究型2）。官网另有Master of Civil Engineering等个别课程页条目未出现在该总表，未混入、记入gaps待复核。官网无官方中文名，中文名为按澳洲存量口径直译。",
+  "noteEn": "Graduate courses enumerated in full from the Postgraduate section of the same official international-view 'list of all programs' page: 60 entries — 24 graduate certificates, 10 graduate diplomas, 24 coursework master's (including 3 MBA combination degrees) and 2 research degrees (the Doctor of Philosophy and the Master of Philosophy; the page's Higher Degree by Research section lists only these two generic degrees and does not break research degrees down by discipline). Individual course-page entries not present in that master list (e.g. the Master of Civil Engineering course page) were not mixed in and are recorded as a gap for review. Chinese names: UniSC publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "notre-dame-au": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Master of Philosophy – Arts & Sciences",
+      "哲学硕士（文理）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Science (Arts & Sciences)",
+      "理学硕士（文理，研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Arts (Research)",
+      "文学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Counselling",
+      "心理咨询博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy – Arts & Sciences",
+      "哲学博士（文理）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy – Business",
+      "哲学硕士（商学）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Business (Research)",
+      "商学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Business Administration",
+      "工商管理博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy – Business",
+      "哲学博士（商学）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy – Law",
+      "哲学硕士（法学）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Laws (Research)",
+      "法学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy – Law",
+      "哲学博士（法学）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy – Education",
+      "哲学硕士（教育）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Religious Education (Research)",
+      "宗教教育硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Education (Research)",
+      "教育硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Education",
+      "教育博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy – Education",
+      "哲学博士（教育）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy – Philosophy & Theology",
+      "哲学硕士（哲学与神学）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Theology (Research)",
+      "神学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy – Philosophy & Theology",
+      "哲学博士（哲学与神学）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy – Nursing",
+      "哲学硕士（护理）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Nursing (Research)",
+      "护理硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Nursing",
+      "护理博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy – Nursing",
+      "哲学博士（护理）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy – Health Sciences",
+      "哲学硕士（健康科学）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy – Physiotherapy",
+      "哲学硕士（物理治疗）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Health Sciences (Research)",
+      "健康科学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Science (Physiotherapy)",
+      "理学硕士（物理治疗，研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Health Sciences",
+      "健康科学博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy – Health Sciences",
+      "哲学博士（健康科学）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy – Physiotherapy",
+      "哲学博士（物理治疗）",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Doctor of Physiotherapy",
+      "物理治疗博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy – Medicine",
+      "哲学硕士（医学）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Medicine/Surgery (Research)",
+      "医学/外科学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Science (Medicine)",
+      "理学硕士（医学，研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy – Medicine",
+      "哲学博士（医学）",
+      "Doctoral (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Certificate",
+    "gCn": "研究生证书",
+    "gEn": "Graduate Certificate",
+    "items": [
+     [
+      "Graduate Certificate in Computer Science",
+      "计算机科学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Business",
+      "商学研究生证书",
+      "Graduate Certificate",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Diploma",
+    "gCn": "研究生文凭",
+    "gEn": "Graduate Diploma",
+    "items": [
+     [
+      "Graduate Diploma of Computer Science",
+      "计算机科学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Philosophy",
+      "哲学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Theological Studies",
+      "神学研究研究生文凭",
+      "Graduate Diploma",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Architecture",
+      "建筑学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Computer Science",
+      "计算机科学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Counselling",
+      "心理咨询硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Psychology",
+      "专业心理学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Social Work (Qualifying)",
+      "社会工作硕士（资格型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Laws (coursework)",
+      "法学硕士（授课型）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Primary Teaching",
+      "小学教学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Secondary Teaching",
+      "中学教学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Arts (Philosophy)",
+      "文学硕士（哲学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Physiotherapy",
+      "物理治疗硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Doctor of Medicine",
+      "医学博士（授课型专业博士）",
+      "Doctoral (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 53,
+  "noteCn": "名单据同一指南Program Table研究生授课表与Higher degrees by research表全量枚举共53条：授课型17条（研究生证书2、研究生文凭3、授课型硕士11、Doctor of Medicine 1——悉尼与珀斯两校区同课程已去重计一条，实为毕业生入学授课型专业博士，按taught计）、研究型36条（各学科Master of Philosophy/研究型硕士与博士按指南分学科列示各计一条；Doctor of Physiotherapy在指南中列于研究学位表，按指南归类计research）。未收：Pathway课程、仅本地生或非CRICOS课程（如部分在线研究生文凭），故标official-verifiable-subset。官网无官方中文名，中文名为按澳洲存量口径直译。",
+  "noteEn": "Graduate courses enumerated in full from the postgraduate coursework and Higher degrees by research tables of the same official International Guide 2026: 53 entries — 17 coursework (2 graduate certificates, 3 graduate diplomas, 11 coursework master's and the Doctor of Medicine, counted once across its Sydney and Perth schools; the MD is a graduate-entry professional doctorate counted as taught) and 36 research (Master of Philosophy / research master's and doctorates listed individually by discipline in the Guide, at the same per-field granularity as the JCU research entries in the second Australian batch; the Doctor of Physiotherapy is classified as research in the Guide's table and is counted as listed). Excluded: pathway courses and domestic-only or non-CRICOS courses (e.g. some online graduate diplomas). Chinese names: UNDA publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "avondale": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Master of Philosophy",
+      "哲学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy",
+      "哲学博士",
+      "Doctoral (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Certificate",
+    "gCn": "研究生证书",
+    "gEn": "Graduate Certificate",
+    "items": [
+     [
+      "Graduate Certificate in Educational Studies",
+      "教育研究研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Leadership & Management",
+      "领导力与管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Counselling",
+      "心理咨询研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Arts",
+      "文学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Lifestyle Medicine",
+      "生活方式医学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate in Nursing",
+      "护理研究生证书",
+      "Graduate Certificate",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Diploma",
+    "gCn": "研究生文凭",
+    "gEn": "Graduate Diploma",
+    "items": [
+     [
+      "Graduate Diploma of Leadership & Management",
+      "领导力与管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Lifestyle Medicine",
+      "生活方式医学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Teaching (Primary)",
+      "教学硕士（小学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Teaching (Secondary)",
+      "教学硕士（中学）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education",
+      "教育硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Counselling",
+      "心理咨询硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Ministry",
+      "事工硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Arts",
+      "文学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Lifestyle Medicine",
+      "生活方式医学硕士",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 18,
+  "noteCn": "名单据官网Courses总页全量枚举：授课型16条（研究生证书/文凭官网成列、按前批成例收录：师范3+教育硕士1、领导力与管理3、咨询2、神学与事工3、生活方式医学3、护理研究生证书1——Graduate Certificate in Nursing见Courses页附加明细与官网International Brochure的Distance Courses列），研究型2条（Master of Philosophy、Doctor of Philosophy），共18条。未收：Master of Nursing——官网Courses页明确标注Not available for new students（不招新生）。国际生须注意：官网International Brochure（2025）中带CRICOS代码可持学生签证在澳就读的研究生仅Master of Teaching (Primary/Secondary)、Master of Ministry、Master of Philosophy、Doctor of Philosophy，其余授课型研究生多为Distance（在线）课程、无CRICOS代码、不需学生签证，已在此注明。官网无官方中文名，中文名为按澳洲存量口径直译。",
+  "noteEn": "Graduate courses enumerated in full from the official Courses pages: 18 entries — 16 coursework (graduate certificates/diplomas are listed as a series on the official pages and are included, following earlier batches: teaching 3 plus the Master of Education, leadership and management 3, counselling 2, theology and ministry 3, lifestyle medicine 3, and the Graduate Certificate in Nursing) and 2 research (Master of Philosophy, Doctor of Philosophy). Excluded: the Master of Nursing, which the Courses pages mark 'Not available for new students'. International students must note: in the International Brochure 2025 only the Master of Teaching (Primary/Secondary), Master of Ministry, MPhil and PhD carry CRICOS codes for study in Australia on a student visa; the other coursework programs are mostly Distance (online) courses without CRICOS codes. Chinese names: Avondale publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
+ },
+ "torrens": {
+  "groups": [
+   {
+    "g": "Doctoral / Research",
+    "gCn": "博士 / 研究型",
+    "gEn": "Doctoral / Research",
+    "items": [
+     [
+      "Master of Research Studies",
+      "研究学习硕士",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Master of Philosophy",
+      "哲学硕士（研究型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Doctor of Philosophy",
+      "哲学博士",
+      "Doctoral (research)",
+      ""
+     ],
+     [
+      "Professional Doctorate (Research)",
+      "专业博士（研究）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Professional Doctorate (Applied Research)",
+      "专业博士（应用研究）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Professional Doctorate (AI Futures)",
+      "专业博士（人工智能未来）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Professional Doctorate (Business Transformation)",
+      "专业博士（商业转型）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Professional Doctorate (Design Innovation and Creative Practice)",
+      "专业博士（设计创新与创意实践）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Professional Doctorate (EdTech)",
+      "专业博士（教育科技）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Professional Doctorate (Health Services and Implementation Science)",
+      "专业博士（健康服务与实施科学）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Professional Doctorate (Living Systems, Tourism and Technology)",
+      "专业博士（生命系统、旅游与科技）",
+      "Master's (research)",
+      ""
+     ],
+     [
+      "Professional Doctorate (Translational Biological Discovery)",
+      "专业博士（转化生物发现）",
+      "Master's (research)",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Certificate",
+    "gCn": "研究生证书",
+    "gEn": "Graduate Certificate",
+    "items": [
+     [
+      "Graduate Certificate of Business Administration",
+      "工商管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Analytics",
+      "分析学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Business Analytics",
+      "商业分析研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Business Administration (On Demand)",
+      "工商管理研究生证书（在线点播）",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Economics of Sustainability",
+      "可持续经济学研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Design",
+      "设计研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Cybersecurity",
+      "网络安全研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Information Technology",
+      "信息技术研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Education",
+      "教育研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Public Health",
+      "公共卫生研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of International Hotel Management",
+      "国际酒店管理研究生证书",
+      "Graduate Certificate",
+      ""
+     ],
+     [
+      "Graduate Certificate of Research Studies",
+      "研究学习研究生证书",
+      "Graduate Certificate",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Graduate Diploma",
+    "gCn": "研究生文凭",
+    "gEn": "Graduate Diploma",
+    "items": [
+     [
+      "Graduate Diploma of Business Administration",
+      "工商管理研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Business Analytics",
+      "商业分析研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Business Administration (On Demand)",
+      "工商管理研究生文凭（在线点播）",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Economics of Sustainability",
+      "可持续经济学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Cybersecurity",
+      "网络安全研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Information Technology",
+      "信息技术研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Education (Inclusive Education)",
+      "教育研究生文凭（融合教育）",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Education (Inclusive Literacies)",
+      "教育研究生文凭（融合读写）",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Education (Leadership and Innovation)",
+      "教育研究生文凭（领导力与创新）",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Public Health",
+      "公共卫生研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Psychology",
+      "心理学研究生文凭",
+      "Graduate Diploma",
+      ""
+     ],
+     [
+      "Graduate Diploma of Research Studies",
+      "研究学习研究生文凭",
+      "Graduate Diploma",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Master's (coursework, as listed)",
+    "gCn": "硕士（授课型，如所列）",
+    "gEn": "Master's (coursework, as listed)",
+    "items": [
+     [
+      "Master of Professional Accounting",
+      "专业会计硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Professional Accounting (Advanced)",
+      "专业会计硕士（高级）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration (Advanced)",
+      "工商管理硕士（高级）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration and Master of Global Project Management",
+      "工商管理硕士与全球项目管理硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration and Master of Public Health",
+      "工商管理硕士与公共卫生硕士（双硕士）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Analytics",
+      "商业分析硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Analytics (Advanced)",
+      "商业分析硕士（高级）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Engineering Management",
+      "工程管理硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Business Administration (On Demand)",
+      "工商管理硕士（在线点播）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Economics of Sustainability",
+      "可持续经济学硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Design (Cognate)",
+      "设计硕士（相关背景）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Design (Non-Cognate)",
+      "设计硕士（非相关背景）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Cybersecurity",
+      "网络安全硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Cybersecurity (Advanced)",
+      "网络安全硕士（高级）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology",
+      "信息技术硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Information Technology (Advanced)",
+      "信息技术硕士（高级）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education (Inclusive Education)",
+      "教育硕士（融合教育）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education (Inclusive Education) (Advanced)",
+      "教育硕士（融合教育）（高级）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education (Inclusive Literacies)",
+      "教育硕士（融合读写）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education (Inclusive Literacies) (Advanced)",
+      "教育硕士（融合读写）（高级）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education (Leadership and Innovation)",
+      "教育硕士（领导力与创新）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Education (Leadership and Innovation) (Advanced)",
+      "教育硕士（领导力与创新）（高级）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Health",
+      "公共卫生硕士",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of Public Health (Advanced)",
+      "公共卫生硕士（高级）",
+      "Master's (coursework)",
+      ""
+     ],
+     [
+      "Master of International Hotel Management",
+      "国际酒店管理硕士",
+      "Master's (coursework)",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 62,
+  "noteCn": "名单据同一官网2027国际学费表全量枚举：研究生证书/文凭与授课型硕士共48条（含纯在线Offshore的On Demand与可持续经济学系列6条、在线交付的Graduate Diploma of Psychology 1条，均在note与gaps注明口径），研究型14条（Higher Degrees by Research一节：研究研究证书/文凭、Master of Research Studies、Master of Philosophy、PhD及9个Professional Doctorate方向），共62条。未收：仅本地生课程与非学位短课程。官网无官方中文名，中文名为按澳洲存量口径直译。",
+  "noteEn": "Graduate courses enumerated in full from the same official 2027 international fee schedule: 62 entries — 48 coursework (graduate certificates/diplomas and coursework master's, including the fully online offshore On Demand series and the sustainability-economics series of 6 and the online Graduate Diploma of Psychology, whose delivery basis is noted) and 14 research (the Higher Degrees by Research section: research graduate certificate/diploma, Master of Research Studies, Master of Philosophy, PhD and 9 Professional Doctorate directions). Excluded: domestic-only courses and non-degree short courses. Chinese names: Torrens publishes no official Chinese course names, so the Chinese names here are direct translations in the same style as the rest of the Australian lists in this app."
  }
 }

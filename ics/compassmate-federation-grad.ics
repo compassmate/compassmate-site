@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:federation-grad-Semester 1 2027 国际生申请截止（境外，标准截止日）-2027-01-03@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:澳大利亚联邦大学 Semester 1 2027 国际生申请截止（境外，标准截止日）截止
+DESCRIPTION:Semester 1 2027 入学 · 后续节点：真实学生材料截止 2027-01-10、接受与缴费截止 2027-01-17。中国申请者多为境外递交
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:澳大利亚联邦大学 Semester 1 2027 国际生申请截止（境外，标准截止日）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:federation-grad-Semester 1 2027 国际生申请截止（境内，标准截止日）-2027-02-19@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:澳大利亚联邦大学 Semester 1 2027 国际生申请截止（境内，标准截止日）截止
+DESCRIPTION:Semester 1 2027 入学 · 后续节点：真实学生材料截止 2027-02-26（接受与缴费）
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:澳大利亚联邦大学 Semester 1 2027 国际生申请截止（境内，标准截止日）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:federation-grad-Semester 2 2027 国际生申请截止（境外，标准截止日）-2027-05-30@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:澳大利亚联邦大学 Semester 2 2027 国际生申请截止（境外，标准截止日）截止
+DESCRIPTION:Semester 2 2027 入学 · 后续节点：真实学生材料截止 2027-06-06、接受与缴费截止 2027-06-13。中国申请者多为境外递交
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:澳大利亚联邦大学 Semester 2 2027 国际生申请截止（境外，标准截止日）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:federation-grad-Semester 2 2027 国际生申请截止（境内，标准截止日）-2027-07-16@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:澳大利亚联邦大学 Semester 2 2027 国际生申请截止（境内，标准截止日）截止
+DESCRIPTION:Semester 2 2027 入学 · 后续节点：接受与缴费截止 2027-07-23
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:澳大利亚联邦大学 Semester 2 2027 国际生申请截止（境内，标准截止日）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:federation-grad-Summer 2027 国际生申请截止（境外，标准截止日）-2027-09-19@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:澳大利亚联邦大学 Summer 2027 国际生申请截止（境外，标准截止日）截止
+DESCRIPTION:Summer 2027 入学 · 后续节点：真实学生材料截止 2027-09-26、接受与缴费截止 2027-10-03。中国申请者多为境外递交
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:澳大利亚联邦大学 Summer 2027 国际生申请截止（境外，标准截止日）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:federation-grad-Summer 2027 国际生申请截止（境内，标准截止日）-2027-11-03@compassmate.app
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:澳大利亚联邦大学 Summer 2027 国际生申请截止（境内，标准截止日）截止
+DESCRIPTION:Summer 2027 入学 · 后续节点：接受与缴费截止 2027-11-12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:澳大利亚联邦大学 Summer 2027 国际生申请截止（境内，标准截止日）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR
