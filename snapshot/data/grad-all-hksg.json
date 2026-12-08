@@ -1914,5 +1914,1700 @@
   ],
   "noteCn": "本表 43 条以授课型为主，据研究生学院项目检索页、授课型申请指南、南洋商学院与计算与数据科学学院页面及 AY2026-27 官方在学项目名录交叉核实，为官网可核实子集；南洋理工授课型硕士总数远超此数，官网检索页为动态加载、无法一次枚举全量。",
   "noteEn": "These 43 entries are mainly coursework programmes, cross-checked across the Graduate College programme search, the Coursework Admission Guide, the Business School and computing college pages, and the official AY2026-27 programme register — an officially verifiable subset. NTU’s coursework master’s total is far larger; the official search page loads dynamically and cannot be enumerated in one pass."
+ },
+ "polyu": {
+  "total": 68,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Doctor of Business Administration",
+      "工商管理博士學位",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Management",
+      "管理學博士",
+      "",
+      ""
+     ],
+     [
+      "Doctor of FinTech",
+      "金融科技博士",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Business Artificial Intelligence",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Business Management",
+      "商業管理理學碩士學位",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in China Business Studies",
+      "中國商貿管理理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in International Business",
+      "國際商務理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Asset and Wealth Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Corporate Governance",
+      "公司管治碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Finance (Corporate Finance)",
+      "金融學碩士（企業金融）",
+      "",
+      ""
+     ],
+     [
+      "Master of Finance (Investment Management)",
+      "金融學碩士（投資管理）",
+      "",
+      ""
+     ],
+     [
+      "Master of / Postgraduate Diploma in Professional Accounting",
+      "專業會計碩士/深造文憑",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Accountancy",
+      "會計學理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Accounting and Finance Analytics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Economics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in ESG and Sustainability",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science / Postgraduate Diploma in Global Supply Chain Management",
+      "全球供應鏈管理理學碩士/深造文憑",
+      "",
+      ""
+     ],
+     [
+      "Master of Science / Postgraduate Diploma in International Shipping and Transport Logistics",
+      "國際航運及物流管理理學碩士學位/深造文憑",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Global Business and Decision Analysis",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Operations Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Business Analytics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Human Resource Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in International Management and Leadership",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Marketing Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Artificial Intelligence",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Actuarial and Investment Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Agentic AI Systems",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Artificial Intelligence and Big Data Computing",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Blockchain Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Cybersecurity",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Data Science and Analytics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Generative Artificial Intelligence",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Information Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Mathematics for Artificial Intelligence Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Metaverse Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Operational Research and Risk Analysis",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Quantitative Finance and FinTech",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Engineering in Building Services Engineering",
+      "屋宇設備工程學工學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science / Postgraduate Diploma in Building Services Engineering",
+      "屋宇設備工程學理學碩士/深造文憑",
+      "",
+      ""
+     ],
+     [
+      "Master of Science / Postgraduate Diploma in Urban Informatics and Smart Cities",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Electrical Engineering",
+      "電機工程學理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Electronic and Information Engineering",
+      "電子及資訊工程學理學碩士學位",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Electric Vehicles",
+      "電動汽車理學碩士學位",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Microelectronics and Quantum Systems Engineering",
+      "微電子及量子系統工程理學碩士學位",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Materials Intelligence",
+      "材料智能理學碩士學位",
+      "",
+      ""
+     ],
+     [
+      "Master of Science / Postgraduate Diploma in Engineering Business Management",
+      "工程商業管理理學碩士學位/深造文憑",
+      "",
+      ""
+     ],
+     [
+      "Master of Science / Postgraduate Diploma in Supply Chain and Logistics Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Biopharmaceutical Development and Commercialization",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Sustainable Technology for Carbon Neutrality",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Global Food Safety Management and Risk Analysis",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Medical Data Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Medical Laboratory Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Bilingual Corporate Communication",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in English Studies for the Professions",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Design",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Innovative Multimedia Entertainment",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Fashion Design",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Global Fashion Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts / Postgraduate Diploma in Sustainable Fashion and Innovation",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science / Postgraduate Diploma in Intelligent Wearable Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in International Hospitality Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in International Tourism and Convention Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in International Wine Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Luxury Experiences Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Innovation and Entrepreneurship in Hospitality",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Philosophy (MPhil)",
+      "哲学硕士（研究型）",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (PhD)",
+      "哲学博士（研究型）",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "理大授课型研究生目录为动态检索页，官网无单一完整清单；本表 68 条（授课型 66＋研究型学位类型 2）为可从 Study@PolyU 名录、商学院与 FCMS 官方名单、大学日历课程附录及院系项目页逐项核实的子集，与内地合作机构在内地授课的合作项目变体未收。研究型 MPhil/PhD 遍布各院系，不按专业逐一枚举。",
+  "noteEn": "PolyU’s taught postgraduate catalogue is served through a dynamic programme finder with no single complete list. The 68 entries here (66 taught plus the two research degree types) are the subset verifiable from the Study@PolyU listing, Faculty of Business and FCMS official lists, the University Calendar appendix and faculty programme pages; collaborative variants delivered on the Mainland with partner institutions are not included. Research MPhil/PhD degrees are offered across departments and are not enumerated by field."
+ },
+ "cityu": {
+  "total": 75,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Doctor of Business Administration (DBA)",
+      "工商管理博士",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Business Administration (Taught in Chinese) (DBAC)",
+      "工商管理博士 [中文授課]",
+      "",
+      ""
+     ],
+     [
+      "Engineering Doctorate (Chinese) (ENGDC)",
+      "工程學博士 (中文)",
+      "",
+      ""
+     ],
+     [
+      "Engineering Doctorate (Engineering Management) (ENGDEM)",
+      "工程學博士 (工程管理)",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Business Administration (Taught in Chinese)",
+      "行政人員工商管理碩士",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Business Administration* (Taught in Chinese)",
+      "行政人員工商管理碩士*",
+      "",
+      ""
+     ],
+     [
+      "MA International Accounting",
+      "文學碩士(國際會計學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Finance",
+      "理學碩士(金融學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Business Information Systems (Management of Intelligent Systems Stream)",
+      "理學碩士(商務資訊系統) - 智能系統管理方向",
+      "",
+      ""
+     ],
+     [
+      "MSc Business Information Systems (Financial and Intelligent Technology Stream)",
+      "理學碩士(商務資訊系統) - 金融與智能科技方向",
+      "",
+      ""
+     ],
+     [
+      "MA Global Business Management",
+      "文學碩士(環球企業管理)",
+      "",
+      ""
+     ],
+     [
+      "MSc Operations and Supply Chain Management",
+      "理學碩士(營運與供應鏈管理)",
+      "",
+      ""
+     ],
+     [
+      "MSc Professional Accounting and Corporate Governance",
+      "理學碩士(專業會計與企業管治)",
+      "",
+      ""
+     ],
+     [
+      "MSc Brain Computing and Artificial Intelligence",
+      "理學碩士(腦計算及人工智能)",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Administration",
+      "工商管理碩士",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Business Administration (EMBA)",
+      "行政人員工商管理碩士",
+      "",
+      ""
+     ],
+     [
+      "MSc Applied Economics",
+      "理學碩士(應用經濟學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Financial Engineering",
+      "理學碩士(金融工程學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Digital Transformation and Technological Innovation",
+      "理學碩士(數碼化轉型及科技創新)",
+      "",
+      ""
+     ],
+     [
+      "MSc Digital Commerce and Computing",
+      "理學碩士(數字商務與計算)",
+      "",
+      ""
+     ],
+     [
+      "MSc Marketing",
+      "理學碩士(市場學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Management and Innovation",
+      "理學碩士(管理及創新)",
+      "",
+      ""
+     ],
+     [
+      "MSocSc Counselling",
+      "社會科學碩士(輔導學)",
+      "",
+      ""
+     ],
+     [
+      "MA Communication and New Media",
+      "文學碩士(傳播與新媒體)",
+      "",
+      ""
+     ],
+     [
+      "MA Public Policy and Management",
+      "文學碩士(公共政策及管理)",
+      "",
+      ""
+     ],
+     [
+      "MA Language Studies",
+      "文學碩士(語言研究)",
+      "",
+      ""
+     ],
+     [
+      "MA Chinese and History",
+      "文學碩士(中國語言文學與歷史)",
+      "",
+      ""
+     ],
+     [
+      "MSocSc Sustainability and Development Studies",
+      "社會科學碩士(可持續及發展研究)",
+      "",
+      ""
+     ],
+     [
+      "MA International Studies",
+      "文學碩士(國際研究)",
+      "",
+      ""
+     ],
+     [
+      "MA Integrated Marketing Communication",
+      "文學碩士(整合營銷傳播)",
+      "",
+      ""
+     ],
+     [
+      "MA English Studies",
+      "文學碩士(英語語言)",
+      "",
+      ""
+     ],
+     [
+      "Master of Laws in Arbitration and Dispute Resolution",
+      "法學碩士(仲裁及爭議解決學)",
+      "",
+      ""
+     ],
+     [
+      "Juris Doctor",
+      "法律博士",
+      "",
+      ""
+     ],
+     [
+      "Master of Laws",
+      "法學碩士",
+      "",
+      ""
+     ],
+     [
+      "MSc Physics with Data Modelling and Quantum Technologies",
+      "理學碩士(物理學數據建模與量子技術)",
+      "",
+      ""
+     ],
+     [
+      "MSc Intelligent Construction and Project Management",
+      "理學碩士(智能建造與項目管理)",
+      "",
+      ""
+     ],
+     [
+      "MSc Computer Science",
+      "理學碩士(計算機科學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Electrical and Electronic Engineering",
+      "理學碩士(電機與電子工程學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Engineering Management",
+      "理學碩士(工程管理學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Materials Science and Engineering",
+      "理學碩士(材料科學及工程)",
+      "",
+      ""
+     ],
+     [
+      "MSc Computer and Information Engineering",
+      "理學碩士(電子計算機與資訊工程)",
+      "",
+      ""
+     ],
+     [
+      "MSc Civil Infrastructure and Building Sustainability",
+      "理學碩士(土木基礎設施與可持續建築)",
+      "",
+      ""
+     ],
+     [
+      "MSc Energy and Environment",
+      "理學碩士(能源及環境)",
+      "",
+      ""
+     ],
+     [
+      "Master of Urban Design and Regional Planning",
+      "城巿設計與規劃學碩士",
+      "",
+      ""
+     ],
+     [
+      "MSc Mechanical Engineering",
+      "理學碩士(機械工程學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Chemistry",
+      "理學碩士(化學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Financial Mathematics and Statistics",
+      "理學碩士(金融數學與統計)",
+      "",
+      ""
+     ],
+     [
+      "MSc Biomedical Engineering",
+      "理學碩士(生物醫學工程)",
+      "",
+      ""
+     ],
+     [
+      "MSc Data Science",
+      "理學碩士(數據科學)",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Work",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc Artificial Intelligence",
+      "理學碩士(人工智能)",
+      "",
+      ""
+     ],
+     [
+      "MSocSc Psychology",
+      "社會科學碩士(心理學)",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts in Applied Social Sciences",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MA Housing and Urban Management",
+      "文學碩士(房屋及都市管理)",
+      "",
+      ""
+     ],
+     [
+      "MSc Artificial Intelligence for Sciences",
+      "理學碩士(人工智能與科學)",
+      "",
+      ""
+     ],
+     [
+      "MFA Creative Media",
+      "藝術碩士(創意媒體)",
+      "",
+      ""
+     ],
+     [
+      "MA Creative Media",
+      "文學碩士(創意媒體)",
+      "",
+      ""
+     ],
+     [
+      "Master of Architecture",
+      "建築學碩士",
+      "",
+      ""
+     ],
+     [
+      "MSc Accounting and Finance with AI and Fintech Applications* [Taught in Chinese]",
+      "理學碩士 (智能會計與金融科技應用)* [中文授課]",
+      "",
+      ""
+     ],
+     [
+      "MSc Business and Data Analytics",
+      "理學碩士 (商業及數據分析)",
+      "",
+      ""
+     ],
+     [
+      "MSc Artificial Intelligence in Business",
+      "理學碩士(商業人工智能)",
+      "",
+      ""
+     ],
+     [
+      "MSc Intelligent Semiconductor Manufacturing",
+      "理學碩士(智能半導體製造)",
+      "",
+      ""
+     ],
+     [
+      "Master of Digital Health",
+      "數字健康碩士",
+      "",
+      ""
+     ],
+     [
+      "MSc Venture Creation",
+      "理學碩士 (創新創業)",
+      "",
+      ""
+     ],
+     [
+      "MSc AI-Driven Innovation",
+      "理學碩士(人工智能驅動創新)",
+      "",
+      ""
+     ],
+     [
+      "MSc Cybersecurity",
+      "理學碩士(網絡安全)",
+      "",
+      ""
+     ],
+     [
+      "MSocSc Cross Sectoral Leadership (Taught in Chinese)",
+      "社會科學碩士(跨界領導學) (中文授課)",
+      "",
+      ""
+     ],
+     [
+      "MSc FinTech and Digital Assets",
+      "理學碩士(金融科技與數字資產)",
+      "",
+      ""
+     ],
+     [
+      "MSc Health Sciences and Biomedicine",
+      "理學碩士(健康科學與生物醫學)",
+      "",
+      ""
+     ],
+     [
+      "Master of Public Health",
+      "公共衞生碩士",
+      "",
+      ""
+     ],
+     [
+      "MSc Biostatistics",
+      "理學碩士(生物統計學)",
+      "",
+      ""
+     ],
+     [
+      "MSc Neuroscience",
+      "理學碩士(神經科學)",
+      "",
+      ""
+     ],
+     [
+      "Master of Veterinary Medicine",
+      "獸醫學碩士",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Philosophy (MPhil)",
+      "哲學碩士（研究型）",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (PhD)",
+      "哲學博士（研究型）",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本表 75 条（授课型 73＋研究型学位类型 2）据城大研究生院 2027 入学课程检索全表枚举，为官网可核实子集；两个证书课程（PCLL、专利法深造证书）按非学位排除。研究型 MPhil/PhD 不按专业逐一枚举。",
+  "noteEn": "The 75 entries (73 taught plus the two research degree types) are enumerated from the Graduate School’s 2027-entry programme listing — an officially verifiable subset. Two certificate programmes (PCLL and the Postgraduate Certificate in Patent Law) are excluded as non-degree awards. Research MPhil/PhD degrees are not enumerated by field."
+ },
+ "hkbu": {
+  "total": 53,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Social Sciences (MSocSc) in Digital Humanities and Social Sciences",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Ethics and Public Affairs",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Creative Writing for Cultural Professionals",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Chinese Literature, Language and Culture",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Global Society",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Language Studies",
+      "語言研究文學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Literary and Comparative Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Translation and Bilingual Communication",
+      "翻譯與雙語傳意文學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Education (MEd)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Public Administration (MPA)",
+      "公共行政管理碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences (MSocSc) (Contemporary China Studies)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences (MSocSc) in Counselling",
+      "輔導學社會科學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences (MSocSc) in Psychology",
+      "心理學社會科學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences (MSocSc) in Smart, Resilient and Sustainable Cities",
+      "智慧、韌性及可持續城市社會科學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences (MSocSc) in Social Work",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences (MSocSc) in Sport and Leisure Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Work (MSW)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Executive Master of Business Administration (Business + Communication in the AI Age)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Business Administration (DBA)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Family Office Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Accountancy (MAcc)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Administration (MBA)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Human Resources Management (MHRM)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in AI for Business",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Applied Accounting and Finance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Applied Economics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Business Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Corporate Governance and Compliance",
+      "公司管治與合規理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Data Analytics and Business Economics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Entrepreneurship and Global Marketing",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Finance (FinTech and Financial Analytics)",
+      "金融(金融科技及金融分析)理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Marketing for the Creative Economy",
+      "創意產業市場學理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Fine Arts (MFA) in Cinematic Arts and Creative Practice",
+      "影視藝術與創意實踐藝術(製作)碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Producing for Film, Television and New Media",
+      "影視與新媒體製片管理文學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Music",
+      "音樂文學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Visual Arts",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Analytical Chemistry",
+      "分析化學理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in AI and Digital Media",
+      "人工智能與數碼媒體理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Data Analytics and Artificial Intelligence",
+      "數據分析和人工智能理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Environmental and Public Health Management",
+      "環境及公共衛生管理理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Green Technology (Energy)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Information Technology Management",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Mathematical Finance",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Operational Research & Business Statistics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Chinese Medicine (MCM)",
+      "中醫學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Pharmaceutical Sciences in Chinese Medicine (MPS)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Personal Health Management (Chinese Medicine) (MHM)",
+      "中醫健康管理理學碩士",
+      "",
+      ""
+     ],
+     [
+      "Master of Science (MSc) in Drug Discovery (Modernization of Chinese Medicine) (MDD)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in Communication",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Arts (MA) in International Journalism Studies",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Social Sciences (MSocSc) in Media Management",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Philosophy (MPhil)",
+      "哲学硕士（研究型）",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Philosophy (PhD)",
+      "哲学博士（研究型）",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本表 53 条（授课型 51＋研究型学位类型 2）据浸会学术注册处授课型研究生课程目录枚举，为官网可核实子集；北师港浸大（BNBU）珠海校区 5 个项目已剔除，跨学院重复项目只计一次；收费手册另列但未入该目录的项目未收。研究型 MPhil/PhD 不按专业逐一枚举。",
+  "noteEn": "The 53 entries (51 taught plus the two research degree types) are enumerated from the Academic Registry’s taught-postgraduate catalogue — an officially verifiable subset. Five programmes of BNBU (Zhuhai campus) are excluded and cross-faculty duplicates are counted once; programmes appearing only in the fee handbook but not in the catalogue are not included. Research MPhil/PhD degrees are not enumerated by field."
+ },
+ "sutd": {
+  "total": 27,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Architecture (MArch)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Design and Artificial Intelligence for Enterprise",
+      "",
+      "",
+      ""
+     ],
+     [
+      "ZJU-SUTD Dual Masters Programme in AI and Design",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Security by Design",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Advanced IC Design and Technology)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (AI and Technology in Education)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (AI and Technology in Finance)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Architectural Design Computation)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Artificial Intelligence)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Cybersecurity)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Data Science)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (HealthTech Innovation)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Human-Centred AI for Venture Innovation)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Human-Centred Design)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (IC Design, Failure Analysis and Reliability)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Integrated Photonics For Semiconductor Technology)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Robotics & Automation)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Technology and Design (Urban Innovation and Design)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Urban Science, Policy and Planning",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SUTD-CGU Dual Masters Programme in Nano-Electronics Engineering and Design",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Innovation with AI",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "Master of Engineering (Innovation by Design)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Engineering (Interdisciplinary)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SUTD PhD Programme",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SUTD PhD by Innovation",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SUTD-NUS Joint PhD Programme",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SUTD Engineering Doctorate (EngD) programme",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本表 27 条（授课型 21＋研究型 6）据科设大研究生招生检索页去重枚举，为官网可核实子集；跨学科工程硕士（MEng (Interdisciplinary)）官网注自 2027 年 9 月入学起停招，已照录注明。项目中文名官网未提供、留空。",
+  "noteEn": "The 27 entries (21 taught, 6 research) are enumerated and de-duplicated from SUTD’s Graduate Admissions listing — an officially verifiable subset. The MEng (Interdisciplinary) is shown as published, with SUTD’s note that it stops from the September 2027 intake. Chinese programme names are not published by SUTD and are left blank."
+ },
+ "smu-sg": {
+  "total": 42,
+  "groups": [
+   {
+    "g": "Taught programmes",
+    "gCn": "授课型项目",
+    "gEn": "Taught programmes",
+    "items": [
+     [
+      "Master of Professional Accounting (MPA)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Accounting (Data & Analytics) (MSA)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Chinese Executive MBA (CEMBA)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Executive MBA (EMBA)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Business Administration (MBA)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Management (MiM)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Applied Finance (MAF)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Quantitative Finance (MQF)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Wealth Management (MWM)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Entrepreneurship & Innovation (MEI)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Business AI (MBAI)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Economics (MSE)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Data Science in Economics (MDSE)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "MSc in Financial Economics (MSFE)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of IT in Business (MITB)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Juris Doctor (JD)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Laws (LLM)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Sustainability (MST)",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Research programmes",
+    "gCn": "研究型项目",
+    "gEn": "Research programmes",
+    "items": [
+     [
+      "PhD in Accounting",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Business (Finance)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Business (Marketing)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Business (Operations Management)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Business (Organisational Behaviour & Human Resources)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Business (Strategy & Entrepreneurship)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Economics",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Computer Science",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Information Systems",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Psychology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Law, Commerce and Technology",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Asian Urbanisms",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Philosophy in Economics (MPhil)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Philosophy in Psychology (MPhil)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Science in Computing (MSc)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Master of Philosophy in Asian Urbanisms (MPhil)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "PhD in Business (General Management) (Professional Doctorate)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Business Administration (DBA) (Professional Doctorate)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "CKGSB–SMU Doctor of Business Administration (Professional Doctorate)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SJTU–SMU Doctor of Business Administration (Professional Doctorate)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SMU–PHBS Doctor of Business Administration (Professional Doctorate)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "SMU–ZJU DBA (Accounting & Finance) (Professional Doctorate)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Engineering (EngD) (Professional Doctorate)",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Doctor of Law and Commercial Governance (DLCG) (Professional Doctorate)",
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ],
+  "noteCn": "本表 42 条据新管大官网研究生课程总表单一枚举（授课型硕士 18、PhD 12、研究型硕士 4、专业博士 8），为官网可核实子集；年鉴在学名单中的双学位变体与 SMU Academy 的行业文凭/硕士未收。项目中文名官网未提供、留空。",
+  "noteEn": "The 42 entries are enumerated from SMU’s official postgraduate programme list (18 taught master’s, 12 PhDs, 4 research master’s and 8 professional doctorates) — an officially verifiable subset. Double-degree variants in the enrolment yearbook and SMU Academy’s industry diploma/master’s programmes are not included. Chinese programme names are not published by SMU and are left blank."
  }
 }

@@ -59,6 +59,66 @@
    "colleges_text_en": "",
    "contact_text": "",
    "contact_text_en": ""
+  },
+  "polyu": {
+   "enrollment_text": "学校公布的学生总数为 33,000+ 人（2025 年 10 月官方刊物口径，其中本科 17,700+ 人），未公布研究生分项人数。",
+   "enrollment_text_en": "PolyU publishes a rounded total of 33,000+ students (October 2025), including 17,700+ undergraduates; no graduate-level breakdown is published.",
+   "intl_text": "学校未公布研究生层面的非本地生分项；全校口径仅称学生来自 81 个国家和地区。",
+   "intl_text_en": "No graduate-level non-local breakdown is published; university-wide, students come from 81 countries and regions.",
+   "tuition_text": "研究型学位（全日制）HK$44,500/年（2025-26 官方收费表）；授课型为自资项目、按学分或整课程收费、差异很大（如设计学硕士全程 HK$266,400），以课程页为准。",
+   "tuition_text_en": "Research degrees (full-time): HK$44,500 per year (2025-26 schedule). Taught programmes are self-financed, charged per credit or per programme and vary widely (e.g. Master of Design HK$266,400 in total) — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "cityu": {
+   "enrollment_text": "全校学生逾 20,000 人，其中研究生逾 9,000 人（官网 About 口径）。",
+   "enrollment_text_en": "Over 20,000 students university-wide, including more than 9,000 postgraduates (official About page).",
+   "intl_text": "研究生层面的非本地生分项未公布。全校非本地生 13,000+ 人（2025 年 2 月官方手册，存量口径）。",
+   "intl_text_en": "A graduate-level non-local breakdown is not published. University-wide, non-local students number 13,000+ (official pamphlet, February 2025).",
+   "tuition_text": "研究型学位（全日制、教资会资助）HK$46,992/年（2026-27）；授课型按学分收费、各项目不同，以课程页为准。",
+   "tuition_text_en": "Research degrees (full-time, UGC-funded): HK$46,992 per year (2026-27). Taught programmes are charged per credit and vary by programme — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "hkbu": {
+   "enrollment_text": "研究生约 5,030 人（官网 About 分项口径）；全校总数官方口径不一（13,000+ 等），见概况。",
+   "enrollment_text_en": "About 5,030 graduate students (About page breakdown); university-wide totals differ across official pages — see the overview.",
+   "intl_text": "研究生层面的非本地生分项未公布。全校非本地生约占 43.2%（简章口径，含内地生）。",
+   "intl_text_en": "No graduate-level non-local breakdown is published. University-wide, non-local students are about 43.2% (prospectus, including Mainland students).",
+   "tuition_text": "研究型（全日制、资助）HK$47,000/年（2026-27，2027/28 升至 49,500）；授课型按整个课程收费、项目间差异大，以项目页为准。",
+   "tuition_text_en": "Research degrees (full-time, funded): HK$47,000 per year (2026-27, rising to HK$49,500 in 2027/28). Taught programmes are charged per programme and vary — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "sutd": {
+   "enrollment_text": "官网未公布在校生总数与研究生分项人数。",
+   "enrollment_text_en": "Neither total enrolment nor a graduate breakdown is published.",
+   "intl_text": "官网未公布国际生总数或占比。",
+   "intl_text_en": "International student numbers and shares are not published.",
+   "tuition_text": "研究型国际生获补助口径约 S$33,250/年、未获补助约 S$54,082/年（AY2026 官方锚点）；授课型各项目自定（如 DAI-E 国际生非补助 S$52,086），以项目页为准。",
+   "tuition_text_en": "Research programmes: about S$33,250 per year subsidised and S$54,082 unsubsidised for international students (AY2026 reference points). Taught fees are set per programme (e.g. DAI-E international unsubsidised S$52,086) — see the programme page.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
+  },
+  "smu-sg": {
+   "enrollment_text": "研究生在学 4,031 人（《Statistical Highlights 2026》，截至 2026 年 9 月 14 日）；本科 10,621 人，全校 14,652 人。",
+   "enrollment_text_en": "4,031 postgraduate students (Statistical Highlights 2026, as of 14 Sep 2026); 10,621 undergraduates, 14,652 in total.",
+   "intl_text": "研究生中国际生占 59%、来自 56 个国家和地区（官网占比口径，未公布绝对人数）。",
+   "intl_text_en": "International students make up 59% of postgraduates, from 56 countries and regions (shares only; no absolute counts published).",
+   "tuition_text": "授课型硕士多按全程总费公布（含 GST），如专业会计硕士 S$58,860、资讯商业硕士 S$56,680；研究型学位学费与奖学金口径见研究生研究学院及各项目页。",
+   "tuition_text_en": "Taught master’s programmes mostly publish a total programme fee (including GST), e.g. Master of Professional Accounting S$58,860 and Master of IT in Business S$56,680. Research-degree fees and scholarships are set by the College of Graduate Research Studies and programme pages.",
+   "colleges_text": "",
+   "colleges_text_en": "",
+   "contact_text": "",
+   "contact_text_en": ""
   }
  },
  "programs": []
