@@ -1153,6 +1153,7 @@ var S={
   thrPin:null, thrPinRegion:null,
   thrSys:{ca:"ib",uk:"alevel",au:"alevel"}, thrScore:{}, jpScore:null,
   euCountry:"de", euCalcSys:"gaokao", euCalcScore:null,
+  hksgArea:"全部", /* 港新研究生地区筛选（全部/hk/sg），与本科 filt["hksg:ug"] 独立、互不串 */
   est:null, estInput:{},
   expanded:{}
 };
@@ -2333,6 +2334,25 @@ function euCountryChipsHtml(){
     return chipBtn("eucountry",'data-country="'+c.key+'"',L(c.zh,c.en)+' · '+c.count,S.euCountry===c.key);
   }).join("")+'</div></div>';
 }
+/* 港新研究生地区筛选筹码（全部/香港/新加坡）：与欧洲研究生页国家筹码同构，
+   计数由研究生名单动态算、不写死；状态存 S.hksgArea，与本科独立。 */
+function hksgInArea(li){ return S.hksgArea==="全部"||!!(li&&li.country===S.hksgArea); }
+function hksgAreaChipsHtml(){
+  var counts={"全部":0};
+  lightList("hksg","grad").forEach(function(li){ counts["全部"]++; if(li.country) counts[li.country]=(counts[li.country]||0)+1; });
+  function one(val,label){ return chipBtn("hksgarea",'data-val="'+val+'"',label+' · '+(counts[val]||0),S.hksgArea===val); }
+  return '<div class="selgroup">'+grpLabelHtml("地区","Place")+'<div class="chips">'
+    + one("全部",L("全部","All"))
+    + HKSG_AREAS.map(function(c){ return one(c.key,L(c.zh,c.en)); }).join("")
+    +'</div></div>';
+}
+function hksgAreaTotals(){
+  var schools=0,total=0;
+  lightList("hksg","grad").filter(hksgInArea).forEach(function(li){ if(li.ap>0){schools++; total+=li.ap;} });
+  return {schools:schools,total:total};
+}
+function hksgScopeZh(){ if(S.hksgArea==="全部") return "港新"; for(var i=0;i<HKSG_AREAS.length;i++) if(HKSG_AREAS[i].key===S.hksgArea) return HKSG_AREAS[i].zh; return "港新"; }
+function hksgScopeEn(){ if(S.hksgArea==="全部") return "Hong Kong & Singapore"; for(var i=0;i<HKSG_AREAS.length;i++) if(HKSG_AREAS[i].key===S.hksgArea) return HKSG_AREAS[i].en; return "Hong Kong & Singapore"; }
 function gradAllTotals(region){
   var list=lightList(region,"grad"), schools=0, total=0;
   list.forEach(function(li){ if(li.ap>0){schools++; total+=li.ap;} });
@@ -2350,8 +2370,11 @@ function gradBySchoolBodyHtml(){
       ci.zh+" "+ci.count+" 所大学，与本科板块同一批学校、同一固定顺序。欧洲大学与研究生项目都不公布录取率，本页不显示录取率。",
       ci.count+" universities in "+ci.en+" — the same schools, in the same fixed order as the undergraduate section. European universities and their graduate programs don't publish admission rates, so none is shown here.")+'</p>';
   }
+  if(S.region==="hksg"){
+    h+='<div style="margin-bottom:14px;">'+hksgAreaChipsHtml()+'</div>';
+  }
   var qk=S.region+":grad", q=S.q[qk]||"";
-  var gN=lightList(S.region,"grad").filter(function(li){return li.ap>0;}).length;
+  var gN=lightList(S.region,"grad").filter(function(li){return li.ap>0&&(S.region!=="hksg"||hksgInArea(li));}).length;
   h+='<section class="neu-panel search-panel"><h2 class="font-brush" style="font-size:18px;margin:0 0 8px;">'+L("搜索学校","Search schools")+'</h2>'
     + searchBarHtml("q-"+qk,q,L("输入学校名称搜索","Search by school name"))
     + '<p class="small dim" style="margin:8px 0 0;line-height:1.55;">'+L("已收录研究生数据的学校中有研究生项目的 "+gN+" 所"+(S.region==="us"?"，按最近一年研究生在读人数排序":"")+"；没有研究生项目的学校、以及新扩充尚未收录研究生数据的学校不在此列出。","Of the schools with graduate data collected so far, "+gN+" have graduate programs"+(S.region==="us"?" , sorted by latest graduate enrollment":"")+"; schools with no graduate programs — and newly added schools whose graduate data has not been collected yet — aren't listed here.")+'</p></section>'
@@ -2369,6 +2392,17 @@ function gradByMajorBodyHtml(){
       +'<p class="small dim" style="margin-top:10px;line-height:1.6;">'+L(
         "输入中文或英文专业名——比如「数据科学」或「Data Science」——一次看全"+ci2.zh+"哪些学校开设这个专业。数据来自"+ci2.zh+" "+euT.schools+" 所学校全部 "+fmtN(euT.total)+" 个研究生项目的完整名单；与精选项目是同一个项目的行带「详情」入口。",
         "Enter a major name in Chinese or English — e.g. “Data Science” — to see every school in "+ci2.en+" that offers it. Data covers the full list of all "+fmtN(euT.total)+" graduate programs at "+euT.schools+" schools in "+ci2.en+"; rows that are also featured programs carry a Details link.")+'</p>'
+      +'<div id="majorzone"></div>';
+    return h;
+  }
+  if(S.region==="hksg"){
+    var hkT=hksgAreaTotals();
+    h+=hksgAreaChipsHtml()
+      +'<section class="neu-panel search-panel" style="margin-top:14px;"><h2 class="font-brush" style="font-size:18px;margin:0 0 8px;">'+L("搜索专业","Search programs")+'</h2>'
+      + searchBarHtml("q-major",S.majorQ,L("输入专业名，如：数据科学 / Data Science","Major name, e.g. Data Science / 数据科学"))+'</section>'
+      +'<p class="small dim" style="margin-top:10px;line-height:1.6;">'+L(
+        "输入中文或英文专业名——比如「数据科学」或「Data Science」——一次看全"+hksgScopeZh()+"哪些学校开设这个专业。数据来自"+hksgScopeZh()+" "+hkT.schools+" 所学校全部 "+fmtN(hkT.total)+" 个研究生项目的完整名单；与精选项目是同一个项目的行带「详情」入口。",
+        "Enter a major name in Chinese or English — e.g. “Data Science” — to see every school in "+hksgScopeEn()+" that offers it. Data covers the full list of all "+fmtN(hkT.total)+" graduate programs at "+hkT.schools+" schools in "+hksgScopeEn()+"; rows that are also featured programs carry a Details link.")+'</p>'
       +'<div id="majorzone"></div>';
     return h;
   }
@@ -2394,18 +2428,19 @@ function popularIntroHtml(){
   if(S.region==="au") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured Australian graduate programs on requirements, tuition and deadlines.");
   if(S.region==="eu") return L("先选学科，再横向比较"+euCountryInfo(S.euCountry).zh+"的 "+euCountryProgramCount(S.euCountry)+" 个精选研究生项目的要求、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+euCountryInfo(S.euCountry).en+"'s "+euCountryProgramCount(S.euCountry)+" featured graduate programs side by side — requirements, tuition and deadlines, all from the programs' official pages.");
   if(S.region==="jp") return L("精选 "+fT+" 个研究生项目（理工 25 + 商科社科 25），全部按项目官网核对：先选学科，再横向比较要求、学费与截止。注意「研究生」是非学位预备身份、不是硕士——每所学校的研究生页有专节说明。",fT+" featured graduate programs (25 STEM + 25 business & social sciences), each checked against the program's official site: pick a discipline, then compare requirements, tuition and deadlines. Note that a kenkyusei is a non-degree preparatory status, not a master's student — every school's graduate page has a dedicated section on it.");
-  if(S.region==="hksg") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程、教育学、医学与健康、管理类——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期，全部按项目官网核对。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics, Electrical Engineering, Education, Medicine & Health or Management — and compare "+fT+" featured Hong Kong & Singapore graduate programs on requirements, tuition and deadlines, all checked against the programmes' official pages.");
+  if(S.region==="hksg"){ var hfT=fl.filter(hksgInArea).reduce(function(a,li){return a+(li.fp||0);},0); return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程、教育学、医学与健康、管理类——再横向比较 "+hfT+" 个热门研究生项目的要求、学费与截止日期，全部按项目官网核对。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics, Electrical Engineering, Education, Medicine & Health or Management — and compare "+hfT+" featured Hong Kong & Singapore graduate programs on requirements, tuition and deadlines, all checked against the programmes' official pages."); }
   return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured UK graduate programs on requirements, tuition and deadlines.");
 }
 function gradPopularBodyHtml(){
   var gd=DATA[gradFile(S.region)]; if(!gd) return "";
   var inScope=function(p){
-    if(S.region!=="eu") return true;
-    var li=lightBySlug("eu","grad",p.slug);
-    return li&&li.country===S.euCountry;
+    if(S.region==="eu"){ var li=lightBySlug("eu","grad",p.slug); return li&&li.country===S.euCountry; }
+    if(S.region==="hksg"){ var li2=lightBySlug("hksg","grad",p.slug); return li2&&hksgInArea(li2); }
+    return true;
   };
   var h="";
   if(S.region==="eu") h+=euCountryChipsHtml();
+  if(S.region==="hksg") h+='<div style="margin-bottom:14px;">'+hksgAreaChipsHtml()+'</div>';
   h+='<p class="small dim" style="line-height:1.6;margin:0 0 14px;">'+popularIntroHtml()+'</p>';
   h+=gradDiscs(S.region).map(function(d){
     var n=gd.programs.filter(function(p){return p.disc===d.key&&inScope(p);}).length;
@@ -2441,9 +2476,9 @@ function gradProgramCardHtml(p){
 function gradDiscBodyHtml(disc){
   var gd=DATA[gradFile(S.region)]; if(!gd) return "";
   var inScope=function(p){
-    if(S.region!=="eu") return true;
-    var li=lightBySlug("eu","grad",p.slug);
-    return li&&li.country===S.euCountry;
+    if(S.region==="eu"){ var li=lightBySlug("eu","grad",p.slug); return li&&li.country===S.euCountry; }
+    if(S.region==="hksg"){ var li2=lightBySlug("hksg","grad",p.slug); return li2&&hksgInArea(li2); }
+    return true;
   };
   var inDisc=gd.programs.filter(function(p){return p.disc===disc&&inScope(p);});
   var noFilter=(disc==="med"||disc==="humanities");
@@ -2454,6 +2489,7 @@ function gradDiscBodyHtml(disc){
   else intro=L("共 "+n+" 个项目，带「热门」标记的排在最前面。带「硕博连读」标记的没有可单独申请的硕士，用下面的筛选可以把两类分开看。",n+" programs — the ones badged “Hot” are listed first. Programs badged “PhD-track only” have no standalone master's you can apply to — the filter separates them from master's you can apply to directly.");
   var h="";
   if(S.region==="eu") h+=euCountryChipsHtml();
+  if(S.region==="hksg") h+='<div style="margin-bottom:14px;">'+hksgAreaChipsHtml()+'</div>';
   h+='<p class="small dim" style="line-height:1.6;margin:0 0 12px;">'+intro+'</p>';
   if(!noFilter){
     var modes=[["all",L("全部","All")],["standalone",L("可单独申请的硕士","Standalone master's")],["phd",L("硕博连读","PhD-track only")]];
@@ -2495,6 +2531,7 @@ function renderGradList(){
   var qk=S.region+":grad", q=(S.q[qk]||"").trim();
   var list=lightList(S.region,"grad");
   if(S.region==="eu") list=list.filter(function(li){return li.country===S.euCountry;});
+  if(S.region==="hksg") list=list.filter(hksgInArea);
   list=list.filter(function(li){return nameMatches(li.cn,li.en,q,li.al);});
   /* 定稿 GradSchoolsView：美国按最近一年研究生在读人数降序。 */
   if(S.region==="us") list=list.slice().sort(function(a,b){return (b.tot||0)-(a.tot||0);});
@@ -2529,7 +2566,7 @@ function runMajorSearch(){
   loadData(gradAllFile(S.region)).then(function(){
     if(S.majorQ.trim()!==q) return;
     var all=DATA[gradAllFile(S.region)];
-    var order=lightList(S.region,"grad").filter(function(li){return S.region!=="eu"||li.country===S.euCountry;}).map(function(li){return li.s;});
+    var order=lightList(S.region,"grad").filter(function(li){return (S.region!=="eu"||li.country===S.euCountry)&&(S.region!=="hksg"||hksgInArea(li));}).map(function(li){return li.s;});
     var totalP=0,totalS=0,groupsOut=[],truncated=false;
     order.forEach(function(slug){
       var entry=all[slug]; if(!entry) return;
@@ -4062,6 +4099,7 @@ document.addEventListener("click",function(e){
     else if(inp2){ var key2=fid2.slice(2); S.q[key2]=inp2.value; if(key2.split(":")[1]==="grad") renderGradList(); else renderListZone(); }
   }
   else if(act==="eucountry"){ var nc=el.getAttribute("data-country"); if(S.euPin&&euPinLi()&&euPinLi().country!==nc){ S.euPin=null; } S.euCountry=nc; render(); }
+  else if(act==="hksgarea"){ S.hksgArea=el.getAttribute("data-val"); render(); }
   else if(act==="eusys"){ S.euCalcSys=el.getAttribute("data-sys"); render(); }
   else if(act==="euthrgo"){
     var en2=$("in-euthr"), ev=en2?parseFloat(en2.value):NaN, eerr=$("euerr");
