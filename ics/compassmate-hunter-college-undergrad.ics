@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:hunter-college-undergrad-国际生材料截止-2026-12-15@compassmate.app
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:亨特学院 国际生材料截止截止
+DESCRIPTION:2027 秋季入学 · 该校本科目录 Freshman 页 Fall 国际生栏：Supporting Documents 截止 12 月 15 日（Fall 2027 对应 2026-12-15）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:亨特学院 国际生材料截止截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hunter-college-undergrad-优先申请日（美国教育背景）-2027-02-01@compassmate.app
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:亨特学院 优先申请日（美国教育背景）截止
+DESCRIPTION:2027 秋季入学 · 该校本科目录 Freshman 页：Freshman – U.S. Educated 优先日 2 月 1 日（申请与材料），其后滚动录取；优先日后完成的申请按名额滚动审理。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:亨特学院 优先申请日（美国教育背景）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR
