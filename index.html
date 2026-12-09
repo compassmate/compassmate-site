@@ -2180,7 +2180,6 @@ function schoolsHtml(){
     return h;
   }
   h+=schoolsIntroHtml();
-  if(S.region==="us") h+=transferUsEntryHtml();
   if(S.region==="jp"){
     h+='<div style="margin-top:20px;">'+jpFrameworkHtml()+'</div>';
   }
@@ -2857,12 +2856,8 @@ function transferEntryHtml(){
     +'<span class="neu-key-deep font-brush" style="display:inline-flex;align-items:center;min-height:44px;border-radius:12px;padding:0 20px;font-size:16px;">'+L("点击进入","Tap to open")+'</span></span>'
     +'<span class="small dim" style="display:block;margin-top:8px;line-height:1.55;">'+L("看大学的转学录取数据与社区大学的转学去向："+transferCountHtml()+" 所大学（加州 39＋纽约 45）的转学录取率、录取 GPA 与分季截止，"+transferCcCountHtml()+" 所社区大学（加州 20＋纽约 16）的去向、保录与对接通道。直录数据仍在各校详情页。","Transfer admission data and community-college transfer destinations: admit rates, admitted GPAs and term deadlines for "+transferCountHtml()+" universities (39 in California + 45 in New York), plus destinations, guarantees and articulation pathways for "+transferCcCountHtml()+" community colleges (20 in California + 16 in New York). Direct-admission data stays on each school's page.")+'</span></button></div>';
 }
-/* 美国选校页入口（本科页、介绍语下方一条） */
-function transferUsEntryHtml(){
-  return '<button class="lv-bar" data-act="gotransfer" style="margin:16px 0 4px;" aria-label="'+esc(L("打开转学板块","Open the Transfers board"))+'"><span><span class="lv-t">'+L("转学 · 加州＋纽约","Transfers · California + New York")+'</span>'
-    +'<span class="lv-s">'+L("这批学校里有 "+transferCountHtml()+" 所大学收录了转学数据（加州 39＋纽约 45）：转学录取率、录取 GPA、社区大学去向，都在转学板块里。",transferCountHtml()+" universities in this list have collected transfer data (39 in California + 45 in New York) — transfer admit rates, admitted GPAs and community-college destinations — all in the Transfers board.")+'</span></span>'
-    +'<span class="lv-arrow" aria-hidden="true">→</span></button>';
-}
+/* 美国选校页入口已撤（2026-12-09 Lan 拍板）：转学入口只留首页大卡，
+   选校页恢复「说明→搜索大卡片→名单」主线。 */
 function transferHubHtml(){
   var t=DATA.transfer;
   var h='<div class="wrap">'+detailHeadHtml(L("返回","Back"),langToggleHtml());
@@ -4551,7 +4546,7 @@ document.addEventListener("keydown",function(e){
 loadData("index").then(function(){ render(); }).catch(function(){
   $("app").innerHTML='<div class="loading">'+L("数据加载失败，请检查网络后刷新。","Failed to load data — check your connection and refresh.")+'</div>';
 });
-/* 转学入口文案计数预载：数据到达后把首页/选校页入口卡上的 .tcount 就地
+/* 转学入口文案计数预载：数据到达后把首页入口卡上的 .tcount 就地
    回填为实数（渲染时未载入先按当前值占位），不整页重渲染。 */
 loadData("transfer").then(function(){
   var n=transferUniCount(); if(n==null) return;
