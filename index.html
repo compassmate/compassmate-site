@@ -3938,62 +3938,15 @@ function gradNoCalcText(region){
   if(region==="eu") return L("研究生录取由各项目逐个决定，欧洲项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科背景、成绩口径、GRE/GMAT 口径、语言与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and European programs don't publish admission rates, so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published background, grade, GRE/GMAT, language, and deadline requirements to check yourself against.");
   return L("研究生录取由各项目逐个决定，日本项目也不公布录取率——留学罗盘 50 个精选项目都没有公布——没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科背景、成绩口径、GRE/GMAT 口径、语言、选拔方式与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and Japanese programs don't publish admission rates — none of the 50 featured programs here does — so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published background, grade, GRE/GMAT, language, selection-method and deadline requirements to check yourself against.");
 }
-/* 研究生入口三卡（G1，定稿各地区 GradHome 逐值；计数取商店版当前
-   实数——计数随数据变不算构成差异，与对照单口径一致）。卡点击走
-   既有 gradtab 处理器进选校页对应研究生区。 */
-function gradCalcCardsHtml(){
-  var region=S.region, fl=lightList(region,"grad"), tt=gradAllTotals(region);
-  var nS=fl.length;
-  var fT=fl.reduce(function(a,li){return a+(li.fp||0);},0);
-  var T={school:L("按学校找","By school"),major:L("按专业找","By Major"),featured:L("热门项目推荐","Popular Programs")};
-  var cards;
-  if(region==="us"){
-    cards=[
-      {k:"school",t:T.school,d:L("有研究生项目的 "+nS+" 所学校的研究生概况：在读人数、国际生占比、学校统一价学费、研究生院与学院名单、招生联系方式，下面还有该校的热门项目。","Graduate overviews for the "+nS+" schools with graduate programs — enrollment, international-student share, school-wide tuition, graduate schools & colleges, admissions contacts — plus each school's featured programs.")},
-      {k:"major",t:T.major,d:L("输入中文或英文专业名——比如「数据科学」或「Data Science」——一次看全哪些学校开设这个专业。数据来自 "+tt.schools+" 所学校全部 "+fmtN(tt.total)+" 个研究生项目的完整名单。","Type a major or program name in Chinese or English — say “Data Science” or “数据科学” — and see every school that offers it, drawn from the full catalog of "+fmtN(tt.total)+" graduate programs at "+tt.schools+" schools.")},
-      {k:"featured",t:T.featured,d:L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程、电影与影视、设计与视觉艺术、音乐、表演与互动娱乐、医学与健康、法学、公共政策、教育学、新闻与传播、人文社科——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Start from a discipline — computer science, data science, finance, business analytics, electrical engineering, film, design, music, performing arts, medicine & health, law, public policy, education, journalism & communication, humanities & social sciences — and compare "+fT+" featured graduate programs side by side.")}
-    ];
-  } else if(region==="ca"){
-    cards=[
-      {k:"school",t:T.school,d:L(nS+" 所加拿大大学的研究生概况：在读人数、国际研究生、学费口径、研究生院与学院名单、招生联系方式，下面还有该校的热门项目。","Graduate overviews for "+nS+" Canadian universities — enrollment, international graduate students, tuition basis, graduate schools & colleges, admissions contacts — plus each school's featured programs.")},
-      {k:"major",t:T.major,d:L("输入中文或英文专业名——比如「金融」或「Finance」——一次看全哪些学校开设这个专业。覆盖 "+nS+" 所大学全部 "+fmtN(tt.total)+" 个研究生项目；与热门项目是同一个项目的行带「详情」入口。","Type a major or program name in Chinese or English — say “Finance” or “金融” — and see every school that offers it, across the full catalog of "+fmtN(tt.total)+" graduate programs at "+nS+" universities. Rows that are also featured programs link to their full program page.")},
-      {k:"featured",t:T.featured,d:L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。每个项目都标明 thesis-based / course-based / 是否带 co-op。","Start from a discipline — computer science, data science, finance, business analytics, electrical engineering — and compare "+fT+" featured graduate programs side by side. Every program is labelled thesis-based / course-based / with co-op.")}
-    ];
-  } else if(region==="uk"){
-    cards=[
-      {k:"school",t:T.school,d:L(nS+" 所英国大学的研究生概况：在读人数、国际研究生、学费口径、研究生院与学院结构、招生联系方式，下面还有该校的热门项目。","Graduate overviews for "+nS+" UK universities — enrollment, international graduate students, tuition basis, graduate schools & faculties, admissions contacts — plus each school's featured programs.")},
-      {k:"major",t:T.major,d:L("输入中文或英文项目名——比如「金融」或「Finance」——一次看全哪些学校开设这个项目。覆盖 "+nS+" 校官网目录的全部 "+fmtN(tt.total)+" 个研究生项目，其中热门项目能点进项目详情页。","Type a program name in Chinese or English — say “Finance” or “金融” — and see every school that offers it, across all "+fmtN(tt.total)+" graduate programs in the "+nS+" universities' official catalogs. Hits that are also featured programs link to their full program page.")},
-      {k:"featured",t:T.featured,d:L("先选学科——计算机科学、数据科学、电子电气工程、金融、商业分析——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。英国授课型硕士多为一年制。","Start from a discipline — computer science, data science, electrical engineering, finance, business analytics — and compare "+fT+" featured graduate programs side by side. Most UK taught master's degrees take one year.")}
-    ];
-  } else if(region==="au"){
-    cards=[
-      {k:"school",t:T.school,d:L(nS+" 所澳大利亚大学的研究生概况：研究生总数、国际研究生、学费口径、研究生院与学院结构、招生联系方式，下面还有该校的热门项目。","Graduate overviews for "+nS+" Australian universities — enrollment, international graduate students, tuition basis, graduate schools & faculties, admissions contacts — plus each school's featured programs.")},
-      {k:"major",t:T.major,d:L("输入中文或英文项目名——比如「金融」或「Finance」——一次看全哪些学校开设这个项目。覆盖留学罗盘收录的 "+fT+" 个热门项目，每个命中都能点进项目详情页。","Type a program name in Chinese or English — say “Finance” or “金融” — and see every school that offers it, across the "+fT+" featured programs collected on this site. Every hit links to its full program page.")},
-      {k:"featured",t:T.featured,d:L("先选学科——计算机、数据科学、金融、商业分析、工程（电气）——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。澳洲授课型硕士多为 1.5–2 年。","Start from a discipline — computer science, data science, finance, business analytics, electrical engineering — and compare "+fT+" featured graduate programs side by side. Most Australian coursework master's degrees take 1.5–2 years.")}
-    ];
-  } else if(region==="jp"){
-    cards=[
-      {k:"school",t:T.school,d:L(nS+" 所大学的研究生概况：研究科全名单、读研路线、每校「研究生（非学位）制度」、英语授课项目、按层级与年份的学费、招生联系方式，下面还有该校的精选项目。","Graduate overviews for "+nS+" universities — graduate schools & faculties, routes into a master's or doctorate, each school's kenkyusei (non-degree) system, English-taught programs, tuition by level and year, admissions contacts — plus each school's featured programs.")},
-      {k:"major",t:T.major,d:L("输入中文或英文项目名——比如「金融」或「Finance」——一次看全哪些学校开设这个项目。覆盖留学罗盘收录的 "+fT+" 个精选项目，每个命中都能点进项目详情页。","Type a program name in Chinese or English — say “Finance” or “金融” — and see every school that offers it, across the "+fT+" featured programs collected here. Every hit links to its full program page.")},
-      {k:"featured",t:T.featured,d:L("先选学科，再横向比较 "+fT+" 个精选研究生项目的要求、选拔方式、能否渡日前完成申请、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+fT+" featured graduate programs side by side — requirements, selection methods, whether you can apply from overseas, tuition and deadlines, all checked against official program pages.")}
-    ];
-  } else {
-    var info=euCountryInfo(S.euCountry);
-    var cfT=fl.filter(function(li){return li.country===S.euCountry;}).reduce(function(a,li){return a+(li.fp||0);},0);
-    cards=[
-      {k:"school",t:T.school,d:L(info.zh+" "+info.count+" 所大学的研究生概况：研究生总数、国际研究生、学费口径、研究生院与学院结构、招生联系方式，下面还有该校的精选项目。","Graduate overviews for "+info.count+" universities in "+info.en+" — enrollment, international graduate students, tuition basis, graduate schools & faculties, admissions contacts — plus each school's featured programs.")},
-      {k:"major",t:T.major,d:L("输入中文或英文项目名——比如「金融」或「Finance」——一次看全"+info.zh+"哪些学校开设这个项目。覆盖留学罗盘收录的"+info.zh+" "+cfT+" 个精选项目，每个命中都能点进项目详情页。","Type a program name in Chinese or English — say “Finance” or “金融” — and see every school in "+info.en+" that offers it, across the "+cfT+" featured programs collected for "+info.en+". Every hit links to its full program page.")},
-      {k:"featured",t:T.featured,d:L("先选学科，再横向比较"+info.zh+"的 "+cfT+" 个精选研究生项目的要求、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+info.en+"'s "+cfT+" featured graduate programs side by side — requirements, tuition and deadlines, all from the programs' official pages.")}
-    ];
-  }
-  return '<div class="selgroup calc-grad-group">'+grpLabelHtml("研究生入口","Graduate entry points")
-    +'<h2 class="font-brush" style="font-size:20px;margin:10px 0 0;">'+L("找研究生项目","Find a graduate program")+'</h2>'
-    +cards.map(function(c){
-      return '<button class="grad-entry-card neu-card" data-act="gradtab" data-gtab="'+c.k+'">'
-        +'<span style="display:flex;align-items:center;justify-content:space-between;gap:12px;"><span class="font-brush" style="font-size:20px;">'+c.t+'</span>'
-        +'<span class="neu-key-deep font-brush" style="display:inline-flex;align-items:center;min-height:44px;border-radius:12px;padding:0 20px;font-size:16px;">'+L("点击进入","Tap to open")+'</span></span>'
-        +'<span class="small dim" style="display:block;margin-top:8px;line-height:1.55;">'+c.d+'</span></button>';
-    }).join("")+'</div>';
+/* 研究生测算页跳转钮（2026-12-08 Lan 真机点名改版）：原研究生入口
+   三卡（gradCalcCardsHtml）是选校页研究生入口的复制件，已撤下；说明
+   段（calcTitleHtml/gradNoCalcText）保留不动，说明下方只留一颗
+   .btn-gold 浮雕钮（与「去测算页做门槛对照」等跨页功能钮同款），点按
+   走 gogradschools 跳选校页研究生入口——S.region/S.level/S.euCountry
+   均为现行状态、原样带过去，用户不必重选国家与学段。 */
+function gradGoSchoolsHtml(){
+  return '<div style="margin-top:20px;"><button class="btn-gold" data-act="gogradschools" style="display:flex;width:100%;">'
+    +L("去选校看研究生项目 →","Go to Schools for graduate programs →")+'</button></div>';
 }
 /* 美国本科测算（U1–U12，定稿 ChanceForm 逐值）。 */
 function usCalcHtml(){
@@ -4106,13 +4059,17 @@ function calcHtml(){
   if(S.region==="hksg"){
     /* 港新本轮不纳入测算/门槛对照：两地大学按课程与学历类型公布要求，
        无统一录取率可算概率、无全校统一数值门槛可对照；明示并指回学校页。 */
-    h+='<h1 class="calc-h1 calc-title">'+L("港新暂不提供测算与门槛对照","No estimator or threshold check for Hong Kong & Singapore")+'</h1><p class="calc-intro">'+L("香港与新加坡的大学按课程、专业与学历类型分别公布录取要求：没有统一录取率可做概率测算，也没有全校统一的数值门槛可供对照。各校的高考、国际课程与语言要求都写在学校页的「招生要求」里，请逐校看。","Universities in Hong Kong and Singapore publish their entry requirements by programme and qualification type: there is no unified admission rate to estimate chances from, and no university-wide numeric threshold to check against. Each school's Gaokao, international-qualification and language requirements are on its school page under Admission requirements — please check school by school.")+'</p>'+backBottom+'</div>';
+    h+='<h1 class="calc-h1 calc-title">'+L("港新暂不提供测算与门槛对照","No estimator or threshold check for Hong Kong & Singapore")+'</h1><p class="calc-intro">'+L("香港与新加坡的大学按课程、专业与学历类型分别公布录取要求：没有统一录取率可做概率测算，也没有全校统一的数值门槛可供对照。各校的高考、国际课程与语言要求都写在学校页的「招生要求」里，请逐校看。","Universities in Hong Kong and Singapore publish their entry requirements by programme and qualification type: there is no unified admission rate to estimate chances from, and no university-wide numeric threshold to check against. Each school's Gaokao, international-qualification and language requirements are on its school page under Admission requirements — please check school by school.")+'</p>';
+    /* 研究生同其他地区口径（2026-12-08 改版）：说明下只留一颗跳转钮；
+       本科港新页维持说明原样、不加钮（本科测算页不动）。 */
+    if(S.level==="grad") h+=gradGoSchoolsHtml();
+    h+=backBottom+'</div>';
     return h;
   }
   h+=calcTitleHtml();
   if(S.level==="grad"){
     if(S.region==="eu") h+='<div style="margin-top:20px;">'+euCountryChipsHtml()+'</div>';
-    h+=gradCalcCardsHtml();
+    h+=gradGoSchoolsHtml();
     h+=backBottom+'</div>';
     return h;
   }
@@ -4327,7 +4284,11 @@ document.addEventListener("click",function(e){
     else { S.filt[S.region+":ug"]=val; }
     render();
   }
-  else if(act==="gradtab"){ S.gradTab=el.getAttribute("data-gtab"); S.tab="schools"; S.view=null; S.region=S.region; cmScrollTop(); render(); }
+  /* 研究生测算页跳转钮（2026-12-08 改版）：与底部导航切页同口径清来源
+     标记，落选校页研究生入口；S.region/S.level/S.euCountry 不动，现行
+     国家与学段原样带过去。（原 gradtab 处理器随三卡撤下、无引用，随之
+     移除；S.gradTab 状态字段自此无人读写，保留无碍。） */
+  else if(act==="gogradschools"){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.transferReturn=false; S.detailStack.length=0; S.restoreScroll=null; S.tab="schools"; cmScrollTop(); render(); }
   else if(act==="gradhub"){ S.fromTab="schools"; S.view={type:"gradhub",page:el.getAttribute("data-page"),region:S.region}; cmScrollTop(); render(); }
   else if(act==="graddisc"){ S.discMode="all"; S.view={type:"graddisc",disc:el.getAttribute("data-disc"),region:S.region}; cmScrollTop(); render(); }
   else if(act==="discmode"){ S.discMode=el.getAttribute("data-mode"); render(); }
