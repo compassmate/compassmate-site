@@ -393,6 +393,7 @@ async function init() {
         if (window.S) {
           S.view = null; S.calcFrom = null;
           S.compareReturn = false; S.compareFrom = null;
+          S.transferReturn = false; S.restoreScroll = null;
           S.tab = "home";
         }
         cmScrollTop();

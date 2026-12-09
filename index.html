@@ -1118,6 +1118,7 @@ function $(id){return document.getElementById(id);}
    保留作无容器环境兜底。cm-ui.js / cm-bridge.js 的回顶同走本函数（两文件均
    在本脚本之后加载、调用发生在页面就绪后）。 */
 function cmScrollTop(){ var a=document.getElementById("app"); if(a) a.scrollTop=0; window.scrollTo(0,0); }
+function appScrollTop(){ var a=document.getElementById("app"); return a?a.scrollTop:0; }
 var DATA={};
 function loadData(name){
   if(DATA[name]) return Promise.resolve(DATA[name]);
@@ -1150,6 +1151,7 @@ var S={
   gradTab:"school", disc:"all", majorQ:"", majorDone:false,
   calcPin:null, pinRegion:null, calcFrom:null,
   compareFrom:null, compareReturn:false,
+  transferReturn:false, transferScroll:0, restoreScroll:null, /* 转学主页来源标记＋离开主页时的滚动位置＋待恢复滚动（与 compareReturn 同构，2026-12-08 返回缺陷修复） */
   thrPin:null, thrPinRegion:null,
   thrSys:{ca:"ib",uk:"alevel",au:"alevel"}, thrScore:{}, jpScore:null,
   euCountry:"de", euCalcSys:"gaokao", euCalcScore:null,
@@ -2014,9 +2016,9 @@ function renderCompareBar(){
 /* 名单行头部（定稿逐值）：56px 圆角 14 缩略图（无照片不占位）＋校名
    （刷体 18px）与右端分类小字＋副行（另一语言名 · 地点，12px 次级、
    单行截断）。整行头部为进详情按钮。 */
-function rowHeadHtml(li,region,catLabel,subText){
+function rowHeadHtml(li,region,catLabel,subText,act){
   var main=en()?li.en:li.cn;
-  return '<button class="srow-head" data-act="school" data-region="'+region+'" data-level="ug" data-slug="'+esc(li.s)+'" aria-label="'+esc(main)+'">'
+  return '<button class="srow-head" data-act="'+(act||"school")+'" data-region="'+region+'" data-level="ug" data-slug="'+esc(li.s)+'" aria-label="'+esc(main)+'">'
     +(li.photoUrl?'<img class="srow-thumb" src="'+esc(li.photoUrl)+'" alt="" loading="lazy">':'')
     +'<span style="flex:1;min-width:0;"><span style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><span class="srow-name font-brush">'+esc(main)+'</span>'+(catLabel?'<span class="srow-cat">'+esc(catLabel)+'</span>':'')+'</span>'
     +'<span class="srow-sub" style="display:block;">'+esc(subText)+'</span></span></button>';
@@ -2805,11 +2807,16 @@ function ibReferenceHtml(g){
     +'<p class="dim" style="font-size:12px;line-height:1.6;margin:8px 0 0;">'+disclaimer+'</p></div>';
 }
 /* ================= 转学板块（2026-12-08 加州试点） =================
- * 数据：snapshot/data/transfer.json（36 所加州大学转学层 + 20 所社区大学
+ * 数据：snapshot/data/transfer.json（39 所加州大学转学层 + 20 所社区大学
  * + TAG 规则），由 hidden_files/transfer-ca-* 采集数据生成。大学行复用
  * 本科轻索引的校名/地点/照片；社区大学是独立轻名单，不进选校大名单、
  * 不进直录搜索（Lan 裁决）。转学截止另以 kind:'transfer' 进 deadlines
  * 表，提醒与申请季中心口径见 deadlines.js / cm-ui.js 的转学注释。 */
+/* 入口文案的大学数动态计数：transfer 数据已载入时取实数，未载入时先按
+   当前值 39 渲染、载入后由 init 的预载回调就地回填 .tcount 文本（不重渲染，
+   避免打断用户正在输入的搜索框）。 */
+function transferUniCount(){ return (DATA.transfer&&DATA.transfer.universities)?DATA.transfer.universities.length:null; }
+function transferCountHtml(){ return '<span class="tcount">'+(transferUniCount()||39)+'</span>'; }
 function transferUni(slug){
   var t=DATA.transfer; if(!t) return null;
   if(!t._u){ t._u={}; (t.universities||[]).forEach(function(u){ t._u[u.slug]=u; }); }
@@ -2833,12 +2840,12 @@ function transferEntryHtml(){
   '<button class="grad-entry-card neu-card" data-act="gotransfer" aria-label="'+esc(L("打开转学板块（加州试点）","Open the Transfers board (California pilot)"))+'">'
     +'<span style="display:flex;align-items:center;justify-content:space-between;gap:12px;"><span class="font-brush" style="font-size:20px;">'+L("转学 · 加州试点","Transfers · California pilot")+'</span>'
     +'<span class="neu-key-deep font-brush" style="display:inline-flex;align-items:center;min-height:44px;border-radius:12px;padding:0 20px;font-size:16px;">'+L("点击进入","Tap to open")+'</span></span>'
-    +'<span class="small dim" style="display:block;margin-top:8px;line-height:1.55;">'+L("看加州大学的转学录取数据与社区大学转进 UC 的实际去向：36 所大学的转学录取率、录取 GPA 与分季截止，20 所社区大学的逐校去向表与 TAG 保录说明。直录数据仍在各校详情页。","Transfer admission data for California universities and where community-college students actually transfer into the UC system: admit rates, admitted GPAs and term deadlines for 36 universities, plus per-campus destination tables and TAG notes for 20 community colleges. Direct-admission data stays on each school's page.")+'</span></button></div>';
+    +'<span class="small dim" style="display:block;margin-top:8px;line-height:1.55;">'+L("看加州大学的转学录取数据与社区大学转进 UC 的实际去向："+transferCountHtml()+" 所大学的转学录取率、录取 GPA 与分季截止，20 所社区大学的逐校去向表与 TAG 保录说明。直录数据仍在各校详情页。","Transfer admission data for California universities and where community-college students actually transfer into the UC system: admit rates, admitted GPAs and term deadlines for "+transferCountHtml()+" universities, plus per-campus destination tables and TAG notes for 20 community colleges. Direct-admission data stays on each school's page.")+'</span></button></div>';
 }
 /* 美国选校页入口（本科页、介绍语下方一条） */
 function transferUsEntryHtml(){
   return '<button class="lv-bar" data-act="gotransfer" style="margin:16px 0 4px;" aria-label="'+esc(L("打开转学板块（加州试点）","Open the Transfers board (California pilot)"))+'"><span><span class="lv-t">'+L("转学 · 加州试点","Transfers · California pilot")+'</span>'
-    +'<span class="lv-s">'+L("这批学校里有 36 所加州大学收录了转学数据：转学录取率、录取 GPA、社区大学转进 UC 的去向，都在转学板块里。","36 California universities in this list have collected transfer data — transfer admit rates, admitted GPAs and community-college destinations into UC — all in the Transfers board.")+'</span></span>'
+    +'<span class="lv-s">'+L("这批学校里有 "+transferCountHtml()+" 所加州大学收录了转学数据：转学录取率、录取 GPA、社区大学转进 UC 的去向，都在转学板块里。",transferCountHtml()+" California universities in this list have collected transfer data — transfer admit rates, admitted GPAs and community-college destinations into UC — all in the Transfers board.")+'</span></span>'
     +'<span class="lv-arrow" aria-hidden="true">→</span></button>';
 }
 function transferHubHtml(){
@@ -2846,7 +2853,7 @@ function transferHubHtml(){
   var h='<div class="wrap">'+detailHeadHtml(L("返回","Back"),langToggleHtml());
   if(!t) return h+'<div class="notice" style="margin-top:16px;">'+L("转学数据没有载入，请稍后重试。","Transfer data failed to load — please try again later.")+'</div>'+backBarHtml(backBtnHtml())+'</div>';
   h+='<h1 class="dname">'+L("转学","Transfers")+'</h1>';
-  h+='<p class="page-intro">'+L("加州试点：36 所加州大学的转学录取数据（录取率、录取 GPA、分季截止），加上 20 所社区大学转进 UC 的实际去向。这里只看转学——直录的录取率、学费与截止在各校详情页里。","California pilot: transfer admission data for 36 California universities (admit rates, admitted GPAs, term deadlines), plus where students from 20 community colleges actually transfer into the UC system. Transfers only — direct-admission rates, tuition and deadlines stay on each school's page.")+'</p>';
+  h+='<p class="page-intro">'+L("加州试点："+t.universities.length+" 所加州大学的转学录取数据（录取率、录取 GPA、分季截止），加上 "+t.ccs.length+" 所社区大学转进 UC 的实际去向。这里只看转学——直录的录取率、学费与截止在各校详情页里。","California pilot: transfer admission data for "+t.universities.length+" California universities (admit rates, admitted GPAs, term deadlines), plus where students from "+t.ccs.length+" community colleges actually transfer into the UC system. Transfers only — direct-admission rates, tuition and deadlines stay on each school's page.")+'</p>';
   h+='<h2 class="sec-title">'+L("大学转学","University transfers")+'</h2>';
   h+='<p class="small dim" style="line-height:1.65;">'+L("点学校进详情页，页内的「转学」一节有完整数字：申请 / 录取 / 入读数、录取 GPA、逐季截止与申请要求。行内只放短值：最近公布周期的转学录取率与最近的转学截止。","Tap a school to open its detail page — the Transfers section there has the full figures: applications / admits / enrollees, admitted GPA, per-term deadlines and requirements. Rows show short values only: the latest published transfer admit rate and the nearest transfer deadline.")+'</p>';
   var sysOrder=[["UC",L("加州大学（UC）","University of California (UC)")],["CSU",L("加州州立大学（CSU）","California State University (CSU)")],["private",L("私立大学","Private universities")],["art",L("艺术院校","Arts schools")]];
@@ -2858,7 +2865,7 @@ function transferHubHtml(){
     rows.forEach(function(u){
       var li=lightBySlug("us","ug",u.slug); if(!li) return;
       var sub=en()?li.cn:li.en;
-      h+='<article class="srow">'+rowHeadHtml(li,"us",u.systemLabel,sub+" · "+li.city+", "+li.st)
+      h+='<article class="srow">'+rowHeadHtml(li,"us",u.systemLabel,sub+" · "+li.city+", "+li.st,"tschool")
         +rowStatsHtml([[u.ratePct==null?L("未公布","Not published"):pctVal(u.ratePct),L("转学录取率","Transfer admit rate")],[esc(transferNextText(u)),L("最近转学截止","Nearest transfer deadline")]],2)+'</article>';
     });
     h+='</section>';
@@ -2934,7 +2941,7 @@ function ccDetailHtml(slug){
   h+=backBarHtml(backBtn)+'</div>';
   return h;
 }
-/* 大学详情页「转学」一节（只对 36 所加州大学出现） */
+/* 大学详情页「转学」一节（只对 39 所加州大学出现） */
 function usTransferSectionHtml(slug){
   var u=transferUni(slug); if(!u) return "";
   var h='<h2 class="sec-title">'+L("转学","Transfer Admission")+'</h2><div class="card" style="padding:6px 16px 14px;">';
@@ -3086,7 +3093,7 @@ function usDetailHtml(slug){
     (pick(d.dlCn,d.dlEn)?'<div class="rowline"><div class="rl">'+L("申请截止","Deadlines")+'</div><div class="rv">'+nl(pick(d.dlCn,d.dlEn))+'</div></div>':"")+
     remindRowsHtml("us","ug",slug)+
     '</div>';
-  /* 转学一节（2026-12-08）：只对 36 所加州大学出现，插在申请要求之后、
+  /* 转学一节（2026-12-08）：只对 39 所加州大学出现，插在申请要求之后、
      申请季工具之前；无转学数据的学校 transferUni 返回 null、整节不出。 */
   h+=usTransferSectionHtml(slug);
   h+=seasonToolsHtml("us","ug",slug,{remindPlaced:true});
@@ -3296,6 +3303,15 @@ function euDetailHtml(slug){
   return h;
 }
 /* ================= Japan undergrad detail (section order mirrors the main app) ================= */
+/* 纯研究生院判定（通用规则，不针对单校）：本科名单无任何条目（total 为
+   0/缺失且 groups 为空）即无本科——这类学校不显示 EJU 门槛对照入口卡
+   （EJU 是本科留学生选考，点入也无对照行）。2026-12-08 Lan 批准。 */
+function jpHasUndergrad(slug){
+  var rd=DATA.jp; if(!rd||!rd.lists) return true;
+  var lst=rd.lists[slug]; if(!lst) return true;
+  if(typeof lst.total==="number") return lst.total>0;
+  return !!(lst.groups&&lst.groups.length);
+}
 function jpStatusChip(status){
   return status==="range"?L("官网公布数值门槛","Published numeric threshold")
     :status==="structural"?L("只公布路径 / 结构说明","Route / structure only")
@@ -3310,7 +3326,7 @@ function jpDetailHtml(slug){
   h+=detailPhotoHtml(li);
   h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(s.name_jp)+' · '+esc(li.city)+' · '+esc(jpRegionLabel(s.region_key))+'</p>';
   if(pick(s.intro_cn,s.intro_en)) h+='<div class="prose" style="margin-top:12px;">'+nl(pick(s.intro_cn,s.intro_en))+'</div>';
-  h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的 EJU 门槛","Check this school's EJU bases")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("这所学校有学部公布了 EJU 数字口径的，输入你的 EJU 日语分数逐学部对照。是门槛对照，不是录取概率；校内考、面试与英语要求同样要满足。","Where this school's faculties publish a numeric EJU score basis, enter your EJU Japanese score to check them faculty by faculty. A threshold check, not an admission probability — the school's own exams, interviews and English requirements also apply.")+'</p><button class="btn-gold" data-act="thrfor" data-region="jp" data-slug="'+slug+'">'+L("去测算页做 EJU 门槛对照","Go to the EJU Threshold Check")+'</button></div>';
+  if(jpHasUndergrad(slug)) h+='<div class="card" style="padding:16px;margin-top:16px;"><h2 class="serif" style="font-size:18px;margin:0 0 6px;">'+L("对照这所学校的 EJU 门槛","Check this school's EJU bases")+'</h2><p class="small dim" style="margin:0 0 12px;">'+L("这所学校有学部公布了 EJU 数字口径的，输入你的 EJU 日语分数逐学部对照。是门槛对照，不是录取概率；校内考、面试与英语要求同样要满足。","Where this school's faculties publish a numeric EJU score basis, enter your EJU Japanese score to check them faculty by faculty. A threshold check, not an admission probability — the school's own exams, interviews and English requirements also apply.")+'</p><button class="btn-gold" data-act="thrfor" data-region="jp" data-slug="'+slug+'">'+L("去测算页做 EJU 门槛对照","Go to the EJU Threshold Check")+'</button></div>';
   
   /* overview */
   var ov=gradField(L("建校","Founded"),s.founded?(en()?String(s.founded):s.founded+" 年"):"")+
@@ -4144,7 +4160,10 @@ function render(){
       return;
     }
     if(v.type==="transfer"){
-      loadData("transfer").then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(transferHubHtml()); });
+      loadData("transfer").then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(transferHubHtml());
+        /* 从详情返回主页时恢复离开时的滚动位置（前进进入主页 restoreScroll 为空、照旧停在页首） */
+        if(S.restoreScroll!=null){ app.scrollTop=S.restoreScroll; S.restoreScroll=null; }
+      });
       return;
     }
     if(v.type==="ccschool"){
@@ -4199,6 +4218,7 @@ function render(){
 function openSchool(region,level,slug){
   S.calcFrom=null;
   S.compareReturn=false;
+  S.transferReturn=false;
   S.fromTab=S.view?S.fromTab:(S.tab||"schools");
   S.view={type:"school",region:region,level:level,slug:slug};
   cmScrollTop(); render();
@@ -4206,6 +4226,7 @@ function openSchool(region,level,slug){
 function openProgram(region,code){
   S.calcFrom=null;
   S.compareReturn=false;
+  S.transferReturn=false;
   S.fromTab=S.view?S.fromTab:(S.tab||"schools");
   S.view={type:"program",region:region,code:code};
   cmScrollTop(); render();
@@ -4214,7 +4235,7 @@ document.addEventListener("click",function(e){
   var el=e.target.closest?e.target.closest("[data-act]"):null;
   if(!el) return;
   var act=el.getAttribute("data-act");
-  if(act==="nav"){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); cmScrollTop(); render(); }
+  if(act==="nav"){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; S.transferReturn=false; S.restoreScroll=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); cmScrollTop(); render(); }
   else if(act==="lang"){ S.lang=el.getAttribute("data-lang"); saveUiLang(S.lang); render(); }
   else if(act==="region"){ if(S.thrPinRegion&&el.getAttribute("data-region")!==S.thrPinRegion) clearThrPin(); S.region=el.getAttribute("data-region"); S.est=null; noteLastVisit(); render(); }
   else if(act==="level"){ if(el.getAttribute("data-level")!=="ug") clearThrPin(); S.level=el.getAttribute("data-level"); S.est=null; noteLastVisit(); render(); }
@@ -4232,13 +4253,19 @@ document.addEventListener("click",function(e){
   else if(act==="cmpschool"){ openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); S.compareReturn=true; }
   else if(act==="school"){ openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
   else if(act==="program"){ openProgram(el.getAttribute("data-region"),el.getAttribute("data-code")); }
-  else if(act==="gotransfer"){ if(!S.view) S.fromTab=S.tab||"home"; S.view={type:"transfer"}; cmScrollTop(); render(); }
-  else if(act==="ccschool"){ S.view={type:"ccschool",slug:el.getAttribute("data-slug")}; cmScrollTop(); render(); }
-  else if(act==="ccback"){ S.view={type:"transfer"}; cmScrollTop(); render(); }
+  else if(act==="gotransfer"){ if(!S.view) S.fromTab=S.tab||"home"; S.restoreScroll=null; S.view={type:"transfer"}; cmScrollTop(); render(); }
+  else if(act==="tschool"){ S.transferScroll=appScrollTop(); openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); S.transferReturn=true; }
+  else if(act==="ccschool"){ S.transferScroll=appScrollTop(); S.view={type:"ccschool",slug:el.getAttribute("data-slug")}; cmScrollTop(); render(); }
+  else if(act==="ccback"){ S.view={type:"transfer"}; S.restoreScroll=S.transferScroll; render(); }
   else if(act==="back"){
     if(S.compareReturn){
       /* 从对比表点进的详情：返回重开对比页（定稿 compareReturnRef 口径） */
       S.compareReturn=false; S.view={type:"compare"}; cmScrollTop(); render();
+    }
+    else if(S.transferReturn){
+      /* 从转学主页点进的详情：返回重开转学主页并恢复离开时的滚动位置
+         （2026-12-08 Lan 真机报障：此前走默认分支直接落回来源标签页）。 */
+      S.transferReturn=false; S.view={type:"transfer"}; S.restoreScroll=S.transferScroll; render();
     }
     else if(!S.view&&S.tab==="calc"&&S.calcFrom){
       var cf=S.calcFrom; S.calcFrom=null;
@@ -4410,6 +4437,12 @@ document.addEventListener("keydown",function(e){
 loadData("index").then(function(){ render(); }).catch(function(){
   $("app").innerHTML='<div class="loading">'+L("数据加载失败，请检查网络后刷新。","Failed to load data — check your connection and refresh.")+'</div>';
 });
+/* 转学入口文案计数预载：数据到达后把首页/选校页入口卡上的 .tcount 就地
+   回填为实数（渲染时未载入先按当前值占位），不整页重渲染。 */
+loadData("transfer").then(function(){
+  var n=transferUniCount(); if(n==null) return;
+  document.querySelectorAll(".tcount").forEach(function(el){ el.textContent=String(n); });
+}).catch(function(){});
 </script>
 <script src="js/cm-ui.js"></script>
 <script type="importmap">{"imports":{"@capacitor/core":"./js/vendor/capacitor-core/index.js","@capacitor/local-notifications":"./js/vendor/capacitor-local-notifications/index.js","@capacitor/share":"./js/vendor/capacitor-share/index.js","@capacitor/filesystem":"./js/vendor/capacitor-filesystem/index.js","@capacitor/app":"./js/vendor/capacitor-app/index.js","@capacitor/preferences":"./js/vendor/capacitor-preferences/index.js","@capacitor/synapse":"./js/vendor/capacitor-synapse/index.js"}}</script>
