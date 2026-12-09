@@ -1152,6 +1152,7 @@ var S={
   calcPin:null, pinRegion:null, calcFrom:null,
   compareFrom:null, compareReturn:false,
   transferReturn:false, transferScroll:0, restoreScroll:null, /* 转学主页来源标记＋离开主页时的滚动位置＋待恢复滚动（与 compareReturn 同构，2026-12-08 返回缺陷修复） */
+  detailStack:[], /* 详情返回栈：从页组页（研究生页组/学科页）或另一详情页进入详情时压入来源视图，返回逐层弹出恢复（2026-12-08 筛查轮 S-1/S-2） */
   thrPin:null, thrPinRegion:null,
   thrSys:{ca:"ib",uk:"alevel",au:"alevel"}, thrScore:{}, jpScore:null,
   euCountry:"de", euCalcSys:"gaokao", euCalcScore:null,
@@ -2127,7 +2128,7 @@ function schoolsIntroHtml(){
   if(S.region==="ca") return '<p class="page-intro">'+L("共 "+n+" 所学校：知名大学（U15）"+cnt(function(li){return li.tier==="famous";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="famous";})+" 所，可按省份筛选，点学校卡片进详情页。",n+" universities in total: "+cnt(function(li){return li.tier==="famous";})+" Leading Universities (U15) and "+cnt(function(li){return li.tier!=="famous";})+" Other Universities, with a province filter. Tap a school card to open its detail page.")+'</p>';
   if(S.region==="uk") return '<p class="page-intro">'+L("共 "+n+" 所学校：顶尖名校（G5）"+cnt(function(li){return li.tier==="g5";})+" 所、罗素集团 "+cnt(function(li){return li.tier==="russell";})+" 所、其他大学 "+cnt(function(li){return li.tier==="other";})+" 所，可按地区筛选，点学校卡片进详情页。",n+" universities in total: "+cnt(function(li){return li.tier==="g5";})+" Top Universities (G5), "+cnt(function(li){return li.tier==="russell";})+" Russell Group, and "+cnt(function(li){return li.tier==="other";})+" Other Universities, with a region filter. Tap a school card to open its detail page.")+'</p>';
   if(S.region==="au") return '<p class="page-intro">'+L("共 "+n+" 所学校：八大名校 "+cnt(function(li){return li.tier==="go8";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="go8";})+" 所，可按州/领地筛选，点学校卡片进详情页。",n+" universities in total: "+cnt(function(li){return li.tier==="go8";})+" Group of Eight and "+cnt(function(li){return li.tier!=="go8";})+" Other Universities, with a state/territory filter. Tap a school card to open its detail page.")+'</p>';
-  if(S.region==="jp") return '<p class="page-intro">'+L("共 "+n+" 所学校：旧帝大 "+cnt(function(li){return li.grp==="imperial";})+"、其他国立大学 "+cnt(function(li){return li.grp==="national";})+"、私立名校 "+cnt(function(li){return li.grp==="private";})+"，可按分组与地区筛选，点学校卡片进详情页。",n+" universities in total — "+cnt(function(li){return li.grp==="imperial";})+" former imperial universities, "+cnt(function(li){return li.grp==="national";})+" other national universities, "+cnt(function(li){return li.grp==="private";})+" private universities — filterable by group and region. Tap a school card to open its detail page.")+'</p>';
+  if(S.region==="jp") return '<p class="page-intro">'+L("共 "+n+" 所学校：旧帝大 "+cnt(function(li){return li.grp==="imperial";})+"、其他国立大学 "+cnt(function(li){return li.grp==="national";})+"、公立大学 "+cnt(function(li){return li.grp==="public";})+"、私立名校 "+cnt(function(li){return li.grp==="private";})+"，可按分组与地区筛选，点学校卡片进详情页。",n+" universities in total — "+cnt(function(li){return li.grp==="imperial";})+" former imperial universities, "+cnt(function(li){return li.grp==="national";})+" other national universities, "+cnt(function(li){return li.grp==="public";})+" public universities, "+cnt(function(li){return li.grp==="private";})+" private universities — filterable by group and region. Tap a school card to open its detail page.")+'</p>';
   var byC=function(k){ return cnt(function(li){return li.country===k;}); };
   if(S.region==="hksg") return '<p class="page-intro">'+L("共 "+n+" 所学校：香港 "+byC("hk")+" 所、新加坡 "+byC("sg")+" 所，可按地区筛选，点学校卡片进详情页。",n+" universities in total: "+byC("hk")+" in Hong Kong and "+byC("sg")+" in Singapore — filterable by place. Tap a school card to open its detail page.")+'</p>';
   return '<p class="page-intro">'+L("共 "+n+" 所学校：德国 "+byC("de")+"、荷兰 "+byC("nl")+"、法国 "+byC("fr")+"、爱尔兰 "+byC("ie")+"、瑞士 "+byC("ch")+"，可按国家筛选，点学校卡片进详情页。",n+" universities in total — Germany "+byC("de")+", Netherlands "+byC("nl")+", France "+byC("fr")+", Ireland "+byC("ie")+", Switzerland "+byC("ch")+" — filterable by country. Tap a school card to open its detail page.")+'</p>';
@@ -2271,13 +2272,18 @@ function searchPanelHtml(){
   return h;
 }
 function countLineHtml(n){
+  /* 分组数字一律动态计数（2026-12-08 筛查轮 S-6：此前写死值随扩校
+     过期——UK 其他大学、JP 分组、港新港/新、AU 其他大学均已与数据不符）。 */
+  var list=lightList(S.region,"ug");
+  function cnt(fn){ return list.filter(fn).length; }
+  function byC(k){ return cnt(function(li){return li.country===k;}); }
   if(S.region==="us") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校，点学校卡片进详情页。",n+" schools — tap a card for details.")+'</p>';
-  if(S.region==="ca") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：知名大学（U15）15 所、其他大学 12 所，可按省份筛选，点学校卡片进详情页。",n+" schools: 15 well-known (U15) and 12 others — filter by province, tap a card for details.")+'</p>';
-  if(S.region==="uk") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：顶尖名校（G5）5 所、罗素集团 19 所、其他大学 8 所，可按地区筛选，点学校卡片进详情页。",n+" schools: 5 top (G5), 19 Russell Group and 8 others — filter by region, tap a card for details.")+'</p>';
-  if(S.region==="eu"){ var tot=lightList("eu","ug").length; return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+tot+" 所学校：德国 10、荷兰 10、法国 10、爱尔兰 8、瑞士 8，可按国家筛选，点学校卡片进详情页。",tot+" universities in total — Germany 10, Netherlands 10, France 10, Ireland 8, Switzerland 8 — filterable by country. Tap a school card to open its detail page.")+'</p>'; }
-  if(S.region==="jp") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：旧帝大 7 所、其他国立 5 所、私立名校 14 所，可按地区（关东 / 关西 / 其他）筛选，点学校卡片进详情页。",n+" universities: 7 former imperial universities, 5 other national universities and 14 private universities — filter by region (Kanto / Kansai / other), tap a card for details.")+'</p>';
-  if(S.region==="hksg") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：香港 3 所、新加坡 2 所，可按地区筛选，点学校卡片进详情页。",n+" universities: 3 in Hong Kong and 2 in Singapore — filter by place, tap a card for details.")+'</p>';
-  return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：八大名校 8 所、其他大学 14 所，可按州/领地筛选，点学校卡片进详情页。",n+" schools: 8 Group of Eight and 14 others — filter by state/territory, tap a card for details.")+'</p>';
+  if(S.region==="ca") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：知名大学（U15）"+cnt(function(li){return li.tier==="famous";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="famous";})+" 所，可按省份筛选，点学校卡片进详情页。",n+" schools: "+cnt(function(li){return li.tier==="famous";})+" well-known (U15) and "+cnt(function(li){return li.tier!=="famous";})+" others — filter by province, tap a card for details.")+'</p>';
+  if(S.region==="uk") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：顶尖名校（G5）"+cnt(function(li){return li.tier==="g5";})+" 所、罗素集团 "+cnt(function(li){return li.tier==="russell";})+" 所、其他大学 "+cnt(function(li){return li.tier==="other";})+" 所，可按地区筛选，点学校卡片进详情页。",n+" schools: "+cnt(function(li){return li.tier==="g5";})+" top (G5), "+cnt(function(li){return li.tier==="russell";})+" Russell Group and "+cnt(function(li){return li.tier==="other";})+" others — filter by region, tap a card for details.")+'</p>';
+  if(S.region==="eu"){ var tot=list.length; return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+tot+" 所学校：德国 "+byC("de")+"、荷兰 "+byC("nl")+"、法国 "+byC("fr")+"、爱尔兰 "+byC("ie")+"、瑞士 "+byC("ch")+"，可按国家筛选，点学校卡片进详情页。",tot+" universities in total — Germany "+byC("de")+", Netherlands "+byC("nl")+", France "+byC("fr")+", Ireland "+byC("ie")+", Switzerland "+byC("ch")+" — filterable by country. Tap a school card to open its detail page.")+'</p>'; }
+  if(S.region==="jp") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：旧帝大 "+cnt(function(li){return li.grp==="imperial";})+" 所、其他国立 "+cnt(function(li){return li.grp==="national";})+" 所、公立大学 "+cnt(function(li){return li.grp==="public";})+" 所、私立名校 "+cnt(function(li){return li.grp==="private";})+" 所，可按地区（关东 / 关西 / 其他）筛选，点学校卡片进详情页。",n+" universities: "+cnt(function(li){return li.grp==="imperial";})+" former imperial universities, "+cnt(function(li){return li.grp==="national";})+" other national universities, "+cnt(function(li){return li.grp==="public";})+" public universities and "+cnt(function(li){return li.grp==="private";})+" private universities — filter by region (Kanto / Kansai / other), tap a card for details.")+'</p>';
+  if(S.region==="hksg") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：香港 "+byC("hk")+" 所、新加坡 "+byC("sg")+" 所，可按地区筛选，点学校卡片进详情页。",n+" universities: "+byC("hk")+" in Hong Kong and "+byC("sg")+" in Singapore — filter by place, tap a card for details.")+'</p>';
+  return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：八大名校 "+cnt(function(li){return li.tier==="go8";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="go8";})+" 所，可按州/领地筛选，点学校卡片进详情页。",n+" schools: "+cnt(function(li){return li.tier==="go8";})+" Group of Eight and "+cnt(function(li){return li.tier!=="go8";})+" others — filter by state/territory, tap a card for details.")+'</p>';
 }
 function renderListZone(){
   var zone=$("listzone"); if(!zone) return;
@@ -3538,7 +3544,7 @@ function estBandChip(bk){
 function estRowHtml(r,pin){
   var name=esc(en()?r.en:r.cn);
   var head='<div style="display:flex;gap:10px;align-items:center;">'
-    +'<button class="est-name" data-act="school" data-slug="'+r.slug+'" style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">'+name+'</button>';
+    +'<button class="est-name" data-act="school" data-region="us" data-level="ug" data-slug="'+r.slug+'" style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">'+name+'</button>';
   if(!r.band){
     return '<article class="prog-row calc-row">'+head+'</div>'
       +'<div style="margin-top:6px;font-size:14px;line-height:1.6;"><p style="margin:0;">'+esc(r.na)+'</p>'
@@ -4135,6 +4141,9 @@ function detailWrap(html){ return '<div class="relief-scope detail-scope">'+html
    .relief-scope.calc-scope 浅浮雕作用域（与选校/详情页同一钉浅口径）。 */
 function calcWrap(html){ return '<div class="relief-scope calc-scope">'+html+'</div>'; }
 var viewToken=0;
+/* 详情返回栈弹出后恢复来源页滚动位置（与转学主页同一口径）：渲染完成
+   时消费 S.restoreScroll；前进进入页面时该值为空、照旧停在页首。 */
+function applyRestoreScroll(app){ if(S.restoreScroll!=null){ app.scrollTop=S.restoreScroll; S.restoreScroll=null; } }
 function render(){
   renderNav();
   renderCompareBar();
@@ -4171,20 +4180,20 @@ function render(){
       return;
     }
     if(v.type==="gradhub"||v.type==="graddisc"){
-      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(gradHubHtml(v)); fillGradHub(v); });
+      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(gradHubHtml(v)); fillGradHub(v); applyRestoreScroll(app); });
     } else if(v.type==="program"){
-      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(programDetailHtml(v.region,v.code)); });
+      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(programDetailHtml(v.region,v.code)); applyRestoreScroll(app); });
     } else if(v.level==="grad"){
-      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(v.region==="jp"?jpGradSchoolHtml(v.slug):gradSchoolDetailHtml(v.region,v.slug)); fillAllPrograms(v.region,v.slug); });
+      loadData(gradFile(v.region)).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(v.region==="jp"?jpGradSchoolHtml(v.slug):gradSchoolDetailHtml(v.region,v.slug)); fillAllPrograms(v.region,v.slug); applyRestoreScroll(app); });
     } else if(v.region==="us"){
       /* 转学一节需要 transfer 数据与 us 数据同到（无转学数据的学校该节自动不出） */
-      Promise.all([loadData("us"),loadData("transfer")]).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(usDetailHtml(v.slug)); });
+      Promise.all([loadData("us"),loadData("transfer")]).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(usDetailHtml(v.slug)); applyRestoreScroll(app); });
     } else if(v.region==="eu"){
-      loadData("eu").then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(euDetailHtml(v.slug)); });
+      loadData("eu").then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(euDetailHtml(v.slug)); applyRestoreScroll(app); });
     } else if(v.region==="jp"){
-      loadData("jp").then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(jpDetailHtml(v.slug)); });
+      loadData("jp").then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(jpDetailHtml(v.slug)); applyRestoreScroll(app); });
     } else {
-      loadData(v.region).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(regionDetailHtml(v.region,v.slug)); });
+      loadData(v.region).then(function(){ if(tok!==viewToken)return; app.innerHTML=detailWrap(regionDetailHtml(v.region,v.slug)); applyRestoreScroll(app); });
     }
     return;
   }
@@ -4215,7 +4224,20 @@ function render(){
   else if(S.tab==="saved") app.innerHTML=savedHtml();
   else if(S.tab==="me") app.innerHTML=meHtml();
 }
+/* 进入详情前记录来源视图（筛查轮 S-1/S-2）：来源是研究生页组
+   （gradhub/graddisc）或另一详情页（school/program）时压栈，详情返回
+   逐层弹出恢复来源页与滚动位置；来源是页签页（view 为空）时清空残栈。
+   对比（compareReturn）与转学（transferReturn）的来源视图不在压栈
+   之列——它们由各自的返回标记处理，调用方在 openSchool 之后才置标记。 */
+function pushDetailReturn(){
+  if(S.view&&(S.view.type==="gradhub"||S.view.type==="graddisc"||S.view.type==="school"||S.view.type==="program")){
+    S.detailStack.push({view:S.view,scroll:appScrollTop()});
+  } else if(!S.view){
+    S.detailStack.length=0;
+  }
+}
 function openSchool(region,level,slug){
+  pushDetailReturn();
   S.calcFrom=null;
   S.compareReturn=false;
   S.transferReturn=false;
@@ -4224,6 +4246,7 @@ function openSchool(region,level,slug){
   cmScrollTop(); render();
 }
 function openProgram(region,code){
+  pushDetailReturn();
   S.calcFrom=null;
   S.compareReturn=false;
   S.transferReturn=false;
@@ -4235,7 +4258,7 @@ document.addEventListener("click",function(e){
   var el=e.target.closest?e.target.closest("[data-act]"):null;
   if(!el) return;
   var act=el.getAttribute("data-act");
-  if(act==="nav"){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; S.transferReturn=false; S.restoreScroll=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); cmScrollTop(); render(); }
+  if(act==="nav"){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; S.transferReturn=false; S.detailStack.length=0; S.restoreScroll=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); cmScrollTop(); render(); }
   else if(act==="lang"){ S.lang=el.getAttribute("data-lang"); saveUiLang(S.lang); render(); }
   else if(act==="region"){ if(S.thrPinRegion&&el.getAttribute("data-region")!==S.thrPinRegion) clearThrPin(); S.region=el.getAttribute("data-region"); S.est=null; noteLastVisit(); render(); }
   else if(act==="level"){ if(el.getAttribute("data-level")!=="ug") clearThrPin(); S.level=el.getAttribute("data-level"); S.est=null; noteLastVisit(); render(); }
@@ -4253,7 +4276,7 @@ document.addEventListener("click",function(e){
   else if(act==="cmpschool"){ openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); S.compareReturn=true; }
   else if(act==="school"){ openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
   else if(act==="program"){ openProgram(el.getAttribute("data-region"),el.getAttribute("data-code")); }
-  else if(act==="gotransfer"){ if(!S.view) S.fromTab=S.tab||"home"; S.restoreScroll=null; S.view={type:"transfer"}; cmScrollTop(); render(); }
+  else if(act==="gotransfer"){ if(!S.view) S.fromTab=S.tab||"home"; S.compareReturn=false; S.transferReturn=false; S.restoreScroll=null; S.view={type:"transfer"}; cmScrollTop(); render(); }
   else if(act==="tschool"){ S.transferScroll=appScrollTop(); openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); S.transferReturn=true; }
   else if(act==="ccschool"){ S.transferScroll=appScrollTop(); S.view={type:"ccschool",slug:el.getAttribute("data-slug")}; cmScrollTop(); render(); }
   else if(act==="ccback"){ S.view={type:"transfer"}; S.restoreScroll=S.transferScroll; render(); }
@@ -4267,12 +4290,23 @@ document.addEventListener("click",function(e){
          （2026-12-08 Lan 真机报障：此前走默认分支直接落回来源标签页）。 */
       S.transferReturn=false; S.view={type:"transfer"}; S.restoreScroll=S.transferScroll; render();
     }
+    else if(S.view&&(S.view.type==="school"||S.view.type==="program")&&S.detailStack.length){
+      /* 从研究生页组/学科页或另一详情页进的详情：逐层弹出返回栈，
+         恢复来源页（页组页的搜索词/筛选都在 S 状态里、原样还在）
+         与离开时的滚动位置（筛查轮 S-1/S-2）。 */
+      var pr=S.detailStack.pop(); S.view=pr.view; S.restoreScroll=pr.scroll; render();
+    }
     else if(!S.view&&S.tab==="calc"&&S.calcFrom){
       var cf=S.calcFrom; S.calcFrom=null;
       if(cf.view){ S.view=cf.view; } else { S.tab=cf.tab||"schools"; }
       cmScrollTop(); render();
     }
-    else { S.view=null; S.tab=S.fromTab||"schools"; cmScrollTop(); render(); }
+    else if(!S.view&&S.tab==="calc"){
+      /* 底部导航直达测算页（无来源详情）时按板块页口径回首页，不落
+         陈旧的 fromTab（筛查轮 S-4，与正式版 ToolBackBottom 回首页同构）。 */
+      S.tab="home"; cmScrollTop(); render();
+    }
+    else { S.view=null; S.detailStack.length=0; S.tab=S.fromTab||"schools"; cmScrollTop(); render(); }
   }
   else if(act==="expand"){
     var id=el.getAttribute("data-id"); S.expanded[id]=!S.expanded[id];
