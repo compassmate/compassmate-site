@@ -1,1 +1,73 @@
-{"app":"compassmate","snapshotVersion":"2026-11-30.1","generatedAt":"2026-12-09","source":"production mei-guo-ben-ke-liu-xue full export 2026-11-30 (store-sync package)","dataDir":"data/","files":["au.json","ca.json","eu.json","grad-all-au.json","grad-all-ca.json","grad-all-eu.json","grad-all-hksg.json","grad-all-jp.json","grad-all-uk.json","grad-all-us.json","grad-au.json","grad-ca.json","grad-eu.json","grad-hksg.json","grad-jp.json","grad-uk.json","grad-us-meta.json","grad-us.json","hksg.json","index.json","jp.json","uk.json","us.json","transfer.json"],"counts":{"usSchools":435,"usGradAllPrograms":18964,"usGradFeatured":190,"caSchools":27,"caGradAllPrograms":3882,"ukUndergradCourses":10737,"ukGradAllPrograms":9847,"auUndergradCourses":4311,"auGradAllPrograms":5596,"euUndergradCourses":2501,"euGradAllPrograms":4665,"jpUndergradCourses":1489,"jpGradAllPrograms":1777,"hksgSchools":17,"hksgUndergradCourses":688,"hksgGradAllPrograms":815,"hksgGradFeatured":34,"transferUniversities":39,"transferColleges":20,"deadlines":{"rows":2355}},"deadlines":{"file":"deadlines.json","rows":1865,"matchedSlugs":537,"ruleRows":16,"unmatchedRows":0},"photos":{"dir":"photos/","schools":575,"withPhoto":575,"missing":0,"credits":217,"totalBytes":101600815,"rule":"long edge <=1200px, JPEG target <=200KB, lazy-loaded on detail pages only"}}
+{
+ "app": "compassmate",
+ "snapshotVersion": "2026-11-30.1",
+ "generatedAt": "2026-12-09",
+ "source": "production mei-guo-ben-ke-liu-xue full export 2026-11-30 (store-sync package)",
+ "dataDir": "data/",
+ "files": [
+  "au.json",
+  "ca.json",
+  "eu.json",
+  "grad-all-au.json",
+  "grad-all-ca.json",
+  "grad-all-eu.json",
+  "grad-all-hksg.json",
+  "grad-all-jp.json",
+  "grad-all-uk.json",
+  "grad-all-us.json",
+  "grad-au.json",
+  "grad-ca.json",
+  "grad-eu.json",
+  "grad-hksg.json",
+  "grad-jp.json",
+  "grad-uk.json",
+  "grad-us-meta.json",
+  "grad-us.json",
+  "hksg.json",
+  "index.json",
+  "jp.json",
+  "uk.json",
+  "us.json",
+  "transfer.json"
+ ],
+ "counts": {
+  "usSchools": 435,
+  "usGradAllPrograms": 18964,
+  "usGradFeatured": 190,
+  "caSchools": 27,
+  "caGradAllPrograms": 3882,
+  "ukUndergradCourses": 10737,
+  "ukGradAllPrograms": 9847,
+  "auUndergradCourses": 4311,
+  "auGradAllPrograms": 5596,
+  "euUndergradCourses": 2501,
+  "euGradAllPrograms": 4665,
+  "jpUndergradCourses": 1489,
+  "jpGradAllPrograms": 1777,
+  "hksgSchools": 17,
+  "hksgUndergradCourses": 688,
+  "hksgGradAllPrograms": 815,
+  "hksgGradFeatured": 34,
+  "transferUniversities": 84,
+  "transferColleges": 36,
+  "deadlines": {
+   "rows": 2413
+  }
+ },
+ "deadlines": {
+  "file": "deadlines.json",
+  "rows": 1865,
+  "matchedSlugs": 537,
+  "ruleRows": 16,
+  "unmatchedRows": 0
+ },
+ "photos": {
+  "dir": "photos/",
+  "schools": 575,
+  "withPhoto": 575,
+  "missing": 0,
+  "credits": 217,
+  "totalBytes": 101600815,
+  "rule": "long edge <=1200px, JPEG target <=200KB, lazy-loaded on detail pages only"
+ }
+}

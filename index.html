@@ -1152,6 +1152,7 @@ var S={
   calcPin:null, pinRegion:null, calcFrom:null,
   compareFrom:null, compareReturn:false,
   transferReturn:false, transferScroll:0, restoreScroll:null, /* 转学主页来源标记＋离开主页时的滚动位置＋待恢复滚动（与 compareReturn 同构，2026-12-08 返回缺陷修复） */
+  transferState:"CA", /* 转学主页州切换（CA/NY，2026-12-09 纽约层）：从学校详情进板块时按该校 state 自动跟随 */
   detailStack:[], /* 详情返回栈：从页组页（研究生页组/学科页）或另一详情页进入详情时压入来源视图，返回逐层弹出恢复（2026-12-08 筛查轮 S-1/S-2） */
   thrPin:null, thrPinRegion:null,
   thrSys:{ca:"ib",uk:"alevel",au:"alevel"}, thrScore:{}, jpScore:null,
@@ -2812,20 +2813,25 @@ function ibReferenceHtml(g){
     +'<h3 class="font-brush" style="font-size:16px;font-weight:700;margin:0;">'+heading+'</h3>'+inner
     +'<p class="dim" style="font-size:12px;line-height:1.6;margin:8px 0 0;">'+disclaimer+'</p></div>';
 }
-/* ================= 转学板块（2026-12-08 加州试点） =================
- * 数据：snapshot/data/transfer.json（39 所加州大学转学层 + 20 所社区大学
- * + TAG 规则），由 hidden_files/transfer-ca-* 采集数据生成。
- * 2026-12-09：纽约 CUNY 六校转学层并入同一文件（条目带 state 字段：CA/NY）；
- * 六校详情页出现「转学」一节，但板块主页与入口计数仍为加州单州形态
- * （transferUniCount 只数 CA），纽约层与州切换在后续轮次统一做。大学行复用
+/* ================= 转学板块（2026-12-08 加州试点；2026-12-09 纽约层） =================
+ * 数据：snapshot/data/transfer.json（加州 39 所大学 + 20 所社区大学 + TAG
+ * 规则；纽约 45 所大学 + 16 所社区大学），由 hidden_files/transfer-ca-* /
+ * transfer-ny-* 采集数据生成。条目带 state 字段（CA/NY；加州 CC 无 state
+ * 字段、按非 NY 处理），主页顶部州切换（S.transferState）。大学行复用
  * 本科轻索引的校名/地点/照片；社区大学是独立轻名单，不进选校大名单、
- * 不进直录搜索（Lan 裁决）。转学截止另以 kind:'transfer' 进 deadlines
- * 表，提醒与申请季中心口径见 deadlines.js / cm-ui.js 的转学注释。 */
-/* 入口文案的大学数动态计数：transfer 数据已载入时取实数，未载入时先按
-   当前值 39 渲染、载入后由 init 的预载回调就地回填 .tcount 文本（不重渲染，
-   避免打断用户正在输入的搜索框）。 */
-function transferUniCount(){ var us=(DATA.transfer&&DATA.transfer.universities)||null; if(!us) return null; return us.filter(function(u){return u.state!=='NY';}).length; }
-function transferCountHtml(){ return '<span class="tcount">'+(transferUniCount()||39)+'</span>'; }
+ * 不进直录搜索（Lan 裁决）。纽约 CC 无 UC 式逐校去向矩阵，详情页为降级
+ * 形态（主要去向名单＋官方人数/占比，见 nyCcDetailHtml）。转学截止另以
+ * kind:'transfer' 进 deadlines 表，提醒与申请季中心口径见 deadlines.js /
+ * cm-ui.js 的转学注释。 */
+/* 入口文案的动态计数：transfer 数据已载入时取实数，未载入时先按当前值
+   渲染、载入后由 init 的预载回调就地回填 .tcount / .tcccount 文本（不重
+   渲染，避免打断用户正在输入的搜索框）。 */
+function transferUniCount(){ var us=(DATA.transfer&&DATA.transfer.universities)||null; if(!us) return null; return us.length; }
+function transferCcCount(){ var cs=(DATA.transfer&&DATA.transfer.ccs)||null; if(!cs) return null; return cs.length; }
+function transferCountHtml(){ return '<span class="tcount">'+(transferUniCount()||84)+'</span>'; }
+function transferCcCountHtml(){ return '<span class="tcccount">'+(transferCcCount()||36)+'</span>'; }
+function transferUnisByState(st){ return ((DATA.transfer&&DATA.transfer.universities)||[]).filter(function(u){return st==="NY"?u.state==="NY":u.state!=="NY";}); }
+function transferCcsByState(st){ return ((DATA.transfer&&DATA.transfer.ccs)||[]).filter(function(c){return st==="NY"?c.state==="NY":c.state!=="NY";}); }
 function transferUni(slug){
   var t=DATA.transfer; if(!t) return null;
   if(!t._u){ t._u={}; (t.universities||[]).forEach(function(u){ t._u[u.slug]=u; }); }
@@ -2846,15 +2852,15 @@ function transferNextText(u){
 /* 首页入口（不用 .rcard——首页国家卡断言 7 张；用研究生入口同式大卡） */
 function transferEntryHtml(){
   return '<div style="margin-top:24px;">'+grpLabelHtml("转学","Transfers")+
-  '<button class="grad-entry-card neu-card" data-act="gotransfer" aria-label="'+esc(L("打开转学板块（加州试点）","Open the Transfers board (California pilot)"))+'">'
-    +'<span style="display:flex;align-items:center;justify-content:space-between;gap:12px;"><span class="font-brush" style="font-size:20px;">'+L("转学 · 加州试点","Transfers · California pilot")+'</span>'
+  '<button class="grad-entry-card neu-card" data-act="gotransfer" aria-label="'+esc(L("打开转学板块","Open the Transfers board"))+'">'
+    +'<span style="display:flex;align-items:center;justify-content:space-between;gap:12px;"><span class="font-brush" style="font-size:20px;">'+L("转学 · 加州＋纽约","Transfers · California + New York")+'</span>'
     +'<span class="neu-key-deep font-brush" style="display:inline-flex;align-items:center;min-height:44px;border-radius:12px;padding:0 20px;font-size:16px;">'+L("点击进入","Tap to open")+'</span></span>'
-    +'<span class="small dim" style="display:block;margin-top:8px;line-height:1.55;">'+L("看加州大学的转学录取数据与社区大学转进 UC 的实际去向："+transferCountHtml()+" 所大学的转学录取率、录取 GPA 与分季截止，20 所社区大学的逐校去向表与 TAG 保录说明。直录数据仍在各校详情页。","Transfer admission data for California universities and where community-college students actually transfer into the UC system: admit rates, admitted GPAs and term deadlines for "+transferCountHtml()+" universities, plus per-campus destination tables and TAG notes for 20 community colleges. Direct-admission data stays on each school's page.")+'</span></button></div>';
+    +'<span class="small dim" style="display:block;margin-top:8px;line-height:1.55;">'+L("看大学的转学录取数据与社区大学的转学去向："+transferCountHtml()+" 所大学（加州 39＋纽约 45）的转学录取率、录取 GPA 与分季截止，"+transferCcCountHtml()+" 所社区大学（加州 20＋纽约 16）的去向、保录与对接通道。直录数据仍在各校详情页。","Transfer admission data and community-college transfer destinations: admit rates, admitted GPAs and term deadlines for "+transferCountHtml()+" universities (39 in California + 45 in New York), plus destinations, guarantees and articulation pathways for "+transferCcCountHtml()+" community colleges (20 in California + 16 in New York). Direct-admission data stays on each school's page.")+'</span></button></div>';
 }
 /* 美国选校页入口（本科页、介绍语下方一条） */
 function transferUsEntryHtml(){
-  return '<button class="lv-bar" data-act="gotransfer" style="margin:16px 0 4px;" aria-label="'+esc(L("打开转学板块（加州试点）","Open the Transfers board (California pilot)"))+'"><span><span class="lv-t">'+L("转学 · 加州试点","Transfers · California pilot")+'</span>'
-    +'<span class="lv-s">'+L("这批学校里有 "+transferCountHtml()+" 所加州大学收录了转学数据：转学录取率、录取 GPA、社区大学转进 UC 的去向，都在转学板块里。",transferCountHtml()+" California universities in this list have collected transfer data — transfer admit rates, admitted GPAs and community-college destinations into UC — all in the Transfers board.")+'</span></span>'
+  return '<button class="lv-bar" data-act="gotransfer" style="margin:16px 0 4px;" aria-label="'+esc(L("打开转学板块","Open the Transfers board"))+'"><span><span class="lv-t">'+L("转学 · 加州＋纽约","Transfers · California + New York")+'</span>'
+    +'<span class="lv-s">'+L("这批学校里有 "+transferCountHtml()+" 所大学收录了转学数据（加州 39＋纽约 45）：转学录取率、录取 GPA、社区大学去向，都在转学板块里。",transferCountHtml()+" universities in this list have collected transfer data (39 in California + 45 in New York) — transfer admit rates, admitted GPAs and community-college destinations — all in the Transfers board.")+'</span></span>'
     +'<span class="lv-arrow" aria-hidden="true">→</span></button>';
 }
 function transferHubHtml(){
@@ -2862,28 +2868,42 @@ function transferHubHtml(){
   var h='<div class="wrap">'+detailHeadHtml(L("返回","Back"),langToggleHtml());
   if(!t) return h+'<div class="notice" style="margin-top:16px;">'+L("转学数据没有载入，请稍后重试。","Transfer data failed to load — please try again later.")+'</div>'+backBarHtml(backBtnHtml())+'</div>';
   h+='<h1 class="dname">'+L("转学","Transfers")+'</h1>';
-  var caN=(t.universities||[]).filter(function(u){return u.state!=='NY';}).length;
-  h+='<p class="page-intro">'+L("加州试点："+caN+" 所加州大学的转学录取数据（录取率、录取 GPA、分季截止），加上 "+t.ccs.length+" 所社区大学转进 UC 的实际去向。这里只看转学——直录的录取率、学费与截止在各校详情页里。","California pilot: transfer admission data for "+caN+" California universities (admit rates, admitted GPAs, term deadlines), plus where students from "+t.ccs.length+" community colleges actually transfer into the UC system. Transfers only — direct-admission rates, tuition and deadlines stay on each school's page.")+'</p>';
+  var st=S.transferState==="NY"?"NY":"CA";
+  var caUs=transferUnisByState("CA"), nyUs=transferUnisByState("NY");
+  h+='<div class="chips" style="margin:2px 0 6px;" role="group" aria-label="'+esc(L("选择州","Choose a state"))+'">'
+    +chipBtn("tstate",'data-val="CA"',L("加州","California")+" · "+caUs.length,st==="CA")
+    +chipBtn("tstate",'data-val="NY"',L("纽约","New York")+" · "+nyUs.length,st==="NY")
+    +'</div>';
+  h+= st==="NY"?transferHubNyHtml(t,nyUs):transferHubCaHtml(t,caUs);
+  h+=backBarHtml(backBtnHtml())+'</div>';
+  return h;
+}
+function transferUniRowsHtml(rows){
+  var h="";
+  rows.forEach(function(u){
+    var li=lightBySlug("us","ug",u.slug); if(!li) return;
+    var sub=en()?li.cn:li.en;
+    h+='<article class="srow">'+rowHeadHtml(li,"us",u.systemLabel,sub+" · "+li.city+", "+li.st,"tschool")
+      +rowStatsHtml([[u.ratePct==null?L("未公布","Not published"):pctVal(u.ratePct),L("转学录取率","Transfer admit rate")],[esc(transferNextText(u)),L("最近转学截止","Nearest transfer deadline")]],2)+'</article>';
+  });
+  return h;
+}
+function transferHubCaHtml(t,caUs){
+  var caCcs=transferCcsByState("CA");
+  var h='<p class="page-intro">'+L("加州："+caUs.length+" 所大学的转学录取数据（录取率、录取 GPA、分季截止），加上 "+caCcs.length+" 所社区大学转进 UC 的实际去向。这里只看转学——直录的录取率、学费与截止在各校详情页里。","California: transfer admission data for "+caUs.length+" universities (admit rates, admitted GPAs, term deadlines), plus where students from "+caCcs.length+" community colleges actually transfer into the UC system. Transfers only — direct-admission rates, tuition and deadlines stay on each school's page.")+'</p>';
   h+='<h2 class="sec-title">'+L("大学转学","University transfers")+'</h2>';
   h+='<p class="small dim" style="line-height:1.65;">'+L("点学校进详情页，页内的「转学」一节有完整数字：申请 / 录取 / 入读数、录取 GPA、逐季截止与申请要求。行内只放短值：最近公布周期的转学录取率与最近的转学截止。","Tap a school to open its detail page — the Transfers section there has the full figures: applications / admits / enrollees, admitted GPA, per-term deadlines and requirements. Rows show short values only: the latest published transfer admit rate and the nearest transfer deadline.")+'</p>';
   var sysOrder=[["UC",L("加州大学（UC）","University of California (UC)")],["CSU",L("加州州立大学（CSU）","California State University (CSU)")],["private",L("私立大学","Private universities")],["art",L("艺术院校","Arts schools")]];
   sysOrder.forEach(function(g){
-    var rows=(t.universities||[]).filter(function(u){return u.system===g[0];});
+    var rows=caUs.filter(function(u){return u.system===g[0];});
     if(!rows.length) return;
     h+=grpLabelHtml(g[1],g[1]);
-    h+='<section class="neu-panel list-panel">';
-    rows.forEach(function(u){
-      var li=lightBySlug("us","ug",u.slug); if(!li) return;
-      var sub=en()?li.cn:li.en;
-      h+='<article class="srow">'+rowHeadHtml(li,"us",u.systemLabel,sub+" · "+li.city+", "+li.st,"tschool")
-        +rowStatsHtml([[u.ratePct==null?L("未公布","Not published"):pctVal(u.ratePct),L("转学录取率","Transfer admit rate")],[esc(transferNextText(u)),L("最近转学截止","Nearest transfer deadline")]],2)+'</article>';
-    });
-    h+='</section>';
+    h+='<section class="neu-panel list-panel">'+transferUniRowsHtml(rows)+'</section>';
   });
   h+='<h2 class="sec-title">'+L("社区大学","Community colleges")+'</h2>';
-  h+='<p class="small dim" style="line-height:1.65;">'+L("20 所中国学生常用的加州社区大学，单独成列，不混入上面的大学名单。行内是国际生年学费与 2024-25 学年转入 UC 的入读人数；点开看基本信息卡、逐校 UC 去向表（9 个校区）与 TAG 保录说明。带 ≥ 的是官方未公布个别校区入读数、只统计了已公布部分。","20 California community colleges popular with Chinese students, listed separately — never mixed into the university list above. Rows show international annual tuition and 2024-25 enrollees into UC campuses; tap for the basics card, the per-campus UC destination table (9 campuses) and TAG notes. A ≥ sign means some campuses' enrollee figures were not published, so only the published part is counted.")+'</p>';
+  h+='<p class="small dim" style="line-height:1.65;">'+L(caCcs.length+" 所中国学生常用的加州社区大学，单独成列，不混入上面的大学名单。行内是国际生年学费与 2024-25 学年转入 UC 的入读人数；点开看基本信息卡、逐校 UC 去向表（9 个校区）与 TAG 保录说明。带 ≥ 的是官方未公布个别校区入读数、只统计了已公布部分。",caCcs.length+" California community colleges popular with Chinese students, listed separately — never mixed into the university list above. Rows show international annual tuition and 2024-25 enrollees into UC campuses; tap for the basics card, the per-campus UC destination table (9 campuses) and TAG notes. A ≥ sign means some campuses' enrollee figures were not published, so only the published part is counted.")+'</p>';
   h+='<section class="neu-panel list-panel">';
-  (t.ccs||[]).forEach(function(c){
+  caCcs.forEach(function(c){
     var main=en()?c.nameEn:c.nameCn, sub=en()?c.nameCn:c.nameEn;
     var head='<button class="srow-head" data-act="ccschool" data-slug="'+esc(c.slug)+'" aria-label="'+esc(main)+'">'
       +'<span style="flex:1;min-width:0;"><span style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><span class="srow-name font-brush">'+esc(main)+'</span><span class="srow-cat">'+esc(c.termLabel)+'</span></span>'
@@ -2893,7 +2913,39 @@ function transferHubHtml(){
     h+='<article class="srow">'+head+rowStatsHtml([[tu,L("国际生学费/年","Intl tuition / year")],[enr,L("转入 UC 入读（2024-25）","Enrolled into UC (2024-25)")]],2)+'</article>';
   });
   h+='</section>';
-  h+=backBarHtml(backBtnHtml())+'</div>';
+  return h;
+}
+function transferHubNyHtml(t,nyUs){
+  var nyCcs=transferCcsByState("NY");
+  var h='<p class="page-intro">'+L("纽约："+nyUs.length+" 所大学的转学录取数据（录取率、录取 GPA、分季截止），加上 "+nyCcs.length+" 所社区大学的主要转出去向。纽约没有加州 UC 那种官方逐校去向矩阵，社区大学去向以各校官方公布的主要去向名单与人数为准。这里只看转学——直录的录取率、学费与截止在各校详情页里。","New York: transfer admission data for "+nyUs.length+" universities (admit rates, admitted GPAs, term deadlines), plus the main transfer destinations of "+nyCcs.length+" community colleges. New York has no official per-campus destination matrix like California's UC data, so community-college destinations follow each college's officially published destination lists and counts. Transfers only — direct-admission rates, tuition and deadlines stay on each school's page.")+'</p>';
+  h+='<h2 class="sec-title">'+L("大学转学","University transfers")+'</h2>';
+  h+='<p class="small dim" style="line-height:1.65;">'+L("点学校进详情页，页内的「转学」一节有完整数字：申请 / 录取 / 入读数、录取 GPA、逐季截止与申请要求。行内只放短值：最近公布周期的转学录取率与最近的转学截止；官方未公布转学数字的学校，行内如实标注。","Tap a school to open its detail page — the Transfers section there has the full figures: applications / admits / enrollees, admitted GPA, per-term deadlines and requirements. Rows show short values only: the latest published transfer admit rate and the nearest transfer deadline; schools that do not publish transfer figures are marked as such.")+'</p>';
+  var sysOrder=[["CUNY",L("纽约市立大学（CUNY）","City University of New York (CUNY)")],["SUNY",L("纽约州立大学（SUNY）","State University of New York (SUNY)")],["private",L("私立大学","Private universities")],["federal",L("联邦院校","Federal")]];
+  sysOrder.forEach(function(g){
+    var rows=nyUs.filter(function(u){return u.system===g[0];});
+    if(!rows.length) return;
+    h+=grpLabelHtml(g[1],g[1]);
+    h+='<section class="neu-panel list-panel">'+transferUniRowsHtml(rows)+'</section>';
+  });
+  h+='<h2 class="sec-title">'+L("社区大学","Community colleges")+'</h2>';
+  h+='<p class="small dim" style="line-height:1.65;">'+L(nyCcs.length+" 所纽约社区大学（CUNY 7 所＋SUNY 9 所），单独成列，不混入上面的大学名单。行内是国际生学费与官方公布的转出总人数（未公布的学校改列主要去向所数）；点开看基本信息卡、主要去向名单、校际保录与对接通道。",nyCcs.length+" New York community colleges (7 CUNY + 9 SUNY), listed separately — never mixed into the university list above. Rows show international tuition and the officially published transfer-out total (schools without one show the number of published destinations instead); tap for the basics card, destination list, guarantee and articulation pathways.")+'</p>';
+  h+='<section class="neu-panel list-panel">';
+  nyCcs.forEach(function(c){
+    var main=en()?c.nameEn:c.nameCn, sub=en()?c.nameCn:c.nameEn;
+    var head='<button class="srow-head" data-act="ccschool" data-slug="'+esc(c.slug)+'" aria-label="'+esc(main)+'">'
+      +'<span style="flex:1;min-width:0;"><span style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><span class="srow-name font-brush">'+esc(main)+'</span><span class="srow-cat">'+esc(c.termLabel)+'</span></span>'
+      +'<span class="srow-sub" style="display:block;">'+esc(sub)+' · '+esc(c.city)+', NY</span></span></button>';
+    var tuCell, destCell;
+    if(c.tuition.annual!=null) tuCell=["$"+Number(c.tuition.annual).toLocaleString("en-US"),L("国际生学费/年","Intl tuition / year")];
+    else if(c.tuition.perUnit!=null) tuCell=["$"+Number(c.tuition.perUnit).toLocaleString("en-US"),L("国际生学费/学分","Intl tuition / credit")];
+    else tuCell=[L("暂无","No data"),L("国际生学费","Intl tuition")];
+    var dd=c.destinations||{};
+    if(dd.total&&dd.total.value!=null) destCell=[fmtN(dd.total.value)+(en()?"":" 人"),L("转出总人数","Transfer-out total")+(dd.total.year?"（"+esc(dd.total.year)+"）":"")];
+    else if(dd.top&&dd.top.length) destCell=[dd.top.length+(en()?"":" 所"),L("主要去向（官方公布）","Top destinations (official)")];
+    else destCell=[L("未公布","Not published"),L("转出总人数","Transfer-out total")];
+    h+='<article class="srow">'+head+rowStatsHtml([tuCell,destCell],2)+'</article>';
+  });
+  h+='</section>';
   return h;
 }
 function tagBlockHtml(tag){
@@ -2911,7 +2963,9 @@ function tagBlockHtml(tag){
   return h+'</div>';
 }
 function ccDetailHtml(slug){
-  var t=DATA.transfer, c=transferCc(slug);
+  var cNy=transferCc(slug);
+  if(cNy&&cNy.state==="NY") return nyCcDetailHtml(cNy);
+  var t=DATA.transfer, c=cNy;
   var backBtn='<button class="btn-back" data-act="ccback" aria-label="'+L("返回转学板块","Back to the Transfers board")+'">← '+L("返回","Back")+'</button>';
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtn+'<span>'+langToggleHtml()+'</span></div>';
   if(!c) return h+'<div class="notice" style="margin-top:16px;">'+L("没有找到这所社区大学。","Community college not found.")+'</div>'+backBarHtml(backBtn)+'</div>';
@@ -2951,7 +3005,64 @@ function ccDetailHtml(slug){
   h+=backBarHtml(backBtn)+'</div>';
   return h;
 }
-/* 大学详情页「转学」一节（对收录转学数据的大学出现：加州 39 所＋纽约 CUNY 6 所） */
+/* 纽约社区大学详情页（降级形态，2026-12-09）：纽约无 UC 式逐校去向矩阵，
+   去向只呈现各校官方公布的主要去向名单＋个别人数/占比（口径与年份随数据
+   标注）；校际通道与系统保障单独成节；SUNY 校的录取保障限纽约州居民，
+   其 guaranteeNotes 已含显著标注原文；Guttman 不收 F-1/J-1 的资格事实以
+   intlNote 显著呈现（Lan 裁决，与医学项目资格警告同一处理）。 */
+function nyCcDetailHtml(c){
+  var backBtn='<button class="btn-back" data-act="ccback" aria-label="'+L("返回转学板块","Back to the Transfers board")+'">← '+L("返回","Back")+'</button>';
+  var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtn+'<span>'+langToggleHtml()+'</span></div>';
+  var name=en()?c.nameEn:c.nameCn, sub=en()?c.nameCn:c.nameEn;
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+' · '+esc(c.city)+', NY · '+esc(c.type||"")+'</p>';
+  if(c.intlNote) h+='<div style="border:2px solid var(--gold);border-radius:var(--radius);padding:12px 16px;margin-top:14px;font-size:14px;line-height:1.65;"><b>'+L("国际学生请注意：","International students:")+'</b>'+esc(c.intlNote)+'</div>';
+  /* 基本信息卡（无照片：按无照片学校处理，不出横幅区） */
+  h+='<h2 class="sec-title">'+L("基本信息","Basics")+'</h2><div class="statgrid">'
+    +statCell(L("类型","Type"),c.type||"—")
+    +statCell(L("地点","Location"),(c.city||"")+(c.county?" · "+c.county:""))
+    +statCell(L("学期制","Term system"),c.termLabel)
+    +statCell(L("国际生学费/年","Intl tuition / year"),c.tuition.annual!=null?"$"+Number(c.tuition.annual).toLocaleString("en-US"):L("未公布","Not published"))
+    +statCell(L("每学分学费","Tuition per credit"),c.tuition.perUnit!=null?"$"+Number(c.tuition.perUnit).toLocaleString("en-US"):L("未公布","Not published"))
+    +(c.tuition.totalEstimate!=null?statCell(L("年总费用估算（含生活费）","Est. total cost / year (incl. living)"),"$"+Number(c.tuition.totalEstimate).toLocaleString("en-US")):"")
+    +statCell(L("在校人数","Students enrolled"),(c.enrollment&&c.enrollment.value!=null)?fmtN(c.enrollment.value):L("未公布","Not published"))
+    +'</div>';
+  if(c.enrollment&&c.enrollment.value!=null&&c.enrollment.scope) h+='<p class="small dim" style="margin:6px 2px 0;line-height:1.65;">'+L("在校人数口径：","Enrollment basis: ")+esc(c.enrollment.scope)+'</p>';
+  if(c.tuition.basis) h+='<p class="small dim" style="margin:4px 2px 0;line-height:1.65;">'+L("学费口径（"+(c.tuition.year||"")+"）：","Tuition basis ("+(c.tuition.year||"")+"): ")+esc(c.tuition.basis)+'</p>';
+  /* 主要去向（名单形态） */
+  var dd=c.destinations||{};
+  h+='<h2 class="sec-title">'+L("主要转出去向","Main transfer destinations")+'</h2>';
+  if(dd.total&&dd.total.value!=null){
+    h+='<div class="card" style="padding:6px 16px;"><div class="rowline"><div class="rl">'+L("转出总人数","Transfer-out total")+(dd.total.year?'（'+esc(dd.total.year)+'）':"")+'</div><div class="rv"><b>'+fmtN(dd.total.value)+'</b>'+L(" 人","")+'</div></div>'
+      +(dd.total.caliber?'<p class="small dim" style="margin:8px 0;line-height:1.65;">'+esc(dd.total.caliber)+'</p>':"")+'</div>';
+  }
+  if(dd.top&&dd.top.length){
+    h+='<div style="overflow-x:auto;margin-top:10px;"><table class="data"><tr><th>'+L("去向学校","Destination")+'</th><th>'+L("人数","Students")+'</th><th>'+L("口径","Basis")+'</th></tr>';
+    dd.top.forEach(function(x){
+      h+='<tr><td>'+esc(x.school)+'</td><td class="tnum">'+(x.students==null?L("未公布","N/P"):fmtN(x.students))+'</td><td>'+esc(x.year||"")+'</td></tr>';
+    });
+    h+='</table></div>';
+  }
+  if(dd.sourceNote) h+='<p class="small dim" style="margin:8px 2px 0;line-height:1.65;">'+esc(dd.sourceNote)+'</p>';
+  if(!(dd.top&&dd.top.length)&&!(dd.total&&dd.total.value!=null)) h+='<p class="small" style="line-height:1.65;">'+L("该校官网未公布逐校转出去向名单。","This college does not publish a per-school destination list on its official site.")+'</p>';
+  /* 校际通道与保障 */
+  if((c.pathways&&c.pathways.length)||c.guaranteeNotes){
+    h+='<h2 class="sec-title">'+L("校际通道与保障","Pathways & guarantees")+'</h2><div class="card" style="padding:6px 16px 14px;">';
+    (c.pathways||[]).forEach(function(p){
+      h+='<h3 class="sub-title" style="margin-top:14px;">'+esc(p.name)+'</h3><div class="prose small">'+nl(p.description||"")+'</div>';
+    });
+    if(c.guaranteeNotes) h+='<h3 class="sub-title" style="margin-top:14px;">'+L("系统保障","System guarantee")+'</h3><div class="prose small">'+nl(c.guaranteeNotes)+'</div>';
+    h+='</div>';
+  }
+  /* 官方入口 */
+  h+='<h2 class="sec-title">'+L("官方入口","Official links")+'</h2><div class="prose">'
+    +(c.tool?'<p style="margin:0 0 6px;"><a href="'+esc(c.tool.url)+'" target="_blank" rel="noopener">'+esc(c.tool.name)+' ↗</a><span class="small dim"> '+L("——官方课程对接工具：查这所学校哪些课能转、对应目标校的什么要求。","— the official articulation tool: check which of this college's courses transfer and what they count for at destination schools.")+'</span></p>':"")
+    +(c.transferCenterUrl?'<p style="margin:0 0 6px;"><a href="'+esc(c.transferCenterUrl)+'" target="_blank" rel="noopener">'+L("学校转学中心","Transfer center")+' ↗</a></p>':"")
+    +(c.website?'<p style="margin:0;"><a href="'+esc(c.website)+'" target="_blank" rel="noopener">'+L("学校官网","Official website")+' ↗</a></p>':"")
+    +'</div>';
+  h+=backBarHtml(backBtn)+'</div>';
+  return h;
+}
+/* 大学详情页「转学」一节（对收录转学数据的大学出现：加州 39 所＋纽约 45 所） */
 function usTransferSectionHtml(slug){
   var u=transferUni(slug); if(!u) return "";
   var h='<h2 class="sec-title">'+L("转学","Transfer Admission")+'</h2><div class="card" style="padding:6px 16px 14px;">';
@@ -4240,7 +4351,8 @@ document.addEventListener("click",function(e){
   else if(act==="cmpschool"){ openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); S.compareReturn=true; }
   else if(act==="school"){ openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
   else if(act==="program"){ openProgram(el.getAttribute("data-region"),el.getAttribute("data-code")); }
-  else if(act==="gotransfer"){ if(!S.view) S.fromTab=S.tab||"home"; S.compareReturn=false; S.transferReturn=false; S.restoreScroll=null; S.view={type:"transfer"}; cmScrollTop(); render(); }
+  else if(act==="gotransfer"){ if(!S.view) S.fromTab=S.tab||"home"; S.compareReturn=false; S.transferReturn=false; S.restoreScroll=null; /* 从学校详情页进板块时，州切换跟随该校所在州（纽约校落纽约视图） */ if(S.view&&S.view.type==="school"&&S.view.slug){ var tu0=transferUni(S.view.slug); if(tu0&&tu0.state) S.transferState=tu0.state; } S.view={type:"transfer"}; cmScrollTop(); render(); }
+  else if(act==="tstate"){ S.transferState=el.getAttribute("data-val")==="NY"?"NY":"CA"; cmScrollTop(); render(); }
   else if(act==="tschool"){ S.transferScroll=appScrollTop(); openSchool(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); S.transferReturn=true; }
   else if(act==="ccschool"){ S.transferScroll=appScrollTop(); S.view={type:"ccschool",slug:el.getAttribute("data-slug")}; cmScrollTop(); render(); }
   else if(act==="ccback"){ S.view={type:"transfer"}; S.restoreScroll=S.transferScroll; render(); }
@@ -4444,6 +4556,8 @@ loadData("index").then(function(){ render(); }).catch(function(){
 loadData("transfer").then(function(){
   var n=transferUniCount(); if(n==null) return;
   document.querySelectorAll(".tcount").forEach(function(el){ el.textContent=String(n); });
+  var m=transferCcCount(); if(m==null) return;
+  document.querySelectorAll(".tcccount").forEach(function(el){ el.textContent=String(m); });
 }).catch(function(){});
 </script>
 <script src="js/cm-ui.js"></script>
