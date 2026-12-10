@@ -52,7 +52,9 @@
   "transferColleges": 36,
   "deadlines": {
    "rows": 2413
-  }
+  },
+  "gradProgramsTotal": 46896,
+  "gradProgramsUs": 20306
  },
  "deadlines": {
   "file": "deadlines.json",
