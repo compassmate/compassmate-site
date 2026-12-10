@@ -835,9 +835,10 @@
          校名行＋副行）；数值行居中（18px 粗在上、12px 次级标签在下）；
          三键行（收藏/对比/完整资料）由 .neu-key/.neu-key-deep 挂类。 */
       .list-panel { border-radius: 28px; padding: 4px 16px; margin-top: 16px; }
-      /* 美国本科名单分页（2026-12-10，Lan 真机报障后三轮试点定案）：435 行
-         长名单在网页壳里滚动重画跟不上（发虚/晃动），Lan 拍板改分页——每页
-         50 所、页码条翻页，页面里同时只有 50 行。前两版试点（content-visibility
+      /* 学校名单分页（2026-12-10 定案）：长名单在网页壳里滚动重画跟不上
+         （发虚/晃动），Lan 先在美国本科名单拍板改分页（每页 50 所、页码条
+         翻页，页面里同时只有 50 行），真机验收后同日推广到全部学校名单
+         （各地区本科＋研究生按学校找）统一标准。前两版试点（content-visibility
          跳画、滚动换小影）均经 Lan 真机否决撤除；小图（photos-th）保留。
          页码键沿用浮雕键＋当前页按下态＋金点（选择器选中态口径）。 */
       .lz-pager { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
@@ -2297,16 +2298,26 @@ function countLineHtml(n){
   if(S.region==="hksg") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：香港 "+byC("hk")+" 所、新加坡 "+byC("sg")+" 所，可按地区筛选，点学校卡片进详情页。",n+" universities: "+byC("hk")+" in Hong Kong and "+byC("sg")+" in Singapore — filter by place, tap a card for details.")+'</p>';
   return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：八大名校 "+cnt(function(li){return li.tier==="go8";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="go8";})+" 所，可按州/领地筛选，点学校卡片进详情页。",n+" schools: "+cnt(function(li){return li.tier==="go8";})+" Group of Eight and "+cnt(function(li){return li.tier!=="go8";})+" others — filter by state/territory, tap a card for details.")+'</p>';
 }
-/* 美国本科名单分页条（2026-12-10 定案）：上一页／页码／下一页，键走
-   data-act="lzpage" 委托（见文末点击委托）；当前页＝按下态浮雕键＋金点。 */
-function lzPagerHtml(page,pages){
+/* 学校名单分页（2026-12-10 定案，全名单统一）：每页 50 所。分页条键走
+   data-act="lzpage" 委托（见文末点击委托），data-pgkey 标明所属名单
+   （如 "us:ug" / "jp:grad"）；当前页＝按下态浮雕键＋金点。
+   pgState(key,sig,list)：按名单 key 记页码；sig（搜索词＋筛选＋排序的
+   组合）变化则回第 1 页，不变（收藏/对比切换、从详情返回）保持当前页。 */
+function lzPagerHtml(page,pages,pgkey){
   var h='<nav class="lz-pager" aria-label="'+L("分页","Pages")+'">';
-  h+='<button class="neu-key font-brush lz-pg" data-act="lzpage" data-page="'+(page-1)+'"'+(page<=1?" disabled":"")+'>'+L("上一页","Prev")+'</button>';
+  h+='<button class="neu-key font-brush lz-pg" data-act="lzpage" data-pgkey="'+pgkey+'" data-page="'+(page-1)+'"'+(page<=1?" disabled":"")+'>'+L("上一页","Prev")+'</button>';
   for(var i=1;i<=pages;i++){
-    h+='<button class="neu-key font-brush lz-pg'+(i===page?" neu-key-pressed":"")+'" data-act="lzpage" data-page="'+i+'"'+(i===page?' aria-current="page"':"")+'>'+i+(i===page?'<span class="sel-dot"></span>':"")+'</button>';
+    h+='<button class="neu-key font-brush lz-pg'+(i===page?" neu-key-pressed":"")+'" data-act="lzpage" data-pgkey="'+pgkey+'" data-page="'+i+'"'+(i===page?' aria-current="page"':"")+'>'+i+(i===page?'<span class="sel-dot"></span>':"")+'</button>';
   }
-  h+='<button class="neu-key font-brush lz-pg" data-act="lzpage" data-page="'+(page+1)+'"'+(page>=pages?" disabled":"")+'>'+L("下一页","Next")+'</button>';
+  h+='<button class="neu-key font-brush lz-pg" data-act="lzpage" data-pgkey="'+pgkey+'" data-page="'+(page+1)+'"'+(page>=pages?" disabled":"")+'>'+L("下一页","Next")+'</button>';
   return h+'</nav>';
+}
+function pgState(key,sig,list){
+  S.pgMap=S.pgMap||{}; S.pgSig=S.pgSig||{};
+  if(S.pgSig[key]!==sig){ S.pgSig[key]=sig; S.pgMap[key]=1; }
+  var pages=Math.max(1,Math.ceil(list.length/50));
+  var pg=Math.min(Math.max(1,S.pgMap[key]||1),pages); S.pgMap[key]=pg;
+  return { items:list.slice((pg-1)*50,pg*50), page:pg, pages:pages };
 }
 function renderListZone(){
   var zone=$("listzone"); if(!zone) return;
@@ -2343,19 +2354,16 @@ function renderListZone(){
   /* 名单（定稿纠正轮 A8/A12/A14）：一张 .neu-panel 内的行列；计数已
      移到页首引言（A15），名单上方不再有计数行。 */
   if(!list.length) h+='<p class="dim" style="padding:64px 0;text-align:center;margin:0;">'+L("没有符合条件的学校，换个关键词或筛选试试。","No schools match — try a different keyword or filter.")+'</p>';
-  else if(S.region==="us"){
-    /* 分页（2026-12-10 定案）：签名＝搜索词＋分类＋排序，签名变则回第 1 页；
-       签名不变（收藏/对比切换、从详情返回）保持当前页——返回恢复上下文。 */
-    var lzSig=q+"|"+(typeof cat!=="undefined"?cat:"")+"|"+(typeof srt!=="undefined"?srt:"");
-    if(S.__lzSig!==lzSig){ S.__lzSig=lzSig; S.lzPage=1; }
-    var lzPages=Math.max(1,Math.ceil(list.length/50));
-    var lzPg=Math.min(Math.max(1,S.lzPage||1),lzPages); S.lzPage=lzPg;
+  else {
+    /* 分页（2026-12-10 定案，全地区本科名单统一每页 50 所）：签名＝搜索词
+       ＋本地区筛选＋排序，签名变回第 1 页、不变保持当前页（返回恢复上下文）。 */
+    var ugSig=q+"|"+(S.filt[S.region+":ug"]||"")+"|"+(S.filt[S.region+":tier"]||"")+"|"+(S.filt["jp:grp"]||"")+"|"+(S.sort["us:ug"]||"");
+    var ugPg=pgState(S.region+":ug",ugSig,list);
     h+='<section class="neu-panel list-panel" id="lzpanel">';
-    list.slice((lzPg-1)*50,lzPg*50).forEach(function(li){h+=ugCardHtml(li);});
+    ugPg.items.forEach(function(li){h+=ugCardHtml(li);});
     h+='</section>';
-    if(lzPages>1) h+=lzPagerHtml(lzPg,lzPages);
+    if(ugPg.pages>1) h+=lzPagerHtml(ugPg.page,ugPg.pages,S.region+":ug");
   }
-  else { h+='<section class="neu-panel list-panel">'; list.forEach(function(li){h+=ugCardHtml(li);}); h+='</section>'; }
   /* 页末长说明（定稿各地区页逐值，纠正轮 A15） */
   h+='<p class="list-note">'+(
     S.region==="us"?L("说明：录取率、标化分数、学费为美国教育部最新发布数据（通常滞后一至两年），不是当年实时招生简章；申请前请到各校官网核对当年要求。平均净价为获得助学金后的平均实际支付，国际生获得助学金的情况与美国学生不同，仅作参考。","Note: Admission rates, test scores, and tuition are the latest figures published by the U.S. Department of Education (usually lagging one to two years), not this year's live admissions brochure; always confirm the current year's requirements on each school's official site before applying. The average net price is what students pay on average after aid; international students' aid differs from U.S. students', so treat it as a reference only.")
@@ -2582,7 +2590,16 @@ function renderGradList(){
   if(S.region==="us") list=list.slice().sort(function(a,b){return (b.tot||0)-(a.tot||0);});
   var h='';
   if(!list.length) h+='<section class="neu-panel list-panel" style="padding:32px 16px;text-align:center;"><p class="small dim" style="margin:0;">'+L("没有匹配的学校，或所查学校的研究生信息暂未收录。","No schools match — or the school's graduate information isn't available yet.")+'</p></section>';
-  else { h+='<section class="neu-panel list-panel">'; list.forEach(function(li){h+=gradSchoolCardHtml(li);}); h+='</section>'; }
+  else {
+    /* 分页（2026-12-10 定案，研究生按学校找名单与本科统一每页 50 所）：
+       签名＝搜索词＋欧洲国家／港新地区子筛选，规则同 pgState。 */
+    var gSig=q+"|"+(S.region==="eu"?S.euCountry:"")+"|"+(S.region==="hksg"?S.hksgArea:"");
+    var gPg=pgState(S.region+":grad",gSig,list);
+    h+='<section class="neu-panel list-panel" id="gzpanel">';
+    gPg.items.forEach(function(li){h+=gradSchoolCardHtml(li);});
+    h+='</section>';
+    if(gPg.pages>1) h+=lzPagerHtml(gPg.page,gPg.pages,S.region+":grad");
+  }
   zone.innerHTML=h;
 }
 /* short program-type badge, same rule as the main app's ukTypeShort */
@@ -4370,7 +4387,7 @@ document.addEventListener("click",function(e){
   else if(act==="goregion"){ S.region=el.getAttribute("data-region"); S.view=null; S.tab="schools"; noteLastVisit(); cmScrollTop(); render(); }
   else if(act==="lastvisit"){ var lv=lastVisit(); if(lv){ S.region=lv.region; S.level=lv.level; } S.view=null; S.tab="schools"; cmScrollTop(); render(); }
   else if(act==="fav"){ toggleFav(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
-  else if(act==="lzpage"){ var lzGo=parseInt(el.getAttribute("data-page"),10); if(lzGo>=1&&lzGo!==S.lzPage){ S.lzPage=lzGo; renderListZone(); var lzPanel=$("lzpanel"), lzApp=$("app"); if(lzPanel&&lzApp){ lzApp.scrollTop+=lzPanel.getBoundingClientRect().top-lzApp.getBoundingClientRect().top-8; } } }
+  else if(act==="lzpage"){ var lzGo=parseInt(el.getAttribute("data-page"),10), lzKey=el.getAttribute("data-pgkey")||"us:ug"; S.pgMap=S.pgMap||{}; if(lzGo>=1&&lzGo!==S.pgMap[lzKey]){ S.pgMap[lzKey]=lzGo; if(lzKey.split(":")[1]==="grad") renderGradList(); else renderListZone(); var lzPanel=$("lzpanel")||$("gzpanel"), lzApp=$("app"); if(lzPanel&&lzApp){ lzApp.scrollTop+=lzPanel.getBoundingClientRect().top-lzApp.getBoundingClientRect().top-8; } } }
   else if(act==="compare"){
     var cmpRes=(window.CM&&CM.toggleCompare)?CM.toggleCompare(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")):null;
     if(cmpRes&&cmpRes.reason==="region") showCompareNotice();
