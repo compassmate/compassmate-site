@@ -26939,5 +26939,27 @@
   "monthOnly": false,
   "entryTerm": "2027 春季入学",
   "sourceNote": "转学截止（与直录截止分开标注）"
+ },
+ {
+  "schoolSlug": "jp-saga",
+  "level": "undergrad",
+  "programScope": "私費外国人留学生入試（全学部共通）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2026-11-18",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "出愿期 2026-11-11–11-18 17:00 必着（2027 年度官方要项）"
+ },
+ {
+  "schoolSlug": "jp-oita",
+  "level": "undergrad",
+  "programScope": "私費外国人留学生選抜（経済学部・理工学部）",
+  "labelCn": "出愿截止",
+  "labelEn": "Application deadline",
+  "date": "2027-01-08",
+  "monthOnly": false,
+  "entryTerm": "2027年4月入学",
+  "sourceNote": "出愿期 2027-01-04–01-08 17:00 必着（2027 年度官方要项）"
  }
 ]
