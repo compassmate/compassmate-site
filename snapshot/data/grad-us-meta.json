@@ -1838,5 +1838,35 @@
   "total": 166,
   "inc": 0,
   "note": "2026-2027 Graduate/Professional Catalog 全量（与 Academic Programs 索引及 A-Z 索引双路核对）；JD、MD、DDS、PharmD 同在该目录内，已收。目录逐条 164 条，其中 2 条各含 2 个学位，按学位分列为 166 条。"
+ },
+ "rowan": {
+  "total": 85,
+  "inc": 1,
+  "note": "2026-2027 Academic Catalog 项目索引全量 85 条；MD、DO 专业学位未列入主目录项目索引（在医学院自身手册），未收。"
+ },
+ "indiana-university-indianapolis": {
+  "total": 137,
+  "inc": 0,
+  "note": "研究生院官方项目索引（2026）全量；索引共 138 行，其中护理 DNP 一行链接实际指向护理 PhD 页、疑为来源录入错误，按重复不计，实收 137 条。JD、MD、DDS 同在该索引，已收。"
+ },
+ "long-island": {
+  "total": 56,
+  "inc": 1,
+  "note": "两校区官方项目索引全量 56 条（跨校区同项目只计一次）；PharmD、DVM 在独立目录，未并入。"
+ },
+ "widener": {
+  "total": 57,
+  "inc": 1,
+  "note": "2026-2027 Graduate Catalog 全量 57 条（按目录 Areas of Study 清点，含目录单列的 MSW 各就读方式条目）；两所法学院（JD 等）在独立目录，未并入。"
+ },
+ "pace": {
+  "total": 61,
+  "inc": 1,
+  "note": "2026-2027 Graduate Catalog 全量清点 85 条，其中 24 条已标注自 2026 年秋季起停办、不再招生，未收，实收在招 61 条；JD 在法学院独立编目，未并入。"
+ },
+ "university-of-the-pacific": {
+  "total": 49,
+  "inc": 1,
+  "note": "2026-2027 Academic Catalog 斯托克顿校区全量 49 条（含 PharmD）；萨克拉门托 McGeorge 法学院（JD 等 6 项）与旧金山 Dugoni 牙科学院（DDS 等 5 项）为独立校区目录，未并入。"
  }
 }
