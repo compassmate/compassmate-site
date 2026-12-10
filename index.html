@@ -835,6 +835,10 @@
          校名行＋副行）；数值行居中（18px 粗在上、12px 次级标签在下）；
          三键行（收藏/对比/完整资料）由 .neu-key/.neu-key-deep 挂类。 */
       .list-panel { border-radius: 28px; padding: 4px 16px; margin-top: 16px; }
+      /* 滚动性能试点（2026-12-10，Lan 真机报障后立项，先只挂美国本科名单）：
+         屏外行跳过绘制（content-visibility），滚动时不再逐行重画浮雕阴影；
+         不支持的旧系统自动忽略、外观零变化。行高估值只影响首画滚动条。 */
+      .list-panel-pilot .srow { content-visibility: auto; contain-intrinsic-size: auto 184px; }
       .srow { border-top: 1px solid var(--border); padding: 16px 0; }
       .srow:first-child { border-top: none; }
       .srow-head { display: flex; align-items: flex-start; gap: 12px; width: 100%; text-align: left;
@@ -2021,7 +2025,7 @@ function renderCompareBar(){
 function rowHeadHtml(li,region,catLabel,subText,act){
   var main=en()?li.en:li.cn;
   return '<button class="srow-head" data-act="'+(act||"school")+'" data-region="'+region+'" data-level="ug" data-slug="'+esc(li.s)+'" aria-label="'+esc(main)+'">'
-    +(li.photoUrl?'<img class="srow-thumb" src="'+esc(li.photoUrl)+'" alt="" loading="lazy">':'')
+    +(li.photoUrl?'<img class="srow-thumb" src="'+esc(li.photoUrl)+'" alt="" loading="lazy"'+(li.__th?' decoding="async"':'')+'>':'')
     +'<span style="flex:1;min-width:0;"><span style="display:flex;align-items:baseline;justify-content:space-between;gap:8px;"><span class="srow-name font-brush">'+esc(main)+'</span>'+(catLabel?'<span class="srow-cat">'+esc(catLabel)+'</span>':'')+'</span>'
     +'<span class="srow-sub" style="display:block;">'+esc(subText)+'</span></span></button>';
 }
@@ -2039,7 +2043,11 @@ function rowMoney(n){ return n==null?L("暂无","No data available"):"$"+Number(
 function ugCardHtml(u){
   var li=u, region=S.region, sub=en()?li.cn:li.en, teachRaw=pick(li.teachCn,li.teachEn);
   if(region==="us"){
-    return '<article class="srow">'+rowHeadHtml(li,"us",L(li.cat,US_CAT_EN[li.cat]||li.cat),sub+" · "+li.city+", "+li.st+" · "+(li.own===1?L("公立","Public"):L("私立","Private")))
+    /* 滚动性能试点（2026-12-10）：美国本科名单行改用小图（photos-th，
+       168px 宽），解码负担约为大图的 1/35；详情页仍用原图，不受影响。 */
+    var liT=li;
+    if(li.photoUrl){ liT=Object.assign({},li); liT.photoUrl=li.photoUrl.replace("snapshot/photos/","snapshot/photos-th/"); liT.__th=1; }
+    return '<article class="srow">'+rowHeadHtml(liT,"us",L(li.cat,US_CAT_EN[li.cat]||li.cat),sub+" · "+li.city+", "+li.st+" · "+(li.own===1?L("公立","Public"):L("私立","Private")))
       +rowStatsHtml([[rowPct(li.ar),L("录取率","Admission rate")],[rowMoney(li.tout),L("学费/年（州外）","Tuition/yr (out-of-state)")],[(li.sLo&&li.sHi)?li.sLo+"–"+li.sHi:L("暂无","No data"),L("SAT 中间50%","SAT middle 50%")]],3)
       +rowKeysHtml("us",li.s)+'</article>';
   }
@@ -2285,8 +2293,20 @@ function countLineHtml(n){
   if(S.region==="hksg") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：香港 "+byC("hk")+" 所、新加坡 "+byC("sg")+" 所，可按地区筛选，点学校卡片进详情页。",n+" universities: "+byC("hk")+" in Hong Kong and "+byC("sg")+" in Singapore — filter by place, tap a card for details.")+'</p>';
   return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：八大名校 "+cnt(function(li){return li.tier==="go8";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="go8";})+" 所，可按州/领地筛选，点学校卡片进详情页。",n+" schools: "+cnt(function(li){return li.tier==="go8";})+" Group of Eight and "+cnt(function(li){return li.tier!=="go8";})+" others — filter by state/territory, tap a card for details.")+'</p>';
 }
+/* 滚动性能试点（2026-12-10）：美国本科名单分批渲染——先画 60 行让页面
+   立刻可滑，其余每 50ms 补 100 行直至补完（约半秒内全量到位，滚动位置
+   恢复不受影响）。LZSEQ 每次重渲染自增，作废上一轮未完的补行链。 */
+var LZSEQ=0;
+function lzAppendRest(panel,list,idx,seq){
+  if(seq!==LZSEQ||!panel||!panel.isConnected) return;
+  var next=Math.min(idx+100,list.length), h="";
+  for(var i=idx;i<next;i++) h+=ugCardHtml(list[i]);
+  panel.insertAdjacentHTML("beforeend",h);
+  if(next<list.length) setTimeout(function(){ lzAppendRest(panel,list,next,seq); },50);
+}
 function renderListZone(){
   var zone=$("listzone"); if(!zone) return;
+  var lzSeq=++LZSEQ;
   var qk=S.region+":ug", q=(S.q[qk]||"").trim();
   var list=lightList(S.region,"ug").filter(function(li){return nameMatches(li.cn,li.en,q,li.al);});
   if(S.region==="us"){
@@ -2320,6 +2340,7 @@ function renderListZone(){
   /* 名单（定稿纠正轮 A8/A12/A14）：一张 .neu-panel 内的行列；计数已
      移到页首引言（A15），名单上方不再有计数行。 */
   if(!list.length) h+='<p class="dim" style="padding:64px 0;text-align:center;margin:0;">'+L("没有符合条件的学校，换个关键词或筛选试试。","No schools match — try a different keyword or filter.")+'</p>';
+  else if(S.region==="us"&&list.length>60){ h+='<section class="neu-panel list-panel list-panel-pilot" id="lzpanel">'; list.slice(0,60).forEach(function(li){h+=ugCardHtml(li);}); h+='</section>'; }
   else { h+='<section class="neu-panel list-panel">'; list.forEach(function(li){h+=ugCardHtml(li);}); h+='</section>'; }
   /* 页末长说明（定稿各地区页逐值，纠正轮 A15） */
   h+='<p class="list-note">'+(
@@ -2334,6 +2355,7 @@ function renderListZone(){
      恢复——此前本科名单页没有任何页底返回钮，Lan 真机指出缺失）。 */
   h+=backBarHtml('<button class="btn-back" data-act="nav" data-tab="home" aria-label="'+L("返回首页","Back to home")+'">← '+L("返回","Back")+'</button>');
   zone.innerHTML=h;
+  if(S.region==="us"&&list.length>60){ var lzp=$("lzpanel"); if(lzp) setTimeout(function(){ lzAppendRest(lzp,list,60,lzSeq); },50); }
 }
 </script>
 <script>
