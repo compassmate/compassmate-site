@@ -1898,5 +1898,35 @@
   "total": 26,
   "inc": 0,
   "note": "2026-2027 Catalog 全量 26 条，含同目录内的 JD。"
+ },
+ "valparaiso": {
+  "total": 17,
+  "inc": 0,
+  "note": "2026-2027 Graduate Catalog 项目索引全量 17 条；法学院已关闭、JD 不再开设，目录内双学位残留条目未计。"
+ },
+ "lipscomb": {
+  "total": 67,
+  "inc": 0,
+  "note": "2026-2027 Graduate Catalog 全量 67 条（含同目录内的 PharmD）；目录「The University」页另提到的 MFA、无障碍倡导 MS、运动与人体表现 MS、心理学 MS 在项目要求中无对应条目，未收。"
+ },
+ "chatham": {
+  "total": 24,
+  "inc": 0,
+  "note": "2026-2027 目录项目索引 23 条，另据同版目录 PDF 补创意写作 MA 1 条（PDF 明列 MA 30 学分与 MFA 36 学分两学位，索引仅列 MFA），共 24 条。"
+ },
+ "lesley": {
+  "total": 34,
+  "inc": 0,
+  "note": "2026-2027 Academic Catalog 研究生项目页全量 34 条。"
+ },
+ "bethel-minnesota": {
+  "total": 22,
+  "inc": 0,
+  "note": "2026-2027 统一目录总索引全量 22 条，含同目录内的神学院学位（DMin、MDiv 等）；现行版无独立神学院目录。"
+ },
+ "st-catherine": {
+  "total": 32,
+  "inc": 0,
+  "note": "2026-2027 Graduate Catalog 全量清点 33 条，其中组织领导力 MA 已暂停招生、未收，实收 32 条。"
  }
 }
