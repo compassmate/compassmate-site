@@ -1788,5 +1788,25 @@
   "total": 69,
   "note": "来源：UNCW 官方 2025-2026 研究生目录（Acalog，catoid=79）Graduate Programs 总表逐条核录。口径：按目录条目计，专项/方向独立成条；剔除证书（31）、add-on licensure（1）、本硕连读（19）与双学位（5）。学校官方项目口径为博士 6 个、硕士 37 个（按项目而非条目计）。",
   "inc": 0
+ },
+ "memphis": {
+  "total": 209,
+  "note": "来源：官网 2025-2026 研究生目录 Programs by College & School 页全文逐条核录 209 条。法学院（Cecil C. Humphreys）JD 不在此来源内，按不拼接原则未计。",
+  "inc": 1
+ },
+ "north-texas": {
+  "total": 196,
+  "note": "来源：官网 2025-26 研究生目录（catalog.unt.edu，catoid=36）。按学院页 183 条＋商品酒店旅游学院 6 条、视觉艺术与设计学院 7 条补核，合计 196 条，与目录 A–Z 索引学位条目总数（硕士 137＋博士 59）吻合。",
+  "inc": 0
+ },
+ "unlv": {
+  "total": 116,
+  "note": "来源：官网 2026-2027 研究生目录（catalog.unlv.edu，catoid=52）Graduate Programs 索引页逐条核录。索引 122 条中剔除标注 ON HOLD 的 6 条，实入 116 条；JD/LLM 在同目录法学院实体页、DMD 在牙医学院自有站，未计入。",
+  "inc": 1
+ },
+ "ball-state": {
+  "total": 78,
+  "note": "来源：官网 2026-2027 研究生目录（SmartCatalog）站点地图逐条核录 78 条，项目级口径（专业方向在项目页内、目录未拆条）。招生页名单经核不封闭（缺 CS、Data Science 等），未采用。",
+  "inc": 0
  }
 }

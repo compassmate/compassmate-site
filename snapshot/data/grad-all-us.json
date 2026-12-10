@@ -149572,5 +149572,3780 @@
    }
   ],
   "total": 69
+ },
+ "memphis": {
+  "groups": [
+   {
+    "g": "",
+    "gCn": "",
+    "gEn": "",
+    "items": [
+     [
+      "Applied Anthropology",
+      "应用人类学",
+      "MA",
+      ""
+     ],
+     [
+      "Applied Physics",
+      "应用物理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Biological Sciences",
+      "生物科学",
+      "MS",
+      ""
+     ],
+     [
+      "Biological Sciences",
+      "生物科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Chemistry - Biochemistry Concentration",
+      "化学（生物化学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Chemistry - Biochemistry Concentration",
+      "化学（生物化学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Chemistry",
+      "化学",
+      "MS",
+      ""
+     ],
+     [
+      "Chemistry",
+      "化学",
+      "PhD",
+      ""
+     ],
+     [
+      "City and Regional Planning",
+      "城市与区域规划",
+      "MCRP",
+      ""
+     ],
+     [
+      "Computer Science",
+      "计算机科学",
+      "MS",
+      ""
+     ],
+     [
+      "Computer Science",
+      "计算机科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Creative Writing",
+      "创意写作",
+      "MFA",
+      ""
+     ],
+     [
+      "Criminal Justice",
+      "刑事司法",
+      "MA",
+      ""
+     ],
+     [
+      "Data Science",
+      "数据科学",
+      "MS",
+      ""
+     ],
+     [
+      "Doctor of Social Work",
+      "社会工作博士",
+      "DSW",
+      ""
+     ],
+     [
+      "Earth Sciences - Archaeology Concentration",
+      "地球科学（考古学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Earth Sciences - Geography Concentration",
+      "地球科学（地理学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Earth Sciences - Geology Concentration",
+      "地球科学（地质学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Earth Sciences - Geophysics Concentration",
+      "地球科学（地球物理学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Earth Sciences - Geophysics Concentration",
+      "地球科学（地球物理学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Earth Sciences - Interdisciplinary Studies Concentration",
+      "地球科学（跨学科研究方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Earth Sciences",
+      "地球科学",
+      "MA",
+      ""
+     ],
+     [
+      "Earth Sciences",
+      "地球科学",
+      "PhD",
+      ""
+     ],
+     [
+      "English",
+      "英语",
+      "MA",
+      ""
+     ],
+     [
+      "English: Writing and Language Studies",
+      "英语：写作与语言研究",
+      "PhD",
+      ""
+     ],
+     [
+      "General Psychology",
+      "普通心理学",
+      "MS",
+      ""
+     ],
+     [
+      "History - Ancient Egyptian History Concentration",
+      "历史学（古埃及史方向）",
+      "MA",
+      ""
+     ],
+     [
+      "History - Ancient Egyptian History Concentration",
+      "历史学（古埃及史方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "History",
+      "历史学",
+      "MA",
+      ""
+     ],
+     [
+      "History",
+      "历史学",
+      "PhD",
+      ""
+     ],
+     [
+      "Mathematical Sciences - Applied Mathematics Concentration",
+      "数学科学（应用数学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Mathematical Sciences - Applied Statistics Concentration",
+      "数学科学（应用统计方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Mathematical Sciences - Mathematics Concentration",
+      "数学科学（数学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Mathematical Sciences - Mathematics Concentration",
+      "数学科学（数学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Mathematical Sciences - Statistics Concentration",
+      "数学科学（统计学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Mathematical Sciences - Teaching of Mathematics Concentration",
+      "数学科学（数学教学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Nonprofit Management",
+      "非营利管理",
+      "MNM",
+      ""
+     ],
+     [
+      "Philosophy",
+      "哲学",
+      "MA",
+      ""
+     ],
+     [
+      "Philosophy",
+      "哲学",
+      "PhD",
+      ""
+     ],
+     [
+      "Physics - Computational Physics Concentration, Thesis",
+      "物理学（计算物理方向，论文型）",
+      "MS",
+      ""
+     ],
+     [
+      "Physics - Computational Physics, Non-thesis",
+      "物理学（计算物理，非论文型）",
+      "MS",
+      ""
+     ],
+     [
+      "Physics - General Physics Concentration, Non-Thesis",
+      "物理学（普通物理方向，非论文型）",
+      "MS",
+      ""
+     ],
+     [
+      "Physics - General Physics Concentration, Thesis",
+      "物理学（普通物理方向，论文型）",
+      "MS",
+      ""
+     ],
+     [
+      "Physics - Materials Science Concentration, Non-Thesis",
+      "物理学（材料科学方向，非论文型）",
+      "MS",
+      ""
+     ],
+     [
+      "Physics - Materials Science Concentration, Thesis",
+      "物理学（材料科学方向，论文型）",
+      "MS",
+      ""
+     ],
+     [
+      "Political Science",
+      "政治学",
+      "MA",
+      ""
+     ],
+     [
+      "Psychology - Clinical Psychology",
+      "心理学（临床心理学）",
+      "PhD",
+      ""
+     ],
+     [
+      "Psychology - Experimental Psychology",
+      "心理学（实验心理学）",
+      "PhD",
+      ""
+     ],
+     [
+      "Psychology - School Psychology",
+      "心理学（学校心理学）",
+      "PhD",
+      ""
+     ],
+     [
+      "Public Administration",
+      "公共管理",
+      "MPA",
+      ""
+     ],
+     [
+      "Romance Languages",
+      "罗曼语言",
+      "MA",
+      ""
+     ],
+     [
+      "School Psychology",
+      "学校心理学",
+      "MA",
+      ""
+     ],
+     [
+      "School Psychology",
+      "学校心理学",
+      "MA/EdS",
+      ""
+     ],
+     [
+      "Social Work - Advanced Social Work Practice Across Systems Concentration",
+      "社会工作（跨系统高级社会工作实践方向）",
+      "MSW",
+      ""
+     ],
+     [
+      "Social Work - Advanced Standing",
+      "社会工作（高级入学资格）",
+      "MSW",
+      ""
+     ],
+     [
+      "Sociology",
+      "社会学",
+      "MA",
+      ""
+     ],
+     [
+      "Urban Affairs",
+      "城市事务",
+      "PhD",
+      ""
+     ],
+     [
+      "Accounting Analytics - Business Analysis & Reporting Concentration",
+      "会计分析（商业分析与报告方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Accounting Analytics - Information Systems & Controls Concentration",
+      "会计分析（信息系统与控制方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Accounting Analytics - Tax Compliance & Planning Concentration",
+      "会计分析（税务合规与规划方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Business Administration",
+      "工商管理",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Accounting Concentration",
+      "工商管理（会计方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Business Administration - Business Economics Concentration",
+      "工商管理（商业经济学方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Business Information Assurance Concentration",
+      "工商管理（商业信息保障方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Business Project Management Concentration",
+      "工商管理（商业项目管理方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Data Analytics for Management Concentration",
+      "工商管理（管理数据分析方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Data Analytics for Technology Concentration",
+      "工商管理（技术数据分析方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Economics Concentration",
+      "工商管理（经济学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Business Administration - Engineering Management Concentration",
+      "工商管理（工程管理方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Executive Leadership Concentration",
+      "工商管理（高管领导力方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Finance Concentration",
+      "工商管理（金融方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Business Administration - Finance Concentration",
+      "工商管理（金融方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Finance Concentration",
+      "工商管理（金融方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Business Administration - Healthcare Management Concentration",
+      "工商管理（医疗管理方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Management Concentration",
+      "工商管理（管理方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Business Administration - Management Information Systems",
+      "工商管理（管理信息系统）",
+      "PhD",
+      ""
+     ],
+     [
+      "Business Administration - Marketing Concentration",
+      "工商管理（市场营销方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Business Administration - Supply Chain Management Concentration",
+      "工商管理（供应链管理方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration - Taxation Concentration",
+      "工商管理（税务方向）",
+      "MBA",
+      ""
+     ],
+     [
+      "Economics",
+      "经济学",
+      "MA",
+      ""
+     ],
+     [
+      "Information Systems",
+      "信息系统",
+      "MS",
+      ""
+     ],
+     [
+      "Architecture",
+      "建筑学",
+      "MArch",
+      ""
+     ],
+     [
+      "Art - Ceramics Concentration",
+      "艺术（陶瓷方向）",
+      "MFA",
+      ""
+     ],
+     [
+      "Art - Graphic Design Concentration",
+      "艺术（平面设计方向）",
+      "MFA",
+      ""
+     ],
+     [
+      "Art - Painting Concentration",
+      "艺术（绘画方向）",
+      "MFA",
+      ""
+     ],
+     [
+      "Art - Printmaking/Photography Concentration",
+      "艺术（版画/摄影方向）",
+      "MFA",
+      ""
+     ],
+     [
+      "Art - Sculpture Concentration",
+      "艺术（雕塑方向）",
+      "MFA",
+      ""
+     ],
+     [
+      "Art History - African American - African Diaspora Art Histories",
+      "艺术史（非裔美国与非洲流散艺术史）",
+      "MA",
+      ""
+     ],
+     [
+      "Art History - African American and African Diaspora Art Histories Concentration with Museum Studies Certificate",
+      "艺术史（非裔美国与非洲流散艺术史方向，含博物馆研究证书）",
+      "MA",
+      ""
+     ],
+     [
+      "Art History - Egyptian Art and Archaeology",
+      "艺术史（埃及艺术与考古）",
+      "MA",
+      ""
+     ],
+     [
+      "Art History - General Art History",
+      "艺术史（通史）",
+      "MA",
+      ""
+     ],
+     [
+      "Art History - Museum Practices",
+      "艺术史（博物馆实践）",
+      "MA",
+      ""
+     ],
+     [
+      "Communication - Communication Studies Concentration",
+      "传播学（传播研究方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Communication - Journalism & Strategic Media Concentration",
+      "传播学（新闻与战略媒体方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Communication",
+      "传播学",
+      "MA",
+      ""
+     ],
+     [
+      "Communication",
+      "传播学",
+      "PhD",
+      ""
+     ],
+     [
+      "Journalism and Strategic Media",
+      "新闻与战略媒体",
+      "MA",
+      ""
+     ],
+     [
+      "Journalism and Strategic Media - Mass Media Research Concentration",
+      "新闻与战略媒体（大众媒体研究方向）",
+      "MA",
+      ""
+     ],
+     [
+      "Journalism and Strategic Media - Open-Source Investigative Reporting Concentration",
+      "新闻与战略媒体（开源调查报道方向）",
+      "MA",
+      ""
+     ],
+     [
+      "Music - Composition Concentration",
+      "音乐（作曲方向）",
+      "DMA",
+      ""
+     ],
+     [
+      "Music - Composition Concentration",
+      "音乐（作曲方向）",
+      "MMu",
+      ""
+     ],
+     [
+      "Music - Conducting Concentration",
+      "音乐（指挥方向）",
+      "DMA",
+      ""
+     ],
+     [
+      "Music - Conducting Concentration",
+      "音乐（指挥方向）",
+      "MMu",
+      ""
+     ],
+     [
+      "Music - Jazz and Studio Music Concentration",
+      "音乐（爵士与录音室音乐方向）",
+      "MMu",
+      ""
+     ],
+     [
+      "Music - Music Education Concentration",
+      "音乐（音乐教育方向）",
+      "MMu",
+      ""
+     ],
+     [
+      "Music - Music Education Concentration",
+      "音乐（音乐教育方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Music - Musicology Concentration",
+      "音乐（音乐学方向）",
+      "MMu",
+      ""
+     ],
+     [
+      "Music - Musicology Concentration",
+      "音乐（音乐学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Music - Orff-Schulwerk Concentration",
+      "音乐（奥尔夫教学法方向）",
+      "MMu",
+      ""
+     ],
+     [
+      "Music - Pedagogy Concentration",
+      "音乐（教学法方向）",
+      "MMu",
+      ""
+     ],
+     [
+      "Music - Performance (Violin & Viola) Concentration",
+      "音乐（小提琴与中提琴演奏方向）",
+      "DMA",
+      ""
+     ],
+     [
+      "Music - Performance (Violin & Viola) Concentration",
+      "音乐（小提琴与中提琴演奏方向）",
+      "MMu",
+      ""
+     ],
+     [
+      "Music - Performance Concentration",
+      "音乐（演奏方向）",
+      "DMA",
+      ""
+     ],
+     [
+      "Music - Performance Concentration",
+      "音乐（演奏方向）",
+      "MMu",
+      ""
+     ],
+     [
+      "Theatre - Design and Technical Production Concentration",
+      "戏剧（设计与技术制作方向）",
+      "MFA",
+      ""
+     ],
+     [
+      "Theatre - Directing Concentration",
+      "戏剧（导演方向）",
+      "MFA",
+      ""
+     ],
+     [
+      "Counseling - Clinical Mental Health Counseling Concentration",
+      "咨询（临床心理健康咨询方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Counseling - Clinical Rehabilitation Counseling Concentration",
+      "咨询（临床康复咨询方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Counseling - School Counseling Concentration",
+      "咨询（学校咨询方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Counseling Psychology",
+      "咨询心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Counselor Education and Supervision",
+      "咨询师教育与督导",
+      "PhD",
+      ""
+     ],
+     [
+      "Educational Psychology and Research",
+      "教育心理学与研究",
+      "MS",
+      ""
+     ],
+     [
+      "Educational Psychology and Research",
+      "教育心理学与研究",
+      "PhD",
+      ""
+     ],
+     [
+      "Higher and Adult Education",
+      "高等与成人教育",
+      "EdD",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Applied Behavior Analysis",
+      "教学与课程领导力（应用行为分析）",
+      "EdD",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Applied Behavior Analysis",
+      "教学与课程领导力（应用行为分析）",
+      "MS",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Early Childhood Education Concentration",
+      "教学与课程领导力（幼儿教育方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Early Childhood Education",
+      "教学与课程领导力（幼儿教育）",
+      "EdD",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Instruction and Curriculum Concentration",
+      "教学与课程领导力（教学与课程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Instruction and Curriculum",
+      "教学与课程领导力（教学与课程）",
+      "EdD",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Instructional Design and Technology Concentration",
+      "教学与课程领导力（教学设计与技术方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Instructional Design and Technology",
+      "教学与课程领导力（教学设计与技术）",
+      "EdD",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Literacy Education Concentration",
+      "教学与课程领导力（读写教育方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Literacy Education",
+      "教学与课程领导力（读写教育）",
+      "EdD",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - School Library Information Specialist Concentration",
+      "教学与课程领导力（学校图书馆信息专员方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Special Education Concentration",
+      "教学与课程领导力（特殊教育方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Special Education",
+      "教学与课程领导力（特殊教育）",
+      "EdD",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Social Studies Education Concentration",
+      "教学与课程领导力（社会科教育方向）",
+      "EdD",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - Social Studies Education Concentration",
+      "教学与课程领导力（社会科教育方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Instruction and Curriculum Leadership - STEM Education Concentration",
+      "教学与课程领导力（STEM 教育方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Integrated Early Childhood Licensure",
+      "综合幼儿教育（教师资格）",
+      "MAT",
+      ""
+     ],
+     [
+      "Leadership and Policy Studies - School Administration and Supervision Concentration",
+      "领导力与政策研究（学校管理与督导方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Leadership and Policy Studies - Student Affairs Administration",
+      "领导力与政策研究（学生事务管理）",
+      "MS",
+      ""
+     ],
+     [
+      "Leadership and Policy Studies",
+      "领导力与政策研究",
+      "EdD",
+      ""
+     ],
+     [
+      "Master of Arts in Teaching",
+      "教学文学硕士",
+      "MAT",
+      ""
+     ],
+     [
+      "School Psychology",
+      "学校心理学",
+      "EdS",
+      ""
+     ],
+     [
+      "Applied Physiology and Neuromechanics - Applied Biomechanics Concentration",
+      "应用生理学与神经力学（应用生物力学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Applied Physiology and Neuromechanics - Applied Physiology and Nutrition Concentration",
+      "应用生理学与神经力学（应用生理学与营养方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Physical Therapy",
+      "物理治疗",
+      "DPT",
+      ""
+     ],
+     [
+      "Health Studies - Exercise Nutrition",
+      "健康研究（运动营养）",
+      "MS",
+      ""
+     ],
+     [
+      "Health Studies - Exercise, Sport and Movement Sciences Concentration",
+      "健康研究（运动、体育与运动科学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Health Studies - Lifestyle Medicine Concentration",
+      "健康研究（生活方式医学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Health Studies - Physical Education Teacher Education Concentration",
+      "健康研究（体育教师教育方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Nutrition - Environmental Nutrition Concentration",
+      "营养学（环境营养方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Nutrition - Integrated Nutrition Concentration",
+      "营养学（综合营养方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Nutrition - Nutrition Science Concentration",
+      "营养学（营养科学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Biomedical Engineering",
+      "生物医学工程",
+      "MS",
+      ""
+     ],
+     [
+      "Biomedical Engineering",
+      "生物医学工程",
+      "PhD",
+      ""
+     ],
+     [
+      "Civil Engineering - Agricultural Engineering Concentration",
+      "土木工程（农业工程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Civil Engineering - Construction Engineering Management",
+      "土木工程（建筑工程管理）",
+      "MS",
+      ""
+     ],
+     [
+      "Civil Engineering - Engineering Seismology Concentration",
+      "土木工程（工程地震学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Civil Engineering - Environmental Engineering Concentration",
+      "土木工程（环境工程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Civil Engineering - Geotechnical Engineering Concentration",
+      "土木工程（岩土工程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Civil Engineering - No Concentration",
+      "土木工程（无方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Civil Engineering - Structural Engineering Concentration",
+      "土木工程（结构工程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Civil Engineering - Transportation Engineering Concentration",
+      "土木工程（交通工程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Civil Engineering - Water Resources Engineering Concentration",
+      "土木工程（水资源工程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Electrical and Computer Engineering - Computer Engineering Concentration",
+      "电气与计算机工程（计算机工程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Electrical and Computer Engineering - Electrical Engineering Concentration",
+      "电气与计算机工程（电气工程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Electrical and Computer Engineering - No Concentration",
+      "电气与计算机工程（无方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Engineering - Civil Engineering Concentration",
+      "工程学（土木工程方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Engineering - Computer Engineering Concentration",
+      "工程学（计算机工程方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Engineering - Electrical Engineering Concentration",
+      "工程学（电气工程方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Engineering - Mechanical Engineering Concentration",
+      "工程学（机械工程方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Engineering Management - Biomedical Engineering Concentration",
+      "工程管理（生物医学工程方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Engineering Management - Manufacturing Concentration",
+      "工程管理（制造方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Engineering Management - No Concentration",
+      "工程管理（无方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Engineering Management - Transportation Concentration",
+      "工程管理（交通方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Engineering Technology",
+      "工程技术",
+      "MS",
+      ""
+     ],
+     [
+      "Mechanical Engineering",
+      "机械工程",
+      "MS",
+      ""
+     ],
+     [
+      "Nursing",
+      "护理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Nursing - Adult Gerontology-Acute Care Nurse Practitioner Concentration",
+      "护理学（成人老年急症护理执业护士方向）",
+      "MSN",
+      ""
+     ],
+     [
+      "Nursing - Family Nurse Practitioner Concentration",
+      "护理学（家庭执业护士方向）",
+      "MSN",
+      ""
+     ],
+     [
+      "Nursing - Nursing Education Concentration",
+      "护理学（护理教育方向）",
+      "MSN",
+      ""
+     ],
+     [
+      "Nursing - Nursing Leadership Concentration",
+      "护理学（护理领导力方向）",
+      "MSN",
+      ""
+     ],
+     [
+      "Nursing - Psychiatric-Mental Health Nurse Practitioner Concentration",
+      "护理学（精神心理健康执业护士方向）",
+      "MSN",
+      ""
+     ],
+     [
+      "Liberal Studies",
+      "通识研究",
+      "DLS",
+      ""
+     ],
+     [
+      "Liberal Studies",
+      "通识研究",
+      "MALS",
+      ""
+     ],
+     [
+      "Professional Studies",
+      "专业研究",
+      "MPS",
+      ""
+     ],
+     [
+      "Sport and Hospitality Management - Hospitality Management Concentration",
+      "体育与酒店管理（酒店管理方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Sport and Hospitality Management - Sport Commerce Concentration",
+      "体育与酒店管理（体育商务方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Audiology",
+      "听力学",
+      "AuD",
+      ""
+     ],
+     [
+      "Communication Sciences and Disorders - Hearing Sciences and Disorders Concentration",
+      "传播科学与障碍（听觉科学与障碍方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Communication Sciences and Disorders - Neuroscience",
+      "传播科学与障碍（神经科学）",
+      "PhD",
+      ""
+     ],
+     [
+      "Communication Sciences and Disorders - Speech-Language Sciences and Disorders Concentration",
+      "传播科学与障碍（言语-语言科学与障碍方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Speech-Language Pathology",
+      "言语-语言病理学",
+      "MA",
+      ""
+     ],
+     [
+      "Biostatistics",
+      "生物统计学",
+      "MS",
+      ""
+     ],
+     [
+      "Biostatistics - Data Science in Public Health Concentration",
+      "生物统计学（公共卫生数据科学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Epidemiology and Biostatistics - Biostatistics Concentration",
+      "流行病学与生物统计学（生物统计学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Epidemiology and Biostatistics - Epidemiology Concentration",
+      "流行病学与生物统计学（流行病学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Health Administration",
+      "医疗管理",
+      "MHA",
+      ""
+     ],
+     [
+      "Master of Public Health - Biostatistics Concentration",
+      "公共卫生（生物统计学方向）",
+      "MPH",
+      ""
+     ],
+     [
+      "Master of Public Health - Environmental Health Concentration",
+      "公共卫生（环境卫生方向）",
+      "MPH",
+      ""
+     ],
+     [
+      "Master of Public Health - Epidemiology Concentration",
+      "公共卫生（流行病学方向）",
+      "MPH",
+      ""
+     ],
+     [
+      "Master of Public Health - Generalist",
+      "公共卫生（通科）",
+      "MPH",
+      ""
+     ],
+     [
+      "Master of Public Health - Social and Behavioral Sciences Concentration",
+      "公共卫生（社会与行为科学方向）",
+      "MPH",
+      ""
+     ],
+     [
+      "Master of Public Health - Urban Health Concentration",
+      "公共卫生（城市健康方向）",
+      "MPH",
+      ""
+     ],
+     [
+      "Master of Public Health - Professional Degree - 12 months",
+      "公共卫生（专业学位，12 个月）",
+      "MPH",
+      ""
+     ],
+     [
+      "Social and Behavioral Sciences",
+      "社会与行为科学",
+      "PhD",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 209
+ },
+ "north-texas": {
+  "groups": [
+   {
+    "g": "",
+    "gCn": "",
+    "gEn": "",
+    "items": [
+     [
+      "Interdisciplinary Studies with a concentration in Advanced Data Analytics",
+      "跨学科研究（高级数据分析方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Applied Analytics",
+      "跨学科研究（应用分析方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Applied Gerontology",
+      "跨学科研究（应用老年学方向）",
+      "MA",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Computational Linguistics",
+      "跨学科研究（计算语言学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Digital Communication Analytics",
+      "跨学科研究（数字传播分析方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Digital Social Science",
+      "跨学科研究（数字社会科学方向）",
+      "MA",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Geographic Information Systems (GIS)",
+      "跨学科研究（地理信息系统方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Geospatial Intelligence",
+      "跨学科研究（地理空间情报方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Health Data Analytics",
+      "跨学科研究（健康数据分析方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Humanities",
+      "跨学科研究（人文方向）",
+      "MA",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Instructional Systems Design",
+      "跨学科研究（教学系统设计方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Interactive and Virtual Digital Communication",
+      "跨学科研究（互动与虚拟数字传播方向）",
+      "MA",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Program Leadership",
+      "跨学科研究（项目领导力方向）",
+      "MA",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies with a concentration in Workforce Leadership and Development",
+      "跨学科研究（劳动力领导与发展方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies",
+      "跨学科研究",
+      "MA",
+      ""
+     ],
+     [
+      "Interdisciplinary Studies",
+      "跨学科研究",
+      "MS",
+      ""
+     ],
+     [
+      "Business Administration",
+      "工商管理",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Administration",
+      "工商管理",
+      "DBA",
+      ""
+     ],
+     [
+      "Business",
+      "商务",
+      "PhD",
+      ""
+     ],
+     [
+      "Accounting with a concentration in Audit and Data Analytics",
+      "会计学（审计与数据分析方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Accounting with a concentration in Corporate Accounting",
+      "会计学（公司会计方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Taxation and Data Analytics",
+      "税务与数据分析",
+      "MS",
+      ""
+     ],
+     [
+      "Finance",
+      "金融学",
+      "MS",
+      ""
+     ],
+     [
+      "Business Analytics",
+      "商业分析",
+      "MBA",
+      ""
+     ],
+     [
+      "Business Analytics",
+      "商业分析",
+      "MS",
+      ""
+     ],
+     [
+      "Information Systems and Technologies",
+      "信息系统与技术",
+      "MS",
+      ""
+     ],
+     [
+      "Management Consulting",
+      "管理咨询",
+      "MBA",
+      ""
+     ],
+     [
+      "Sport Entertainment Management",
+      "体育娱乐管理",
+      "MBA",
+      ""
+     ],
+     [
+      "Counseling",
+      "咨询",
+      "MEd",
+      ""
+     ],
+     [
+      "Counseling",
+      "咨询",
+      "MS",
+      ""
+     ],
+     [
+      "Higher Education",
+      "高等教育",
+      "MEd",
+      ""
+     ],
+     [
+      "Counselor Education and Supervision",
+      "咨询师教育与督导",
+      "PhD",
+      ""
+     ],
+     [
+      "Higher Education",
+      "高等教育",
+      "EdD",
+      ""
+     ],
+     [
+      "Higher Education",
+      "高等教育",
+      "PhD",
+      ""
+     ],
+     [
+      "Educational Psychology",
+      "教育心理学",
+      "MS",
+      ""
+     ],
+     [
+      "Special Education",
+      "特殊教育",
+      "MEd",
+      ""
+     ],
+     [
+      "Educational Psychology with a concentration in Learning Sciences",
+      "教育心理学（学习科学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Educational Psychology",
+      "教育心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Special Education",
+      "特殊教育",
+      "PhD",
+      ""
+     ],
+     [
+      "Curriculum and Instruction",
+      "课程与教学",
+      "MEd",
+      ""
+     ],
+     [
+      "Early Childhood Education",
+      "幼儿教育",
+      "MS",
+      ""
+     ],
+     [
+      "Educational Leadership",
+      "教育领导力",
+      "MEd",
+      ""
+     ],
+     [
+      "Teaching",
+      "教学",
+      "MEd",
+      ""
+     ],
+     [
+      "Curriculum and Instruction",
+      "课程与教学",
+      "PhD",
+      ""
+     ],
+     [
+      "Educational Leadership",
+      "教育领导力",
+      "EdD",
+      ""
+     ],
+     [
+      "Educational Leadership",
+      "教育领导力",
+      "PhD",
+      ""
+     ],
+     [
+      "Semiconductor Manufacturing Engineering",
+      "半导体制造工程",
+      "MS",
+      ""
+     ],
+     [
+      "Biomedical Engineering",
+      "生物医学工程",
+      "MS",
+      ""
+     ],
+     [
+      "Biomedical Engineering",
+      "生物医学工程",
+      "PhD",
+      ""
+     ],
+     [
+      "Artificial Intelligence",
+      "人工智能",
+      "MS",
+      ""
+     ],
+     [
+      "Computer Engineering",
+      "计算机工程",
+      "MS",
+      ""
+     ],
+     [
+      "Computer Science",
+      "计算机科学",
+      "MS",
+      ""
+     ],
+     [
+      "Cybersecurity",
+      "网络安全",
+      "MS",
+      ""
+     ],
+     [
+      "Data Engineering",
+      "数据工程",
+      "MS",
+      ""
+     ],
+     [
+      "Computer Science and Engineering",
+      "计算机科学与工程",
+      "PhD",
+      ""
+     ],
+     [
+      "Electrical Engineering",
+      "电气工程",
+      "MS",
+      ""
+     ],
+     [
+      "Electrical Engineering with a concentration in Biomedical Engineering",
+      "电气工程（生物医学工程方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Electrical Engineering",
+      "电气工程",
+      "PhD",
+      ""
+     ],
+     [
+      "Materials Science and Engineering",
+      "材料科学与工程",
+      "MS",
+      ""
+     ],
+     [
+      "Materials Science and Engineering with a concentration in Biomedical Engineering",
+      "材料科学与工程（生物医学工程方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Materials Science and Engineering with a concentration in Mechanical and Energy Engineering",
+      "材料科学与工程（机械与能源工程方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Materials Science and Engineering",
+      "材料科学与工程",
+      "PhD",
+      ""
+     ],
+     [
+      "Engineering Management",
+      "工程管理",
+      "MS",
+      ""
+     ],
+     [
+      "Mechanical and Energy Engineering",
+      "机械与能源工程",
+      "MS",
+      ""
+     ],
+     [
+      "Mechanical and Energy Engineering with a concentration in Biomedical Engineering",
+      "机械与能源工程（生物医学工程方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Mechanical and Energy Engineering",
+      "机械与能源工程",
+      "PhD",
+      ""
+     ],
+     [
+      "Speech-Language Pathology",
+      "言语-语言病理学",
+      "MS",
+      ""
+     ],
+     [
+      "Audiology",
+      "听力学",
+      "AuD",
+      ""
+     ],
+     [
+      "Applied Behavior Analysis",
+      "应用行为分析",
+      "MA",
+      ""
+     ],
+     [
+      "Behavior Analysis",
+      "行为分析",
+      "MS",
+      ""
+     ],
+     [
+      "Criminal Justice with a concentration in Justice Policy and Administration",
+      "刑事司法（司法政策与管理方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Criminal Justice with a concentration in Theory and Research",
+      "刑事司法（理论与研究方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Emergency Management and Disaster Science",
+      "应急管理与灾害科学",
+      "MS",
+      ""
+     ],
+     [
+      "Kinesiology",
+      "运动机能学",
+      "MS",
+      ""
+     ],
+     [
+      "Human Performance and Movement Science",
+      "人体表现与运动科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Public Administration",
+      "公共管理",
+      "MPA",
+      ""
+     ],
+     [
+      "Public Administration and Management",
+      "公共管理与行政",
+      "PhD",
+      ""
+     ],
+     [
+      "Health Data Analytics",
+      "健康数据分析",
+      "MS",
+      ""
+     ],
+     [
+      "Health Services Administration",
+      "健康服务管理",
+      "MS",
+      ""
+     ],
+     [
+      "Rehabilitation Counseling",
+      "康复咨询",
+      "MS",
+      ""
+     ],
+     [
+      "Health Sciences",
+      "健康科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Social Work",
+      "社会工作",
+      "MSW",
+      ""
+     ],
+     [
+      "Data Science",
+      "数据科学",
+      "MS",
+      ""
+     ],
+     [
+      "Health Informatics",
+      "健康信息学",
+      "MS",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Archival Studies",
+      "信息科学（档案研究方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Health Librarianship",
+      "信息科学（健康图书馆学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Information Organization",
+      "信息科学（信息组织方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Information Systems",
+      "信息科学（信息系统方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Knowledge Management",
+      "信息科学（知识管理方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Information Science",
+      "信息科学",
+      "MS",
+      ""
+     ],
+     [
+      "Library Science with a concentration in Archival Studies",
+      "图书馆学（档案研究方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Library Science with a concentration in Children's and Young Adult Librarianship",
+      "图书馆学（儿童与青少年图书馆学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Library Science with a concentration in Information Organization",
+      "图书馆学（信息组织方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Library Science with a concentration in Knowledge Management",
+      "图书馆学（知识管理方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Library Science with a concentration in Law Librarianship and Legal Informatics",
+      "图书馆学（法律图书馆学与法律信息学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Library Science",
+      "图书馆学",
+      "MS",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Consumer Insights (Consumer Analytics)",
+      "信息科学（消费者洞察/消费者分析方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Cybersecurity",
+      "信息科学（网络安全方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Data Science",
+      "信息科学（数据科学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Geospatial Information Science",
+      "信息科学（地理空间信息科学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Health Informatics",
+      "信息科学（健康信息学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Journalism",
+      "信息科学（新闻学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Knowledge Management",
+      "信息科学（知识管理方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Information Science with a concentration in Linguistics",
+      "信息科学（语言学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Information Science",
+      "信息科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Learning Technologies",
+      "学习技术",
+      "MS",
+      ""
+     ],
+     [
+      "Learning Technologies",
+      "学习技术",
+      "PhD",
+      ""
+     ],
+     [
+      "Linguistics with a concentration in Computational Linguistics",
+      "语言学（计算语言学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Linguistics with a concentration in English as a Second Language (ESL)",
+      "语言学（英语作为第二语言方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Linguistics with a concentration in Language Documentation",
+      "语言学（语言记录方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Linguistics",
+      "语言学",
+      "MS",
+      ""
+     ],
+     [
+      "Women's and Gender Studies",
+      "女性与性别研究",
+      "MA",
+      ""
+     ],
+     [
+      "Applied Anthropology",
+      "应用人类学",
+      "MA",
+      ""
+     ],
+     [
+      "Communication Studies",
+      "传播学研究",
+      "MA",
+      ""
+     ],
+     [
+      "Economics",
+      "经济学",
+      "MS",
+      ""
+     ],
+     [
+      "Creative Writing",
+      "创意写作",
+      "MA",
+      ""
+     ],
+     [
+      "English",
+      "英语",
+      "MA",
+      ""
+     ],
+     [
+      "English",
+      "英语",
+      "PhD",
+      ""
+     ],
+     [
+      "Geography with a Concentration in Data Analytics",
+      "地理学（数据分析方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Geography with a Concentration in Technical Communication",
+      "地理学（技术传播方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Geography",
+      "地理学",
+      "MS",
+      ""
+     ],
+     [
+      "History",
+      "历史学",
+      "MA",
+      ""
+     ],
+     [
+      "History",
+      "历史学",
+      "PhD",
+      ""
+     ],
+     [
+      "Documentary Production and Studies",
+      "纪录片制作与研究",
+      "MFA",
+      ""
+     ],
+     [
+      "Media Industry and Critical Studies",
+      "媒体产业与批判研究",
+      "MA",
+      ""
+     ],
+     [
+      "Philosophy",
+      "哲学",
+      "MA",
+      ""
+     ],
+     [
+      "Philosophy with a concentration in Human Geography",
+      "哲学（人文地理方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Philosophy",
+      "哲学",
+      "PhD",
+      ""
+     ],
+     [
+      "International Studies",
+      "国际研究",
+      "MA",
+      ""
+     ],
+     [
+      "Political Science with a concentration in Advocacy, Politics and Policy",
+      "政治学（倡导、政治与政策方向）",
+      "MA",
+      ""
+     ],
+     [
+      "Political Science",
+      "政治学",
+      "MA",
+      ""
+     ],
+     [
+      "Political Science",
+      "政治学",
+      "PhD",
+      ""
+     ],
+     [
+      "Behavioral Science",
+      "行为科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Clinical Psychology",
+      "临床心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Counseling Psychology",
+      "咨询心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Sociology",
+      "社会学",
+      "MS",
+      ""
+     ],
+     [
+      "Sociology",
+      "社会学",
+      "PhD",
+      ""
+     ],
+     [
+      "Professional and Technical Communication",
+      "专业与技术传播",
+      "MA",
+      ""
+     ],
+     [
+      "Spanish",
+      "西班牙语",
+      "MA",
+      ""
+     ],
+     [
+      "Digital Communication Analytics",
+      "数字传播分析",
+      "MS",
+      ""
+     ],
+     [
+      "Journalism",
+      "新闻学",
+      "MA",
+      ""
+     ],
+     [
+      "Jazz Studies",
+      "爵士研究",
+      "MM",
+      ""
+     ],
+     [
+      "Music Education",
+      "音乐教育",
+      "MMEd",
+      ""
+     ],
+     [
+      "Music",
+      "音乐",
+      "MA",
+      ""
+     ],
+     [
+      "Performance",
+      "演奏",
+      "MM",
+      ""
+     ],
+     [
+      "Music Education",
+      "音乐教育",
+      "PhD",
+      ""
+     ],
+     [
+      "Music",
+      "音乐",
+      "PhD",
+      ""
+     ],
+     [
+      "Performance",
+      "演奏",
+      "DMA",
+      ""
+     ],
+     [
+      "Biochemistry and Molecular Biology",
+      "生物化学与分子生物学",
+      "MS",
+      ""
+     ],
+     [
+      "Biology (Teaching in the Life Sciences)",
+      "生物学（生命科学教学）",
+      "MS",
+      ""
+     ],
+     [
+      "Biology with a concentration in Computational Life Science",
+      "生物学（计算生命科学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Biology with a concentration in Sub-Antarctic Biocultural Conservation",
+      "生物学（亚南极生物文化保护方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Biology",
+      "生物学",
+      "MA",
+      ""
+     ],
+     [
+      "Biology",
+      "生物学",
+      "MS",
+      ""
+     ],
+     [
+      "Environmental Science",
+      "环境科学",
+      "MS",
+      ""
+     ],
+     [
+      "Professional Science Master's degree option (biology)",
+      "专业科学硕士（生物学）",
+      "MS",
+      ""
+     ],
+     [
+      "Biochemistry and Molecular Biology",
+      "生物化学与分子生物学",
+      "PhD",
+      ""
+     ],
+     [
+      "Biology with a concentration in Exercise Physiology",
+      "生物学（运动生理学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Biology",
+      "生物学",
+      "PhD",
+      ""
+     ],
+     [
+      "Environmental Science with a concentration in Ecology and Conservation Biology",
+      "环境科学（生态与保护生物学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Environmental Science with a concentration in Geoscience",
+      "环境科学（地球科学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Environmental Science with a concentration in Human Ecology",
+      "环境科学（人类生态学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Environmental Science with a concentration in Science Education Research",
+      "环境科学（科学教育研究方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Environmental Science with a concentration in Toxicology",
+      "环境科学（毒理学方向）",
+      "PhD",
+      ""
+     ],
+     [
+      "Environmental Science",
+      "环境科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Chemistry",
+      "化学",
+      "MS",
+      ""
+     ],
+     [
+      "Professional Science Master's degree option (chemistry)",
+      "专业科学硕士（化学）",
+      "MS",
+      ""
+     ],
+     [
+      "Chemistry",
+      "化学",
+      "PhD",
+      ""
+     ],
+     [
+      "Advanced Data Analytics with a concentration in Analytics Project Management",
+      "高级数据分析（分析项目管理方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Advanced Data Analytics with a concentration in Applied Artificial Intelligence",
+      "高级数据分析（应用人工智能方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Advanced Data Analytics with a concentration in Digital Retailing",
+      "高级数据分析（数字零售方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Advanced Data Analytics with a concentration in Geographic Information Systems (GIS)",
+      "高级数据分析（地理信息系统方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Advanced Data Analytics with a concentration in Geospatial Intelligence",
+      "高级数据分析（地理空间情报方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Advanced Data Analytics with a concentration in Health Data Analytics",
+      "高级数据分析（健康数据分析方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Advanced Data Analytics with a concentration in Management",
+      "高级数据分析（管理方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Advanced Data Analytics with a concentration in Sports",
+      "高级数据分析（体育方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Advanced Data Analytics with a concentration in Statistics",
+      "高级数据分析（统计学方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Advanced Data Analytics",
+      "高级数据分析",
+      "MS",
+      ""
+     ],
+     [
+      "Mathematics with a Concentration in Mathematics Education",
+      "数学（数学教育方向）",
+      "MS",
+      ""
+     ],
+     [
+      "Mathematics",
+      "数学",
+      "MS",
+      ""
+     ],
+     [
+      "Mathematics",
+      "数学",
+      "PhD",
+      ""
+     ],
+     [
+      "Physics",
+      "物理学",
+      "MS",
+      ""
+     ],
+     [
+      "Physics",
+      "物理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Hospitality and Tourism Data Analytics",
+      "酒店与旅游数据分析",
+      "MS",
+      ""
+     ],
+     [
+      "Hospitality Management (online)",
+      "酒店管理（在线）",
+      "MS",
+      ""
+     ],
+     [
+      "Hospitality Management",
+      "酒店管理",
+      "MS",
+      ""
+     ],
+     [
+      "International Sustainable Tourism",
+      "国际可持续旅游",
+      "MS",
+      ""
+     ],
+     [
+      "Merchandising and Consumer Analytics",
+      "商品与消费者分析",
+      "MS",
+      ""
+     ],
+     [
+      "Merchandising and Digital Retailing",
+      "商品与数字零售",
+      "MS",
+      ""
+     ],
+     [
+      "Art Education",
+      "艺术教育",
+      "MA",
+      ""
+     ],
+     [
+      "Art Education",
+      "艺术教育博士",
+      "PhD",
+      ""
+     ],
+     [
+      "Art History",
+      "艺术史",
+      "MA",
+      ""
+     ],
+     [
+      "Design with a concentration in Fashion Design",
+      "设计（时尚设计方向）",
+      "MFA",
+      ""
+     ],
+     [
+      "Design with a concentration in Interaction Design",
+      "设计（交互设计方向）",
+      "MA",
+      ""
+     ],
+     [
+      "Design with a concentration in Interior Design",
+      "设计（室内设计方向）",
+      "MFA",
+      ""
+     ],
+     [
+      "Studio Art",
+      "工作室艺术",
+      "MFA",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 196
+ },
+ "unlv": {
+  "groups": [
+   {
+    "g": "Lee Business School",
+    "gCn": "李商学院",
+    "gEn": "Lee Business School",
+    "items": [
+     [
+      "Executive Business Administration",
+      "高级工商管理",
+      "EMBA",
+      ""
+     ],
+     [
+      "Quantitative Business Economics",
+      "定量商业经济学",
+      "MA",
+      ""
+     ],
+     [
+      "Business Administration",
+      "工商管理",
+      "MBA",
+      ""
+     ],
+     [
+      "Accounting",
+      "会计学",
+      "MS",
+      ""
+     ],
+     [
+      "Applied Economics and Data Intelligence",
+      "应用经济学与数据智能",
+      "MS",
+      ""
+     ],
+     [
+      "Management Information Systems",
+      "管理信息系统",
+      "MS",
+      ""
+     ],
+     [
+      "Quantitative Finance",
+      "定量金融",
+      "MS",
+      ""
+     ],
+     [
+      "Business",
+      "商学博士",
+      "PhD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "College of Education",
+    "gCn": "教育学院",
+    "gEn": "College of Education",
+    "items": [
+     [
+      "Teaching Elementary Education",
+      "小学教学",
+      "MAT",
+      ""
+     ],
+     [
+      "Teaching Secondary Education",
+      "中学教学",
+      "MAT",
+      ""
+     ],
+     [
+      "Curriculum & Instruction",
+      "课程与教学",
+      "MEd",
+      ""
+     ],
+     [
+      "Early Childhood Education",
+      "幼儿教育",
+      "MEd",
+      ""
+     ],
+     [
+      "Educational Policy and Leadership",
+      "教育政策与领导力",
+      "MEd",
+      ""
+     ],
+     [
+      "Higher Education",
+      "高等教育",
+      "MEd",
+      ""
+     ],
+     [
+      "Multilingual Education",
+      "多语言教育",
+      "MEd",
+      ""
+     ],
+     [
+      "School Counseling",
+      "学校咨询",
+      "MEd",
+      ""
+     ],
+     [
+      "Special Education",
+      "特殊教育",
+      "MEd",
+      ""
+     ],
+     [
+      "Clinical Mental Health Counseling",
+      "临床心理健康咨询",
+      "MS",
+      ""
+     ],
+     [
+      "Educational Psychology",
+      "教育心理学",
+      "MS",
+      ""
+     ],
+     [
+      "Curriculum & Instruction",
+      "课程与教学",
+      "EdS",
+      ""
+     ],
+     [
+      "School Psychology",
+      "学校心理学",
+      "EdS",
+      ""
+     ],
+     [
+      "Curriculum & Instruction",
+      "课程与教学",
+      "EdD",
+      ""
+     ],
+     [
+      "Educational Leadership",
+      "教育领导力",
+      "EdD",
+      ""
+     ],
+     [
+      "Counselor Education and Supervision",
+      "咨询师教育与督导",
+      "PhD",
+      ""
+     ],
+     [
+      "Curriculum & Instruction",
+      "课程与教学",
+      "PhD",
+      ""
+     ],
+     [
+      "Education Policy, Organizational Leadership and Higher Education",
+      "教育政策、组织领导力与高等教育",
+      "PhD",
+      ""
+     ],
+     [
+      "Educational Psychology",
+      "教育心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Learning Sciences",
+      "学习科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Multilingual Education",
+      "多语言教育",
+      "PhD",
+      ""
+     ],
+     [
+      "School Psychology",
+      "学校心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Special Education",
+      "特殊教育",
+      "PhD",
+      ""
+     ],
+     [
+      "Teacher Education",
+      "教师教育",
+      "PhD",
+      ""
+     ],
+     [
+      "Workforce Development and Organizational Leadership",
+      "劳动力发展与组织领导力",
+      "PhD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Howard R. Hughes College of Engineering",
+    "gCn": "工程学院",
+    "gEn": "Howard R. Hughes College of Engineering",
+    "items": [
+     [
+      "Construction and Infrastructure Management",
+      "建造与基础设施管理",
+      "MS",
+      ""
+     ],
+     [
+      "Materials and Nuclear Engineering",
+      "材料与核工程",
+      "MS",
+      ""
+     ],
+     [
+      "Aerospace Engineering",
+      "航空航天工程",
+      "MS",
+      ""
+     ],
+     [
+      "Computer Science",
+      "计算机科学",
+      "MS",
+      ""
+     ],
+     [
+      "Civil and Environmental Engineering",
+      "土木与环境工程",
+      "MS",
+      ""
+     ],
+     [
+      "Electrical Engineering",
+      "电气工程",
+      "MS",
+      ""
+     ],
+     [
+      "Mechanical Engineering",
+      "机械工程",
+      "MS",
+      ""
+     ],
+     [
+      "Civil and Environmental Engineering",
+      "土木与环境工程",
+      "PhD",
+      ""
+     ],
+     [
+      "Computer Science",
+      "计算机科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Electrical Engineering",
+      "电气工程",
+      "PhD",
+      ""
+     ],
+     [
+      "Mechanical Engineering",
+      "机械工程",
+      "PhD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "College of Fine Arts",
+    "gCn": "艺术学院",
+    "gEn": "College of Fine Arts",
+    "items": [
+     [
+      "Architecture",
+      "建筑学",
+      "MArch",
+      ""
+     ],
+     [
+      "Art",
+      "艺术",
+      "MFA",
+      ""
+     ],
+     [
+      "Theatre",
+      "戏剧",
+      "MFA",
+      ""
+     ],
+     [
+      "Writing for Dramatic Media",
+      "戏剧媒体写作",
+      "MFA",
+      ""
+     ],
+     [
+      "Music",
+      "音乐",
+      "MM",
+      ""
+     ],
+     [
+      "Performance",
+      "音乐表演",
+      "DMA",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "School of Dental Medicine",
+    "gCn": "牙医学院",
+    "gEn": "School of Dental Medicine",
+    "items": [
+     [
+      "Oral Biology",
+      "口腔生物学",
+      "MS",
+      ""
+     ],
+     [
+      "Oral Biology",
+      "口腔生物学博士",
+      "PhD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "School of Integrated Health Sciences",
+    "gCn": "综合健康科学学院",
+    "gEn": "School of Integrated Health Sciences",
+    "items": [
+     [
+      "Athletic Training",
+      "运动训练",
+      "MS",
+      ""
+     ],
+     [
+      "Health Physics",
+      "健康物理学",
+      "MS",
+      ""
+     ],
+     [
+      "Kinesiology",
+      "运动学",
+      "MS",
+      ""
+     ],
+     [
+      "Nutrition Sciences",
+      "营养科学",
+      "MS",
+      ""
+     ],
+     [
+      "Medical Physics",
+      "医学物理学",
+      "DMP",
+      ""
+     ],
+     [
+      "Physical Therapy",
+      "物理治疗",
+      "DPT",
+      ""
+     ],
+     [
+      "Occupational Therapy",
+      "职业治疗",
+      "OTD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Kirk Kerkorian School of Medicine",
+    "gCn": "医学院",
+    "gEn": "Kirk Kerkorian School of Medicine",
+    "items": [
+     [
+      "Couple and Family Therapy",
+      "伴侣与家庭治疗",
+      "MS",
+      ""
+     ],
+     [
+      "Medicine",
+      "医学",
+      "MD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "School of Nursing",
+    "gCn": "护理学院",
+    "gEn": "School of Nursing",
+    "items": [
+     [
+      "Nursing",
+      "护理学",
+      "MS",
+      ""
+     ],
+     [
+      "Nursing Practice",
+      "护理实践",
+      "DNP",
+      ""
+     ],
+     [
+      "Nursing",
+      "护理学",
+      "PhD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "School of Public Health",
+    "gCn": "公共卫生学院",
+    "gEn": "School of Public Health",
+    "items": [
+     [
+      "Healthcare Administration",
+      "医疗管理",
+      "MHA",
+      ""
+     ],
+     [
+      "Public Health",
+      "公共卫生",
+      "MPH",
+      ""
+     ],
+     [
+      "Public Health",
+      "公共卫生",
+      "PhD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "William F. Harrah College of Hospitality",
+    "gCn": "酒店学院",
+    "gEn": "William F. Harrah College of Hospitality",
+    "items": [
+     [
+      "Executive Hospitality Administration",
+      "高级酒店管理",
+      "MHA",
+      ""
+     ],
+     [
+      "Intercollegiate and Professional Sport Management",
+      "校际与职业体育管理",
+      "MEd",
+      ""
+     ],
+     [
+      "Hotel Administration",
+      "酒店管理",
+      "MS",
+      ""
+     ],
+     [
+      "Hospitality Administration",
+      "酒店管理博士",
+      "PhD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "College of Liberal Arts",
+    "gCn": "文理学院",
+    "gEn": "College of Liberal Arts",
+    "items": [
+     [
+      "Anthropology",
+      "人类学",
+      "MA",
+      ""
+     ],
+     [
+      "English",
+      "英语",
+      "MA",
+      ""
+     ],
+     [
+      "Hispanic Studies",
+      "西班牙语研究",
+      "MA",
+      ""
+     ],
+     [
+      "History",
+      "历史学",
+      "MA",
+      ""
+     ],
+     [
+      "Political Science",
+      "政治学",
+      "MA",
+      ""
+     ],
+     [
+      "Creative Writing",
+      "创意写作",
+      "MFA",
+      ""
+     ],
+     [
+      "Anthropology",
+      "人类学",
+      "PhD",
+      ""
+     ],
+     [
+      "Clinical Psychology",
+      "临床心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "English",
+      "英语",
+      "PhD",
+      ""
+     ],
+     [
+      "History",
+      "历史学",
+      "PhD",
+      ""
+     ],
+     [
+      "Political Science",
+      "政治学",
+      "PhD",
+      ""
+     ],
+     [
+      "Psychological and Brain Sciences",
+      "心理与脑科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Sociology",
+      "社会学",
+      "PhD",
+      ""
+     ],
+     [
+      "Clinical Psychology",
+      "临床心理学",
+      "PsyD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "College of Sciences",
+    "gCn": "理学院",
+    "gEn": "College of Sciences",
+    "items": [
+     [
+      "Astronomy",
+      "天文学",
+      "MS",
+      ""
+     ],
+     [
+      "Biochemistry",
+      "生物化学",
+      "MS",
+      ""
+     ],
+     [
+      "Biological Sciences",
+      "生物科学",
+      "MS",
+      ""
+     ],
+     [
+      "Chemistry",
+      "化学",
+      "MS",
+      ""
+     ],
+     [
+      "Geoscience",
+      "地球科学",
+      "MS",
+      ""
+     ],
+     [
+      "Mathematical Sciences",
+      "数学科学",
+      "MS",
+      ""
+     ],
+     [
+      "Physics",
+      "物理学",
+      "MS",
+      ""
+     ],
+     [
+      "Astronomy",
+      "天文学",
+      "PhD",
+      ""
+     ],
+     [
+      "Biological Sciences",
+      "生物科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Chemistry",
+      "化学",
+      "PhD",
+      ""
+     ],
+     [
+      "Geoscience",
+      "地球科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Mathematical Sciences",
+      "数学科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Physics",
+      "物理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Radiochemistry",
+      "放射化学",
+      "PhD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Greenspun College of Urban Affairs",
+    "gCn": "城市事务学院",
+    "gEn": "Greenspun College of Urban Affairs",
+    "items": [
+     [
+      "Criminal Justice",
+      "刑事司法",
+      "MA",
+      ""
+     ],
+     [
+      "Journalism & Media Studies",
+      "新闻与媒体研究",
+      "MA",
+      ""
+     ],
+     [
+      "Urban Leadership",
+      "城市领导力",
+      "MA",
+      ""
+     ],
+     [
+      "Public Administration",
+      "公共管理",
+      "MPA",
+      ""
+     ],
+     [
+      "Emergency and Crisis Management",
+      "应急与危机管理",
+      "MS",
+      ""
+     ],
+     [
+      "Social Work",
+      "社会工作",
+      "MSW",
+      ""
+     ],
+     [
+      "Criminology and Criminal Justice",
+      "犯罪学与刑事司法",
+      "PhD",
+      ""
+     ],
+     [
+      "Public Affairs",
+      "公共事务",
+      "PhD",
+      ""
+     ],
+     [
+      "Public Policy",
+      "公共政策",
+      "DPP",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Interdisciplinary Programs",
+    "gCn": "跨学科项目",
+    "gEn": "Interdisciplinary Programs",
+    "items": [
+     [
+      "Biomedical Engineering",
+      "生物医学工程",
+      "MS",
+      ""
+     ],
+     [
+      "Cybersecurity",
+      "网络安全",
+      "MS",
+      ""
+     ],
+     [
+      "Data Analytics",
+      "数据分析",
+      "MS",
+      ""
+     ],
+     [
+      "Water Resources",
+      "水资源",
+      "MS",
+      ""
+     ],
+     [
+      "Interdisciplinary Health Sciences",
+      "跨学科健康科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Neuroscience",
+      "神经科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Sport Science",
+      "体育科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Water Resources",
+      "水资源",
+      "PhD",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 116
+ },
+ "ball-state": {
+  "groups": [
+   {
+    "g": "Estopinal College of Architecture and Planning",
+    "gCn": "建筑与规划学院",
+    "gEn": "Estopinal College of Architecture and Planning",
+    "items": [
+     [
+      "Architecture",
+      "建筑学",
+      "MArch",
+      ""
+     ],
+     [
+      "Historic Preservation",
+      "历史保护",
+      "MS",
+      ""
+     ],
+     [
+      "Interior Design",
+      "室内设计",
+      "MA",
+      ""
+     ],
+     [
+      "Interior Design",
+      "室内设计",
+      "MS",
+      ""
+     ],
+     [
+      "Landscape Architecture",
+      "景观建筑",
+      "MLA",
+      ""
+     ],
+     [
+      "Urban Design",
+      "城市设计",
+      "MUD",
+      ""
+     ],
+     [
+      "Urban and Regional Planning",
+      "城市与区域规划",
+      "MURP",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Miller College of Business",
+    "gCn": "商学院",
+    "gEn": "Miller College of Business",
+    "items": [
+     [
+      "Business Administration",
+      "工商管理",
+      "MBA",
+      ""
+     ],
+     [
+      "Accounting",
+      "会计学",
+      "MS",
+      ""
+     ],
+     [
+      "Business Education",
+      "商业教育",
+      "MA",
+      ""
+     ],
+     [
+      "Business Analytics",
+      "商业分析",
+      "MS",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "College of Communication, Information, and Media",
+    "gCn": "传播、信息与媒体学院",
+    "gEn": "College of Communication, Information, and Media",
+    "items": [
+     [
+      "Career and Technical Education",
+      "职业与技术教育",
+      "MA",
+      ""
+     ],
+     [
+      "Information and Communication Sciences",
+      "信息与传播科学",
+      "MS",
+      ""
+     ],
+     [
+      "Communication Studies",
+      "传播研究",
+      "MA",
+      ""
+     ],
+     [
+      "Emerging Media Design and Development",
+      "新兴媒体设计与开发",
+      "MA",
+      ""
+     ],
+     [
+      "Journalism",
+      "新闻学",
+      "MA",
+      ""
+     ],
+     [
+      "Public Relations",
+      "公共关系",
+      "MA",
+      ""
+     ],
+     [
+      "Media",
+      "媒体",
+      "MA",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "College of Fine Arts",
+    "gCn": "艺术学院",
+    "gEn": "College of Fine Arts",
+    "items": [
+     [
+      "Music",
+      "音乐",
+      "MM",
+      ""
+     ],
+     [
+      "Music",
+      "音乐",
+      "MA",
+      ""
+     ],
+     [
+      "Music",
+      "音乐艺术博士",
+      "DA",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "College of Health",
+    "gCn": "健康学院",
+    "gEn": "College of Health",
+    "items": [
+     [
+      "Counseling",
+      "咨询",
+      "MA",
+      ""
+     ],
+     [
+      "Dual Major in Social Psychology and Clinical Mental Health Counseling",
+      "社会心理学与临床心理健康咨询双主修",
+      "MA",
+      ""
+     ],
+     [
+      "Social Psychology",
+      "社会心理学",
+      "MA",
+      ""
+     ],
+     [
+      "Counseling Psychology",
+      "咨询心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Exercise Science",
+      "运动科学",
+      "MS",
+      ""
+     ],
+     [
+      "Athletic Coaching Education",
+      "竞技教练教育",
+      "MA/MS",
+      ""
+     ],
+     [
+      "Sport Administration",
+      "体育管理",
+      "MA/MS",
+      ""
+     ],
+     [
+      "Sport and Exercise Psychology",
+      "运动与锻炼心理学",
+      "MA/MS",
+      ""
+     ],
+     [
+      "Athletic Training",
+      "运动训练",
+      "MS",
+      ""
+     ],
+     [
+      "Human Bioenergetics",
+      "人体生物能量学",
+      "PhD",
+      ""
+     ],
+     [
+      "Nursing",
+      "护理学",
+      "MS",
+      ""
+     ],
+     [
+      "Nursing Practice",
+      "护理实践",
+      "DNP",
+      ""
+     ],
+     [
+      "Health Science",
+      "健康科学",
+      "MS",
+      ""
+     ],
+     [
+      "Nutrition and Dietetics",
+      "营养与膳食学",
+      "MS",
+      ""
+     ],
+     [
+      "Social Work",
+      "社会工作",
+      "MSW",
+      ""
+     ],
+     [
+      "Speech Pathology",
+      "言语病理学",
+      "MA",
+      ""
+     ],
+     [
+      "Audiology",
+      "听力学",
+      "AuD",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "College of Sciences and Humanities",
+    "gCn": "科学与人文学院",
+    "gEn": "College of Sciences and Humanities",
+    "items": [
+     [
+      "Data Science",
+      "数据科学",
+      "MS",
+      ""
+     ],
+     [
+      "Environmental Science",
+      "环境科学",
+      "PhD",
+      ""
+     ],
+     [
+      "Sociology",
+      "社会学",
+      "MA",
+      ""
+     ],
+     [
+      "Biology",
+      "生物学",
+      "MA",
+      ""
+     ],
+     [
+      "Biology",
+      "生物学",
+      "MS",
+      ""
+     ],
+     [
+      "Chemistry",
+      "化学",
+      "MA",
+      ""
+     ],
+     [
+      "Chemistry",
+      "化学",
+      "MS",
+      ""
+     ],
+     [
+      "Computer Science",
+      "计算机科学",
+      "MS",
+      ""
+     ],
+     [
+      "English",
+      "英语",
+      "MA",
+      ""
+     ],
+     [
+      "English",
+      "英语",
+      "PhD",
+      ""
+     ],
+     [
+      "Mathematical Sciences",
+      "数学科学",
+      "MA",
+      ""
+     ],
+     [
+      "Mathematical Sciences",
+      "数学科学",
+      "MS",
+      ""
+     ],
+     [
+      "Mathematics Education",
+      "数学教育",
+      "MA",
+      ""
+     ],
+     [
+      "Foundational Mathematics Teaching in the Community College",
+      "社区学院基础数学教学",
+      "MA",
+      ""
+     ],
+     [
+      "Physics",
+      "物理学",
+      "MS",
+      ""
+     ],
+     [
+      "Education in Physics",
+      "物理教育",
+      "MAE",
+      ""
+     ],
+     [
+      "Public Administration",
+      "公共管理",
+      "MPA",
+      ""
+     ],
+     [
+      "Psychology",
+      "心理学",
+      "MA",
+      ""
+     ],
+     [
+      "Environmental Geoscience",
+      "环境地球科学",
+      "MS",
+      ""
+     ]
+    ]
+   },
+   {
+    "g": "Teachers College",
+    "gCn": "师范学院",
+    "gEn": "Teachers College",
+    "items": [
+     [
+      "Interdisciplinary Education",
+      "跨学科教育",
+      "EdD",
+      ""
+     ],
+     [
+      "Education in Educational Administration and Supervision",
+      "教育管理与督导教育",
+      "MAE",
+      ""
+     ],
+     [
+      "Student Affairs Administration in Higher Education",
+      "高等教育学生事务管理",
+      "MA",
+      ""
+     ],
+     [
+      "Higher Education",
+      "高等教育",
+      "EdD",
+      ""
+     ],
+     [
+      "Educational Administration and Supervision",
+      "教育管理与督导",
+      "EdS",
+      ""
+     ],
+     [
+      "Educational Administration and Supervision",
+      "教育管理与督导",
+      "EdD",
+      ""
+     ],
+     [
+      "Educational Psychology",
+      "教育心理学",
+      "MA",
+      ""
+     ],
+     [
+      "Quantitative Psychology",
+      "定量心理学",
+      "MS",
+      ""
+     ],
+     [
+      "School Counseling",
+      "学校咨询",
+      "MA",
+      ""
+     ],
+     [
+      "School Psychology",
+      "学校心理学",
+      "MA",
+      ""
+     ],
+     [
+      "School Psychology",
+      "学校心理学",
+      "EdS",
+      ""
+     ],
+     [
+      "Educational Psychology",
+      "教育心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "School Psychology",
+      "学校心理学",
+      "PhD",
+      ""
+     ],
+     [
+      "Adult and Community Education",
+      "成人与社区教育",
+      "MA",
+      ""
+     ],
+     [
+      "Curriculum and Educational Technology",
+      "课程与教育技术",
+      "MA",
+      ""
+     ],
+     [
+      "Executive Development for Public Service",
+      "公共服务高管发展",
+      "MA",
+      ""
+     ],
+     [
+      "Secondary Education",
+      "中等教育",
+      "MA",
+      ""
+     ],
+     [
+      "Education, Elementary Education",
+      "小学教育",
+      "MAE",
+      ""
+     ],
+     [
+      "Applied Behavior Analysis",
+      "应用行为分析",
+      "MA",
+      ""
+     ],
+     [
+      "Special Education",
+      "特殊教育",
+      "MA",
+      ""
+     ],
+     [
+      "Special Education",
+      "特殊教育",
+      "PhD",
+      ""
+     ]
+    ]
+   }
+  ],
+  "total": 78
  }
 }

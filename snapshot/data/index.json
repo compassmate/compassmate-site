@@ -19719,6 +19719,20 @@
    }
   },
   {
+   "s": "ball-state",
+   "cn": "波尔州立大学",
+   "en": "Ball State University",
+   "city": "Muncie",
+   "st": "IN",
+   "fp": 0,
+   "ap": 78,
+   "photoUrl": "snapshot/photos/ball-state.jpg",
+   "photoCredit": {
+    "author": "Derek Jensen (Tysto)",
+    "license": "Public domain"
+   }
+  },
+  {
    "s": "illinois-state",
    "cn": "伊利诺伊州立大学",
    "en": "Illinois State University",
@@ -20691,6 +20705,20 @@
    }
   },
   {
+   "s": "unlv",
+   "cn": "内华达大学拉斯维加斯分校",
+   "en": "University of Nevada-Las Vegas",
+   "city": "Las Vegas",
+   "st": "NV",
+   "fp": 0,
+   "ap": 116,
+   "photoUrl": "snapshot/photos/unlv.jpg",
+   "photoCredit": {
+    "author": "Mortadelo2005",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
    "s": "university-of-new-england",
    "cn": "新英格兰大学",
    "en": "University of New England",
@@ -21067,6 +21095,20 @@
    }
   },
   {
+   "s": "memphis",
+   "cn": "孟菲斯大学",
+   "en": "University of Memphis",
+   "city": "Memphis",
+   "st": "TN",
+   "fp": 0,
+   "ap": 209,
+   "photoUrl": "snapshot/photos/memphis.jpg",
+   "photoCredit": {
+    "author": "Bubbahotepblues",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
    "s": "north-florida",
    "cn": "北佛罗里达大学",
    "en": "University of North Florida",
@@ -21078,6 +21120,20 @@
    "photoCredit": {
     "author": "Nichos",
     "license": "Public domain"
+   }
+  },
+  {
+   "s": "north-texas",
+   "cn": "北德克萨斯大学",
+   "en": "University of North Texas",
+   "city": "Denton",
+   "st": "TX",
+   "fp": 0,
+   "ap": 196,
+   "photoUrl": "snapshot/photos/north-texas.jpg",
+   "photoCredit": {
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0"
    }
   },
   {
