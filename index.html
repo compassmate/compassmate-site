@@ -838,7 +838,13 @@
       /* 滚动性能试点（2026-12-10，Lan 真机报障后立项，先只挂美国本科名单）。
          第一版曾给行加 content-visibility 跳过屏外绘制，Lan 真机实测上滑时
          估高与真实行高对不齐、补画跟不上，出现发虚与晃动——已撤除该规则；
-         试点现只保留分批渲染＋小图两项（见 renderListZone 与 ugCardHtml）。 */
+         试点现保留分批渲染＋小图两项（见 renderListZone 与 ugCardHtml）。
+         第二版（同日，Lan 复测后）：快速滚动期间把行内键的双层 16px 大模糊
+         影临时换成单层 2px 小影（#app.lz-scrolling，停滚 120ms 自动摘除），
+         静止时与定稿原影完全一致；滚动瞬间键靠小影＋键面色仍与面板分层。 */
+      #app.lz-scrolling .list-panel-pilot .neu-key,
+      #app.lz-scrolling .list-panel-pilot .neu-key-deep { box-shadow: 0 1px 2px rgba(120,130,150,.35), inset 0 1px 0 var(--neu-highlight); transition: none; }
+      #app.lz-scrolling .list-panel-pilot .neu-key-pressed { box-shadow: inset 0 1px 3px rgba(120,130,150,.35); transition: none; }
       .srow { border-top: 1px solid var(--border); padding: 16px 0; }
       .srow:first-child { border-top: none; }
       .srow-head { display: flex; align-items: flex-start; gap: 12px; width: 100%; text-align: left;
@@ -2297,6 +2303,17 @@ function countLineHtml(n){
    立刻可滑，其余每 50ms 补 100 行直至补完（约半秒内全量到位，滚动位置
    恢复不受影响）。LZSEQ 每次重渲染自增，作废上一轮未完的补行链。 */
 var LZSEQ=0;
+/* 滚动中简化键影（试点配套，2026-12-10）：#app 滚动时挂 .lz-scrolling
+   （CSS 把试点名单行内键的大模糊影临时换小影），停滚 120ms 后摘除恢复。 */
+(function(){
+  var appEl=document.getElementById("app"); if(!appEl) return;
+  var lzT=0;
+  appEl.addEventListener("scroll",function(){
+    if(!appEl.classList.contains("lz-scrolling")) appEl.classList.add("lz-scrolling");
+    if(lzT) clearTimeout(lzT);
+    lzT=setTimeout(function(){ appEl.classList.remove("lz-scrolling"); },120);
+  },{passive:true});
+})();
 function lzAppendRest(panel,list,idx,seq){
   if(seq!==LZSEQ||!panel||!panel.isConnected) return;
   var next=Math.min(idx+100,list.length), h="";
