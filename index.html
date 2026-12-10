@@ -835,10 +835,10 @@
          校名行＋副行）；数值行居中（18px 粗在上、12px 次级标签在下）；
          三键行（收藏/对比/完整资料）由 .neu-key/.neu-key-deep 挂类。 */
       .list-panel { border-radius: 28px; padding: 4px 16px; margin-top: 16px; }
-      /* 滚动性能试点（2026-12-10，Lan 真机报障后立项，先只挂美国本科名单）：
-         屏外行跳过绘制（content-visibility），滚动时不再逐行重画浮雕阴影；
-         不支持的旧系统自动忽略、外观零变化。行高估值只影响首画滚动条。 */
-      .list-panel-pilot .srow { content-visibility: auto; contain-intrinsic-size: auto 184px; }
+      /* 滚动性能试点（2026-12-10，Lan 真机报障后立项，先只挂美国本科名单）。
+         第一版曾给行加 content-visibility 跳过屏外绘制，Lan 真机实测上滑时
+         估高与真实行高对不齐、补画跟不上，出现发虚与晃动——已撤除该规则；
+         试点现只保留分批渲染＋小图两项（见 renderListZone 与 ugCardHtml）。 */
       .srow { border-top: 1px solid var(--border); padding: 16px 0; }
       .srow:first-child { border-top: none; }
       .srow-head { display: flex; align-items: flex-start; gap: 12px; width: 100%; text-align: left;
