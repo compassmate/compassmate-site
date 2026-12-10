@@ -835,16 +835,14 @@
          校名行＋副行）；数值行居中（18px 粗在上、12px 次级标签在下）；
          三键行（收藏/对比/完整资料）由 .neu-key/.neu-key-deep 挂类。 */
       .list-panel { border-radius: 28px; padding: 4px 16px; margin-top: 16px; }
-      /* 滚动性能试点（2026-12-10，Lan 真机报障后立项，先只挂美国本科名单）。
-         第一版曾给行加 content-visibility 跳过屏外绘制，Lan 真机实测上滑时
-         估高与真实行高对不齐、补画跟不上，出现发虚与晃动——已撤除该规则；
-         试点现保留分批渲染＋小图两项（见 renderListZone 与 ugCardHtml）。
-         第二版（同日，Lan 复测后）：快速滚动期间把行内键的双层 16px 大模糊
-         影临时换成单层 2px 小影（#app.lz-scrolling，停滚 120ms 自动摘除），
-         静止时与定稿原影完全一致；滚动瞬间键靠小影＋键面色仍与面板分层。 */
-      #app.lz-scrolling .list-panel-pilot .neu-key,
-      #app.lz-scrolling .list-panel-pilot .neu-key-deep { box-shadow: 0 1px 2px rgba(120,130,150,.35), inset 0 1px 0 var(--neu-highlight); transition: none; }
-      #app.lz-scrolling .list-panel-pilot .neu-key-pressed { box-shadow: inset 0 1px 3px rgba(120,130,150,.35); transition: none; }
+      /* 美国本科名单分页（2026-12-10，Lan 真机报障后三轮试点定案）：435 行
+         长名单在网页壳里滚动重画跟不上（发虚/晃动），Lan 拍板改分页——每页
+         50 所、页码条翻页，页面里同时只有 50 行。前两版试点（content-visibility
+         跳画、滚动换小影）均经 Lan 真机否决撤除；小图（photos-th）保留。
+         页码键沿用浮雕键＋当前页按下态＋金点（选择器选中态口径）。 */
+      .lz-pager { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
+      .lz-pg { position: relative; border: none; border-radius: 12px; min-height: 40px; padding: 8px 14px; font-size: 14px; cursor: pointer; }
+      .lz-pg:disabled { opacity: .45; cursor: default; }
       .srow { border-top: 1px solid var(--border); padding: 16px 0; }
       .srow:first-child { border-top: none; }
       .srow-head { display: flex; align-items: flex-start; gap: 12px; width: 100%; text-align: left;
@@ -2299,31 +2297,19 @@ function countLineHtml(n){
   if(S.region==="hksg") return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：香港 "+byC("hk")+" 所、新加坡 "+byC("sg")+" 所，可按地区筛选，点学校卡片进详情页。",n+" universities: "+byC("hk")+" in Hong Kong and "+byC("sg")+" in Singapore — filter by place, tap a card for details.")+'</p>';
   return '<p class="dim" style="margin:14px 0 10px;">'+L("共 "+n+" 所学校：八大名校 "+cnt(function(li){return li.tier==="go8";})+" 所、其他大学 "+cnt(function(li){return li.tier!=="go8";})+" 所，可按州/领地筛选，点学校卡片进详情页。",n+" schools: "+cnt(function(li){return li.tier==="go8";})+" Group of Eight and "+cnt(function(li){return li.tier!=="go8";})+" others — filter by state/territory, tap a card for details.")+'</p>';
 }
-/* 滚动性能试点（2026-12-10）：美国本科名单分批渲染——先画 60 行让页面
-   立刻可滑，其余每 50ms 补 100 行直至补完（约半秒内全量到位，滚动位置
-   恢复不受影响）。LZSEQ 每次重渲染自增，作废上一轮未完的补行链。 */
-var LZSEQ=0;
-/* 滚动中简化键影（试点配套，2026-12-10）：#app 滚动时挂 .lz-scrolling
-   （CSS 把试点名单行内键的大模糊影临时换小影），停滚 120ms 后摘除恢复。 */
-(function(){
-  var appEl=document.getElementById("app"); if(!appEl) return;
-  var lzT=0;
-  appEl.addEventListener("scroll",function(){
-    if(!appEl.classList.contains("lz-scrolling")) appEl.classList.add("lz-scrolling");
-    if(lzT) clearTimeout(lzT);
-    lzT=setTimeout(function(){ appEl.classList.remove("lz-scrolling"); },120);
-  },{passive:true});
-})();
-function lzAppendRest(panel,list,idx,seq){
-  if(seq!==LZSEQ||!panel||!panel.isConnected) return;
-  var next=Math.min(idx+100,list.length), h="";
-  for(var i=idx;i<next;i++) h+=ugCardHtml(list[i]);
-  panel.insertAdjacentHTML("beforeend",h);
-  if(next<list.length) setTimeout(function(){ lzAppendRest(panel,list,next,seq); },50);
+/* 美国本科名单分页条（2026-12-10 定案）：上一页／页码／下一页，键走
+   data-act="lzpage" 委托（见文末点击委托）；当前页＝按下态浮雕键＋金点。 */
+function lzPagerHtml(page,pages){
+  var h='<nav class="lz-pager" aria-label="'+L("分页","Pages")+'">';
+  h+='<button class="neu-key font-brush lz-pg" data-act="lzpage" data-page="'+(page-1)+'"'+(page<=1?" disabled":"")+'>'+L("上一页","Prev")+'</button>';
+  for(var i=1;i<=pages;i++){
+    h+='<button class="neu-key font-brush lz-pg'+(i===page?" neu-key-pressed":"")+'" data-act="lzpage" data-page="'+i+'"'+(i===page?' aria-current="page"':"")+'>'+i+(i===page?'<span class="sel-dot"></span>':"")+'</button>';
+  }
+  h+='<button class="neu-key font-brush lz-pg" data-act="lzpage" data-page="'+(page+1)+'"'+(page>=pages?" disabled":"")+'>'+L("下一页","Next")+'</button>';
+  return h+'</nav>';
 }
 function renderListZone(){
   var zone=$("listzone"); if(!zone) return;
-  var lzSeq=++LZSEQ;
   var qk=S.region+":ug", q=(S.q[qk]||"").trim();
   var list=lightList(S.region,"ug").filter(function(li){return nameMatches(li.cn,li.en,q,li.al);});
   if(S.region==="us"){
@@ -2357,7 +2343,18 @@ function renderListZone(){
   /* 名单（定稿纠正轮 A8/A12/A14）：一张 .neu-panel 内的行列；计数已
      移到页首引言（A15），名单上方不再有计数行。 */
   if(!list.length) h+='<p class="dim" style="padding:64px 0;text-align:center;margin:0;">'+L("没有符合条件的学校，换个关键词或筛选试试。","No schools match — try a different keyword or filter.")+'</p>';
-  else if(S.region==="us"&&list.length>60){ h+='<section class="neu-panel list-panel list-panel-pilot" id="lzpanel">'; list.slice(0,60).forEach(function(li){h+=ugCardHtml(li);}); h+='</section>'; }
+  else if(S.region==="us"){
+    /* 分页（2026-12-10 定案）：签名＝搜索词＋分类＋排序，签名变则回第 1 页；
+       签名不变（收藏/对比切换、从详情返回）保持当前页——返回恢复上下文。 */
+    var lzSig=q+"|"+(typeof cat!=="undefined"?cat:"")+"|"+(typeof srt!=="undefined"?srt:"");
+    if(S.__lzSig!==lzSig){ S.__lzSig=lzSig; S.lzPage=1; }
+    var lzPages=Math.max(1,Math.ceil(list.length/50));
+    var lzPg=Math.min(Math.max(1,S.lzPage||1),lzPages); S.lzPage=lzPg;
+    h+='<section class="neu-panel list-panel" id="lzpanel">';
+    list.slice((lzPg-1)*50,lzPg*50).forEach(function(li){h+=ugCardHtml(li);});
+    h+='</section>';
+    if(lzPages>1) h+=lzPagerHtml(lzPg,lzPages);
+  }
   else { h+='<section class="neu-panel list-panel">'; list.forEach(function(li){h+=ugCardHtml(li);}); h+='</section>'; }
   /* 页末长说明（定稿各地区页逐值，纠正轮 A15） */
   h+='<p class="list-note">'+(
@@ -2372,7 +2369,6 @@ function renderListZone(){
      恢复——此前本科名单页没有任何页底返回钮，Lan 真机指出缺失）。 */
   h+=backBarHtml('<button class="btn-back" data-act="nav" data-tab="home" aria-label="'+L("返回首页","Back to home")+'">← '+L("返回","Back")+'</button>');
   zone.innerHTML=h;
-  if(S.region==="us"&&list.length>60){ var lzp=$("lzpanel"); if(lzp) setTimeout(function(){ lzAppendRest(lzp,list,60,lzSeq); },50); }
 }
 </script>
 <script>
@@ -4374,6 +4370,7 @@ document.addEventListener("click",function(e){
   else if(act==="goregion"){ S.region=el.getAttribute("data-region"); S.view=null; S.tab="schools"; noteLastVisit(); cmScrollTop(); render(); }
   else if(act==="lastvisit"){ var lv=lastVisit(); if(lv){ S.region=lv.region; S.level=lv.level; } S.view=null; S.tab="schools"; cmScrollTop(); render(); }
   else if(act==="fav"){ toggleFav(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")); }
+  else if(act==="lzpage"){ var lzGo=parseInt(el.getAttribute("data-page"),10); if(lzGo>=1&&lzGo!==S.lzPage){ S.lzPage=lzGo; renderListZone(); var lzPanel=$("lzpanel"), lzApp=$("app"); if(lzPanel&&lzApp){ lzApp.scrollTop+=lzPanel.getBoundingClientRect().top-lzApp.getBoundingClientRect().top-8; } } }
   else if(act==="compare"){
     var cmpRes=(window.CM&&CM.toggleCompare)?CM.toggleCompare(el.getAttribute("data-region"),el.getAttribute("data-level"),el.getAttribute("data-slug")):null;
     if(cmpRes&&cmpRes.reason==="region") showCompareNotice();
