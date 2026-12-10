@@ -1868,5 +1868,35 @@
   "total": 49,
   "inc": 1,
   "note": "2026-2027 Academic Catalog 斯托克顿校区全量 49 条（含 PharmD）；萨克拉门托 McGeorge 法学院（JD 等 6 项）与旧金山 Dugoni 牙科学院（DDS 等 5 项）为独立校区目录，未并入。"
+ },
+ "suffolk": {
+  "total": 24,
+  "inc": 1,
+  "note": "主目录（2026-2027）项目索引全量 24 条；法学院目录独立（JD、LLM、SJD），未并入。官网另列的应用发展心理学 PhD、平面设计 MA、生命科学法学 MSLL 未见于任一目录索引，未收。"
+ },
+ "drake-university": {
+  "total": 33,
+  "inc": 1,
+  "note": "2026-2027 Graduate Catalog 项目索引清点；Extended PharmD 与普通 PharmD 为同一学位的延长路径，合并计 1 条，实收 33 条。法学院页另列 MJ、LLM 及合规与风险管理 MJ 三个法学学位，未进目录项目索引，未收。"
+ },
+ "sacred-heart": {
+  "total": 54,
+  "inc": 0,
+  "note": "2026-2027 Graduate Catalog 项目索引及各学院学位清单全量 54 条；护理 MSN 五个方向按学院「五个 MSN 项目」表述分计；教育学院 5 个 Sixth-Year Degree 按学校自称的学位项目收录（与证书类区分）。"
+ },
+ "belmont": {
+  "total": 71,
+  "inc": 0,
+  "note": "2026-2027 Graduate Catalog 项目索引全量 71 条，含同目录内的 MD、JD、PharmD。"
+ },
+ "university-of-hartford": {
+  "total": 56,
+  "inc": 0,
+  "note": "2026-2027 Graduate Catalog 全量 56 条；官网宣传口径「64 个研究生项目」含证书等，非学位口径。"
+ },
+ "university-of-la-verne": {
+  "total": 26,
+  "inc": 0,
+  "note": "2026-2027 Catalog 全量 26 条，含同目录内的 JD。"
  }
 }
