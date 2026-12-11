@@ -34436,6 +34436,1237 @@
   "noteCn": "研究生名单＝硕士16个＋博士7个。一年制LLM等Master Universitario类非学位进修项目未计入；单周期法学项目计入本科名单。",
   "noteEn": ""
  },
+ "eu-es-ub": {
+  "groups": [
+   {
+    "g": "University Master's Degrees (full list from the UB official nomenclature, Omnia nomina / GIGA registry)",
+    "gCn": "官方硕士（官网官方名录全量）",
+    "gEn": "University Master's Degrees (full official list)",
+    "items": [
+     [
+      "Accounting and Taxation",
+      "Accounting and Taxation",
+      "Master"
+     ],
+     [
+      "Actuarial and Financial Sciences",
+      "Actuarial and Financial Sciences",
+      "Master"
+     ],
+     [
+      "Advanced Immunology",
+      "Advanced Immunology",
+      "Master"
+     ],
+     [
+      "Advanced Legal Studies",
+      "Advanced Legal Studies",
+      "Master"
+     ],
+     [
+      "Advanced Materials",
+      "Advanced Materials",
+      "Master"
+     ],
+     [
+      "Advanced Mathematics",
+      "Advanced Mathematics",
+      "Master"
+     ],
+     [
+      "Advanced Medical Skills",
+      "Advanced Medical Skills",
+      "Master"
+     ],
+     [
+      "Advanced Microbiology",
+      "Advanced Microbiology",
+      "Master"
+     ],
+     [
+      "Advanced Nursing Clinical Practice",
+      "Advanced Nursing Clinical Practice",
+      "Master"
+     ],
+     [
+      "Advanced Public Management",
+      "Advanced Public Management",
+      "Master"
+     ],
+     [
+      "Advanced Studies in Archaeology",
+      "Advanced Studies in Archaeology",
+      "Master"
+     ],
+     [
+      "Advanced Studies in Art History",
+      "Advanced Studies in Art History",
+      "Master"
+     ],
+     [
+      "Advanced Studies in Catalan Language and Literature",
+      "Advanced Studies in Catalan Language and Literature",
+      "Master"
+     ],
+     [
+      "Advanced Studies in Design - Barcelona",
+      "Advanced Studies in Design - Barcelona",
+      "Master"
+     ],
+     [
+      "Advanced Studies in Social Exclusion",
+      "Advanced Studies in Social Exclusion",
+      "Master"
+     ],
+     [
+      "Advanced Studies in Spanish and Latin American Literature",
+      "Advanced Studies in Spanish and Latin American Literature",
+      "Master"
+     ],
+     [
+      "Analytic Philosophy",
+      "Analytic Philosophy",
+      "Master"
+     ],
+     [
+      "Analytical Chemistry",
+      "Analytical Chemistry",
+      "Master"
+     ],
+     [
+      "Ancient Cultures and Languages",
+      "Ancient Cultures and Languages",
+      "Master"
+     ],
+     [
+      "Anthropology and Ethnography",
+      "Anthropology and Ethnography",
+      "Master"
+     ],
+     [
+      "Applied Clinical Research",
+      "Applied Clinical Research",
+      "Master"
+     ],
+     [
+      "Applied Criminology",
+      "Applied Criminology",
+      "Master"
+     ],
+     [
+      "Applied Linguistics and Language Acquisition in Multilingual Contexts",
+      "Applied Linguistics and Language Acquisition in Multilingual Contexts",
+      "Master"
+     ],
+     [
+      "Applied Materials Chemistry",
+      "Applied Materials Chemistry",
+      "Master"
+     ],
+     [
+      "Applied Research Methodology in Nursing Care",
+      "Applied Research Methodology in Nursing Care",
+      "Master"
+     ],
+     [
+      "Aquaculture",
+      "Aquaculture",
+      "Master"
+     ],
+     [
+      "Artificial Intelligence",
+      "Artificial Intelligence",
+      "Master"
+     ],
+     [
+      "Astrophysics, Particle Physics and Cosmology",
+      "Astrophysics, Particle Physics and Cosmology",
+      "Master"
+     ],
+     [
+      "Atomistic and Multiscale Computational Modelling in Physics, Chemistry and Biochemistry",
+      "Atomistic and Multiscale Computational Modelling in Physics, Chemistry and Biochemistry",
+      "Master"
+     ],
+     [
+      "Biodiversity",
+      "Biodiversity",
+      "Master"
+     ],
+     [
+      "Bioinformatics and Biostatistics",
+      "Bioinformatics and Biostatistics",
+      "Master"
+     ],
+     [
+      "Bioinformatics for Health Sciences",
+      "Bioinformatics for Health Sciences",
+      "Master"
+     ],
+     [
+      "Biological Anthropology",
+      "Biological Anthropology",
+      "Master"
+     ],
+     [
+      "Biomedical Data Science",
+      "Biomedical Data Science",
+      "Master"
+     ],
+     [
+      "Biomedicine",
+      "Biomedicine",
+      "Master"
+     ],
+     [
+      "Business Law",
+      "Business Law",
+      "Master"
+     ],
+     [
+      "Business Research",
+      "Business Research",
+      "Master"
+     ],
+     [
+      "Cancer Research",
+      "Cancer Research",
+      "Master"
+     ],
+     [
+      "Chemical Innovation and Regulation for Sustainability",
+      "Chemical Innovation and Regulation for Sustainability",
+      "Master"
+     ],
+     [
+      "Chemistry and Biochemistry for Health",
+      "Chemistry and Biochemistry for Health",
+      "Master"
+     ],
+     [
+      "Citizenship and Human Rights: Ethics and Politics",
+      "Citizenship and Human Rights: Ethics and Politics",
+      "Master"
+     ],
+     [
+      "Citizenship and Values Education",
+      "Citizenship and Values Education",
+      "Master"
+     ],
+     [
+      "Clinical Investigation",
+      "Clinical Investigation",
+      "Master"
+     ],
+     [
+      "Cognitive Science and Language",
+      "Cognitive Science and Language",
+      "Master"
+     ],
+     [
+      "Communication Management and Strategy in Public Relations",
+      "Communication Management and Strategy in Public Relations",
+      "Master"
+     ],
+     [
+      "Computer Vision",
+      "Computer Vision",
+      "Master"
+     ],
+     [
+      "Conflict Mediation",
+      "Conflict Mediation",
+      "Master"
+     ],
+     [
+      "Construction and Representation of Cultural Identity",
+      "Construction and Representation of Cultural Identity",
+      "Master"
+     ],
+     [
+      "Contemporary History and Today's World",
+      "Contemporary History and Today's World",
+      "Master"
+     ],
+     [
+      "Contemporary Thought and Classical Tradition",
+      "Contemporary Thought and Classical Tradition",
+      "Master"
+     ],
+     [
+      "Creation and Management of Innovative Technology-Based Companies",
+      "Creation and Management of Innovative Technology-Based Companies",
+      "Master"
+     ],
+     [
+      "Criminology, Criminal Justice Policy and Sociology of Criminal Law",
+      "Criminology, Criminal Justice Policy and Sociology of Criminal Law",
+      "Master"
+     ],
+     [
+      "Cultural Heritage Management and Museology",
+      "Cultural Heritage Management and Museology",
+      "Master"
+     ],
+     [
+      "Cultural Management",
+      "Cultural Management",
+      "Master"
+     ],
+     [
+      "Development and Launch of Tourism Projects",
+      "Development and Launch of Tourism Projects",
+      "Master"
+     ],
+     [
+      "Digital Content Management",
+      "Digital Content Management",
+      "Master"
+     ],
+     [
+      "Digital Humanities",
+      "Digital Humanities",
+      "Master"
+     ],
+     [
+      "Digitally Mediated Learning Environments",
+      "Digitally Mediated Learning Environments",
+      "Master"
+     ],
+     [
+      "Diplomacy and International Organizations",
+      "Diplomacy and International Organizations",
+      "Master"
+     ],
+     [
+      "Direction of Conservation and Restoration Projects",
+      "Direction of Conservation and Restoration Projects",
+      "Master"
+     ],
+     [
+      "Documentary and Non-Fiction Filmmaking",
+      "Documentary and Non-Fiction Filmmaking",
+      "Master"
+     ],
+     [
+      "Drug Research, Development and Control",
+      "Drug Research, Development and Control",
+      "Master"
+     ],
+     [
+      "Ecology, Environmental Management and Restoration",
+      "Ecology, Environmental Management and Restoration",
+      "Master"
+     ],
+     [
+      "Economic History",
+      "Economic History",
+      "Master"
+     ],
+     [
+      "Economics, Regulation and Competition in Public Services",
+      "Economics, Regulation and Competition in Public Services",
+      "Master"
+     ],
+     [
+      "Education in Rural Areas",
+      "Education in Rural Areas",
+      "Master"
+     ],
+     [
+      "Educational Psychology - MIPE",
+      "Educational Psychology - MIPE",
+      "Master"
+     ],
+     [
+      "Electrochemistry. Science and Technology",
+      "Electrochemistry. Science and Technology",
+      "Master"
+     ],
+     [
+      "Environmental Agrobiology",
+      "Environmental Agrobiology",
+      "Master"
+     ],
+     [
+      "Environmental Engineering",
+      "Environmental Engineering",
+      "Master"
+     ],
+     [
+      "Environmental Radiological Protection",
+      "Environmental Radiological Protection",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus Master in Chemical Innovation and Regulation",
+      "Erasmus Mundus Master in Chemical Innovation and Regulation",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus Master in Cyberspace, Behaviour and E-therapy (CYBER)",
+      "Erasmus Mundus Master in Cyberspace, Behaviour and E-therapy (CYBER)",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus Master in Nuclear Physics",
+      "Erasmus Mundus Master in Nuclear Physics",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus Master in Photonics",
+      "Erasmus Mundus Master in Photonics",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus Master in Quality in Analytical Laboratories",
+      "Erasmus Mundus Master in Quality in Analytical Laboratories",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus Master in Science in Health Management in Aquaculture",
+      "Erasmus Mundus Master in Science in Health Management in Aquaculture",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus Master in Theoretical Chemistry and Computational Modelling",
+      "Erasmus Mundus Master in Theoretical Chemistry and Computational Modelling",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus in Biosciences and Bioengineering Innovations for Precision Medicine (BeinPM)",
+      "Erasmus Mundus in Biosciences and Bioengineering Innovations for Precision Medicine (BeinPM)",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus in Global Markets, Local Creativities (GLOCAL)",
+      "Erasmus Mundus in Global Markets, Local Creativities (GLOCAL)",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus in Leading International Vaccinology Education (LIVE)",
+      "Erasmus Mundus in Leading International Vaccinology Education (LIVE)",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus in Nanoscience and Nanotechnology (EM Nano+)",
+      "Erasmus Mundus in Nanoscience and Nanotechnology (EM Nano+)",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus in Public Policy (Mundus MAPP)",
+      "Erasmus Mundus in Public Policy (Mundus MAPP)",
+      "Master"
+     ],
+     [
+      "Erasmus Mundus on Work, Organizational and Personnel Psychology",
+      "Erasmus Mundus on Work, Organizational and Personnel Psychology",
+      "Master"
+     ],
+     [
+      "European Master in Photonics Engineering, Nanophotonics and Biophotonics",
+      "European Master in Photonics Engineering, Nanophotonics and Biophotonics",
+      "Master"
+     ],
+     [
+      "Events Management",
+      "Events Management",
+      "Master"
+     ],
+     [
+      "Film Directing",
+      "Film Directing",
+      "Master"
+     ],
+     [
+      "Film Editing",
+      "Film Editing",
+      "Master"
+     ],
+     [
+      "Film and Screen Studies",
+      "Film and Screen Studies",
+      "Master"
+     ],
+     [
+      "Food Research, Development and Innovation",
+      "Food Research, Development and Innovation",
+      "Master"
+     ],
+     [
+      "Food Safety",
+      "Food Safety",
+      "Master"
+     ],
+     [
+      "Fundamental Principles of Data Science",
+      "Fundamental Principles of Data Science",
+      "Master"
+     ],
+     [
+      "General Health Psychology",
+      "General Health Psychology",
+      "Master"
+     ],
+     [
+      "Genetics and Genomics",
+      "Genetics and Genomics",
+      "Master"
+     ],
+     [
+      "Geosciences for the Energy Transition",
+      "Geosciences for the Energy Transition",
+      "Master"
+     ],
+     [
+      "Global Challenges for Sustainability (CHARM-EU)",
+      "Global Challenges for Sustainability (CHARM-EU)",
+      "Master"
+     ],
+     [
+      "Health Data Science",
+      "Health Data Science",
+      "Master"
+     ],
+     [
+      "History and Identities in the Western Mediterranean (15th-19th Centuries)",
+      "History and Identities in the Western Mediterranean (15th-19th Centuries)",
+      "Master"
+     ],
+     [
+      "History of Science: History, Heritage and Scientific Communication",
+      "History of Science: History, Heritage and Scientific Communication",
+      "Master"
+     ],
+     [
+      "History of Science: Science, History and Society",
+      "History of Science: Science, History and Society",
+      "Master"
+     ],
+     [
+      "Hotel and Restaurant Management",
+      "Hotel and Restaurant Management",
+      "Master"
+     ],
+     [
+      "Innovation and Entrepreneurship in Nutrition, Chronic Diseases and Healthy Ageing",
+      "Innovation and Entrepreneurship in Nutrition, Chronic Diseases and Healthy Ageing",
+      "Master"
+     ],
+     [
+      "Innovation in Design for the Tourism Sector",
+      "Innovation in Design for the Tourism Sector",
+      "Master"
+     ],
+     [
+      "Institutions and Political Economy",
+      "Institutions and Political Economy",
+      "Master"
+     ],
+     [
+      "Integral Podiatric Surgery",
+      "Integral Podiatric Surgery",
+      "Master"
+     ],
+     [
+      "Integrative Physiology",
+      "Integrative Physiology",
+      "Master"
+     ],
+     [
+      "Interdisciplinary Education in the Arts",
+      "Interdisciplinary Education in the Arts",
+      "Master"
+     ],
+     [
+      "International Business",
+      "International Business",
+      "Master"
+     ],
+     [
+      "International Development",
+      "International Development",
+      "Master"
+     ],
+     [
+      "Internationalization: Economic, Commercial, Legal and Political Aspects",
+      "Internationalization: Economic, Commercial, Legal and Political Aspects",
+      "Master"
+     ],
+     [
+      "Introduction to Mental Health Research",
+      "Introduction to Mental Health Research",
+      "Master"
+     ],
+     [
+      "Labour Economics",
+      "Labour Economics",
+      "Master"
+     ],
+     [
+      "Latin American Studies",
+      "Latin American Studies",
+      "Master"
+     ],
+     [
+      "Leadership and Management in Nursing",
+      "Leadership and Management in Nursing",
+      "Master"
+     ],
+     [
+      "Legal Practice and Representation",
+      "Legal Practice and Representation",
+      "Master"
+     ],
+     [
+      "Libraries and Heritage Collections",
+      "Libraries and Heritage Collections",
+      "Master"
+     ],
+     [
+      "Management and Direction of Libraries and Information Services",
+      "Management and Direction of Libraries and Information Services",
+      "Master"
+     ],
+     [
+      "Management of Mountainous Areas",
+      "Management of Mountainous Areas",
+      "Master"
+     ],
+     [
+      "Management of Teaching Centres",
+      "Management of Teaching Centres",
+      "Master"
+     ],
+     [
+      "Marketing and Market Research",
+      "Marketing and Market Research",
+      "Master"
+     ],
+     [
+      "Master in Semiconductor Engineering and Microelectronic Design",
+      "Master in Semiconductor Engineering and Microelectronic Design",
+      "Master"
+     ],
+     [
+      "Master's Degree in Cleaning Methodologies for Cultural Heritage",
+      "Master's Degree in Cleaning Methodologies for Cultural Heritage",
+      "Master"
+     ],
+     [
+      "Medicines, Health and the Healthcare System",
+      "Medicines, Health and the Healthcare System",
+      "Master"
+     ],
+     [
+      "Medieval Cultures",
+      "Medieval Cultures",
+      "Master"
+     ],
+     [
+      "Meteorology",
+      "Meteorology",
+      "Master"
+     ],
+     [
+      "Meteorology and Climate Sciences",
+      "Meteorology and Climate Sciences",
+      "Master"
+     ],
+     [
+      "Mineral Resources and Geological Hazards",
+      "Mineral Resources and Geological Hazards",
+      "Master"
+     ],
+     [
+      "Molecular Biotechnology",
+      "Molecular Biotechnology",
+      "Master"
+     ],
+     [
+      "Music as an Interdisciplinary Art",
+      "Music as an Interdisciplinary Art",
+      "Master"
+     ],
+     [
+      "Nanoscience and Nanotechnology",
+      "Nanoscience and Nanotechnology",
+      "Master"
+     ],
+     [
+      "Neurosciences",
+      "Neurosciences",
+      "Master"
+     ],
+     [
+      "Nuclear Physics",
+      "Nuclear Physics",
+      "Master"
+     ],
+     [
+      "Nutrition and Metabolism",
+      "Nutrition and Metabolism",
+      "Master"
+     ],
+     [
+      "Occupational Safety and Health: Prevention of Occupational Hazards",
+      "Occupational Safety and Health: Prevention of Occupational Hazards",
+      "Master"
+     ],
+     [
+      "Oceanography and Marine Environmental Management",
+      "Oceanography and Marine Environmental Management",
+      "Master"
+     ],
+     [
+      "Organic Chemistry",
+      "Organic Chemistry",
+      "Master"
+     ],
+     [
+      "Out-of-Hospital Emergency Care and Management",
+      "Out-of-Hospital Emergency Care and Management",
+      "Master"
+     ],
+     [
+      "Paleobiology and Fossil Record",
+      "Paleobiology and Fossil Record",
+      "Master"
+     ],
+     [
+      "People and Team Management and Development in Organizations",
+      "People and Team Management and Development in Organizations",
+      "Master"
+     ],
+     [
+      "Photonics",
+      "Photonics",
+      "Master"
+     ],
+     [
+      "Physical Activity and Education",
+      "Physical Activity and Education",
+      "Master"
+     ],
+     [
+      "Physical Activity and Health",
+      "Physical Activity and Health",
+      "Master"
+     ],
+     [
+      "Physics of Complex Systems and Biophysics",
+      "Physics of Complex Systems and Biophysics",
+      "Master"
+     ],
+     [
+      "Plant Biology, Genomics and Biotechnology",
+      "Plant Biology, Genomics and Biotechnology",
+      "Master"
+     ],
+     [
+      "Political Analysis and Institutional Assessment",
+      "Political Analysis and Institutional Assessment",
+      "Master"
+     ],
+     [
+      "Principles of Care and Education for Diabetes Sufferers",
+      "Principles of Care and Education for Diabetes Sufferers",
+      "Master"
+     ],
+     [
+      "Production and Artistic Research",
+      "Production and Artistic Research",
+      "Master"
+     ],
+     [
+      "Professional Administrative Services",
+      "Professional Administrative Services",
+      "Master"
+     ],
+     [
+      "Psychogerontology",
+      "Psychogerontology",
+      "Master"
+     ],
+     [
+      "Psychology and Education",
+      "Psychology and Education",
+      "Master"
+     ],
+     [
+      "Psychology of Sport and Physical Activity",
+      "Psychology of Sport and Physical Activity",
+      "Master"
+     ],
+     [
+      "Psychosocial Intervention",
+      "Psychosocial Intervention",
+      "Master"
+     ],
+     [
+      "Public Libraries",
+      "Public Libraries",
+      "Master"
+     ],
+     [
+      "Public Management",
+      "Public Management",
+      "Master"
+     ],
+     [
+      "Public Policy",
+      "Public Policy",
+      "Master"
+     ],
+     [
+      "Pure and Applied Logic",
+      "Pure and Applied Logic",
+      "Master"
+     ],
+     [
+      "Quantum Science and Technology",
+      "Quantum Science and Technology",
+      "Master"
+     ],
+     [
+      "Renewable and Sustainable Energy",
+      "Renewable and Sustainable Energy",
+      "Master"
+     ],
+     [
+      "Research and Educational Change",
+      "Research and Educational Change",
+      "Master"
+     ],
+     [
+      "Research in Behaviour and Cognition",
+      "Research in Behaviour and Cognition",
+      "Master"
+     ],
+     [
+      "Research in Communication and Diversity",
+      "Research in Communication and Diversity",
+      "Master"
+     ],
+     [
+      "Research in Language and Literature Teaching",
+      "Research in Language and Literature Teaching",
+      "Master"
+     ],
+     [
+      "Research, Nursing Leadership and Healthcare Management",
+      "Research, Nursing Leadership and Healthcare Management",
+      "Master"
+     ],
+     [
+      "Reservoir Geology and Geophysics",
+      "Reservoir Geology and Geophysics",
+      "Master"
+     ],
+     [
+      "School Libraries and the Promotion of Reading",
+      "School Libraries and the Promotion of Reading",
+      "Master"
+     ],
+     [
+      "Science and Integrated Management of Water",
+      "Science and Integrated Management of Water",
+      "Master"
+     ],
+     [
+      "Social Work in Healthcare",
+      "Social Work in Healthcare",
+      "Master"
+     ],
+     [
+      "Social and Educational Action",
+      "Social and Educational Action",
+      "Master"
+     ],
+     [
+      "Sociology: Social Transformations and Innovation",
+      "Sociology: Social Transformations and Innovation",
+      "Master"
+     ],
+     [
+      "Soil and Water Management",
+      "Soil and Water Management",
+      "Master"
+     ],
+     [
+      "Spanish as a Foreign Language in Professional Environments",
+      "Spanish as a Foreign Language in Professional Environments",
+      "Master"
+     ],
+     [
+      "Spanish as a Foreign Language: Research and Professional Practices",
+      "Spanish as a Foreign Language: Research and Professional Practices",
+      "Master"
+     ],
+     [
+      "Spatial Planning and Environmental Management",
+      "Spatial Planning and Environmental Management",
+      "Master"
+     ],
+     [
+      "Specialized Communication",
+      "Specialized Communication",
+      "Master"
+     ],
+     [
+      "Specialized Legal Studies",
+      "Specialized Legal Studies",
+      "Master"
+     ],
+     [
+      "Sport Business Management",
+      "Sport Business Management",
+      "Master"
+     ],
+     [
+      "Sporting Performance: Specialization and Elite Competition",
+      "Sporting Performance: Specialization and Elite Competition",
+      "Master"
+     ],
+     [
+      "Statistics and Operations Research",
+      "Statistics and Operations Research",
+      "Master"
+     ],
+     [
+      "Strategic Security Management",
+      "Strategic Security Management",
+      "Master"
+     ],
+     [
+      "Sustainable Gastronomy",
+      "Sustainable Gastronomy",
+      "Master"
+     ],
+     [
+      "Teacher Training in Obligatory Secondary and Upper Secondary School Education, Vocational Training and Languages",
+      "Teacher Training in Obligatory Secondary and Upper Secondary School Education, Vocational Training and Languages",
+      "Master"
+     ],
+     [
+      "Theoretical Chemistry and Computational Modelling",
+      "Theoretical Chemistry and Computational Modelling",
+      "Master"
+     ],
+     [
+      "Theory of Literature and Comparative Literature",
+      "Theory of Literature and Comparative Literature",
+      "Master"
+     ],
+     [
+      "Tourism Business Management",
+      "Tourism Business Management",
+      "Master"
+     ],
+     [
+      "Tourism Management Innovation",
+      "Tourism Management Innovation",
+      "Master"
+     ],
+     [
+      "Training of Teachers of Spanish as a Foreign Language",
+      "Training of Teachers of Spanish as a Foreign Language",
+      "Master"
+     ],
+     [
+      "Translational Medicine",
+      "Translational Medicine",
+      "Master"
+     ],
+     [
+      "Urban Design: Art, City, Society",
+      "Urban Design: Art, City, Society",
+      "Master"
+     ],
+     [
+      "Urban Tourism",
+      "Urban Tourism",
+      "Master"
+     ],
+     [
+      "Visual Arts and Education: A Constructionist Approach",
+      "Visual Arts and Education: A Constructionist Approach",
+      "Master"
+     ],
+     [
+      "Women, Gender and Citizenship",
+      "Women, Gender and Citizenship",
+      "Master"
+     ],
+     [
+      "Youth and Society",
+      "Youth and Society",
+      "Master"
+     ]
+    ]
+   },
+   {
+    "g": "Doctoral Programmes",
+    "gCn": "博士项目",
+    "gEn": "Doctoral Programmes",
+    "items": [
+     [
+      "Food and Nutrition",
+      "Food and Nutrition",
+      "PhD"
+     ],
+     [
+      "Biomedicine",
+      "Biomedicine",
+      "PhD"
+     ],
+     [
+      "Biotechnology",
+      "Biotechnology",
+      "PhD"
+     ],
+     [
+      "Brain, Cognition and Behaviour",
+      "Brain, Cognition and Behaviour",
+      "PhD"
+     ],
+     [
+      "Erasmus Mundus Joint Doctorate in Fetal and Perinatal Medicine",
+      "Erasmus Mundus Joint Doctorate in Fetal and Perinatal Medicine",
+      "PhD"
+     ],
+     [
+      "Erasmus Mundus Joint Doctorate in Transdisciplinary Global Health Solutions",
+      "Erasmus Mundus Joint Doctorate in Transdisciplinary Global Health Solutions",
+      "PhD"
+     ],
+     [
+      "Nursing and Health",
+      "Nursing and Health",
+      "PhD"
+     ],
+     [
+      "Medicine and Translational Research",
+      "Medicine and Translational Research",
+      "PhD"
+     ],
+     [
+      "Clinical Health Psychology",
+      "Clinical Health Psychology",
+      "PhD"
+     ],
+     [
+      "Drug Research, Development and Control",
+      "Drug Research, Development and Control",
+      "PhD"
+     ],
+     [
+      "Aquaculture",
+      "Aquaculture",
+      "PhD"
+     ],
+     [
+      "Biodiversity",
+      "Biodiversity",
+      "PhD"
+     ],
+     [
+      "Earth Sciences",
+      "Earth Sciences",
+      "PhD"
+     ],
+     [
+      "Marine Sciences",
+      "Marine Sciences",
+      "PhD"
+     ],
+     [
+      "Ecology, Environmental Sciences and Plant Physiology",
+      "Ecology, Environmental Sciences and Plant Physiology",
+      "PhD"
+     ],
+     [
+      "Electrochemistry. Science and Technology",
+      "Electrochemistry. Science and Technology",
+      "PhD"
+     ],
+     [
+      "Engineering and Applied Sciences",
+      "Engineering and Applied Sciences",
+      "PhD"
+     ],
+     [
+      "Physics",
+      "Physics",
+      "PhD"
+     ],
+     [
+      "Genetics",
+      "Genetics",
+      "PhD"
+     ],
+     [
+      "Mathematics and Computer Science",
+      "Mathematics and Computer Science",
+      "PhD"
+     ],
+     [
+      "Nanosciences",
+      "Nanosciences",
+      "PhD"
+     ],
+     [
+      "Analytical Chemistry and the Environment",
+      "Analytical Chemistry and the Environment",
+      "PhD"
+     ],
+     [
+      "Organic Chemistry",
+      "Organic Chemistry",
+      "PhD"
+     ],
+     [
+      "Theoretical Chemistry and Computational Modelling",
+      "Theoretical Chemistry and Computational Modelling",
+      "PhD"
+     ],
+     [
+      "Physical Activity, Physical Education and Sport",
+      "Physical Activity, Physical Education and Sport",
+      "PhD"
+     ],
+     [
+      "Arts and Education",
+      "Arts and Education",
+      "PhD"
+     ],
+     [
+      "Citizenship and Human Rights",
+      "Citizenship and Human Rights",
+      "PhD"
+     ],
+     [
+      "Teaching and Learning of Sciences, Languages, Arts and Humanities",
+      "Teaching and Learning of Sciences, Languages, Arts and Humanities",
+      "PhD"
+     ],
+     [
+      "Law and Political Science",
+      "Law and Political Science",
+      "PhD"
+     ],
+     [
+      "Economics",
+      "Economics",
+      "PhD"
+     ],
+     [
+      "Education and Society",
+      "Education and Society",
+      "PhD"
+     ],
+     [
+      "Business",
+      "Business",
+      "PhD"
+     ],
+     [
+      "Gender Studies: Cultures, Societies and Policies",
+      "Gender Studies: Cultures, Societies and Policies",
+      "PhD"
+     ],
+     [
+      "Economic History",
+      "Economic History",
+      "PhD"
+     ],
+     [
+      "Information and Communication",
+      "Information and Communication",
+      "PhD"
+     ],
+     [
+      "Educational Psychology",
+      "Educational Psychology",
+      "PhD"
+     ],
+     [
+      "Psychology of Communication and Change",
+      "Psychology of Communication and Change",
+      "PhD"
+     ],
+     [
+      "Social and Organizational Psychology",
+      "Social and Organizational Psychology",
+      "PhD"
+     ],
+     [
+      "Sociology",
+      "Sociology",
+      "PhD"
+     ],
+     [
+      "Statistics and Data Science",
+      "Statistics and Data Science",
+      "PhD"
+     ],
+     [
+      "Cognitive Science and Language",
+      "Cognitive Science and Language",
+      "PhD"
+     ],
+     [
+      "Medieval Cultures",
+      "Medieval Cultures",
+      "PhD"
+     ],
+     [
+      "Advanced Studies in Artistic Production",
+      "Advanced Studies in Artistic Production",
+      "PhD"
+     ],
+     [
+      "Linguistic, Literary and Cultural Studies",
+      "Linguistic, Literary and Cultural Studies",
+      "PhD"
+     ],
+     [
+      "Contemporary Philosophy and Classical Studies",
+      "Contemporary Philosophy and Classical Studies",
+      "PhD"
+     ],
+     [
+      "Geography, Spatial Planning and Environmental Management",
+      "Geography, Spatial Planning and Environmental Management",
+      "PhD"
+     ],
+     [
+      "History of Science",
+      "History of Science",
+      "PhD"
+     ],
+     [
+      "Besieged Reality: Concept, Process and Artistic Experimentation",
+      "Besieged Reality: Concept, Process and Artistic Experimentation",
+      "PhD"
+     ],
+     [
+      "Society and Culture: History, Anthropology, Art and Heritage",
+      "Society and Culture: History, Anthropology, Art and Heritage",
+      "PhD"
+     ],
+     [
+      "Bioinformatics",
+      "Bioinformatics",
+      "PhD"
+     ]
+    ]
+   }
+  ],
+  "total": 242,
+  "noteCn": "研究生名单＝官方硕士 192 个＋博士 50 个。双学位条目未计入；硕士同名多计划（新旧计划同名）已按名称去重、只计一次。",
+  "noteEn": "Graduate list = 192 official master's degrees + 50 doctoral programmes. Dual-degree entries are not counted; master's plans sharing one name (old and new plans) are deduplicated and counted once."
+ },
  "eu-es-uab": {
   "groups": [
    {

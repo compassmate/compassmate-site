@@ -15035,6 +15035,25 @@
    }
   },
   {
+   "s": "eu-es-ub",
+   "cn": "巴塞罗那大学",
+   "en": "Universitat de Barcelona",
+   "city": "巴塞罗那 · 加泰罗尼亚",
+   "country": "es",
+   "teachCn": "本科以加泰语/西语双语授课为主，且加泰语占比普遍最高：UB finder 逐项标注语言比例，典型如历史类加泰语约 90%、法学约 60/40、化学约 76/24；英语占比多为个位数。英语占比高的例外点名：International Business（英语 73.6%）、Biomedical Sciences 相关项目中一项目英语 54.4%、English Studies（除通识基础课外以英语授课）。不存在成规模的全英文本科。研究生：英文硕士较多——finder 中全英文项目包括 Artificial Intelligence、Bioinformatics for Health Sciences、Analytic Philosophy（英语 90–95%）等，多数硕士仍为加泰/西双语或西语为主；博士项目以加泰、西、英三语运行。",
+   "teachEn": "Undergraduate teaching is mainly bilingual Catalan/Spanish, with Catalan usually the largest share: the UB finder gives per-degree language percentages (History about 90% Catalan; Law about 60/40; Chemistry about 76/24), and English is typically in single digits. Named exceptions with high English shares are International Business (73.6% English), one Biomedical Sciences degree at 54.4% English, and English Studies, taught in English apart from some common foundation subjects. There is no large fully English bachelor's cluster. Graduate: English-taught master's are more numerous (Artificial Intelligence and Bioinformatics for Health Sciences fully in English; Analytic Philosophy 90-95% English), but most master's remain Catalan/Spanish-taught; PhD programmes run in Catalan, Spanish and English.",
+   "introCn": "1450 年建校的公立大学，西班牙历史最久、规模最大的大学之一，校区遍布巴塞罗那市内，历史大楼位于大学广场。设 17 个学院、10 个附属中心，本科生约 4.1 万人；医学与生命科学、理学、人文为传统强项。",
+   "introEn": "Founded in 1450, one of Spain's oldest and largest public universities, with campuses across Barcelona. Its 17 faculties teach 41,000 bachelor's students; medicine, life sciences and the humanities are key strengths.",
+   "tuiCn": "学费（非欧盟口径）：本科按加泰罗尼亚价格令按学分计价（2026-27 基础价约 €17.69/学分起、按专业系数上浮），UB 本科对非欧盟学生未设单独加价档。官方硕士分两组（UB 官网学院注册页引 Decret 96/2026）：欧盟、冰岛/挪威/列支敦士登/瑞士、安道尔与中国国籍学生及西班牙居民同组，普通硕士 €19.37/学分（60 学分学费 €1,162.20＋费用约 €1,303.12）；其他非欧盟无居留学生普通硕士 €82/学分（60 学分约 €5,060.92 含费用），受监管职业硕士 €71/学分，个别经管硕士 €95–€110/学分。注意：中国国籍在 UB 硕士价格分组中被列入低价组，此为 UB 官网明示口径，入学注册时须再核。",
+   "tuiEn": "Tuition (non-EU): bachelor's degrees are priced per credit under the Catalan decree (2026-27 base from about EUR 17.69/credit by coefficient), with no separate UB non-EU bachelor's rate. For official master's, UB's published price groups (Decree 96/2026) place EU/EEA/Swiss/Andorran AND Chinese nationals and Spanish residents in the lower group: EUR 19.37/credit for most master's (about EUR 1,303.12 for 60 credits including fees); other non-EU non-residents pay EUR 82/credit (about EUR 5,060.92 for 60 credits), EUR 71/credit for regulated-profession master's, and EUR 95-110/credit for a few business master's. The inclusion of Chinese nationals in the lower master's group is UB's stated rule and should be re-checked at enrolment.",
+   "url": "https://www.ub.edu",
+   "photoUrl": "snapshot/photos/eu-es-ub.jpg",
+   "photoCredit": {
+    "author": "Léna",
+    "license": "CC BY 3.0"
+   }
+  },
+  {
    "s": "eu-es-uab",
    "cn": "巴塞罗那自治大学",
    "en": "Universitat Autònoma de Barcelona",
@@ -25388,6 +25407,20 @@
    "fp": 0,
    "ap": 23,
    "photoUrl": "snapshot/photos/eu-it-bocconi.jpg"
+  },
+  {
+   "s": "eu-es-ub",
+   "cn": "巴塞罗那大学",
+   "en": "Universitat de Barcelona",
+   "city": "巴塞罗那 · 加泰罗尼亚",
+   "country": "es",
+   "fp": 0,
+   "ap": 242,
+   "photoUrl": "snapshot/photos/eu-es-ub.jpg",
+   "photoCredit": {
+    "author": "Léna",
+    "license": "CC BY 3.0"
+   }
   },
   {
    "s": "eu-es-uab",

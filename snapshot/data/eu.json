@@ -1523,6 +1523,44 @@
    ],
    "checked_at": "2026-12-10"
   },
+  "eu-es-ub": {
+   "slug": "eu-es-ub",
+   "name_en": "Universitat de Barcelona",
+   "name_cn": "巴塞罗那大学",
+   "city": "巴塞罗那 · 加泰罗尼亚",
+   "country": "es",
+   "intro_cn": "1450 年建校的公立大学，西班牙历史最久、规模最大的大学之一，校区遍布巴塞罗那市内，历史大楼位于大学广场。设 17 个学院、10 个附属中心，本科生约 4.1 万人；医学与生命科学、理学、人文为传统强项。",
+   "majors_cn": "本科 Grado 项目 79 个（官网官方名录全量，见 majList；另双学位路径 5 条名单保留、不计入）；研究生项目 242 个（官方硕士 Máster Universitario 192 个＋博士 Doctorado 50 个，见 grad）。",
+   "admissions_cn": "中国学生路径（四校通用口径，细节见各校）：本科凭中国普通高中毕业证＋高考成绩申请。西班牙与中国 2007 年签署学历学位互认协定，中国学生经 UNEDasiss（西班牙国立远程教育大学 UNED 的国际生认证服务）申请认证：高考成绩按 10 分制换算为西班牙准入分（5–10 分），高考总分须达到满分的 45% 才可走高考换算通道；认证有效期 2 年。可自愿参加 UNEDasiss 的 PCE 特定科目考试（最多计入 4 门）把录取分最高提到 14 分，热门专业（医学等）实际录取线远高于 10 分制准入分，须靠 PCE 提分。高中毕业证的 homologación（西班牙教育部学历对等认证）：中国属于与西班牙有互认协定的国家，走 UNEDasiss 认证通道申请公立大学本科时一般不要求先办 homologación；但加泰罗尼亚 6 月轮预注册要求申请时已完成相关认证手续、马德里大区对外国学制申请者另有其预注册日历，务必按当年官方日历提前办理；若不走高考换算（如无高考成绩），则须先办 homologación 再参加入学考试。研究生：凭中国学士学位（硕士）或硕士学位（博士）由各校逐校审核录取，一般不要求 homologación；但录取不等于学位对等——日后在西班牙从事受监管职业或考公务员须另办 homologación/equivalencia（西班牙科学与创新部）。录取率：西班牙公立大学按录取分（nota de corte）分配名额、不公布整体录取率，官网未公布录取率。 本科走加泰罗尼亚统一预注册，不直接向 UB 申请；须先完成 UNEDasiss 认证。",
+   "teach_lang_cn": "本科以加泰语/西语双语授课为主，且加泰语占比普遍最高：UB finder 逐项标注语言比例，典型如历史类加泰语约 90%、法学约 60/40、化学约 76/24；英语占比多为个位数。英语占比高的例外点名：International Business（英语 73.6%）、Biomedical Sciences 相关项目中一项目英语 54.4%、English Studies（除通识基础课外以英语授课）。不存在成规模的全英文本科。研究生：英文硕士较多——finder 中全英文项目包括 Artificial Intelligence、Bioinformatics for Health Sciences、Analytic Philosophy（英语 90–95%）等，多数硕士仍为加泰/西双语或西语为主；博士项目以加泰、西、英三语运行。",
+   "language_cn": "英语授课项目：IELTS/TOEFL 线按各项目页公布（硕士常见 IELTS 6.0–6.5 或同等）；西语授课项目一般要求西班牙语 DELE/SIELE B2（部分专业 C1）；加泰语授课课程：学校提供免费加泰语课程，学位本身一般不以加泰语证书为入学门槛，但大量必修课以加泰语讲授，须有心理准备并尽早学加泰语/西语。",
+   "deadline_cn": "见 deadlines 数组：本科与研究生分开建行。",
+   "tuition_cn": "学费（非欧盟口径）：本科按加泰罗尼亚价格令按学分计价（2026-27 基础价约 €17.69/学分起、按专业系数上浮），UB 本科对非欧盟学生未设单独加价档。官方硕士分两组（UB 官网学院注册页引 Decret 96/2026）：欧盟、冰岛/挪威/列支敦士登/瑞士、安道尔与中国国籍学生及西班牙居民同组，普通硕士 €19.37/学分（60 学分学费 €1,162.20＋费用约 €1,303.12）；其他非欧盟无居留学生普通硕士 €82/学分（60 学分约 €5,060.92 含费用），受监管职业硕士 €71/学分，个别经管硕士 €95–€110/学分。注意：中国国籍在 UB 硕士价格分组中被列入低价组，此为 UB 官网明示口径，入学注册时须再核。",
+   "total_cost_cn": "生活费（估算，非官网数字，仅供参考口径）：巴塞罗那学生月生活费约 €900–€1,300（含合租），入学前应按学校国际生指南的资金证明要求准备；官网未公布统一总费用数字，此项为留空口径说明而非官方报价。",
+   "intl_cn": "国际生服务：学校国际关系/国际学生办公室负责 UNEDasiss 认证指引、居留（estancia por estudios）手续与迎新；中国学生另可关注中国国家留学基金委（CSC）与该校的博士合作项目（以各校官网当年公告为准）。",
+   "contact_cn": "官网 www.ub.edu；历史大楼 Gran Via de les Corts Catalanes 585, 08007 Barcelona",
+   "intro_en": "Founded in 1450, one of Spain's oldest and largest public universities, with campuses across Barcelona. Its 17 faculties teach 41,000 bachelor's students; medicine, life sciences and the humanities are key strengths.",
+   "majors_en": "79 bachelor's (Grado) degrees from the full official nomenclature list (see majList), plus 5 double-degree pathways listed but not counted; 242 graduate programmes (192 official master's, Master Universitario, plus 50 Doctorado; see grad).",
+   "admissions_en": "Chinese applicants (common route): for bachelor's degrees, a Chinese senior-secondary diploma plus Gaokao results are accredited through UNEDasiss (UNED). The Gaokao score is converted to the Spanish 10-point admission scale (5-10); the Gaokao total must reach at least 45% for this route, and the accreditation is valid for two years. Optional UNEDasiss PCE subject tests can raise the admission grade to a maximum of 14, which matters for high cut-off degrees such as Medicine. China has a 2007 mutual recognition agreement with Spain, so the UNEDasiss route normally replaces prior homologacion of the school diploma for public-university admission, but regional pre-registration calendars (Catalonia, Madrid) must be followed and homologacion is required if applying without Gaokao conversion. For master's and PhD admission, Chinese degrees are assessed by each university without prior homologacion; practising a regulated profession in Spain would require a separate homologacion/equivalencia. Spanish public universities allocate places by cut-off grade and do not publish an overall admission rate. Undergraduate admission runs through the Catalan joint pre-registration; UNEDasiss accreditation comes first.",
+   "teach_lang_en": "Undergraduate teaching is mainly bilingual Catalan/Spanish, with Catalan usually the largest share: the UB finder gives per-degree language percentages (History about 90% Catalan; Law about 60/40; Chemistry about 76/24), and English is typically in single digits. Named exceptions with high English shares are International Business (73.6% English), one Biomedical Sciences degree at 54.4% English, and English Studies, taught in English apart from some common foundation subjects. There is no large fully English bachelor's cluster. Graduate: English-taught master's are more numerous (Artificial Intelligence and Bioinformatics for Health Sciences fully in English; Analytic Philosophy 90-95% English), but most master's remain Catalan/Spanish-taught; PhD programmes run in Catalan, Spanish and English.",
+   "language_en": "English-taught programmes set their own IELTS/TOEFL thresholds on each programme page (typically IELTS 6.0-6.5 for master's). Spanish-taught programmes generally require DELE/SIELE B2 (C1 for some). Catalan-taught courses do not usually require a Catalan certificate for admission and universities offer free Catalan courses, but a large share of compulsory teaching is in Catalan.",
+   "deadline_en": "See the deadlines array; undergraduate and graduate rows are separate.",
+   "tuition_en": "Tuition (non-EU): bachelor's degrees are priced per credit under the Catalan decree (2026-27 base from about EUR 17.69/credit by coefficient), with no separate UB non-EU bachelor's rate. For official master's, UB's published price groups (Decree 96/2026) place EU/EEA/Swiss/Andorran AND Chinese nationals and Spanish residents in the lower group: EUR 19.37/credit for most master's (about EUR 1,303.12 for 60 credits including fees); other non-EU non-residents pay EUR 82/credit (about EUR 5,060.92 for 60 credits), EUR 71/credit for regulated-profession master's, and EUR 95-110/credit for a few business master's. The inclusion of Chinese nationals in the lower master's group is UB's stated rule and should be re-checked at enrolment.",
+   "total_cost_en": "Living costs are not published as a single official figure; as a planning reference only, students in Barcelona typically budget about EUR 900-1,300 per month including shared housing.",
+   "intl_en": "International offices advise on UNEDasiss accreditation, student stay permits and orientation; Chinese doctoral applicants should also check the university's current CSC agreement calls.",
+   "contact_en": "Website www.ub.edu; Historic Building, Gran Via de les Corts Catalanes 585, 08007 Barcelona",
+   "school_url": "https://www.ub.edu",
+   "source_urls": [
+    "https://web.ub.edu/en/web/estudis/bachelors-degrees-finder",
+    "https://web.ub.edu/en/web/estudis/masters-postgraduate-dregrees-finder",
+    "https://web.ub.edu/en/web/estudis/doctoral-programmes-finder",
+    "https://diposit.ub.edu/server/api/core/bitstreams/8c0b4db1-6786-4d8f-80eb-69d3a368ec47/content",
+    "https://www.ub.edu/portal/web/philosophy/enrolment",
+    "https://www.ub.edu",
+    "https://www.ub.edu/omnia-nomina/obra/estudis-oficials/"
+   ],
+   "checked_at": "2026-12-11"
+  },
   "eu-es-uab": {
    "slug": "eu-es-uab",
    "name_en": "Universitat Autònoma de Barcelona",
@@ -19416,6 +19454,447 @@
    "noteCn": "本科名单按官网2027/28本科阵容逐项收录；其中法学（五年制）为单周期本硕连读项目；世界商业学士为与南加大、香港科技大学的联合学位项目。",
    "noteEn": "",
    "total": 11
+  },
+  "eu-es-ub": {
+   "groups": [
+    {
+     "g": "Bachelor's Degrees (Graus) - full list from the UB official nomenclature (Omnia nomina, GIGA registry)",
+     "gCn": "本科（官网官方名录全量）",
+     "gEn": "Bachelor's Degrees (full official list)",
+     "items": [
+      [
+       "Administration and Public Management",
+       "Administration and Public Management",
+       "Bachelor"
+      ],
+      [
+       "Advertising, Public Relations and Marketing",
+       "Advertising, Public Relations and Marketing",
+       "Bachelor"
+      ],
+      [
+       "Agroecology and Sustainable Food Systems",
+       "Agroecology and Sustainable Food Systems",
+       "Bachelor"
+      ],
+      [
+       "Arab and Hebrew Studies",
+       "Arab and Hebrew Studies",
+       "Bachelor"
+      ],
+      [
+       "Archaeology",
+       "Archaeology",
+       "Bachelor"
+      ],
+      [
+       "Art History",
+       "Art History",
+       "Bachelor"
+      ],
+      [
+       "Audiovisual Communication",
+       "Audiovisual Communication",
+       "Bachelor"
+      ],
+      [
+       "Biochemistry",
+       "Biochemistry",
+       "Bachelor"
+      ],
+      [
+       "Bioinformatics",
+       "Bioinformatics",
+       "Bachelor"
+      ],
+      [
+       "Biology",
+       "Biology",
+       "Bachelor"
+      ],
+      [
+       "Biomedical Engineering",
+       "Biomedical Engineering",
+       "Bachelor"
+      ],
+      [
+       "Biomedical Sciences",
+       "Biomedical Sciences",
+       "Bachelor"
+      ],
+      [
+       "Biotechnology",
+       "Biotechnology",
+       "Bachelor"
+      ],
+      [
+       "Business Administration and Management",
+       "Business Administration and Management",
+       "Bachelor"
+      ],
+      [
+       "Catalan Philology",
+       "Catalan Philology",
+       "Bachelor"
+      ],
+      [
+       "Chemical Engineering",
+       "Chemical Engineering",
+       "Bachelor"
+      ],
+      [
+       "Chemistry",
+       "Chemistry",
+       "Bachelor"
+      ],
+      [
+       "Company Management in Retail and Distribution",
+       "Company Management in Retail and Distribution",
+       "Bachelor"
+      ],
+      [
+       "Communication and Cultural Industries",
+       "Communication and Cultural Industries",
+       "Bachelor"
+      ],
+      [
+       "Conservation-Restoration of Cultural Heritage",
+       "Conservation-Restoration of Cultural Heritage",
+       "Bachelor"
+      ],
+      [
+       "Criminology",
+       "Criminology",
+       "Bachelor"
+      ],
+      [
+       "Culinary and Gastronomic Sciences",
+       "Culinary and Gastronomic Sciences",
+       "Bachelor"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Bachelor"
+      ],
+      [
+       "Degree in Classics",
+       "Degree in Classics",
+       "Bachelor"
+      ],
+      [
+       "Dentistry",
+       "Dentistry",
+       "Bachelor"
+      ],
+      [
+       "Design",
+       "Design",
+       "Bachelor"
+      ],
+      [
+       "Design and Development of Video Games and Serious Games",
+       "Design and Development of Video Games and Serious Games",
+       "Bachelor"
+      ],
+      [
+       "Design, Animation and Digital Art for Video Games and Serious Games",
+       "Design, Animation and Digital Art for Video Games and Serious Games",
+       "Bachelor"
+      ],
+      [
+       "Digital Business and Innovation in Tourism",
+       "Digital Business and Innovation in Tourism",
+       "Bachelor"
+      ],
+      [
+       "Digital Information and Documentation Management",
+       "Digital Information and Documentation Management",
+       "Bachelor"
+      ],
+      [
+       "Economics",
+       "Economics",
+       "Bachelor"
+      ],
+      [
+       "Education",
+       "Education",
+       "Bachelor"
+      ],
+      [
+       "Electronic Communication Engineering",
+       "Electronic Communication Engineering",
+       "Bachelor"
+      ],
+      [
+       "English Studies",
+       "English Studies",
+       "Bachelor"
+      ],
+      [
+       "Environmental Sciences",
+       "Environmental Sciences",
+       "Bachelor"
+      ],
+      [
+       "Film",
+       "Film",
+       "Bachelor"
+      ],
+      [
+       "Film and Audiovisual Media",
+       "Film and Audiovisual Media",
+       "Bachelor"
+      ],
+      [
+       "Fine Arts",
+       "Fine Arts",
+       "Bachelor"
+      ],
+      [
+       "Food Sciences and Technology",
+       "Food Sciences and Technology",
+       "Bachelor"
+      ],
+      [
+       "Gastronomy Direction and Management",
+       "Gastronomy Direction and Management",
+       "Bachelor"
+      ],
+      [
+       "Geography and Global Change",
+       "Geography and Global Change",
+       "Bachelor"
+      ],
+      [
+       "Geology",
+       "Geology",
+       "Bachelor"
+      ],
+      [
+       "History",
+       "History",
+       "Bachelor"
+      ],
+      [
+       "Human Nutrition and Dietetics",
+       "Human Nutrition and Dietetics",
+       "Bachelor"
+      ],
+      [
+       "Informatics Engineering",
+       "Informatics Engineering",
+       "Bachelor"
+      ],
+      [
+       "International Business",
+       "International Business",
+       "Bachelor"
+      ],
+      [
+       "International Hotel Management",
+       "International Hotel Management",
+       "Bachelor"
+      ],
+      [
+       "Labour Relations and Human Resources",
+       "Labour Relations and Human Resources",
+       "Bachelor"
+      ],
+      [
+       "Law",
+       "Law",
+       "Bachelor"
+      ],
+      [
+       "Linguistics",
+       "Linguistics",
+       "Bachelor"
+      ],
+      [
+       "Literary Studies",
+       "Literary Studies",
+       "Bachelor"
+      ],
+      [
+       "Marine Sciences",
+       "Marine Sciences",
+       "Bachelor"
+      ],
+      [
+       "Marketing, Events and Entertainment",
+       "Marketing, Events and Entertainment",
+       "Bachelor"
+      ],
+      [
+       "Materials Engineering",
+       "Materials Engineering",
+       "Bachelor"
+      ],
+      [
+       "Mathematics",
+       "Mathematics",
+       "Bachelor"
+      ],
+      [
+       "Medicine",
+       "Medicine",
+       "Bachelor"
+      ],
+      [
+       "Modern Language and Literature",
+       "Modern Language and Literature",
+       "Bachelor"
+      ],
+      [
+       "Music and Sound Production for the Entertainment Industry",
+       "Music and Sound Production for the Entertainment Industry",
+       "Bachelor"
+      ],
+      [
+       "Nursing",
+       "Nursing",
+       "Bachelor"
+      ],
+      [
+       "Pharmacy",
+       "Pharmacy",
+       "Bachelor"
+      ],
+      [
+       "Philosophy",
+       "Philosophy",
+       "Bachelor"
+      ],
+      [
+       "Physics",
+       "Physics",
+       "Bachelor"
+      ],
+      [
+       "Physiotherapy",
+       "Physiotherapy",
+       "Bachelor"
+      ],
+      [
+       "Podiatry",
+       "Podiatry",
+       "Bachelor"
+      ],
+      [
+       "Political and Administration Science",
+       "Political and Administration Science",
+       "Bachelor"
+      ],
+      [
+       "Psychology",
+       "Psychology",
+       "Bachelor"
+      ],
+      [
+       "Romance Languages and Literatures",
+       "Romance Languages and Literatures",
+       "Bachelor"
+      ],
+      [
+       "Sciences of Physical Activity and Sport",
+       "Sciences of Physical Activity and Sport",
+       "Bachelor"
+      ],
+      [
+       "Security",
+       "Security",
+       "Bachelor"
+      ],
+      [
+       "Social Education",
+       "Social Education",
+       "Bachelor"
+      ],
+      [
+       "Social Work",
+       "Social Work",
+       "Bachelor"
+      ],
+      [
+       "Sociology",
+       "Sociology",
+       "Bachelor"
+      ],
+      [
+       "Spanish",
+       "Spanish",
+       "Bachelor"
+      ],
+      [
+       "Statistics",
+       "Statistics",
+       "Bachelor"
+      ],
+      [
+       "Technology and Management of Agri-food Companies",
+       "Technology and Management of Agri-food Companies",
+       "Bachelor"
+      ],
+      [
+       "Teacher of Early Childhood Education",
+       "Teacher of Early Childhood Education",
+       "Bachelor"
+      ],
+      [
+       "Teacher of Primary Education",
+       "Teacher of Primary Education",
+       "Bachelor"
+      ],
+      [
+       "Tourism",
+       "Tourism",
+       "Bachelor"
+      ],
+      [
+       "Bioinformatics (second registered plan, code G1134)",
+       "Bioinformatics (second registered plan, code G1134)",
+       "Bachelor"
+      ]
+     ]
+    },
+    {
+     "g": "Double Degrees (dual pathways - listed, not counted in the bachelor's total)",
+     "gCn": "双学位路径（名单保留、不计入本科数）",
+     "gEn": "Double Degrees (listed, not counted)",
+     "items": [
+      [
+       "Double Degree in Archaeology and History (dual pathway)",
+       "Double Degree in Archaeology and History (dual pathway)",
+       "Bachelor"
+      ],
+      [
+       "Double Degree in Audiovisual Communication and Digital Information and Documentation Management (dual pathway)",
+       "Double Degree in Audiovisual Communication and Digital Information and Documentation Management (dual pathway)",
+       "Bachelor"
+      ],
+      [
+       "Double Degree in Business Administration and Management and Chemistry (dual pathway)",
+       "Double Degree in Business Administration and Management and Chemistry (dual pathway)",
+       "Bachelor"
+      ],
+      [
+       "Double Degree in Mathematics and Informatics Engineering (dual pathway)",
+       "Double Degree in Mathematics and Informatics Engineering (dual pathway)",
+       "Bachelor"
+      ],
+      [
+       "Double Degree in Pharmacy and Human Nutrition and Dietetics (dual pathway)",
+       "Double Degree in Pharmacy and Human Nutrition and Dietetics (dual pathway)",
+       "Bachelor"
+      ]
+     ]
+    }
+   ],
+   "noteCn": "本科名单按 UB 官网官方名录（Omnia nomina 学位注册名录）逐条收录，计入 79 条；双学位路径 5 条单列保留、不计入本科数。",
+   "noteEn": "The bachelor's list follows UB's official degree registry (Omnia nomina), counted at 79 entries; 5 dual-degree pathways are listed separately and are not counted in the total.",
+   "total": 79
   },
   "eu-es-uab": {
    "groups": [

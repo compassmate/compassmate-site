@@ -28438,5 +28438,39 @@
   "entryTerm": "2027 秋季入学",
   "sourceNote": "TU Wien 官网公布的非欧盟/EEA 申请人常设申请窗口（冬季学期：1 月 16 日–7 月 15 日），逐年沿用、无分学年专页；以 tuwien.at 录取页现行文本为准（2026-12-11 核）。",
   "dateMmDd": "07-15"
+ },
+ {
+  "schoolSlug": "eu-es-ub",
+  "level": "undergrad",
+  "programScope": "school",
+  "labelCn": "本科预注册（加泰罗尼亚统一通道·6 月轮）",
+  "labelEn": "Undergraduate pre-registration (Catalonia, June call)",
+  "date": null,
+  "monthOnly": false,
+  "entryTerm": "2027 秋季入学",
+  "sourceNote": "加泰罗尼亚公立大学本科走 Generalitat 统一预注册（preinscripció universitària）：2026 年周期为 6 月 2–26 日（6 月轮）、9 月 16–17 日（9 月轮，仅余位）；2027 年周期日历尚未由 Generalitat 公布，按往年节奏预计仍在 6 月，故 date 填 null 并给出 2026 周期月日作参照（dateMmDd 为 6 月轮起始日）。来源：Generalitat Canal Universitats 预注册日历（经 TecnoCampus 等官方附属中心日历页核对）。",
+  "dateMmDd": "06-02"
+ },
+ {
+  "schoolSlug": "eu-es-ub",
+  "level": "grad",
+  "programScope": "school",
+  "labelCn": "官方硕士预注册（各项目轮次不同）",
+  "labelEn": "Official master pre-registration (per programme)",
+  "date": null,
+  "monthOnly": false,
+  "entryTerm": "2027 秋季入学",
+  "sourceNote": "加泰罗尼亚官方硕士（Màster Universitari）由各校自行预注册（preinscripció de màster），各项目轮次与截止不同、无全区统一日期，官网未公布全校统一截止；须逐项目查各校硕士预注册日历。date 填 null。"
+ },
+ {
+  "schoolSlug": "eu-es-ub",
+  "level": "grad",
+  "programScope": "school",
+  "labelCn": "博士申请（博士学校日历）",
+  "labelEn": "PhD application (Doctoral School calendar)",
+  "date": null,
+  "monthOnly": false,
+  "entryTerm": "2027 秋季入学",
+  "sourceNote": "UB 博士项目由 UB 博士学校按项目开放申请（finder 中各项目标注 Open admission 状态），无全校统一截止；date 填 null。"
  }
 ]

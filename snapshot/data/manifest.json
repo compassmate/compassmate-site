@@ -40,8 +40,8 @@
   "ukGradAllPrograms": 9847,
   "auUndergradCourses": 4311,
   "auGradAllPrograms": 5596,
-  "euUndergradCourses": 3666,
-  "euGradAllPrograms": 6814,
+  "euUndergradCourses": 3745,
+  "euGradAllPrograms": 7056,
   "jpUndergradCourses": 1489,
   "jpGradAllPrograms": 1777,
   "hksgSchools": 17,
@@ -53,7 +53,7 @@
   "deadlines": {
    "rows": 2413
   },
-  "gradProgramsTotal": 50871,
+  "gradProgramsTotal": 51113,
   "gradProgramsUs": 21663
  },
  "deadlines": {
