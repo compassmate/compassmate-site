@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ca-lethbridge-undergrad-护理学士（学位后）-2027-01-05@compassmate.app
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:莱斯布里奇大学 护理学士（学位后）截止
+DESCRIPTION:2027 秋季入学（Fall 2027） · 同上官方截止表，健康科学学院项目特定截止。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:莱斯布里奇大学 护理学士（学位后）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-lethbridge-undergrad-教育学士（低龄教育）-2027-02-01@compassmate.app
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:莱斯布里奇大学 教育学士（低龄教育）截止
+DESCRIPTION:2027 秋季入学（Fall 2027） · 同上官方截止表，教育学院项目特定截止。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:莱斯布里奇大学 教育学士（低龄教育）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-lethbridge-undergrad-教育学士（学位后及联合学位）-2027-02-01@compassmate.app
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:莱斯布里奇大学 教育学士（学位后及联合学位）截止
+DESCRIPTION:2027 秋季入学（Fall 2027） · 同上官方截止表，教育学院项目特定截止。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:莱斯布里奇大学 教育学士（学位后及联合学位）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-lethbridge-undergrad-健康科学学士（成瘾与心理健康咨询）/心理学联合学位-2027-03-01@compassmate.app
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:莱斯布里奇大学 健康科学学士（成瘾与心理健康咨询）/心理学联合学位截止
+DESCRIPTION:2027 秋季入学（Fall 2027） · 同上官方截止表，健康科学学院项目特定截止。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:莱斯布里奇大学 健康科学学士（成瘾与心理健康咨询）/心理学联合学位截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-lethbridge-undergrad-护理学士-2027-03-01@compassmate.app
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:莱斯布里奇大学 护理学士截止
+DESCRIPTION:2027 秋季入学（Fall 2027） · 同上官方截止表，健康科学学院项目特定截止。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:莱斯布里奇大学 护理学士截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-lethbridge-undergrad-治疗性康乐学士-2027-03-15@compassmate.app
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:莱斯布里奇大学 治疗性康乐学士截止
+DESCRIPTION:2027 秋季入学（Fall 2027） · 同上官方截止表，健康科学学院项目特定截止。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:莱斯布里奇大学 治疗性康乐学士截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-lethbridge-undergrad-健康科学学士（原住民健康专业除外）-2027-06-01@compassmate.app
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:莱斯布里奇大学 健康科学学士（原住民健康专业除外）截止
+DESCRIPTION:2027 秋季入学（Fall 2027） · 同上官方截止表；原住民健康专业从一般截止（国际生 2027-06-15）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:莱斯布里奇大学 健康科学学士（原住民健康专业除外）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-lethbridge-undergrad-本科一般申请（国际生）-2027-06-15@compassmate.app
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:莱斯布里奇大学 本科一般申请（国际生）截止
+DESCRIPTION:2027 秋季入学（Fall 2027） · 未列专业特定截止的项目均从此线。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:莱斯布里奇大学 本科一般申请（国际生）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-lethbridge-undergrad-商学学士全部专业（卡尔加里校区）-2027-08-01@compassmate.app
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:莱斯布里奇大学 商学学士全部专业（卡尔加里校区）截止
+DESCRIPTION:2027 秋季入学（Fall 2027） · 同上官方截止表，Dhillon 商学院卡尔加里校区项目特定截止；莱斯布里奇校区从一般截止。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:莱斯布里奇大学 商学学士全部专业（卡尔加里校区）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR
