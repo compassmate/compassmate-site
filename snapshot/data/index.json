@@ -25428,7 +25428,7 @@
    "en": "Universitat Autònoma de Barcelona",
    "city": "塞尔达尼奥拉-德尔瓦列斯（巴塞罗那） · 加泰罗尼亚",
    "country": "es",
-   "fp": 113,
+   "fp": 0,
    "ap": 216,
    "photoUrl": "snapshot/photos/eu-es-uab.jpg"
   },
@@ -25438,7 +25438,7 @@
    "en": "Universidad Complutense de Madrid",
    "city": "马德里 · 马德里自治区",
    "country": "es",
-   "fp": 102,
+   "fp": 0,
    "ap": 240,
    "photoUrl": "snapshot/photos/eu-es-ucm.jpg"
   },
@@ -25448,7 +25448,7 @@
    "en": "Universitat Pompeu Fabra",
    "city": "巴塞罗那 · 加泰罗尼亚",
    "country": "es",
-   "fp": 30,
+   "fp": 0,
    "ap": 66,
    "photoUrl": "snapshot/photos/eu-es-upf.jpg"
   },
@@ -25458,7 +25458,7 @@
    "en": "Lund University",
    "city": "隆德 · 斯科讷省",
    "country": "se",
-   "fp": 63,
+   "fp": 0,
    "ap": 107,
    "photoUrl": "snapshot/photos/eu-se-lund.jpg"
   },
@@ -25468,7 +25468,7 @@
    "en": "KTH Royal Institute of Technology",
    "city": "斯德哥尔摩 · 斯德哥尔摩省",
    "country": "se",
-   "fp": 28,
+   "fp": 0,
    "ap": 79,
    "photoUrl": "snapshot/photos/eu-se-kth.jpg"
   },
@@ -25478,7 +25478,7 @@
    "en": "Uppsala University",
    "city": "乌普萨拉 · 乌普萨拉省",
    "country": "se",
-   "fp": 62,
+   "fp": 0,
    "ap": 83,
    "photoUrl": "snapshot/photos/eu-se-uppsala.jpg"
   },
@@ -25488,7 +25488,7 @@
    "en": "Stockholm University",
    "city": "斯德哥尔摩 · 斯德哥尔摩省",
    "country": "se",
-   "fp": 59,
+   "fp": 0,
    "ap": 73,
    "photoUrl": "snapshot/photos/eu-se-stockholm.jpg"
   },
@@ -25498,7 +25498,7 @@
    "en": "University of Copenhagen",
    "city": "哥本哈根 · 首都大区",
    "country": "dk",
-   "fp": 78,
+   "fp": 0,
    "ap": 113,
    "photoUrl": "snapshot/photos/eu-dk-copenhagen.jpg"
   },
@@ -25508,7 +25508,7 @@
    "en": "Technical University of Denmark (DTU)",
    "city": "孔恩斯灵比 · 首都大区",
    "country": "dk",
-   "fp": 41,
+   "fp": 0,
    "ap": 32,
    "photoUrl": "snapshot/photos/eu-dk-dtu.jpg"
   },
@@ -25518,7 +25518,7 @@
    "en": "Aalto University",
    "city": "埃斯波 · 新地区（商科另设米凯利校区）",
    "country": "fi",
-   "fp": 43,
+   "fp": 0,
    "ap": 67,
    "photoUrl": "snapshot/photos/eu-fi-aalto.jpg"
   },
@@ -25528,7 +25528,7 @@
    "en": "University of Helsinki",
    "city": "赫尔辛基 · 新地区",
    "country": "fi",
-   "fp": 38,
+   "fp": 0,
    "ap": 69,
    "photoUrl": "snapshot/photos/eu-fi-helsinki.jpg"
   },
@@ -25538,7 +25538,7 @@
    "en": "KU Leuven",
    "city": "鲁汶 · 弗拉芒布拉班特省",
    "country": "be",
-   "fp": 46,
+   "fp": 0,
    "ap": 196,
    "photoUrl": "snapshot/photos/eu-be-kuleuven.jpg"
   },
@@ -25548,7 +25548,7 @@
    "en": "Ghent University",
    "city": "根特 · 东弗拉芒省",
    "country": "be",
-   "fp": 47,
+   "fp": 0,
    "ap": 145,
    "photoUrl": "snapshot/photos/eu-be-ghent.jpg"
   },
@@ -25558,7 +25558,7 @@
    "en": "University of Vienna",
    "city": "维也纳 · 维也纳州",
    "country": "at",
-   "fp": 59,
+   "fp": 0,
    "ap": 125,
    "photoUrl": "snapshot/photos/eu-at-vienna.jpg"
   },
@@ -25568,7 +25568,7 @@
    "en": "TU Wien (Vienna University of Technology)",
    "city": "维也纳 · 维也纳州",
    "country": "at",
-   "fp": 15,
+   "fp": 0,
    "ap": 38,
    "photoUrl": "snapshot/photos/eu-at-tuwien.jpg"
   }
