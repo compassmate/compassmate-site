@@ -3,7 +3,7 @@
   "titleCn": "转学 · 加州＋纽约",
   "titleEn": "Transfers · California + New York",
   "generatedAt": "2026-12-09",
-  "uniCount": 84,
+  "uniCount": 87,
   "ccCount": 36
  },
  "universities": [
@@ -2882,6 +2882,242 @@
     "past": false
    },
    "ratePct": 60.0,
+   "rateKind": "calculated"
+  },
+  {
+   "slug": "city-tech",
+   "nameCn": "纽约市技术学院",
+   "nameEn": "New York City College of Technology",
+   "system": "CUNY",
+   "state": "NY",
+   "systemLabel": "纽约市立大学（CUNY）",
+   "period": "Fall 2024",
+   "tagParticipant": false,
+   "hideNumbers": false,
+   "noNumbersNote": null,
+   "scopes": [
+    {
+     "key": "all",
+     "labelCn": "全体转学生",
+     "period": "Fall 2024",
+     "applications": null,
+     "admissions": null,
+     "enrollments": 1244,
+     "ratePct": null,
+     "rateKind": "calculated",
+     "sourceLabel": "该校 AIRE 官方 Enrollment Report（Fall 2024 普查口径）",
+     "countsNote": "该校未公开发布 Common Data Set，转学申请数与录取数无官方公开值，故留空；入读数为该校官方 Enrollment Report 所载 Entering Transfers 人数。"
+    }
+   ],
+   "gpa": {
+    "value": "2.9（平均值；CUNY 未公布区间，录取者平均已修学分 65.8；含副学士与学士项目录取者）",
+    "typeLabel": "平均",
+    "scopeLabel": "全体转学生"
+   },
+   "deadlines": [
+    {
+     "term": "Fall 2027",
+     "kind": "application",
+     "kindLabel": "申请截止",
+     "opens": null,
+     "closes": "2026-12-01",
+     "note": "国际转学生（需学生签证或持美国以外学历者）申请截止 2026-12-01，材料截止 2026-12-15（CUNY 官网 How to Apply 页，Freshman and Transfer 同表）；CUNY 滚动录取。"
+    },
+    {
+     "term": "Fall 2027",
+     "kind": "priority",
+     "kindLabel": "优先申请截止",
+     "opens": null,
+     "closes": "2027-02-01",
+     "note": "美式教育背景转学生优先日 2027-02-01（申请与材料，CUNY 官网 How to Apply 页）；其后滚动录取至有空位为止。"
+    },
+    {
+     "term": "Spring 2027",
+     "kind": "application",
+     "kindLabel": "申请截止",
+     "opens": null,
+     "closes": "2026-09-01",
+     "note": "国际转学生申请截止 2026-09-01，材料截止 2026-09-15（CUNY 官网 How to Apply 页 Spring Admission 国际申请人行）。"
+    },
+    {
+     "term": "Spring 2027",
+     "kind": "priority",
+     "kindLabel": "优先申请截止",
+     "opens": null,
+     "closes": "2026-09-15",
+     "note": "美式教育背景转学生春季优先日 2026-09-15（CUNY 官网 How to Apply 页）；其后滚动录取。"
+    }
+   ],
+   "requirements": {
+    "min_units": "No minimum number of credits required to apply as a transfer student; applicants must demonstrate college-level proficiency in English and mathematics — a grade of C or better in non-remedial college-level English and mathematics courses from an accredited institution, or qualifying SAT/ACT/NYS Regents scores (City Tech official Admission Requirements page)",
+    "min_gpa": "2.0 cumulative GPA minimum for transfer admission (City Tech official Admission Requirements page)",
+    "notes_cn": "① CUNY 系统转学保障（cuny.edu 及 CUNY 各校官方转学页口径）：在 CUNY 取得 A.A./A.S./A.A.S. 学位且 GPA ≥ 2.0，保证被一所 CUNY 四年制学院录取（不保证具体学校与专业）；A.A./A.S. 保证至少 60 学分计入 120 学分学士学位；条文未对国际学生设排除项。注意 City Tech 本校转学最低 GPA 同为 2.0，与系统保障线一致，但具体专业（教师教育类 BSEd 项目转入要求 GPA 3.0，见该校 CTTE 系页）另有更高门槛。② 校级要求（官网 Admission Requirements 页）：累计 GPA ≥ 2.0；须证明大学水平英语与数学能力（认可院校非补习类英语/数学课程 C 或以上，或 SAT/ACT/Regents 达标分数）；提交所有就读过院校的成绩单与高中毕业证明；转学申请费 $70（官网 Special Fees 页）。③ 衔接通道：该校与本地社区学院签有 50 余份衔接协议（articulation agreements，学校 Consumer Information 页），社区学院项目毕业生可按协议进入对应学士项目；学士学位须在 City Tech 本校修满至少 30 学分（衔接协议文本口径，如 BCC 网络安全 AAS→Computer Systems BTech 协议）。④ 课程对接工具：CUNY Transfer Explorer（T-Rex）为 CUNY 官方课程转学分查询工具，可查 CUNY 内外课程在各校的转认与抵扣情况，入口见 CUNY 官网 Academic Profiles 页（https://www.cuny.edu/admissions/undergraduate/apply/academic-profiles/）；该校设有 Transfer Student Center（STAR）负责转学分评估。⑤ 录取画像：CUNY 官方 Transfer Admission Profile（Fall 2026）公布 City Tech 转学录取者平均 GPA 2.9、平均已修学分 65.8（含副学士与学士项目录取者），为平均值而非门槛。"
+   },
+   "nextDeadline": {
+    "term": "Fall 2027",
+    "kind": "priority",
+    "kindLabel": "优先申请截止",
+    "closes": "2027-02-01",
+    "past": false
+   },
+   "ratePct": null,
+   "rateKind": "calculated"
+  },
+  {
+   "slug": "college-of-staten-island",
+   "nameCn": "史坦顿岛学院",
+   "nameEn": "College of Staten Island",
+   "system": "CUNY",
+   "state": "NY",
+   "systemLabel": "纽约市立大学（CUNY）",
+   "period": "Fall 2024",
+   "tagParticipant": false,
+   "hideNumbers": false,
+   "noNumbersNote": null,
+   "scopes": [
+    {
+     "key": "all",
+     "labelCn": "全体转学生",
+     "period": "Fall 2024",
+     "applications": null,
+     "admissions": null,
+     "enrollments": 593,
+     "ratePct": null,
+     "rateKind": "calculated",
+     "sourceLabel": "IPEDS Fall 2024（NCES College Navigator）",
+     "countsNote": "该校未公开发布 Common Data Set，转学申请数与录取数官方未公布，故留空；入读数为 IPEDS 统计的 transfer-in 新生数。"
+    }
+   ],
+   "gpa": {
+    "value": "2.7（平均值；录取者平均已修学分 53.2；口径含副学士与学士学位录取者，见该表脚注）",
+    "typeLabel": "平均",
+    "scopeLabel": "全体转学生"
+   },
+   "deadlines": [
+    {
+     "term": "Fall 2027",
+     "kind": "application",
+     "kindLabel": "申请截止",
+     "opens": null,
+     "closes": "2026-12-01",
+     "note": "国际转学生（需学生签证或持美国以外学历者）申请截止 2026-12-01，材料截止 2026-12-15（CUNY 官网 How to Apply 页，Freshman and Transfer 同表）；CUNY 滚动录取。"
+    },
+    {
+     "term": "Fall 2027",
+     "kind": "priority",
+     "kindLabel": "优先申请截止",
+     "opens": null,
+     "closes": "2027-02-01",
+     "note": "美式教育背景转学生优先日 2027-02-01（申请与材料，CUNY 官网 How to Apply 页）；其后滚动录取至有空位为止。"
+    },
+    {
+     "term": "Spring 2027",
+     "kind": "application",
+     "kindLabel": "申请截止",
+     "opens": null,
+     "closes": "2026-09-01",
+     "note": "国际转学生申请截止 2026-09-01，材料截止 2026-09-15（CUNY 官网 How to Apply 页 Spring Admission 国际申请人行）。"
+    },
+    {
+     "term": "Spring 2027",
+     "kind": "priority",
+     "kindLabel": "优先申请截止",
+     "opens": null,
+     "closes": "2026-09-15",
+     "note": "美式教育背景转学生春季优先日 2026-09-15（CUNY 官网 How to Apply 页）；其后滚动录取。"
+    }
+   ],
+   "requirements": {
+    "min_units": "No minimum number of credits is required to apply as a transfer student; applicants with fewer than 24 completed credits are also reviewed against the freshman admission requirements and must submit high school documentation (CSI Transfer admission page)",
+    "min_gpa": "2.0 (CSI Transfer admission page: minimum cumulative college GPA 2.0, both for applicants with fewer than 24 credits and for those with 24 or more credits)",
+    "notes_cn": "① CUNY 系统转学保障（cuny.edu 及 CUNY 各校官方转学页口径）：在 CUNY 取得 A.A./A.S./A.A.S. 学位且 GPA ≥ 2.0，保证被一所 CUNY 四年制学院录取（不保证具体学校与专业）；A.A./A.S. 保证至少 60 学分计入 120 学分学士学位；条文未对国际学生设排除项。② CSI 本校要求（官网 Transfer 页）：申请无最低学分门槛；已修学分少于 24 个者须同时满足新生录取要求并提交高中材料；累计 GPA 门槛 2.0（少于 24 学分与 24 学分以上均为 2.0）；学分少于 30 个时高中成绩纳入审核。CSI 最多接受 90 个转学分（学校官方 CSI At a Glance）。转学分成绩门槛（Registrar 转学说明页）：非 CUNY 院校课程须 C 以上、CUNY 院校课程须 D 以上方可转认。③ 课程对接工具：CUNY Transfer Explorer（T-Rex）为 CUNY 官方课程转学分查询工具，可查 CUNY 内外课程在各校的转认与抵扣情况，入口见 CUNY 官网 Academic Profiles 页（https://www.cuny.edu/admissions/undergraduate/apply/academic-profiles/）。④ 录取画像：CUNY 官方 Transfer Admission Profile（Fall 2026）公布 CSI 转学录取者平均 GPA 2.7、平均已修学分 53.2，为平均值而非门槛；该表脚注注明 CSI 的均值口径包含副学士与学士学位项目的录取者。"
+   },
+   "nextDeadline": {
+    "term": "Fall 2027",
+    "kind": "priority",
+    "kindLabel": "优先申请截止",
+    "closes": "2027-02-01",
+    "past": false
+   },
+   "ratePct": null,
+   "rateKind": "calculated"
+  },
+  {
+   "slug": "york-college-cuny",
+   "nameCn": "约克学院",
+   "nameEn": "York College",
+   "system": "CUNY",
+   "state": "NY",
+   "systemLabel": "纽约市立大学（CUNY）",
+   "period": "Fall 2024",
+   "tagParticipant": false,
+   "hideNumbers": false,
+   "noNumbersNote": null,
+   "scopes": [
+    {
+     "key": "all",
+     "labelCn": "全体转学生",
+     "period": "Fall 2024",
+     "applications": 4124,
+     "admissions": 2108,
+     "enrollments": 544,
+     "ratePct": 51.1,
+     "rateKind": "calculated",
+     "sourceLabel": "该校 Common Data Set 2024-25（D2）"
+    }
+   ],
+   "gpa": {
+    "value": "2.9（平均值；CUNY 未公布区间，录取者平均已修学分 64.7）",
+    "typeLabel": "平均",
+    "scopeLabel": "全体转学生"
+   },
+   "deadlines": [
+    {
+     "term": "Fall 2027",
+     "kind": "application",
+     "kindLabel": "申请截止",
+     "opens": null,
+     "closes": "2026-12-01",
+     "note": "国际转学生（需学生签证或持美国以外学历者）申请截止 2026-12-01，材料截止 2026-12-15（CUNY 官网 How to Apply 页，Freshman and Transfer 同表）；CUNY 滚动录取。"
+    },
+    {
+     "term": "Fall 2027",
+     "kind": "priority",
+     "kindLabel": "优先申请截止",
+     "opens": null,
+     "closes": "2027-02-01",
+     "note": "美式教育背景转学生优先日 2027-02-01（申请与材料，CUNY 官网 How to Apply 页）；其后滚动录取至有空位为止。CDS 2024-25 D9 转学 Fall 优先日同为 2 月 1 日。"
+    },
+    {
+     "term": "Spring 2027",
+     "kind": "application",
+     "kindLabel": "申请截止",
+     "opens": null,
+     "closes": "2026-09-01",
+     "note": "国际转学生申请截止 2026-09-01，材料截止 2026-09-15（CUNY 官网 How to Apply 页 Spring Admission 国际申请人行）。"
+    },
+    {
+     "term": "Spring 2027",
+     "kind": "priority",
+     "kindLabel": "优先申请截止",
+     "opens": null,
+     "closes": "2026-09-15",
+     "note": "美式教育背景转学生春季优先日 2026-09-15（CUNY 官网 How to Apply 页）；其后滚动录取。注意 York CDS 2024-25 D9 记春季优先日为 12 月 1 日，与系统页不一致，见 gaps。"
+    }
+   ],
+   "requirements": {
+    "min_units": "No minimum number of credits required to apply as a transfer student; applicants with fewer than 24 college credits must also submit a high school transcript (CDS 2024-25 D8; D5 requires the high school transcript of all transfer applicants). York's transfer admissions page adds that the high school/secondary record will be considered for applicants with fewer than 30 college credits",
+    "min_gpa": "2.00 (CDS 2024-25 D7 minimum college GPA for transfer applicants; D6 sets the same 2.00 minimum for the high school GPA)",
+    "notes_cn": "① CUNY 系统转学保障（cuny.edu 及 CUNY 各校官方转学页口径）：在 CUNY 取得 A.A./A.S./A.A.S. 学位且 GPA ≥ 2.0，保证被一所 CUNY 四年制学院录取（不保证具体学校与专业）；A.A./A.S. 保证至少 60 学分计入 120 学分学士学位；条文未对国际学生设排除项。York 本校转学最低 GPA 为 2.00（CDS D7），与系统保障线相同，但保障录取仍不等于保证录入 York 的具体专业（护理、医师助理等项目另有席位与前置课程要求）。② 课程对接工具：CUNY Transfer Explorer（T-Rex）为 CUNY 官方课程转学分查询工具，可查 CUNY 内外课程在各校的转认与抵扣情况，入口见 CUNY 官网 Academic Profiles 页（https://www.cuny.edu/admissions/undergraduate/apply/academic-profiles/）。③ 学分政策（CDS 2024-25 D 节）：可转课程最低成绩为 C（D12）；自两年制院校最多可转 68 学分（D13）、自四年制院校最多 80 学分（D14）；转学生须在 York 修满至少 40 学分方可获学士学位（D16）。④ 材料（CDS D5）：高中成绩单与大学成绩单均为全体转学申请人必需，并须提交在读证明（statement of good standing）；不要求申请文书、面试与标化成绩。⑤ 录取画像：CUNY 官方 Transfer Admission Profile（Fall 2026）公布 York 转学录取者平均 GPA 2.9、平均已修学分 64.7，为平均值而非门槛。"
+   },
+   "nextDeadline": {
+    "term": "Fall 2027",
+    "kind": "priority",
+    "kindLabel": "优先申请截止",
+    "closes": "2027-02-01",
+    "past": false
+   },
+   "ratePct": 51.1,
    "rateKind": "calculated"
   },
   {
