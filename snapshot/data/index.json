@@ -14957,6 +14957,367 @@
     "author": "Hanspeter Schiess",
     "license": "CC BY-SA 4.0"
    }
+  },
+  {
+   "s": "eu-it-polimi",
+   "cn": "米兰理工大学",
+   "en": "Politecnico di Milano",
+   "city": "米兰 · 伦巴第",
+   "country": "it",
+   "teachCn": "本科：29 个理学学士项目中仅 5 个为全英语授课（Engineering Science、皮亚琴察的 Industrial Engineering、莱科的 Interaction Design、克雷莫纳的 Process Engineering，以及单周期 MEDTEC 医学工程项目），Architectural Design、Civil Engineering 两个项目为意英双语，其余以意大利语授课为主。研究生：45 个理学硕士项目中 37 个全英语授课、8 个意英双语授课；21 个博士项目以英语为主要工作语言。",
+   "teachEn": "Undergraduate: of the 29 BSc programmes only 5 are taught entirely in English (Engineering Science; Industrial Engineering in Piacenza; Interaction Design in Lecco; Process Engineering in Cremona; and the single-cycle MEDTEC programme), 2 are bilingual Italian/English (Architectural Design, Civil Engineering), and the rest are taught in Italian. Graduate: of the 45 MSc programmes 37 are taught entirely in English and 8 in Italian/English; the 21 PhD programmes work mainly in English.",
+   "introCn": "米兰理工大学成立于1863年，是意大利规模最大的理工类大学，学生与教职员工合计约5万人。设建筑、设计与工程类学院，主校区在米兰的Leonardo与Bovisa，另在科莫、莱科、曼托瓦、皮亚琴察、克雷莫纳设分校区。",
+   "introEn": "Politecnico di Milano, founded in 1863, is Italy's largest technical university, with some 50,000 students and staff. Its schools cover architecture, design and engineering; main campuses: Leonardo and Bovisa in Milan.",
+   "tuiCn": "2026/27 学年官网学费（标准修读计划 46–74 学分）：按家庭经济指标 ISEE 分档，年学费约 €157.04（ISEE ≤ €22,000 的最低档）至最高 €3,943.04。持外国学历、以非欧盟预留类别录取且无奖学金的硕士生自动按最高档 €3,943.04/年缴纳；第一期缴费 €880.04。",
+   "tuiEn": "Official 2026/27 fees (standard study plan of 46–74 ECTS): income-based (ISEE), from about €157.04 per year (ISEE up to €22,000) up to a maximum of €3,943.04 per year. Master's students admitted in the reserved non-EU category with a foreign degree and no scholarship pay the maximum automatically; the first instalment is €880.04.",
+   "url": "https://www.polimi.it",
+   "photoUrl": "snapshot/photos/eu-it-polimi.jpg",
+   "photoCredit": {
+    "author": "Pasafr",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "s": "eu-it-sapienza",
+   "cn": "罗马第一大学",
+   "en": "Sapienza University of Rome",
+   "city": "罗马 · 拉齐奥",
+   "country": "it",
+   "teachCn": "本科以意大利语授课为主：183 个本科与单周期项目中，全英语授课 9 个（应用计算机科学与人工智能、生物信息学、可持续建筑工程、全球人文、古典学、制药应用分子生物学等本科项目，以及英语临床医学、英语口腔医学两个单周期项目，另有圣安德烈亚医院的英语护理学项目），另有 4 个本科项目为英意双语。研究生：131 个硕士项目中 28 个全英语授课、31 个英意双语授课；95 个博士项目以英语为主要研究工作语言。学校国际招生（MoveIn 预选）口径另称有 8 个本科与 45–46 个硕士项目接受国际预选申请（两处官方数字不一，见 notes）。",
+   "teachEn": "Undergraduate teaching is mainly in Italian: of the 183 first- and single-cycle programmes, 9 are taught entirely in English (bachelor's degrees such as Applied Computer Science and Artificial Intelligence, Bioinformatics, Sustainable Building Engineering, Global Humanities, Classics and Molecular Biology, Medicinal Chemistry and Computer Science for Pharmaceutical Applications, plus the single-cycle English-taught Medicine and Surgery and Dentistry programmes and the English-taught Nursing degree at Sant'Andrea), and 4 bachelor's programmes are bilingual Italian/English. Graduate: of the 131 master's programmes, 28 are taught entirely in English and 31 in Italian/English; the 95 PhD programmes work mainly in English. The university's MoveIn pre-selection pages separately cite 8 bachelor's and 45–46 master's programmes open to international pre-selection (the two official figures differ; see notes).",
+   "introCn": "罗马第一大学创立于1303年，是意大利规模最大的综合性公立大学之一，约有12.5万名学生，设11个学院、58个系，主校区为罗马的大学城，另在拉蒂纳、列蒂、维泰博等地设有教学点。",
+   "introEn": "Sapienza University of Rome, founded in 1303, is one of Italy's largest comprehensive public universities, with about 125,000 students, 11 faculties and 58 departments; its main campus is the Città Universitaria in Rome.",
+   "tuiCn": "官网学费规章（第 38 条）口径：家庭收入全部在境外的学生按国别档位缴固定学费，中国列入 A 档，年学费 €300（分 3 期缴纳），另加大区税 €140 与印花税 €16，即每年约 €456。收入在意大利境内评定的学生按 ISEE 分档缴纳，标准另见官网学费页。国际预选（MoveIn）申请费为每份 €30（每人最多 2 份），与学费分开缴纳。",
+   "tuiEn": "Per the official tuition regulations (Art. 38), students whose family income is entirely abroad pay a flat fee by country band: China is in Band A at €300 per year, payable in 3 instalments, plus the €140 regional tax and €16 stamp duty — about €456 per year in total. Students assessed on Italian income pay ISEE-based fees as published on the university's fees page. The MoveIn pre-selection fee (€30 per application, maximum 2) is charged separately.",
+   "url": "https://www.uniroma1.it",
+   "photoUrl": "snapshot/photos/eu-it-sapienza.jpg",
+   "photoCredit": {
+    "author": "Góngora",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "s": "eu-it-bologna",
+   "cn": "博洛尼亚大学",
+   "en": "University of Bologna",
+   "city": "博洛尼亚 · 艾米利亚-罗马涅",
+   "country": "it",
+   "teachCn": "本科：118 个本科与单周期项目中 13 个为全英语授课（含英语医学、里米尼英语药学、英语兽医学等），另有 2 个英意双语项目（Business Economics、Statistical Sciences），其余以意大利语授课为主。研究生：143 个硕士项目中 58 个全英语授课、23 个英意双语授课，是意大利公立大学中英语授课硕士供应最丰富的学校之一；51 个博士项目多以英语开展研究。",
+   "teachEn": "Undergraduate: of the 118 first- and single-cycle programmes, 13 are taught entirely in English (including English-taught Medicine and Surgery, Pharmacy in Rimini and Veterinary Medicine) and 2 are bilingual Italian/English (Business Economics, Statistical Sciences); the rest are taught in Italian. Graduate: of the 143 master's programmes, 58 are taught entirely in English and 23 in Italian/English — among the widest English-taught master's offers of any Italian public university; the 51 PhD programmes are largely research-based in English.",
+   "introCn": "博洛尼亚大学创立于1088年，被广泛认为是西方世界最古老的大学。学校为综合性公立大学，学科覆盖人文、法学、经济学、医学、工程、农学与兽医学等领域，除博洛尼亚主校区外，还在切塞纳、弗利、拉文纳、里米尼设有校区。",
+   "introEn": "Founded in 1088 and widely regarded as the Western world's oldest university, Bologna is a comprehensive public university covering humanities, law, economics, medicine, engineering, agriculture and veterinary medicine.",
+   "tuiCn": "2026/27 学年官网学费口径：每人每年先缴固定部分 €157.04（大区税 €140＋印花税 €16＋保险 €1.04），再加按家庭经济指标（ISEE）计算的浮动部分；ISEE 不超过 €27,000 时浮动部分为零。未享减免时多数本科项目浮动部分最高 €2,040、硕士最高 €2,550，个别项目更高（如基因组学本科、部分单周期项目）。家庭收入与资产全部在境外的非 OECD 国家公民（中国在学校名单内）可选择统一费率：本科与单周期 €1,000/年、硕士 €1,200/年，另加固定 €157.04，即本科约 €1,157.04/年、硕士约 €1,357.04/年（次年起须修满最低学分，否则费率上浮 €200）。",
+   "tuiEn": "Official 2026/27 fees: every student pays a fixed €157.04 (regional tax €140 + stamp duty €16 + insurance €1.04) plus an income-based (ISEE) variable part, which is zero for ISEE up to €27,000. Without reductions, the variable part is capped at €2,040 for most bachelor's programmes and €2,550 for master's programmes, with higher caps for a few programmes (e.g. Genomics, some single-cycle degrees). Citizens of non-OECD countries (China is on the university's list) whose family income and assets are entirely abroad may instead choose a flat rate: €1,000/year for bachelor's and single-cycle degrees and €1,200/year for master's degrees, plus the fixed €157.04 — about €1,157.04/year and €1,357.04/year respectively (a €200 surcharge applies from the second year if minimum credits are not met).",
+   "url": "https://www.unibo.it",
+   "photoUrl": "snapshot/photos/eu-it-bologna.jpg",
+   "photoCredit": {
+    "author": "Vlach Pavel",
+    "license": "CC0"
+   }
+  },
+  {
+   "s": "eu-it-bocconi",
+   "cn": "博科尼大学",
+   "en": "Bocconi University",
+   "city": "米兰 · 伦巴第",
+   "country": "it",
+   "teachCn": "本科：11 个项目中 9 个为英语授课（含全球法学学士与世界商业学士），2 个为意大利语授课（企业经济学、法学单周期项目）。研究生：16 个硕士项目中 15 个为英语授课（研究生院 14 个理学硕士＋法学院 GLOBE 文学硕士），1 个为意大利语授课（企业经济与法律）；7 个博士项目以英语为主要工作语言。",
+   "teachEn": "Undergraduate: 9 of the 11 programmes are taught in English (including the Bachelor in Global Law and the World Bachelor in Business) and 2 in Italian (Economia Aziendale and the single-cycle Law degree). Graduate: 15 of the 16 master's programmes are taught in English (14 MSc programmes of the Graduate School plus the GLOBE Master of Arts of the School of Law) and 1 in Italian (Economia e legislazione per l'impresa); the 7 PhD programmes work mainly in English.",
+   "introCn": "博科尼大学1902年在米兰创立，是意大利第一所开设经济学学位的大学，为私立非营利大学，在校学生约1.5万人。学科集中于经济、管理、金融、政治学、数据科学与法学，校区位于米兰Via Sarfatti一带。",
+   "introEn": "Founded in Milan in 1902, Bocconi was the first Italian university to offer an economics degree. This private non-profit university has about 15,000 students and focuses on economics, management, finance and law.",
+   "tuiCn": "私立学费，不分欧盟/非欧盟：2026/27 学年本科与法学第一年 €17,000/年，理学硕士 €18,550/年（官网学费表）。2027/28 学年官网本科页面给出的第一年学费为 €17,700/年。世界商业学士（WBB）学费为 €25,000/年。学费按年分期缴纳，另有按家庭收入评定的奖学金与学费减免（Bocconi4Access to Education 等）。",
+   "tuiEn": "Private-university fees, the same for EU and non-EU students: for 2026/27 the official fee table gives €17,000 per year for the first year of bachelor's and Law programmes and €18,550 per year for MSc programmes. The official 2027/28 bachelor's pages give €17,700 for the first year. The World Bachelor in Business costs €25,000 per year. Fees are paid in instalments; means-tested financial aid and fee waivers are available.",
+   "url": "https://www.unibocconi.it",
+   "photoUrl": "snapshot/photos/eu-it-bocconi.jpg",
+   "photoCredit": {
+    "author": "Plumbago Capensis",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "s": "eu-es-uab",
+   "cn": "巴塞罗那自治大学",
+   "en": "Universitat Autònoma de Barcelona",
+   "city": "塞尔达尼奥拉-德尔瓦列斯（巴塞罗那） · 加泰罗尼亚",
+   "country": "es",
+   "teachCn": "本科以加泰语/西语双语授课为主：多数 Grado 的必修课以加泰语为主、西语为辅，英语仅占少量选修。全英文本科只有个别项目——官网单列的 Business Administration - English、Economics - English、Tourism - English（附属学校）为全英文授课，Artificial Intelligence 等新工科项目英语比例较高但并非全英文，须逐项目查语言页。研究生英语授课成规模：146 个官方硕士中相当一部分为全英文或英西双语（如 Computer Vision、Bioinformatics、Economic Analysis 等），博士项目以英语为主要工作语言之一。",
+   "teachEn": "Undergraduate teaching is mainly in Catalan and Spanish, with English only in a minority of electives for most Grado degrees. The fully English-taught bachelor's are the exceptions listed separately by UAB: Business Administration - English, Economics - English and Tourism - English (affiliated school); some newer engineering degrees such as Artificial Intelligence have a high English share but are not fully English. At graduate level English-taught provision is substantial: many of the 146 official master's are fully or partly in English, and English is a main working language in PhD programmes.",
+   "introCn": "公立研究型大学，1968年建校，主校区位于巴塞罗那以北约20公里的Bellaterra（塞尔达尼奥拉-德尔瓦列斯），为校园型大学。学科覆盖人文、理学、生物科学、健康科学、社会科学与工程。",
+   "introEn": "A public research university founded in 1968, UAB's main campus is at Bellaterra, about 20 km north of Barcelona. It covers the humanities, sciences, biosciences, health sciences, social sciences and engineering.",
+   "tuiCn": "学费（非欧盟口径）：本科按加泰罗尼亚价格令按学分计价（2026-27 本科基础价约 €17.69/学分起、按专业系数上浮，60 学分约 €1,061 起＋行政费），UAB 对非欧盟学生未另设本科加价档（与 UPF 不同）；官方硕士基础价 €19.37/学分，非欧盟无居留学生按各项目公布的非欧盟价执行（各项目页明示，区间因项目而异）；博士按年收学费与 tutelage 费、以博士学校价格页为准。具体数字以 UAB 官网当学年价格表为准。",
+   "tuiEn": "Tuition (non-EU): bachelor's degrees are priced per credit under the Catalan price decree (2026-27 base from about EUR 17.69/credit by programme coefficient, roughly EUR 1,061 for 60 credits plus fees); UAB does not add a separate non-EU bachelor's rate. Official master's base price is EUR 19.37/credit for EU/resident students, with non-EU non-resident prices published per programme. PhD fees are charged per year; see the Doctoral School price pages.",
+   "url": "https://www.uab.cat",
+   "photoUrl": "snapshot/photos/eu-es-uab.jpg",
+   "photoCredit": {
+    "author": "ÀlexHinojo",
+    "license": "CC0 1.0"
+   }
+  },
+  {
+   "s": "eu-es-ucm",
+   "cn": "马德里康普顿斯大学",
+   "en": "Universidad Complutense de Madrid",
+   "city": "马德里 · 马德里自治区",
+   "country": "es",
+   "teachCn": "本科以西班牙语授课为主：绝大多数 Grado 为西语教学；英语元素以个别双语组/英语组形式存在——官网在名单中明确标注英语组的项目包括 Administración y Dirección de Empresas（设英语班及全英语班条目）、Economía（英语班）、Física、Ingeniería Informática、Matemáticas-Física 双学位等，另有全英文/英授国际项目 Bachelor of European Studies (BAES) 与 Joint Bachelor in Sustainability (BASUS)。不存在成规模的全英文本科群。研究生：英文硕士有限——UCM 官方英文介绍称 158 个硕士中全/部分英文授课仅个位数口径（旧版英文页作 6 个），多数硕士为西语授课；博士以西语为主、英语为研究工作语言之一。",
+   "teachEn": "Undergraduate teaching is overwhelmingly in Spanish. English appears as bilingual or English groups in a few named degrees (Business Administration, Economics, Physics, Computer Engineering, the Mathematics-Physics double degree) and in the international joint bachelor's BAES and BASUS; there is no large fully English-taught bachelor's cluster. Graduate: English-taught master's are limited - UCM's own English overview counted only a handful of its master's as fully or partly in English - and most master's and PhD programmes are Spanish-taught, with English as a research working language.",
+   "introCn": "康普顿斯大学是西班牙规模最大的面授公立大学之一，历史可溯至1293年，现校址在马德里的大学城与Somosaguas两校区。学科面为西班牙最全之一：26个学院，涵盖人文、理学、健康科学、社会科学与工程。",
+   "introEn": "One of Spain's largest face-to-face public universities, Complutense traces its history to 1293 and occupies the Ciudad Universitaria and Somosaguas campuses in Madrid, with 26 faculties across all major fields.",
+   "tuiCn": "学费（非欧盟口径，马德里自治区价格令 Decreto 43/2022 及 UCM 价格页）：非欧盟且无西班牙居留的外国学生按『第四次注册』价计费——本科 €113.71–€136.44/学分（按专业组别，60 学分约 €6,822.60–€8,186.40/年）；普通官方硕士非欧盟价约 €84.07/学分（60 学分约 €5,044.20），受监管职业硕士（如 Psicología General Sanitaria）按第四次注册价更高（约 €169.21/学分）。欧盟/居民本科约 €16.92–€20.68/学分。学生居留不算居留。",
+   "tuiEn": "Tuition (non-EU, under Madrid's Decree 43/2022 and UCM price pages): foreign students who are neither EU nationals nor Spanish residents pay the fourth-enrolment rate - EUR 113.71-136.44 per credit for bachelor's degrees (about EUR 6,822.60-8,186.40 for 60 credits), and about EUR 84.07 per credit for ordinary official master's (about EUR 5,044.20 for 60 credits), with regulated-profession master's such as General Health Psychology at the higher fourth-enrolment rate (about EUR 169.21/credit). EU/resident bachelor's rates are about EUR 16.92-20.68 per credit. A student stay permit does not count as residence.",
+   "url": "https://www.ucm.es",
+   "photoUrl": "snapshot/photos/eu-es-ucm.jpg",
+   "photoCredit": {
+    "author": "Carlos Delgado",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "s": "eu-es-upf",
+   "cn": "庞培法布拉大学",
+   "en": "Universitat Pompeu Fabra",
+   "city": "巴塞罗那 · 加泰罗尼亚",
+   "country": "es",
+   "teachCn": "本科：西班牙公立大学中英语友好度最高之一，但并非普遍全英文。明确全英文的本科点名如下：International Business Economics（国际商务经济学，经济与商学院，全英文授课，官网明示 taught entirely in English）；另 Global Studies、Industrial Technologies and Economic Analysis、部分工程项目（Computer Engineering、Telecommunications Network Engineering、Audiovisual Systems Engineering）被 UPF 列入 Programmes in English 名单。其余本科以加泰语/西语授课为主（UPF 实行加泰、西、英三语教学，同一学位内按科目语言不同）。研究生：官方硕士中全英文项目成规模（经济学、数据科学、生物信息、脑与认知、公共政策等，见 grad 名单语言标注口径），博士 9 个项目以英语为主要工作语言。",
+   "teachEn": "Undergraduate: among the most English-friendly Spanish public universities, but not broadly English-taught. The bachelor's explicitly taught entirely in English is International Business Economics; UPF also lists Global Studies, Industrial Technologies and Economic Analysis and several engineering degrees among its Programmes in English. Other bachelor's degrees are taught mainly in Catalan and Spanish, often mixing languages by subject. Graduate: many official master's are fully English-taught (economics, data science, bioinformatics, brain and cognition, public policy, etc.), and the 9 PhD programmes work mainly in English.",
+   "introCn": "庞培法布拉大学1990年建校，位于巴塞罗那，设Ciutadella、Poblenou、Mar三个校区。规模在西班牙公立大学中偏小（约12,400名学生），以经济学、社会科学、传播、健康与生命科学、信息技术见长，三学期制。",
+   "introEn": "Founded in 1990 in Barcelona, Pompeu Fabra is a small public university (about 12,400 students) with three campuses, with strengths in economics, social sciences, communication and ICT, on a trimester calendar.",
+   "tuiCn": "学费（非欧盟口径，UPF 官网 2026-27 价格页）：本科非欧盟且无西班牙居留学生第一年绝大多数专业 €6,800.32/年（含行政费；Business Sciences €6,911.31、Audiovisual Communication €7,022.30；双学位 €8,798.14–€12,682.79）；欧盟/居民价约 €1,202.32/年。官方硕士非欧盟价 €93.50/学分（60 学分约 €5,749.80 含费用）。学生居留（estancia）不算居留（residencia）。",
+   "tuiEn": "Tuition (non-EU, UPF official 2026-27 price pages): bachelor's first year for non-EU non-residents is EUR 6,800.32 for most degrees including fees (Business Sciences EUR 6,911.31; Audiovisual Communication EUR 7,022.30; double degrees EUR 8,798.14-12,682.79), versus about EUR 1,202.32 for EU citizens/residents. Official master's cost non-EU students EUR 93.50 per credit (about EUR 5,749.80 for 60 credits including fees). A student stay permit does not count as residence.",
+   "url": "https://www.upf.edu",
+   "photoUrl": "snapshot/photos/eu-es-upf.jpg",
+   "photoCredit": {
+    "author": "Jordiferrer",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "s": "eu-se-lund",
+   "cn": "隆德大学",
+   "en": "Lund University",
+   "city": "隆德 · 斯科讷省",
+   "country": "se",
+   "teachCn": "本科：全英语授课项目仅 10 个（生物医学、发展研究、经济与社会、美术、国际商务、数学、音乐两个项目、自然地理与生态系统科学、物理学）；其余本科项目以瑞典语授课为主。研究生：130 余个硕士项目以英语授课；博士研究以英语为主。",
+   "teachEn": "Bachelor's: only ten programmes are taught fully in English (Biomedicine, Development Studies, Economy and Society, Fine Arts, International Business, Mathematics, two Music programmes, Physical Geography and Ecosystem Science, Physics); the rest are mainly in Swedish. Master's: over 130 programmes are taught in English; doctoral research is mainly in English.",
+   "introCn": "隆德大学创建于1666年，位于瑞典南部斯科讷省的隆德市，是斯堪的纳维亚历史最悠久、规模最大的大学之一，约有46,000名学生。学校设九个学院，校区分布在隆德、赫尔辛堡与马尔默，毗邻MAX IV同步辐射实验室与欧洲散裂源。",
+   "introEn": "Founded in 1666 in Lund, southern Sweden, Lund University is one of Scandinavia's oldest and largest, with some 46,000 students in nine faculties, near the MAX IV synchrotron and the European Spallation Source.",
+   "tuiCn": "非欧盟/EEA/瑞士公民按项目缴学费（官网 2027/28 口径）：本科每年 125,000–205,000 瑞典克朗；硕士每年 135,000–270,000 瑞典克朗（人文社科多为 135,000，理工多为 185,000，建筑与设计类 270,000）。申请费 900 瑞典克朗，按学期预缴。欧盟/EEA/瑞士公民免学费；博士不收费。",
+   "tuiEn": "Non-EU/EEA/Swiss citizens pay tuition per programme (2027/28): bachelor's SEK 125,000–205,000 per year; master's SEK 135,000–270,000 per year (most humanities/social sciences SEK 135,000, most science/engineering SEK 185,000, architecture and design SEK 270,000). Application fee SEK 900; fees are paid per semester in advance. EU/EEA/Swiss citizens pay no tuition; doctoral study is free of tuition.",
+   "url": "https://www.lunduniversity.lu.se",
+   "photoUrl": "snapshot/photos/eu-se-lund.jpg",
+   "photoCredit": {
+    "author": "Francois Polito",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "s": "eu-se-kth",
+   "cn": "瑞典皇家理工学院",
+   "en": "KTH Royal Institute of Technology",
+   "city": "斯德哥尔摩 · 斯德哥尔摩省",
+   "country": "se",
+   "teachCn": "本科：仅 1 个全英语授课项目（信息与通信技术 BSc）；其余本科与五年制工学硕士（civilingenjör）项目均以瑞典语授课（工学硕士最后两年课程多为英语）。研究生：60 个硕士项目全部以英语授课，博士研究以英语为主。",
+   "teachEn": "Bachelor's: only one programme is taught fully in English (BSc Information and Communication Technology); all other bachelor's and five-year civilingenjör programmes are taught in Swedish. Master's: all 60 MSc programmes are taught in English; doctoral studies are mainly in English.",
+   "introCn": "瑞典皇家理工学院（KTH）创建于1827年，位于斯德哥尔摩，是瑞典规模最大的技术大学，设五个学院。本科教育以瑞典语为主，仅设一个英语授课本科项目；硕士阶段设60个全英语授课项目。",
+   "introEn": "Founded in 1827 in Stockholm, KTH is Sweden's largest technical university, with five schools. Its bachelor's programmes are taught mainly in Swedish; at master's level it offers 60 programmes taught in English.",
+   "tuiCn": "非欧盟/EEA/瑞士公民须缴学费（按项目定价，官网费用页）：英语本科 ICT 三年总学费 423,000 瑞典克朗；硕士多数两年制项目全程 385,000 瑞典克朗，建筑学硕士全程 642,000 瑞典克朗；联合项目费用另计。申请费 900 瑞典克朗。博士不收学费（带薪岗位）。欧盟/EEA/瑞士公民免学费。",
+   "tuiEn": "Non-EU/EEA/Swiss citizens pay tuition (set per programme, KTH fees page): the English-taught BSc in Information and Communication Technology costs SEK 423,000 for the full three years; most two-year master's programmes cost SEK 385,000 in total, Architecture SEK 642,000; joint programmes are priced separately. Application fee SEK 900. Doctoral students pay no tuition (salaried positions). EU/EEA/Swiss citizens pay no tuition.",
+   "url": "https://www.kth.se",
+   "photoUrl": "snapshot/photos/eu-se-kth.jpg",
+   "photoCredit": {
+    "author": "Jonas Bergsten (bergsten)",
+    "license": "Public domain"
+   }
+  },
+  {
+   "s": "eu-se-uppsala",
+   "cn": "乌普萨拉大学",
+   "en": "Uppsala University",
+   "city": "乌普萨拉 · 乌普萨拉省",
+   "country": "se",
+   "teachCn": "本科：英语授课项目共 8 个——乌普萨拉校区的全球英语研究、工业工程可持续发展工学学士，以及哥特兰校区（维斯比）的 4 个游戏设计项目、能源转型、领导力—质量管理—改进；其余本科与五年制工学/医学/法学长学制项目以瑞典语授课为主。研究生：硕士项目以英语授课为主（本名单 80 余个），博士研究以英语为主。",
+   "teachEn": "Bachelor's: 8 programmes are taught in English – Global English Studies and the BSc in Engineering in Sustainable Development in Industrial Engineering in Uppsala, plus four Game Design programmes, Energy Transition and Leadership – Quality Management – Improvement at Campus Gotland (Visby). All other bachelor's and the long integrated engineering, medicine and law programmes are taught mainly in Swedish. Master's programmes are taught mainly in English; doctoral research is mainly in English.",
+   "introCn": "乌普萨拉大学创建于1477年，是瑞典及北欧地区最古老的大学，位于斯德哥尔摩以北约70公里的乌普萨拉市。学校设九个学院，学生逾50,000人；除乌普萨拉主校区外，在哥特兰岛维斯比设有哥特兰校区。",
+   "introEn": "Uppsala University, founded in 1477, is the oldest university in Sweden and the Nordic countries. About 70 km north of Stockholm, it has nine faculties and more than 50,000 students, plus Campus Gotland in Visby.",
+   "tuiCn": "非欧盟/EEA/瑞士公民按项目缴学费：乌普萨拉官网 Financing 页口径为全日制每学期 50,000–72,500 瑞典克朗（约合每年 100,000–145,000 克朗）；个别项目（如部分哥特兰与理工项目）学期费更高，以项目页为准。申请费 900 瑞典克朗。欧盟/EEA/瑞士公民免学费；博士不收费（带薪）。",
+   "tuiEn": "Non-EU/EEA/Swiss citizens pay tuition per programme: Uppsala's Financing page gives SEK 50,000–72,500 per semester of full-time study (about SEK 100,000–145,000 per year); some programmes (e.g. certain Campus Gotland and science/technology programmes) charge more per semester – see the programme page. Application fee SEK 900. EU/EEA/Swiss citizens pay no tuition; doctoral study carries no tuition (salaried).",
+   "url": "https://www.uu.se",
+   "photoUrl": "snapshot/photos/eu-se-uppsala.jpg",
+   "photoCredit": {
+    "author": "Alexander Engström",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "s": "eu-se-stockholm",
+   "cn": "斯德哥尔摩大学",
+   "en": "Stockholm University",
+   "city": "斯德哥尔摩 · 斯德哥尔摩省",
+   "country": "se",
+   "teachCn": "本科：英语授课项目共 7 个（国际商务与政治、商业伦理与可持续、拉丁美洲研究葡/西两个方向、地球科学（远程）、政治学与区域研究、中东与北非研究）；其余本科项目以瑞典语授课为主。研究生：100 余个硕士项目以英语授课，覆盖理学、人文、社会科学与法学；该校不设医学院（斯德哥尔摩的医学教育由卡罗林斯卡学院承担）。博士研究以英语为主。",
+   "teachEn": "Bachelor's: 7 programmes are taught in English (International Business and Politics; Business, Ethics and Sustainability; Latin American Studies with Portuguese and with Spanish; Earth Science (distance); Political Science and Regional Studies; Middle Eastern and North African Studies); the rest are taught mainly in Swedish. Master's: more than 100 programmes are taught in English across science, humanities, social sciences and law. Stockholm University has no medical school (medicine in Stockholm is at Karolinska Institutet). Doctoral research is mainly in English.",
+   "introCn": "斯德哥尔摩大学创建于1878年，位于瑞典首都，是瑞典规模最大的大学之一，全日制学生约30,000人。学校设理学院、人文学院、社会科学学院与法学院四个学院（不设医学院），主校区Frescati位于皇家国家城市公园内。",
+   "introEn": "Founded in 1878 in Sweden's capital, Stockholm University is one of the country's largest, with some 30,000 full-time students and four faculties: Science, Humanities, Social Sciences and Law (no medical school).",
+   "tuiCn": "非欧盟/EEA/瑞士公民按领域缴学费（斯德哥尔摩大学官方口径）：人文、社会科学与法学每年 90,000 瑞典克朗；理学每年 140,000 瑞典克朗；个别联合项目收费不同。申请费 900 瑞典克朗。欧盟/EEA/瑞士公民免学费；博士不收费。",
+   "tuiEn": "Non-EU/EEA/Swiss citizens pay tuition by field (Stockholm University's published rates): SEK 90,000 per year for humanities, social sciences and law; SEK 140,000 per year for the sciences; some joint programmes differ. Application fee SEK 900. EU/EEA/Swiss citizens pay no tuition; doctoral study carries no tuition.",
+   "url": "https://www.su.se",
+   "photoUrl": "snapshot/photos/eu-se-stockholm.jpg",
+   "photoCredit": {
+    "author": "Astra Travasso",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "s": "eu-dk-copenhagen",
+   "cn": "哥本哈根大学",
+   "en": "University of Copenhagen",
+   "city": "哥本哈根 · 首都大区",
+   "country": "dk",
+   "teachCn": "本科：78 个学士项目全部以丹麦语授课，没有任何英语授课本科项目，须丹麦语最高级水平。研究生：硕士目录 120 条（去重 119 条）中 59 条为英语授课，其余以丹麦语授课；博士在六个博士学院下以英语/丹麦语开展研究。",
+   "teachEn": "Bachelor's: all 78 bachelor's programmes are taught in Danish – there is no English-taught bachelor's programme, and the highest level of Danish is required. Master's: of the 120 catalogue entries (119 unique), 59 are taught in English and the rest in Danish. Doctoral research runs under six PhD schools, in English and Danish.",
+   "introCn": "哥本哈根大学创建于1479年，是丹麦最古老、规模最大的大学，约有36,000名学生。学校设健康与医学院、人文学院、法学院、理学院、社会科学学院、神学院六个学院，医学、生命科学、药学与自然科学是其传统强项。",
+   "introEn": "Founded in 1479, the University of Copenhagen is Denmark's oldest and largest university, with about 36,000 students in six faculties; medicine, life sciences, pharmacy and the natural sciences are traditional strengths.",
+   "tuiCn": "非欧盟/EEA/瑞士公民缴学费（官网硕士口径，本科同制）：人文、社会科学与法学类每年 DKK 100,000，理学、健康与环境类每年 DKK 130,000（按 60 ECTS/年计）；硕士申请费 DKK 1,120/轮。丹麦政府奖学金（全额或部分学费减免，可含生活补助）对非欧盟硕士录取者自动评选，无须单独申请。",
+   "tuiEn": "Non-EU/EEA/Swiss citizens pay tuition (master's rates published by UCPH; the same scheme applies at bachelor's level): DKK 100,000 per year for humanities, social sciences and law, and DKK 130,000 per year for science, health and environment programmes (per 60 ECTS). The master's application fee is DKK 1,120 per round. Danish Government Scholarships (full or partial tuition waivers, sometimes with a living-cost grant) are awarded automatically to non-EU master's admittees on merit.",
+   "url": "https://www.ku.dk",
+   "photoUrl": "snapshot/photos/eu-dk-copenhagen.jpg",
+   "photoCredit": {
+    "author": "Per Meistrup",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "s": "eu-dk-dtu",
+   "cn": "丹麦技术大学",
+   "en": "Technical University of Denmark (DTU)",
+   "city": "孔恩斯灵比 · 首都大区",
+   "country": "dk",
+   "teachCn": "本科：41 个项目中仅 BSc in General Engineering（通用工程）1 个以英语授课，其余 20 个 BSc Eng 与 20 个 BEng（专业工程学士）均以丹麦语授课。研究生：32 个 MSc Eng 硕士项目全部以英语授课；博士在各系/博士学院以英语开展。",
+   "teachEn": "Bachelor's: of 41 programmes, only the BSc in General Engineering is taught in English; the other 20 BSc Eng and 20 BEng (professional bachelor) programmes are taught in Danish. Master's: all 32 MSc Eng programmes are taught in English; doctoral research is conducted in English across DTU's departments and PhD schools.",
+   "introCn": "丹麦技术大学（DTU）由物理学家奥斯特倡议、创建于1829年，是丹麦第一所理工学院。学校按系组织教学科研，2025年学生13,813人。主校区位于哥本哈根以北的孔恩斯灵比，风能、能源系统、生物技术与海洋工程是其传统强项。",
+   "introEn": "Founded in 1829 on physicist Hans Christian Ørsted's initiative, DTU was Denmark's first polytechnic. It enrolled 13,813 students in 2025; wind energy, energy systems, biotechnology and ocean engineering are strengths.",
+   "tuiCn": "非欧盟/EEA/瑞士公民：学费统一为每年 €15,000（每学期 €7,500），本科（General Engineering）与硕士同价；申请费 €100。欧盟/EEA/瑞士公民免学费与申请费。硕士设有少量竞争性全额学费减免名额（tuition fee waiver，覆盖两年，须另交个人陈述申请）。",
+   "tuiEn": "Non-EU/EEA/Swiss citizens pay a flat tuition fee of EUR 15,000 per year (EUR 7,500 per semester) for both the BSc in General Engineering and the MSc programmes, plus a EUR 100 application fee. EU/EEA/Swiss citizens pay neither tuition nor the application fee. A limited number of competitive full tuition fee waivers (covering both years) are available to new non-EU MSc students who submit a separate personal statement.",
+   "url": "https://www.dtu.dk",
+   "photoUrl": "snapshot/photos/eu-dk-dtu.jpg",
+   "photoCredit": {
+    "author": "Thomas Hindsgaul",
+    "license": "CC BY 2.5 dk"
+   }
+  },
+  {
+   "s": "eu-fi-aalto",
+   "cn": "阿尔托大学",
+   "en": "Aalto University",
+   "city": "埃斯波 · 新地区（商科另设米凯利校区）",
+   "country": "fi",
+   "teachCn": "本科：11 个全英语学位项目（理工 6 个、商科 3 个、设计 1 个、跨学科 1 个）逐个点名；另有 32 个芬兰语/瑞典语本科招生项目。本科英语项目毕业生可直升对口硕士。研究生：67 个硕士项目以英语授课（官网硕士目录），博士以英语为主。",
+   "teachEn": "Bachelor's: 11 fully English-taught degree programmes (6 in technology, 3 in business, 1 in design, 1 multidisciplinary), each named in the programme list; a further 32 bachelor's study options are taught in Finnish/Swedish. Graduates of the English bachelor's programmes progress to designated master's programmes. Master's: 67 programmes taught in English (Aalto's official master's catalogue); doctoral studies are mainly in English.",
+   "introCn": "阿尔托大学成立于2010年，由赫尔辛基理工大学、赫尔辛基经济学院与赫尔辛基艺术设计大学三校合并而成，设六个学院。主校区位于埃斯波的奥塔涅米，以理工、商科与设计交叉和创业教育著称。",
+   "introEn": "Aalto University was formed in 2010 by merging Helsinki University of Technology, the Helsinki School of Economics and the University of Art and Design Helsinki. Its main campus is in Otaniemi, Espoo.",
+   "tuiCn": "非欧盟/EEA/瑞士公民就读英语授课项目缴学费（2025 年 8 月 1 日起入学口径）：本科商科/理工/跨学科每年 €12,000、艺术与建筑 €15,000；硕士商科 €15,000、理工/跨学科 €17,000、艺术与建筑 €20,000。另缴学生会费（2025–26 学年 €65/年）与学生医疗费（2026 年 €36/学期）。阿尔托卓越奖学金为全额学费减免、名额少、按成绩评选，申请时一并申请，不覆盖生活费。",
+   "tuiEn": "Non-EU/EEA/Swiss citizens in English-taught programmes pay tuition (rates for study rights beginning on or after 1 August 2025): bachelor's EUR 12,000 per year in business, technology and multidisciplinary fields and EUR 15,000 in art and architecture; master's EUR 15,000 in business, EUR 17,000 in technology and multidisciplinary fields and EUR 20,000 in art and architecture. Students also pay the student union fee (EUR 65 in 2025–26) and the student healthcare fee (EUR 36 per semester in 2026). Aalto Excellence Scholarships are full tuition waivers, limited in number and merit-based, applied for together with admission; they do not cover living costs.",
+   "url": "https://www.aalto.fi",
+   "photoUrl": "snapshot/photos/eu-fi-aalto.jpg",
+   "photoCredit": {
+    "author": "Aatu Dorochenko",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "s": "eu-fi-helsinki",
+   "cn": "赫尔辛基大学",
+   "en": "University of Helsinki",
+   "city": "赫尔辛基 · 新地区",
+   "country": "fi",
+   "teachCn": "本科：仅 2 个全英语项目——Bachelor's Programme in Science 与 Liberal Arts and Sciences（官网本科申请页明确「two interdisciplinary Bachelor's programmes with teaching in English」）；其余本科以芬兰语/瑞典语授课。研究生：国际硕士项目以英语（或含英语学位路径的多语种）授课，另有芬兰语/瑞典语硕士一批；博士以英语为主。",
+   "teachEn": "Bachelor's: only two programmes are taught in English – the Bachelor's Programme in Science and Liberal Arts and Sciences (the university's application pages state these are its two English-taught bachelor's programmes); all other bachelor's programmes are in Finnish/Swedish. Master's: the international master's programmes are taught in English (or multilingually with an English degree path), alongside a set of Finnish/Swedish-taught master's programmes. Doctoral studies are mainly in English.",
+   "introCn": "赫尔辛基大学创立于1640年（初设于图尔库，1828年迁至赫尔辛基），是芬兰最古老、规模最大的大学，约有31,000名学生。学校设11个学院，校区分布在市中心、Kumpula、Meilahti与Viikki四处。",
+   "introEn": "The University of Helsinki, founded in 1640 in Turku and moved to Helsinki in 1828, is Finland's oldest and largest university, with about 31,000 students and 11 faculties across four campuses.",
+   "tuiCn": "非欧盟/EEA/瑞士公民：英语授课本科每年 €13,000；英语授课硕士按项目每年 €13,000、€15,000 或 €18,000（人文社科多为 €13,000，理学与生命科学多为 €15,000，少数项目 €18,000），入学后费率在学制内不变。硕士可申请学校奖学金（学费减免，按成绩评选）；英语本科项目无学费减免奖学金（Science 项目页明确不提供奖学金）。芬兰语/瑞典语项目与博士免学费。",
+   "tuiEn": "Non-EU/EEA/Swiss citizens pay EUR 13,000 per year for the English-taught bachelor's programmes, and EUR 13,000, 15,000 or 18,000 per year for English-taught master's programmes depending on the programme (most humanities and social sciences EUR 13,000, most natural and life sciences EUR 15,000, a few programmes EUR 18,000); an individual student's fee stays the same throughout the programme. Master's students may apply for university scholarships (tuition fee waivers, merit-based); no tuition fee waivers are offered for the English-taught bachelor's programmes. Programmes in Finnish/Swedish and doctoral programmes charge no tuition.",
+   "url": "https://www.helsinki.fi",
+   "photoUrl": "snapshot/photos/eu-fi-helsinki.jpg",
+   "photoCredit": {
+    "author": "Marty B",
+    "license": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "s": "eu-be-kuleuven",
+   "cn": "鲁汶大学",
+   "en": "KU Leuven",
+   "city": "鲁汶 · 弗拉芒布拉班特省",
+   "country": "be",
+   "teachCn": "本科：以荷兰语授课为主，46 个本科项目中全英语授课 8 个——工商管理（布鲁塞尔）、商业工程（布鲁塞尔，与 UCLouvain Saint-Louis 联合）、工程技术、生物医学科学、哲学、神学与宗教学、欧洲研究（联合学位）、可持续发展联合学士（UNA Europa）；其余为荷兰语授课。研究生：英语授课项目成规模，初级硕士与高级硕士中大量项目全英语或双语授课，博士阶段以英语为主要工作语言。",
+   "teachEn": "Bachelor's: taught mainly in Dutch. Of the 46 bachelor's programmes, 8 are taught fully in English — Business Administration (Brussels), Business Engineering (Brussels, joint with UCLouvain Saint-Louis), Engineering Technology, Biomedical Sciences, Philosophy, Theology and Religious Studies, European Studies (joint degree) and the Joint Bachelor in Sustainability (UNA Europa); the rest are Dutch-taught. Master's: a large number of initial and advanced master's programmes are taught fully or partly in English, and English is the main working language at doctoral level.",
+   "introCn": "鲁汶大学创立于1425年，是比利时历史最悠久的综合性大学，也是欧洲最古老的大学之一。学校设15个学院，在校学生约66,306人，其中国际学生约17,738人，主校区位于鲁汶市，另在弗拉芒多座城市设有校区。",
+   "introEn": "Founded in 1425, KU Leuven is Belgium's oldest comprehensive university. It has 15 faculties and about 66,306 students, including some 17,738 international students, with campuses across Flanders.",
+   "tuiCn": "2026-27 学年（官网学费口径，按 60 学分/年）：EEA 学生 €1,181.40/年；非 EEA 学生按项目分三档——€3,093.12、€5,613.12、€9,493.92/年。个别项目单独定价：欧洲研究学士非 EEA €8,500/年（EEA €2,450）；商业工程（布鲁塞尔联合项目）€5,369/年。申请费以官网申请页公布为准（2026-27 为 €90，2027-28 有 €120 的报道，见 notes）。",
+   "tuiEn": "Academic year 2026-27 (official fee schedule, per 60 ECTS): EEA students pay €1,181.40 per year; non-EEA students pay one of three programme-dependent tiers — €3,093.12, €5,613.12 or €9,493.92 per year. Some programmes are priced separately: the Bachelor of European Studies charges non-EEA students €8,500 per year (EEA €2,450), and the joint Business Engineering programme in Brussels €5,369 per year. The application fee is as published on the official application pages (€90 in 2026-27; €120 reported for 2027-28 — see notes).",
+   "url": "https://www.kuleuven.be",
+   "photoUrl": "snapshot/photos/eu-be-kuleuven.jpg",
+   "photoCredit": {
+    "author": "Wouterhagens",
+    "license": "Public domain (PD-self)"
+   }
+  },
+  {
+   "s": "eu-be-ghent",
+   "cn": "根特大学",
+   "en": "Ghent University",
+   "city": "根特 · 东弗拉芒省",
+   "country": "be",
+   "teachCn": "本科：根特校区本科项目全部以荷兰语授课，无全英语本科。全英语本科仅 4 个——根特大学全球校区（韩国仁川）的环境技术、食品技术、分子生物技术 3 个理学学士，以及与布鲁塞尔自由大学（VUB）合办的社会科学学士（申请与注册由 VUB 管理）。研究生：英语授课硕士成规模，工程、理学、生物工程、经济等学院有大量全英语硕士项目，博士阶段以英语为主要工作语言。",
+   "teachEn": "Bachelor's: all programmes at the Ghent campus are taught in Dutch; there is no fully English-taught bachelor's degree in Ghent. The only fully English-taught bachelor's degrees are four: the three BSc programmes at the Ghent University Global Campus in Incheon, South Korea (Environmental Technology, Food Technology, Molecular Biotechnology) and the Bachelor of Social Sciences, run jointly with the Vrije Universiteit Brussel (application and enrolment are managed by VUB). Master's: many programmes — notably in engineering, science, bioscience engineering and economics — are taught fully in English, and English is the main working language for doctoral research.",
+   "introCn": "根特大学创立于1817年，是比利时弗拉芒区规模最大的综合性大学之一，设11个学院，在校学生约50,936人，其中国际学生约7,577人。除根特主校区外，在科特赖克设有校区，并在韩国仁川设有全球校区。",
+   "introEn": "Founded in 1817, Ghent University is one of Flanders' largest comprehensive universities, with 11 faculties and about 50,936 students, including some 7,577 international students.",
+   "tuiCn": "2026-27 学年官网非 EEA 学费（按 60 学分/年）：荷兰语授课本科与 EEA 相同，为 €1,181.40/年。非 EEA 硕士分两档：A 档 €2,297.40（文学与哲学、法学与犯罪学、心理学与教育科学学院）、B 档 €7,079.40（理学、医学、工程与建筑、经济与工商管理、兽医、生物工程、药学、政治与社会科学学院）；2024-25 起入学的延续在读生仍按 A 档。个别项目单独定价（如可持续交通分析 €16,000/年）。博士首次注册：EEA €591、非 EEA €1,182。注意：2027-28 学年起新入学的非 EEA 学生学费据报将调整为 €12,557.70/年（EEA €1,229.70），两学年口径并列见 notes，申请时以官网当年学费页为准。",
+   "tuiEn": "Official non-EEA tuition for 2026-27 (per 60 ECTS): Dutch-taught bachelor's programmes cost the same as for EEA students, €1,181.40 per year. Non-EEA master's fees have two tariffs — tariff A €2,297.40 (faculties of Arts and Philosophy, Law and Criminology, and Psychology and Educational Sciences) and tariff B €7,079.40 (Sciences, Medicine and Health Sciences, Engineering and Architecture, Economics and Business Administration, Veterinary Medicine, Bioscience Engineering, Pharmaceutical Sciences, and Political and Social Sciences); students continuing from 2024-25 keep tariff A. Some programmes are priced individually (e.g. Sustainable Mobility Analytics at €16,000 per year). First doctoral enrolment: €591 (EEA) / €1,182 (non-EEA). Note: from 2027-28, newly enrolling non-EEA students are reported to be charged €12,557.70 per year (EEA €1,229.70); both years are set out side by side in the notes — always check the official fee page for the year of entry.",
+   "url": "https://www.ugent.be",
+   "photoUrl": "snapshot/photos/eu-be-ghent.jpg",
+   "photoCredit": {
+    "author": "Michiel Hendryckx",
+    "license": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "s": "eu-at-vienna",
+   "cn": "维也纳大学",
+   "en": "University of Vienna",
+   "city": "维也纳 · 维也纳州",
+   "country": "at",
+   "teachCn": "本科：绝大多数以德语授课，全英语本科仅 1 个——数据科学的数学基础（Mathematical Foundations of Data Science）；国际法学研究（International Legal Studies）为德英双语，须同时具备德语与英语。研究生：英语授课硕士达数十个，集中在经济与数据（应用经济学、商业分析、数据科学、计算机科学、银行与金融）、生命科学（神经科学、分子精准医学、微生物组科学等）与部分人文社科项目；其余硕士为德语授课。博士阶段英语使用普遍。",
+   "teachEn": "Bachelor's: almost all programmes are taught in German. There is only one fully English-taught bachelor's programme — Mathematical Foundations of Data Science; International Legal Studies is bilingual and requires both German and English. Master's: several dozen programmes are taught in English, concentrated in business and data subjects (Applied Economics, Business Analytics, Data Science, Computer Science, Banking and Finance), the life sciences (Neuroscience, Molecular Precision Medicine, Microbiome Science, among others) and parts of the humanities and social sciences; the remaining master's programmes are German-taught. English is widely used at doctoral level.",
+   "introCn": "维也纳大学创立于1365年，是奥地利规模最大的大学，也是德语世界历史最悠久的大学之一，在校学生约9万人。学校设15个学院及多个中心，主楼位于维也纳环城大道，学科以人文、社会科学、法学、经济与自然科学见长。",
+   "introEn": "Founded in 1365, the University of Vienna is Austria's largest university and one of the oldest in the German-speaking world, with some 90,000 students in 15 faculties, strong in humanities, social sciences and law.",
+   "tuiCn": "官网法定学费口径：非欧盟/EEA 学生 €726.72/学期，另加奥地利学生会会费 ÖH-Beitrag €26.20/学期，合计 €752.92/学期，自第一学期起缴纳。欧盟/EEA 学生在标准学制加宽限学期内仅缴 ÖH 会费，超期后缴 €363.36/学期加 ÖH 会费。申请经学校在线系统 u:space 提交，无单独申请费口径（以官网为准）。",
+   "tuiEn": "Statutory tuition as published by the university: non-EU/EEA students pay €726.72 per semester plus the Austrian Students' Union fee (ÖH-Beitrag) of €26.20 per semester — €752.92 per semester in total, from the first semester. EU/EEA students pay only the ÖH fee within the standard duration plus tolerance semesters; beyond that they pay €363.36 per semester plus the ÖH fee. Applications are submitted via the university's u:space system.",
+   "url": "https://www.univie.ac.at",
+   "photoUrl": "snapshot/photos/eu-at-vienna.jpg",
+   "photoCredit": {
+    "author": "Ian Ehm",
+    "license": "CC BY 4.0"
+   }
+  },
+  {
+   "s": "eu-at-tuwien",
+   "cn": "维也纳技术大学",
+   "en": "TU Wien (Vienna University of Technology)",
+   "city": "维也纳 · 维也纳州",
+   "country": "at",
+   "teachCn": "本科：15 个本科项目全部以德语授课，无全英语本科；建筑、空间规划与计算机科学设入学考试，其余项目须完成入学前导向阶段（Programme-PRe-Phase）。研究生：学校口径约 19 个硕士项目全英语授课，另有校际联合英语项目（城市研究、量子信息科学与技术、绿色化学等）；其余硕士以德语授课。博士阶段英语使用普遍。",
+   "teachEn": "Bachelor's: all 15 bachelor's programmes are taught in German — there is no fully English-taught bachelor's degree. Architecture, Spatial Planning and Computer Science have entrance examinations; other programmes require the pre-study orientation phase (Programme-PRe-Phase). Master's: by the university's own count, around 19 master's programmes are taught fully in English, plus inter-university English-taught programmes (Urban Studies, Quantum Information Science and Technology, Green Chemistry, among others); the remaining master's programmes are German-taught. English is widely used at doctoral level.",
+   "introCn": "维也纳技术大学（TU Wien）创立于1815年，是奥地利规模最大的技术大学，设8个学院，在校学生26,000余人。本科全部以德语授课，硕士设有成规模的英语授课项目。",
+   "introEn": "Founded in 1815, TU Wien is Austria's largest technical university, with 8 faculties and over 26,000 students. All its bachelor's programmes are in German; many master's programmes are taught in English.",
+   "tuiCn": "官网学费口径：非欧盟国民 €726.72/学期，另加学生会会费 ÖH-Beitrag（2026/27 为 €26.20/学期），合计约 €752.92/学期，自第一学期起缴纳；常规学费档为 €363.36/学期（欧盟学生标准学制内仅缴 ÖH 会费）。学费条例附件一所列发展中国家国民免学费（仅缴 ÖH 会费）——中国不在该附件名单内。申请以纸质材料邮寄至招生办公室，官网提示审核周期约 10–12 周。",
+   "tuiEn": "Official fee schedule: non-EU nationals pay €726.72 per semester plus the Students' Union fee (ÖH-Beitrag, €26.20 per semester in 2026/27) — about €752.92 per semester, from the first semester. The standard tuition rate is €363.36 per semester (EU students within the standard duration pay only the ÖH fee). Nationals of the developing countries listed in Annex 1 of the tuition regulation are exempt from tuition (ÖH fee only) — China is not on that list. Applications are submitted as a paper file by post to the Admission Office; the university advises that processing takes about 10–12 weeks.",
+   "url": "https://www.tuwien.at",
+   "photoUrl": "snapshot/photos/eu-at-tuwien.jpg",
+   "photoCredit": {
+    "author": "Peter Haas",
+    "license": "CC BY-SA 3.0 AT"
+   }
   }
  ],
  "jp": [
@@ -24987,6 +25348,196 @@
     "author": "Hanspeter Schiess",
     "license": "CC BY-SA 4.0"
    }
+  },
+  {
+   "s": "eu-it-polimi",
+   "cn": "米兰理工大学",
+   "en": "Politecnico di Milano",
+   "city": "米兰 · 伦巴第",
+   "country": "it",
+   "fp": 0,
+   "ap": 66,
+   "photoUrl": "snapshot/photos/eu-it-polimi.jpg"
+  },
+  {
+   "s": "eu-it-sapienza",
+   "cn": "罗马第一大学",
+   "en": "Sapienza University of Rome",
+   "city": "罗马 · 拉齐奥",
+   "country": "it",
+   "fp": 0,
+   "ap": 226,
+   "photoUrl": "snapshot/photos/eu-it-sapienza.jpg"
+  },
+  {
+   "s": "eu-it-bologna",
+   "cn": "博洛尼亚大学",
+   "en": "University of Bologna",
+   "city": "博洛尼亚 · 艾米利亚-罗马涅",
+   "country": "it",
+   "fp": 0,
+   "ap": 183,
+   "photoUrl": "snapshot/photos/eu-it-bologna.jpg"
+  },
+  {
+   "s": "eu-it-bocconi",
+   "cn": "博科尼大学",
+   "en": "Bocconi University",
+   "city": "米兰 · 伦巴第",
+   "country": "it",
+   "fp": 0,
+   "ap": 23,
+   "photoUrl": "snapshot/photos/eu-it-bocconi.jpg"
+  },
+  {
+   "s": "eu-es-uab",
+   "cn": "巴塞罗那自治大学",
+   "en": "Universitat Autònoma de Barcelona",
+   "city": "塞尔达尼奥拉-德尔瓦列斯（巴塞罗那） · 加泰罗尼亚",
+   "country": "es",
+   "fp": 113,
+   "ap": 216,
+   "photoUrl": "snapshot/photos/eu-es-uab.jpg"
+  },
+  {
+   "s": "eu-es-ucm",
+   "cn": "马德里康普顿斯大学",
+   "en": "Universidad Complutense de Madrid",
+   "city": "马德里 · 马德里自治区",
+   "country": "es",
+   "fp": 102,
+   "ap": 240,
+   "photoUrl": "snapshot/photos/eu-es-ucm.jpg"
+  },
+  {
+   "s": "eu-es-upf",
+   "cn": "庞培法布拉大学",
+   "en": "Universitat Pompeu Fabra",
+   "city": "巴塞罗那 · 加泰罗尼亚",
+   "country": "es",
+   "fp": 30,
+   "ap": 66,
+   "photoUrl": "snapshot/photos/eu-es-upf.jpg"
+  },
+  {
+   "s": "eu-se-lund",
+   "cn": "隆德大学",
+   "en": "Lund University",
+   "city": "隆德 · 斯科讷省",
+   "country": "se",
+   "fp": 63,
+   "ap": 107,
+   "photoUrl": "snapshot/photos/eu-se-lund.jpg"
+  },
+  {
+   "s": "eu-se-kth",
+   "cn": "瑞典皇家理工学院",
+   "en": "KTH Royal Institute of Technology",
+   "city": "斯德哥尔摩 · 斯德哥尔摩省",
+   "country": "se",
+   "fp": 28,
+   "ap": 79,
+   "photoUrl": "snapshot/photos/eu-se-kth.jpg"
+  },
+  {
+   "s": "eu-se-uppsala",
+   "cn": "乌普萨拉大学",
+   "en": "Uppsala University",
+   "city": "乌普萨拉 · 乌普萨拉省",
+   "country": "se",
+   "fp": 62,
+   "ap": 83,
+   "photoUrl": "snapshot/photos/eu-se-uppsala.jpg"
+  },
+  {
+   "s": "eu-se-stockholm",
+   "cn": "斯德哥尔摩大学",
+   "en": "Stockholm University",
+   "city": "斯德哥尔摩 · 斯德哥尔摩省",
+   "country": "se",
+   "fp": 59,
+   "ap": 73,
+   "photoUrl": "snapshot/photos/eu-se-stockholm.jpg"
+  },
+  {
+   "s": "eu-dk-copenhagen",
+   "cn": "哥本哈根大学",
+   "en": "University of Copenhagen",
+   "city": "哥本哈根 · 首都大区",
+   "country": "dk",
+   "fp": 78,
+   "ap": 113,
+   "photoUrl": "snapshot/photos/eu-dk-copenhagen.jpg"
+  },
+  {
+   "s": "eu-dk-dtu",
+   "cn": "丹麦技术大学",
+   "en": "Technical University of Denmark (DTU)",
+   "city": "孔恩斯灵比 · 首都大区",
+   "country": "dk",
+   "fp": 41,
+   "ap": 32,
+   "photoUrl": "snapshot/photos/eu-dk-dtu.jpg"
+  },
+  {
+   "s": "eu-fi-aalto",
+   "cn": "阿尔托大学",
+   "en": "Aalto University",
+   "city": "埃斯波 · 新地区（商科另设米凯利校区）",
+   "country": "fi",
+   "fp": 43,
+   "ap": 67,
+   "photoUrl": "snapshot/photos/eu-fi-aalto.jpg"
+  },
+  {
+   "s": "eu-fi-helsinki",
+   "cn": "赫尔辛基大学",
+   "en": "University of Helsinki",
+   "city": "赫尔辛基 · 新地区",
+   "country": "fi",
+   "fp": 38,
+   "ap": 69,
+   "photoUrl": "snapshot/photos/eu-fi-helsinki.jpg"
+  },
+  {
+   "s": "eu-be-kuleuven",
+   "cn": "鲁汶大学",
+   "en": "KU Leuven",
+   "city": "鲁汶 · 弗拉芒布拉班特省",
+   "country": "be",
+   "fp": 46,
+   "ap": 196,
+   "photoUrl": "snapshot/photos/eu-be-kuleuven.jpg"
+  },
+  {
+   "s": "eu-be-ghent",
+   "cn": "根特大学",
+   "en": "Ghent University",
+   "city": "根特 · 东弗拉芒省",
+   "country": "be",
+   "fp": 47,
+   "ap": 145,
+   "photoUrl": "snapshot/photos/eu-be-ghent.jpg"
+  },
+  {
+   "s": "eu-at-vienna",
+   "cn": "维也纳大学",
+   "en": "University of Vienna",
+   "city": "维也纳 · 维也纳州",
+   "country": "at",
+   "fp": 59,
+   "ap": 125,
+   "photoUrl": "snapshot/photos/eu-at-vienna.jpg"
+  },
+  {
+   "s": "eu-at-tuwien",
+   "cn": "维也纳技术大学",
+   "en": "TU Wien (Vienna University of Technology)",
+   "city": "维也纳 · 维也纳州",
+   "country": "at",
+   "fp": 15,
+   "ap": 38,
+   "photoUrl": "snapshot/photos/eu-at-tuwien.jpg"
   }
  ],
  "gjp": [
