@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-dk-copenhagen-undergrad-本科申请截止（Optagelse.dk，持非丹麦学历/Quota 2）-2027-03-15@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:哥本哈根大学 本科申请截止（Optagelse.dk，持非丹麦学历/Quota 2）截止
+DESCRIPTION:2027 秋季入学 · 丹麦全国本科门户 Optagelse.dk 每年 2 月 1 日开放；全部录取要求须于 7 月 5 日 12:00 前满足，7 月 28 日公布结果。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:哥本哈根大学 本科申请截止（Optagelse.dk，持非丹麦学历/Quota 2）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

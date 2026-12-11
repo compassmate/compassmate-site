@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-dk-copenhagen-grad-硕士申请截止（非欧盟/EEA/瑞士申请人，9 月入学）-2027-01-15@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:哥本哈根大学 硕士申请截止（非欧盟/EEA/瑞士申请人，9 月入学）截止
+DESCRIPTION:2027 秋季入学 · 哥本哈根大学硕士申请官方页：非欧盟/EEA/瑞士申请人截止 1 月 15 日 23:59（申请门户 11 月 15 日开放），欧盟/EEA/瑞士申请人为 3 月 1 日；非欧盟申请人同轮自动进入丹麦政府奖学金评选。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:哥本哈根大学 硕士申请截止（非欧盟/EEA/瑞士申请人，9 月入学）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-fi-aalto-grad-硕士单独申请截止（阿尔托，Studyinfo）-2027-01-05@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:阿尔托大学 硕士单独申请截止（阿尔托，Studyinfo）截止
+DESCRIPTION:2027 秋季入学 · 阿尔托官网 Apply to master's programmes 页：2027 年秋季入学硕士单独申请期为 2026 年 12 月 7 日 9:00–2027 年 1 月 5 日 23:59（芬兰时间），一表最多 2 个志愿，材料须于 1 月 12 日前在申请表内补齐；联合学位项目（如 CoDaS）有自己的申请期（2026 年 12 月 1 日–2027 年 1 月 5 日）。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:阿尔托大学 硕士单独申请截止（阿尔托，Studyinfo）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

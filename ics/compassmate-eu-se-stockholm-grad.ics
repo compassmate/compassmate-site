@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-se-stockholm-grad-硕士秋季入学第一轮（国际轮次）申请截止（universityadmissions.se）-2027-01-15@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:斯德哥尔摩大学 硕士秋季入学第一轮（国际轮次）申请截止（universityadmissions.se）截止
+DESCRIPTION:2027 秋季入学 · 斯德哥尔摩大学官网：多数硕士项目仅在第一轮开放，截止 2027-01-15；结果 2027-04-01 公布。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:斯德哥尔摩大学 硕士秋季入学第一轮（国际轮次）申请截止（universityadmissions.se）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-se-stockholm-grad-硕士申请费与证明材料截止-2027-02-01@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:斯德哥尔摩大学 硕士申请费与证明材料截止截止
+DESCRIPTION:2027 秋季入学 · universityadmissions.se 第一轮统一材料与申请费截止日 2027-02-01。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:斯德哥尔摩大学 硕士申请费与证明材料截止截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-se-stockholm-grad-硕士/本科第二轮申请截止（主要面向欧盟/EEA，非欧盟不建议）-2027-04-15@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:斯德哥尔摩大学 硕士/本科第二轮申请截止（主要面向欧盟/EEA，非欧盟不建议）截止
+DESCRIPTION:2027 秋季入学 · 斯德哥尔摩大学官网：第二轮为 2027-03-15 至 04-15，非欧盟学生因居留许可时间不足不建议使用，且许多硕士项目不在第二轮开放。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:斯德哥尔摩大学 硕士/本科第二轮申请截止（主要面向欧盟/EEA，非欧盟不建议）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

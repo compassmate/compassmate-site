@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-se-lund-grad-硕士秋季入学国际轮次申请截止（universityadmissions.se）-2027-01-15@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:隆德大学 硕士秋季入学国际轮次申请截止（universityadmissions.se）截止
+DESCRIPTION:2027 秋季入学 · 隆德官网硕士页：130 余个英语硕士项目经 universityadmissions.se 申请，2027 年秋季轮次截止 2027-01-15。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:隆德大学 硕士秋季入学国际轮次申请截止（universityadmissions.se）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-se-lund-grad-硕士申请费与证明材料截止-2027-02-01@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:隆德大学 硕士申请费与证明材料截止截止
+DESCRIPTION:2027 秋季入学 · universityadmissions.se 第一轮统一材料与申请费截止日 2027-02-01。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:隆德大学 硕士申请费与证明材料截止截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

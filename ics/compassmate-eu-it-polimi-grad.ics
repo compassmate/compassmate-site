@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-it-polimi-grad-理学硕士申请截止（建筑与设计类，外国学历/非欧盟）-2027-01-28@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:米兰理工大学 理学硕士申请截止（建筑与设计类，外国学历/非欧盟）截止
+DESCRIPTION:2027 秋季入学 · 2026-12-01 为早鸟申请费减免截止。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:米兰理工大学 理学硕士申请截止（建筑与设计类，外国学历/非欧盟）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-it-polimi-grad-理学硕士申请第二轮截止（工程类，外国学历/非欧盟）-2027-02-25@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:米兰理工大学 理学硕士申请第二轮截止（工程类，外国学历/非欧盟）截止
+DESCRIPTION:2027 秋季入学
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:米兰理工大学 理学硕士申请第二轮截止（工程类，外国学历/非欧盟）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

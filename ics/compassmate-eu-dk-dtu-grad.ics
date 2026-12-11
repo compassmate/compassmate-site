@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-dk-dtu-grad-硕士申请截止（非欧盟/EEA/瑞士申请人，秋季入学）-2027-01-15@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:丹麦技术大学 硕士申请截止（非欧盟/EEA/瑞士申请人，秋季入学）截止
+DESCRIPTION:2027 秋季入学 · DTU 硕士申请经学校自有系统：非欧盟/EEA/瑞士申请人秋季入学截止 1 月 15 日，欧盟/EEA/瑞士申请人为 3 月 1 日；学费减免申请与硕士申请同轮提交。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:丹麦技术大学 硕士申请截止（非欧盟/EEA/瑞士申请人，秋季入学）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

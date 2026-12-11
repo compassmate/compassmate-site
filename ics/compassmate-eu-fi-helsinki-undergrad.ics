@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-fi-helsinki-undergrad-英语本科申请截止（录取组 1，中国申请人所属组）-2027-01-19@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:赫尔辛基大学 英语本科申请截止（录取组 1，中国申请人所属组）截止
+DESCRIPTION:2027 秋季入学 · 赫尔辛基大学本科申请页与 Science 项目招生页：英语本科（Science，Liberal Arts and Sciences）分两组录取，录取组 1（无芬兰会考/IB/EB/RP/DIA 文凭者，中国普通高中毕业生属此组）申请期 2027 年 1 月 5 日 8:00–1 月 19 日 23:59（芬兰时间），按 SAT/ACT 成绩选拔，附件与成绩须于随后一周内送达；录取组 2 为 3 月 9–23 日。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:赫尔辛基大学 英语本科申请截止（录取组 1，中国申请人所属组）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-fi-helsinki-undergrad-芬兰语/瑞典语本科第二联合申请截止-2027-03-23@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:赫尔辛基大学 芬兰语/瑞典语本科第二联合申请截止截止
+DESCRIPTION:2027 秋季入学 · Studyinfo 第二联合申请（芬兰语/瑞典语授课项目及英语本科录取组 2）2027 年 3 月 9–23 日；芬兰语/瑞典语项目免学费（不分国籍），但须相应语言证明。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:赫尔辛基大学 芬兰语/瑞典语本科第二联合申请截止截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

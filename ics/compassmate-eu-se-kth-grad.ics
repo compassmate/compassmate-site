@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-se-kth-grad-硕士秋季入学申请截止（universityadmissions.se，KTH 硕士仅此一轮）-2027-01-15@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:瑞典皇家理工学院 硕士秋季入学申请截止（universityadmissions.se，KTH 硕士仅此一轮）截止
+DESCRIPTION:2027 秋季入学 · KTH 官网：硕士项目每年仅 10 月中至 1 月中一轮申请，经 universityadmissions.se 提交，2027 年秋季轮次截止 2027-01-15。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:瑞典皇家理工学院 硕士秋季入学申请截止（universityadmissions.se，KTH 硕士仅此一轮）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-se-kth-grad-硕士申请费与证明材料截止-2027-02-01@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:瑞典皇家理工学院 硕士申请费与证明材料截止截止
+DESCRIPTION:2027 秋季入学 · universityadmissions.se 第一轮统一材料截止日 2027-02-01；部分硕士项目要求的作品集/项目特定材料以项目页为准。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:瑞典皇家理工学院 硕士申请费与证明材料截止截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

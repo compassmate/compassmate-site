@@ -4,7 +4,7 @@ PRODID:-//CompassMate//Deadline//CN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ca-brock-undergrad-本科申请截止（OUAC／全校本科项目，含非安省高中及国际申请人）-2027-01-15@compassmate.app
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:布鲁克大学 本科申请截止（OUAC／全校本科项目，含非安省高中及国际申请人）截止
@@ -17,7 +17,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-brock-undergrad-部分项目补充材料截止（视觉艺术作品集、游戏设计/游戏编程个人陈述、加速数学项目陈述与作品集等）-2027-02-01@compassmate.app
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:布鲁克大学 部分项目补充材料截止（视觉艺术作品集、游戏设计/游戏编程个人陈述、加速数学项目陈述与作品集等）截止

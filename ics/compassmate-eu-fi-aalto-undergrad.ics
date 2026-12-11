@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-fi-aalto-undergrad-英语授课本科申请截止（阿尔托本科轮次）-2027-01-22@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:阿尔托大学 英语授课本科申请截止（阿尔托本科轮次）截止
+DESCRIPTION:2027 秋季入学 · 阿尔托招生服务页 Application periods for studies starting in 2027：英语授课本科申请期 2027 年 1 月 7–22 日，经 Studyinfo 提交
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:阿尔托大学 英语授课本科申请截止（阿尔托本科轮次）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-fi-aalto-undergrad-芬兰语/瑞典语本科第二联合申请截止-2027-03-23@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:阿尔托大学 芬兰语/瑞典语本科第二联合申请截止截止
+DESCRIPTION:2027 秋季入学 · 此类项目对非欧盟学生亦免学费，但须芬兰语/瑞典语语言证明。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:阿尔托大学 芬兰语/瑞典语本科第二联合申请截止截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

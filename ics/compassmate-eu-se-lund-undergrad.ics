@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-se-lund-undergrad-本科秋季入学国际轮次申请截止（universityadmissions.se）-2027-01-15@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:隆德大学 本科秋季入学国际轮次申请截止（universityadmissions.se）截止
+DESCRIPTION:2027 秋季入学 · universityadmissions.se 2027 年秋季第一轮申请期 2026-10-16 至 2027-01-15；隆德官网本科页确认国际轮次适用于其英语本科项目。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:隆德大学 本科秋季入学国际轮次申请截止（universityadmissions.se）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-se-lund-undergrad-本科申请费与证明材料截止-2027-02-01@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:隆德大学 本科申请费与证明材料截止截止
+DESCRIPTION:2027 秋季入学 · 隆德官网：国际轮次最终材料截止为 2 月初（门户统一日 2027-02-01）
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:隆德大学 本科申请费与证明材料截止截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-fi-helsinki-grad-国际硕士申请截止（各项目统一窗口）-2027-01-19@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:赫尔辛基大学 国际硕士申请截止（各项目统一窗口）截止
+DESCRIPTION:2027 秋季入学 · 与全国联合申请窗口（1 月 7–21 日）不同，以本校项目页为准。非欧盟申请人缴 €100 全国申请费。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:赫尔辛基大学 国际硕士申请截止（各项目统一窗口）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

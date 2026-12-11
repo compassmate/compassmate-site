@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-dk-dtu-undergrad-本科申请截止（Optagelse.dk，持国际学历）-2027-03-15@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:丹麦技术大学 本科申请截止（Optagelse.dk，持国际学历）截止
+DESCRIPTION:2027 秋季入学 · 丹麦全国本科门户 Optagelse.dk 2 月 1 日开放
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:丹麦技术大学 本科申请截止（Optagelse.dk，持国际学历）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR

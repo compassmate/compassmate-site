@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CompassMate//Deadline//CN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eu-be-kuleuven-undergrad-非欧盟申请人申请截止（荷兰语授课本科项目）-2027-02-01@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:鲁汶大学 非欧盟申请人申请截止（荷兰语授课本科项目）截止
+DESCRIPTION:2027 秋季入学 · 申请于 2026-10-08 开放。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:鲁汶大学 非欧盟申请人申请截止（荷兰语授课本科项目）截止提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eu-be-kuleuven-undergrad-非欧盟申请人申请截止（英语授课本科项目）-2027-03-01@compassmate.app
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:鲁汶大学 非欧盟申请人申请截止（英语授课本科项目）截止
+DESCRIPTION:2027 秋季入学 · 多数英语授课本科项目非 EEA 截止 2027-03-01；例外：欧洲研究学士（European Studies）为 2027-04-01。
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:鲁汶大学 非欧盟申请人申请截止（英语授课本科项目）截止提醒
+END:VALARM
+END:VEVENT
+END:VCALENDAR
