@@ -31105,7 +31105,7 @@
       "Computer Science and Engineering",
       "计算机科学与工程",
       "Master",
-      ""
+      "IT-CS-1"
      ],
      [
       "Electrical Engineering",
@@ -31171,7 +31171,7 @@
       "Management Engineering",
       "管理工程",
       "Master",
-      ""
+      "IT-MGT-1"
      ],
      [
       "Materials Engineering and Nanotechnology",
@@ -31347,127 +31347,127 @@
      [
       "Aerospace Engineering",
       "航空航天工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Architectural, Urban and Interior Design",
       "建筑、城市与室内设计",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Architecture, Built Environment and Construction Engineering",
       "建筑、建成环境与建造工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Bioengineering",
       "生物工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Built Heritage Conservation",
       "建成遗产保护",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Data Analytics and Decision Sciences",
       "数据分析与决策科学",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Design",
       "设计",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Electrical Engineering",
       "电气工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Energy and Nuclear Science and Technology",
       "能源与核科学与技术",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Environmental and Infrastructure Engineering",
       "环境与基础设施工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Industrial Chemistry and Chemical Engineering",
       "工业化学与化学工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Information Technology",
       "信息技术",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Management Engineering",
       "管理工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Materials Engineering",
       "材料工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Mathematical Models and Methods in Engineering",
       "工程数学模型与方法",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Mechanical Engineering",
       "机械工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Personalized Care and Innovation in Medicine and Engineering (PRIME)",
       "医学与工程个性化照护与创新（PRIME）",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Physics",
       "物理",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Science, Technology and Policy for Sustainable Change",
       "可持续变革的科学、技术与政策",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Structural, Seismic and Geotechnical Engineering",
       "结构、抗震与岩土工程",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "Urban Planning, Design and Policy",
       "城市规划、设计与政策",
-      "Master",
+      "PhD",
       ""
      ]
     ]
@@ -31671,7 +31671,7 @@
       "Artificial Intelligence and Robotics",
       "人工智能与机器人（英语授课）",
       "Master",
-      ""
+      "IT-CS-2"
      ],
      [
       "Control Engineering",
@@ -32250,7 +32250,7 @@
       "Applied Dynamic and Clinical Psychology",
       "应用动力与临床心理学（英语授课）",
       "Master",
-      ""
+      "IT-PSY-1"
      ],
      [
       "NAME NOT PUBLISHED (code 34186, class LM-51)",
@@ -33165,7 +33165,7 @@
       "Artificial Intelligence",
       "人工智能（英语授课）",
       "Master",
-      ""
+      "IT-CS-3"
      ],
      [
       "Computer Engineering",
@@ -33535,7 +33535,7 @@
       "Quantitative Finance",
       "量化金融（英语授课）",
       "Master",
-      ""
+      "IT-FIN-1"
      ],
      [
       "Resource Economics and Sustainable Development",
@@ -34292,7 +34292,7 @@
       "Finance",
       "金融学",
       "Master",
-      ""
+      "IT-FIN-2"
      ],
      [
       "Economics and Management in Arts, Culture, Media and Entertainment",
@@ -34322,7 +34322,7 @@
       "Data Science and Business Analytics",
       "数据科学与商业分析",
       "Master",
-      ""
+      "IT-DS-1"
      ],
      [
       "Politics and Policy Analysis",
@@ -34390,43 +34390,43 @@
      [
       "PhD in Business Administration and Management",
       "工商管理博士",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "PhD in Economics and Finance",
       "经济与金融博士",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "PhD in Legal Studies",
       "法学研究博士",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "PhD in Social and Political Science",
       "社会与政治科学博士",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "PhD in Computing Sciences and Artificial Intelligence",
       "计算科学与人工智能博士",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "PhD in Mathematics and Applications",
       "数学与应用博士",
-      "Master",
+      "PhD",
       ""
      ],
      [
       "PhD in Statistics and Machine Learning",
       "统计与机器学习博士",
-      "Master",
+      "PhD",
       ""
      ]
     ]
@@ -34616,7 +34616,8 @@
      [
       "Biomedicine",
       "Biomedicine",
-      "Master"
+      "Master",
+      "ES-MED-1"
      ],
      [
       "Business Law",
@@ -34981,7 +34982,8 @@
      [
       "International Business",
       "International Business",
-      "Master"
+      "Master",
+      "ES-MGT-1"
      ],
      [
       "International Development",
@@ -35847,7 +35849,8 @@
      [
       "Data Science",
       "Data Science",
-      "Master"
+      "Master",
+      "ES-DS-1"
      ],
      [
       "Design of Spaces",
@@ -36112,7 +36115,8 @@
      [
       "Media, Communication and Culture",
       "Media, Communication and Culture",
-      "Master"
+      "Master",
+      "ES-COM-1"
      ],
      [
       "Medieval European Identity",
@@ -36813,7 +36817,8 @@
      [
       "Ciencia de Datos e Inteligencia de Negocios",
       "Ciencia de Datos e Inteligencia de Negocios",
-      "Master"
+      "Master",
+      "ES-DS-2"
      ],
      [
       "Ciencias Actuariales y Financieras",
@@ -36833,7 +36838,8 @@
      [
       "Comunicación Audiovisual para la Era Digital",
       "Comunicación Audiovisual para la Era Digital",
-      "Master"
+      "Master",
+      "ES-COM-2"
      ],
      [
       "Comunicación de las Organizaciones",
@@ -38280,12 +38286,14 @@
      [
       "Master in Data Science",
       "Master in Data Science",
-      "Master"
+      "Master",
+      "ES-DS-3"
      ],
      [
       "Master in Economics and Finance",
       "Master in Economics and Finance",
-      "Master"
+      "Master",
+      "ES-FIN-1"
      ],
      [
       "Master in Specialized Economic Analysis",
@@ -38671,7 +38679,7 @@
       "Finance",
       "金融学",
       "Master",
-      ""
+      "SE-FIN-1"
      ],
      [
       "Fine Arts",
@@ -38827,7 +38835,7 @@
       "Machine Learning, Systems and Control",
       "机器学习、系统与控制",
       "Master",
-      ""
+      "SE-CS-1"
      ],
      [
       "Management",
@@ -39136,7 +39144,7 @@
       "Computer Science",
       "计算机科学",
       "Master",
-      ""
+      "SE-CS-2"
      ],
      [
       "Cybersecurity",
@@ -39196,7 +39204,7 @@
       "Machine Learning",
       "机器学习",
       "Master",
-      ""
+      "SE-CS-3"
      ],
      [
       "Nanotechnology",
@@ -39993,7 +40001,7 @@
       "Master's Programme in Game Design",
       "游戏设计（哥特兰校区）",
       "Master",
-      ""
+      "SE-DES-1"
      ],
      [
       "Master's Programme in Transformative Game Design (one year, distance)",
@@ -40090,7 +40098,7 @@
       "Master's Programme in Computer Science",
       "计算机科学",
       "Master",
-      ""
+      "SE-CS-4"
      ],
      [
       "Master's Programme in Data Engineering",
@@ -40448,7 +40456,7 @@
       "Master's Programme in Computer and Systems Sciences",
       "计算机与系统科学",
       "Master",
-      ""
+      "SE-CS-5"
      ],
      [
       "Master's Programme in Data Science, Statistics and Decision Analysis",
@@ -40497,7 +40505,7 @@
       "Master's Programme in Banking and Finance",
       "银行与金融",
       "Master",
-      ""
+      "SE-FIN-2"
      ],
      [
       "Master's Programme in Economics",
@@ -40867,7 +40875,7 @@
       "Master of Science (MSc) in Computer Science",
       "计算机科学",
       "Master",
-      ""
+      "DK-CS-1"
      ],
      [
       "Work-integrated Master of Science (MSc) in Computer Science",
@@ -41053,7 +41061,7 @@
       "Master of Science (MSc) in Pharmaceutical Sciences (GB)",
       "制药科学（英文版）",
       "Master",
-      ""
+      "DK-MED-1"
      ],
      [
       "Master of Science (MSc) in Physics",
@@ -41560,7 +41568,7 @@
       "Computer Science and Engineering",
       "计算机科学与工程",
       "Master",
-      ""
+      "DK-CS-2"
      ],
      [
       "Design and Innovation",
@@ -41656,7 +41664,7 @@
       "Sustainable Energy Systems",
       "可持续能源系统",
       "Master",
-      ""
+      "DK-EE-1"
      ],
      [
       "Sustainable Energy Technologies",
@@ -41857,7 +41865,7 @@
       "Finance",
       "金融学",
       "Master",
-      ""
+      "FI-FIN-1"
      ],
      [
       "Information and Service Management",
@@ -42062,7 +42070,7 @@
       "Machine Learning, Data Science and Artificial Intelligence",
       "机器学习、数据科学与人工智能",
       "Master",
-      ""
+      "FI-CS-1"
      ],
      [
       "Mathematics and Operations Research",
@@ -42148,7 +42156,7 @@
       "Master's Programme in Changing Education",
       "变革中的教育",
       "Master",
-      ""
+      "FI-EDU-1"
      ],
      [
       "Master's Programme in Chemistry",
@@ -42178,7 +42186,7 @@
       "Master's Programme in Data Science",
       "数据科学",
       "Master",
-      ""
+      "FI-DS-1"
      ],
      [
       "Master's Programme in Development of Health Care Services",
@@ -42666,10 +42674,10 @@
       ""
      ],
      [
-      "Management",
-      "管理学",
+      "Master of Business Administration",
+      "工商管理硕士（MBA）",
       "Master",
-      ""
+      "BE-MGT-1"
      ]
     ]
    },
@@ -43533,7 +43541,7 @@
       "Artificial Intelligence",
       "人工智能",
       "Advanced Master",
-      ""
+      "BE-CS-1"
      ],
      [
       "Conservation of Monuments and Sites",
@@ -44178,7 +44186,7 @@
       "Computer Science Engineering",
       "计算机科学工程",
       "Master",
-      ""
+      "BE-CS-2"
      ],
      [
       "Electrical Engineering",
@@ -44287,7 +44295,7 @@
       "Business Economics",
       "商业经济学",
       "Master",
-      ""
+      "BE-ECO-1"
      ],
      [
       "Business Engineering",
@@ -44983,7 +44991,7 @@
       "Data Science",
       "数据科学",
       "Master",
-      ""
+      "AT-DS-1"
      ],
      [
       "Mathematics",
@@ -45460,7 +45468,7 @@
       "Communication Science",
       "传播学",
       "Master",
-      ""
+      "AT-COM-1"
      ],
      [
       "CREOLE – Cultural Differences and Transnational Processes",
@@ -45827,7 +45835,7 @@
       "Data Science",
       "数据科学",
       "Master",
-      ""
+      "AT-DS-2"
      ],
      [
       "Logic and Artificial Intelligence",
@@ -45894,7 +45902,7 @@
       "Manufacturing and Robotics",
       "制造与机器人",
       "Master",
-      ""
+      "AT-ROB-1"
      ],
      [
       "Biomedical Engineering",

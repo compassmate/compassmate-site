@@ -1369,6 +1369,10 @@ var EU_COUNTRIES=[
    workEn:"Graduates can extend the student residence permit once by 12 months to look for work; a qualifying job leads to the Red-White-Red Card for graduates (no points system, no labour-market test)."}
 ];
 function euCountryInfo(key){for(var i=0;i<EU_COUNTRIES.length;i++)if(EU_COUNTRIES[i].key===key)return EU_COUNTRIES[i];return EU_COUNTRIES[0];}
+/* 欧洲热门页引导句的该国精选项目数（2026-12-14 补定义：popularIntroHtml 的 eu 分支
+   一直引用此函数但全站无定义，热门页打开即抛错停在 Loading；口径与
+   gradPopularBodyHtml 的 inScope 一致——按学校 lightList 的 country 归属计数）。 */
+function euCountryProgramCount(key){var gd=DATA[gradFile("eu")];if(!gd)return 0;return gd.programs.filter(function(p){var li=lightBySlug("eu","grad",p.slug);return li&&li.country===key;}).length;}
 function euCountryLabel(key){var c=euCountryInfo(key);return en()?c.en:c.zh;}
 var UK_REG={"england":["英格兰","England"],"scotland":["苏格兰","Scotland"],"wales":["威尔士","Wales"],"northern-ireland":["北爱尔兰","Northern Ireland"]};
 function ukRegLabel(code){var v=UK_REG[code];return v?(en()?v[1]:v[0]):(code||"");}
@@ -1404,7 +1408,17 @@ var DISCIPLINES=[
 var EU_DISC_EXTRA=[
   {key:"mim",zh:"管理学硕士（MiM）",en:"Master in Management (MiM)"},
   {key:"management",zh:"管理类",en:"Management"},
-  {key:"robotics",zh:"机器人",en:"Robotics"}
+  {key:"robotics",zh:"机器人",en:"Robotics"},
+  /* 2026-12-14 欧洲新 20 校详解批新增六科：psychology 为全站新码（标签按
+     「心理学 / Psychology」新定），media、economics 标签走 JP_DISCIPLINES
+     既有条目，med、design、education 标签走 DISCIPLINES 既有条目，
+     此处只定热门页的卡片集。 */
+  {key:"psychology",zh:"心理学",en:"Psychology"},
+  {key:"media",zh:"媒体设计",en:"Media Design"},
+  {key:"economics",zh:"经济学",en:"Economics"},
+  {key:"med",zh:"医学与健康",en:"Medicine & Health"},
+  {key:"design",zh:"设计与视觉艺术",en:"Design & Visual Arts"},
+  {key:"education",zh:"教育学",en:"Education"}
 ];
 /* 港新详解学科集（2026-12-08 详解上线）：五大学科之外另有教育、医学与健康、管理类，
    标签走 discLabel 的 DISCIPLINES / EU_DISC_EXTRA 既有条目，此处只定热门页的卡片集。 */
