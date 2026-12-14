@@ -23075,7 +23075,7 @@
    "prov": "魁北克省",
    "tier": "famous",
    "lang": "fr",
-   "fp": 0,
+   "fp": 2,
    "ap": 106,
    "photoUrl": "snapshot/photos/ca-sherbrooke.jpg",
    "photoCredit": {
@@ -23091,7 +23091,7 @@
    "prov": "新不伦瑞克省",
    "tier": "other",
    "lang": "en",
-   "fp": 0,
+   "fp": 2,
    "ap": 31,
    "photoUrl": "snapshot/photos/ca-unb.jpg",
    "photoCredit": {
@@ -23110,7 +23110,7 @@
    "prov": "魁北克省",
    "tier": "other",
    "lang": "fr",
-   "fp": 0,
+   "fp": 2,
    "ap": 85,
    "photoUrl": "snapshot/photos/ca-uqam.jpg",
    "photoCredit": {
@@ -23129,7 +23129,7 @@
    "prov": "安大略省",
    "tier": "other",
    "lang": "en",
-   "fp": 0,
+   "fp": 2,
    "ap": 53,
    "photoUrl": "snapshot/photos/ca-brock.jpg",
    "photoCredit": {
@@ -23148,7 +23148,7 @@
    "prov": "新斯科舍省",
    "tier": "other",
    "lang": "en",
-   "fp": 0,
+   "fp": 2,
    "ap": 18,
    "photoUrl": "snapshot/photos/ca-acadia.jpg",
    "photoCredit": {
@@ -23167,7 +23167,7 @@
    "prov": "新斯科舍省",
    "tier": "other",
    "lang": "en",
-   "fp": 0,
+   "fp": 2,
    "ap": 11,
    "photoUrl": "snapshot/photos/ca-stfx.jpg",
    "photoCredit": {
@@ -23186,7 +23186,7 @@
    "prov": "新斯科舍省",
    "tier": "other",
    "lang": "en",
-   "fp": 0,
+   "fp": 2,
    "ap": 27,
    "photoUrl": "snapshot/photos/ca-smu.jpg",
    "photoCredit": {
@@ -23202,7 +23202,7 @@
    "prov": "安大略省",
    "tier": "other",
    "lang": "en",
-   "fp": 0,
+   "fp": 2,
    "ap": 39,
    "photoUrl": "snapshot/photos/ca-lakehead.jpg",
    "photoCredit": {
@@ -23221,7 +23221,7 @@
    "prov": "安大略省",
    "tier": "other",
    "lang": "en",
-   "fp": 0,
+   "fp": 2,
    "ap": 27,
    "photoUrl": "snapshot/photos/ca-trent.jpg",
    "photoCredit": {
@@ -23240,7 +23240,7 @@
    "prov": "阿尔伯塔省",
    "tier": "other",
    "lang": "en",
-   "fp": 0,
+   "fp": 2,
    "ap": 74,
    "photoUrl": "snapshot/photos/ca-lethbridge.jpg",
    "photoCredit": {

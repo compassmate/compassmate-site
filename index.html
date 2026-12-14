@@ -1413,6 +1413,12 @@ var HKSG_DISC_EXTRA=[
   {key:"med",zh:"医学与健康",en:"Medicine & Health"},
   {key:"management",zh:"管理类",en:"Management"}
 ];
+/* 加拿大详解学科集（2026-12-14 C1 批新增教育学、环境两科）：标签走 discLabel 的
+   DISCIPLINES / JP_DISCIPLINES 既有条目，此处只定热门页的卡片集。 */
+var CA_DISC_EXTRA=[
+  {key:"education",zh:"教育学",en:"Education"},
+  {key:"environment",zh:"环境",en:"Environment"}
+];
 function discLabel(k){
   for(var i=0;i<DISCIPLINES.length;i++)if(DISCIPLINES[i].key===k)return en()?DISCIPLINES[i].en:DISCIPLINES[i].zh;
   for(var j=0;j<EU_DISC_EXTRA.length;j++)if(EU_DISC_EXTRA[j].key===k)return en()?EU_DISC_EXTRA[j].en:EU_DISC_EXTRA[j].zh;
@@ -1425,6 +1431,7 @@ function gradDiscs(region){
   var base=DISCIPLINES.filter(function(d){return ["cs","ds","finance","ba","ee"].indexOf(d.key)!==-1;});
   if(region==="eu") return base.concat(EU_DISC_EXTRA);
   if(region==="hksg") return base.concat(HKSG_DISC_EXTRA);
+  if(region==="ca") return base.concat(CA_DISC_EXTRA);
   return base;
 }
 function regionAvailable(region,level){
@@ -2579,7 +2586,7 @@ function popularIntroHtml(){
   var fl=lightList(S.region,"grad");
   var fT=fl.reduce(function(a,li){return a+(li.fp||0);},0);
   if(S.region==="us") return L("十五学科共 "+fT+" 个热门研究生项目，全部按项目官网核对。艺术类写清作品集与试镜要求；医学与健康类逐个项目标明留学生能不能申请；文科类写清资助格局，只招博士的项目带硕博连读标记。",fT+" featured graduate programs across fifteen disciplines, all researched from program official sites. Arts programs spell out portfolio and audition requirements; every Medicine & Health program states whether international students are eligible; the humanities entries spell out the funding picture, and PhD-only programs carry the PhD-track badge.");
-  if(S.region==="ca") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。每个项目都标明 thesis-based / course-based / 是否带 co-op。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured graduate programs on requirements, tuition and deadlines. Each program states whether it is thesis-based / course-based / with co-op.");
+  if(S.region==="ca") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程、教育学、环境——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。每个项目都标明 thesis-based / course-based / 是否带 co-op。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics, Electrical Engineering, Education or Environment — and compare "+fT+" featured graduate programs on requirements, tuition and deadlines. Each program states whether it is thesis-based / course-based / with co-op.");
   if(S.region==="au") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured Australian graduate programs on requirements, tuition and deadlines.");
   if(S.region==="eu") return L("先选学科，再横向比较"+euCountryInfo(S.euCountry).zh+"的 "+euCountryProgramCount(S.euCountry)+" 个精选研究生项目的要求、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+euCountryInfo(S.euCountry).en+"'s "+euCountryProgramCount(S.euCountry)+" featured graduate programs side by side — requirements, tuition and deadlines, all from the programs' official pages.");
   if(S.region==="jp") return L("精选 "+fT+" 个研究生项目（理工 25 + 商科社科 25），全部按项目官网核对：先选学科，再横向比较要求、学费与截止。注意「研究生」是非学位预备身份、不是硕士——每所学校的研究生页有专节说明。",fT+" featured graduate programs (25 STEM + 25 business & social sciences), each checked against the program's official site: pick a discipline, then compare requirements, tuition and deadlines. Note that a kenkyusei is a non-degree preparatory status, not a master's student — every school's graduate page has a dedicated section on it.");
