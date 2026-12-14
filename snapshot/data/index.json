@@ -25993,7 +25993,7 @@
    "jp": "千葉大学",
    "grp": "national",
    "area": "kanto",
-   "fp": 0,
+   "fp": 2,
    "ap": 32,
    "photoUrl": "snapshot/photos/jp-chiba.jpg",
    "photoCredit": {
@@ -26108,7 +26108,7 @@
    "city": "鹿儿岛",
    "cn": "鹿儿岛大学",
    "en": "Kagoshima University",
-   "fp": 0,
+   "fp": 2,
    "grp": "national",
    "jp": "鹿児島大学",
    "photoCredit": {
@@ -26130,7 +26130,7 @@
    "jp": "金沢大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 8,
    "photoUrl": "snapshot/photos/jp-kanazawa.jpg",
    "photoCredit": {
@@ -26168,7 +26168,7 @@
    "jp": "熊本大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 20,
    "photoUrl": "snapshot/photos/jp-kumamoto.jpg",
    "photoCredit": {
@@ -26206,7 +26206,7 @@
    "jp": "長崎大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 10,
    "photoUrl": "snapshot/photos/jp-nagasaki.jpg",
    "photoCredit": {
@@ -26225,7 +26225,7 @@
    "jp": "新潟大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 13,
    "photoUrl": "snapshot/photos/jp-niigata.jpg",
    "photoCredit": {
@@ -26263,7 +26263,7 @@
    "jp": "岡山大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 9,
    "photoUrl": "snapshot/photos/jp-okayama.jpg",
    "photoCredit": {
@@ -26340,7 +26340,7 @@
    "city": "松本",
    "cn": "信州大学",
    "en": "Shinshu University",
-   "fp": 0,
+   "fp": 1,
    "grp": "national",
    "jp": "信州大学",
    "photoCredit": {
@@ -26539,7 +26539,7 @@
    "jp": "横浜国立大学",
    "grp": "national",
    "area": "kanto",
-   "fp": 0,
+   "fp": 1,
    "ap": 14,
    "photoUrl": "snapshot/photos/jp-yokohama-national.jpg",
    "photoCredit": {
