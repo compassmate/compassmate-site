@@ -1167,7 +1167,7 @@ var S={
   thrSys:{ca:"ib",uk:"alevel",au:"alevel"}, thrScore:{}, jpScore:null,
   euCountry:"de", euCalcSys:"gaokao", euCalcScore:null,
   hksgArea:"全部", /* 港新研究生地区筛选（全部/hk/sg），与本科 filt["hksg:ug"] 独立、互不串 */
-  gradArea:{}, /* 研究生「按学校找」子地区筛选（按地区键存值：uk=reg/ca=prov/au=st/jp=area），与本科 filt[region+":ug"] 独立、互不串（照港新 hksgArea 先例，2026-12-14 补齐轮） */
+  gradArea:{}, /* 研究生子地区筛选（按学校找＋按专业找共用；按地区键存值：uk=reg/ca=prov/au=st/jp=area），与本科 filt[region+":ug"] 独立、互不串（照港新 hksgArea 先例，2026-12-14 补齐轮；按专业找联动为同日 Lan 拍板追加） */
   est:null, estInput:{},
   expanded:{}
 };
@@ -2596,6 +2596,13 @@ function gradByMajorBodyHtml(){
     return h;
   }
   var tt=gradAllTotals(S.region);
+  if(GRAD_AREA[S.region]){
+    /* 与欧/港新「按专业找」同口径：子地区筛选生效时，引导文案的总量只计筛选范围内（照 hksgAreaTotals 先例）。 */
+    var gaS=0,gaT=0;
+    lightList(S.region,"grad").filter(gradAreaMatch).forEach(function(li){ if(li.ap>0){gaS++; gaT+=li.ap;} });
+    tt={schools:gaS,total:gaT};
+    h+='<div style="margin-bottom:14px;">'+gradAreaChipsHtml()+'</div>';
+  }
   h+='<section class="neu-panel search-panel"><h2 class="font-brush" style="font-size:18px;margin:0 0 8px;">'+L("搜索专业","Search programs")+'</h2>'
     + searchBarHtml("q-major",S.majorQ,L("输入专业名，如：数据科学 / Data Science","Major name, e.g. Data Science / 数据科学"))+'</section>'
     +'<p class="small dim" style="margin-top:10px;line-height:1.6;">'+L(
@@ -2765,7 +2772,7 @@ function runMajorSearch(){
   loadData(gradAllFile(S.region)).then(function(){
     if(S.majorQ.trim()!==q) return;
     var all=DATA[gradAllFile(S.region)];
-    var order=lightList(S.region,"grad").filter(function(li){return (S.region!=="eu"||li.country===S.euCountry)&&(S.region!=="hksg"||hksgInArea(li));}).map(function(li){return li.s;});
+    var order=lightList(S.region,"grad").filter(function(li){return (S.region!=="eu"||li.country===S.euCountry)&&(S.region!=="hksg"||hksgInArea(li))&&gradAreaMatch(li);}).map(function(li){return li.s;});
     var totalP=0,totalS=0,groupsOut=[],truncated=false;
     order.forEach(function(slug){
       var entry=all[slug]; if(!entry) return;
