@@ -25973,7 +25973,7 @@
    "jp": "国際教養大学",
    "grp": "public",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 3,
    "photoUrl": "snapshot/photos/jp-aiu.jpg",
    "photoCredit": {
@@ -26012,7 +26012,7 @@
    "jp": "福井大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 8,
    "photoUrl": "snapshot/photos/jp-fukui.jpg",
    "photoCredit": {
@@ -26031,7 +26031,7 @@
    "jp": "学習院大学",
    "grp": "private",
    "area": "kanto",
-   "fp": 0,
+   "fp": 2,
    "ap": 11,
    "photoUrl": "snapshot/photos/jp-gakushuin.jpg",
    "photoCredit": {
@@ -26068,7 +26068,7 @@
    "city": "前桥",
    "cn": "群马大学",
    "en": "Gunma University",
-   "fp": 0,
+   "fp": 2,
    "grp": "national",
    "jp": "群馬大学",
    "photoCredit": {
@@ -26088,7 +26088,7 @@
    "city": "水户",
    "cn": "茨城大学",
    "en": "Ibaraki University",
-   "fp": 0,
+   "fp": 1,
    "grp": "national",
    "jp": "茨城大学",
    "photoCredit": {
@@ -26149,7 +26149,7 @@
    "jp": "関西大学",
    "grp": "private",
    "area": "kansai",
-   "fp": 0,
+   "fp": 2,
    "ap": 15,
    "photoUrl": "snapshot/photos/jp-kansai.jpg",
    "photoCredit": {
@@ -26187,7 +26187,7 @@
    "jp": "三重大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 18,
    "photoUrl": "snapshot/photos/jp-mie.jpg",
    "photoCredit": {
@@ -26242,7 +26242,7 @@
    "city": "东京",
    "cn": "御茶水女子大学",
    "en": "Ochanomizu University",
-   "fp": 0,
+   "fp": 2,
    "grp": "national",
    "jp": "お茶の水女子大学",
    "photoCredit": {
@@ -26280,7 +26280,7 @@
    "city": "大阪",
    "cn": "大阪公立大学",
    "en": "Osaka Metropolitan University",
-   "fp": 0,
+   "fp": 1,
    "grp": "public",
    "jp": "大阪公立大学",
    "photoCredit": {
@@ -26303,7 +26303,7 @@
    "jp": "埼玉大学",
    "grp": "national",
    "area": "kanto",
-   "fp": 0,
+   "fp": 1,
    "ap": 18,
    "photoUrl": "snapshot/photos/jp-saitama.jpg",
    "photoCredit": {
@@ -26323,7 +26323,7 @@
    "jp": "滋賀大学",
    "grp": "national",
    "area": "kansai",
-   "fp": 0,
+   "fp": 2,
    "ap": 6,
    "photoUrl": "snapshot/photos/jp-shiga.jpg",
    "photoCredit": {
@@ -26362,7 +26362,7 @@
    "jp": "静岡大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 28,
    "al": [
     "静大",
@@ -26380,7 +26380,7 @@
    "city": "八王子（东京）",
    "cn": "东京都立大学",
    "en": "Tokyo Metropolitan University",
-   "fp": 0,
+   "fp": 2,
    "grp": "public",
    "jp": "東京都立大学",
    "photoCredit": {
@@ -26402,7 +26402,7 @@
    "jp": "富山大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 27,
    "photoUrl": "snapshot/photos/jp-toyama.jpg",
    "photoCredit": {
@@ -26422,7 +26422,7 @@
    "jp": "東洋大学",
    "grp": "private",
    "area": "kanto",
-   "fp": 0,
+   "fp": 2,
    "ap": 15,
    "photoUrl": "snapshot/photos/jp-toyo.jpg",
    "photoCredit": {
@@ -26439,7 +26439,7 @@
    "city": "府中（东京）",
    "cn": "东京农工大学",
    "en": "Tokyo University of Agriculture and Technology",
-   "fp": 0,
+   "fp": 2,
    "grp": "national",
    "jp": "東京農工大学",
    "photoCredit": {
@@ -26459,7 +26459,7 @@
    "city": "府中（东京）",
    "cn": "东京外国语大学",
    "en": "Tokyo University of Foreign Studies",
-   "fp": 0,
+   "fp": 2,
    "grp": "national",
    "jp": "東京外国語大学",
    "photoCredit": {
@@ -26479,7 +26479,7 @@
    "city": "山口",
    "cn": "山口大学",
    "en": "Yamaguchi University",
-   "fp": 0,
+   "fp": 2,
    "grp": "national",
    "jp": "山口大学",
    "photoCredit": {
@@ -26500,7 +26500,7 @@
    "jp": "山梨大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 9,
    "photoUrl": "snapshot/photos/jp-yamanashi.jpg",
    "photoCredit": {
@@ -26520,7 +26520,7 @@
    "jp": "横浜市立大学",
    "grp": "public",
    "area": "kanto",
-   "fp": 0,
+   "fp": 2,
    "ap": 9,
    "photoUrl": "snapshot/photos/jp-ycu.jpg",
    "photoCredit": {
@@ -26559,7 +26559,7 @@
    "jp": "弘前大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 10,
    "photoUrl": "snapshot/photos/jp-hirosaki.jpg",
    "photoCredit": {
@@ -26579,7 +26579,7 @@
    "jp": "岩手大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 8,
    "photoUrl": "snapshot/photos/jp-iwate.jpg",
    "photoCredit": {
@@ -26599,7 +26599,7 @@
    "jp": "秋田大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 10,
    "photoUrl": "snapshot/photos/jp-akita.jpg",
    "photoCredit": {
@@ -26619,7 +26619,7 @@
    "jp": "山形大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 13,
    "photoUrl": "snapshot/photos/jp-yamagata.jpg",
    "photoCredit": {
@@ -26638,7 +26638,7 @@
    "jp": "福島大学",
    "grp": "national",
    "area": "kanto",
-   "fp": 0,
+   "fp": 2,
    "ap": 7,
    "photoUrl": "snapshot/photos/jp-fukushima.jpg",
    "photoCredit": {
@@ -26657,7 +26657,7 @@
    "jp": "宇都宮大学",
    "grp": "national",
    "area": "kanto",
-   "fp": 0,
+   "fp": 1,
    "ap": 6,
    "photoUrl": "snapshot/photos/jp-utsunomiya.jpg",
    "photoCredit": {
@@ -26677,7 +26677,7 @@
    "jp": "和歌山大学",
    "grp": "national",
    "area": "kansai",
-   "fp": 0,
+   "fp": 2,
    "ap": 5,
    "photoUrl": "snapshot/photos/jp-wakayama.jpg",
    "photoCredit": {
@@ -26697,7 +26697,7 @@
    "jp": "鳥取大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 13,
    "photoUrl": "snapshot/photos/jp-tottori.jpg",
    "photoCredit": {
@@ -26717,7 +26717,7 @@
    "jp": "島根大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 9,
    "photoUrl": "snapshot/photos/jp-shimane.jpg",
    "photoCredit": {
@@ -26737,7 +26737,7 @@
    "jp": "徳島大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 11,
    "al": [
     "德大",
@@ -26757,7 +26757,7 @@
    "jp": "香川大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 11,
    "al": [
     "香大",
@@ -26777,7 +26777,7 @@
    "jp": "愛媛大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 9,
    "photoUrl": "snapshot/photos/jp-ehime.jpg",
    "photoCredit": {
@@ -26797,7 +26797,7 @@
    "jp": "高知大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 12,
    "photoUrl": "snapshot/photos/jp-kochi.jpg",
    "photoCredit": {
@@ -26837,7 +26837,7 @@
    "jp": "大分大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 8,
    "photoUrl": "snapshot/photos/jp-oita.jpg",
    "photoCredit": {
@@ -26857,7 +26857,7 @@
    "jp": "宮崎大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 1,
    "ap": 10,
    "photoUrl": "snapshot/photos/jp-miyazaki.jpg",
    "photoCredit": {
@@ -26897,7 +26897,7 @@
    "jp": "電気通信大学",
    "grp": "national",
    "area": "kanto",
-   "fp": 0,
+   "fp": 2,
    "ap": 5,
    "photoUrl": "snapshot/photos/jp-uec.jpg",
    "photoCredit": {
@@ -26917,7 +26917,7 @@
    "jp": "東京海洋大学",
    "grp": "national",
    "area": "kanto",
-   "fp": 0,
+   "fp": 2,
    "ap": 9,
    "photoUrl": "snapshot/photos/jp-tumst.jpg",
    "photoCredit": {
@@ -26937,7 +26937,7 @@
    "jp": "小樽商科大学",
    "grp": "national",
    "area": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 2,
    "photoUrl": "snapshot/photos/jp-otaru.jpg",
    "photoCredit": {
@@ -26957,7 +26957,7 @@
    "jp": "東京藝術大学",
    "grp": "national",
    "area": "kanto",
-   "fp": 0,
+   "fp": 2,
    "ap": 26,
    "photoUrl": "snapshot/photos/jp-geidai.jpg",
    "photoCredit": {
@@ -26977,7 +26977,7 @@
    "jp": "政策研究大学院大学",
    "grp": "national",
    "area": "kanto",
-   "fp": 0,
+   "fp": 1,
    "ap": 23,
    "photoUrl": "snapshot/photos/jp-grips.jpg",
    "photoCredit": {
