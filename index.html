@@ -1167,6 +1167,7 @@ var S={
   thrSys:{ca:"ib",uk:"alevel",au:"alevel"}, thrScore:{}, jpScore:null,
   euCountry:"de", euCalcSys:"gaokao", euCalcScore:null,
   hksgArea:"全部", /* 港新研究生地区筛选（全部/hk/sg），与本科 filt["hksg:ug"] 独立、互不串 */
+  gradArea:{}, /* 研究生「按学校找」子地区筛选（按地区键存值：uk=reg/ca=prov/au=st/jp=area），与本科 filt[region+":ug"] 独立、互不串（照港新 hksgArea 先例，2026-12-14 补齐轮） */
   est:null, estInput:{},
   expanded:{}
 };
@@ -1371,7 +1372,7 @@ function euCountryInfo(key){for(var i=0;i<EU_COUNTRIES.length;i++)if(EU_COUNTRIE
 function euCountryLabel(key){var c=euCountryInfo(key);return en()?c.en:c.zh;}
 var UK_REG={"england":["英格兰","England"],"scotland":["苏格兰","Scotland"],"wales":["威尔士","Wales"],"northern-ireland":["北爱尔兰","Northern Ireland"]};
 function ukRegLabel(code){var v=UK_REG[code];return v?(en()?v[1]:v[0]):(code||"");}
-var AU_ST={"nsw":["新州","New South Wales"],"vic":["维州","Victoria"],"qld":["昆州","Queensland"],"wa":["西澳","Western Australia"],"sa":["南澳","South Australia"],"act":["首都领地","Australian Capital Territory"],"tas":["塔州","Tasmania"]};
+var AU_ST={"nsw":["新州","New South Wales"],"vic":["维州","Victoria"],"qld":["昆州","Queensland"],"wa":["西澳","Western Australia"],"sa":["南澳","South Australia"],"act":["首都领地","Australian Capital Territory"],"tas":["塔州","Tasmania"],"nt":["北领地","Northern Territory"]};
 function auStateLabel(code){var v=AU_ST[code];return v?(en()?v[1]:v[0]):(code||"");}
 var REGION_ZH={us:"美国",ca:"加拿大",uk:"英国",au:"澳大利亚",eu:"欧洲",jp:"日本",hksg:"港新"};
 var REGION_EN={us:"United States",ca:"Canada",uk:"United Kingdom",au:"Australia",eu:"Europe",jp:"Japan",hksg:"Hong Kong & Singapore"};
@@ -2175,6 +2176,7 @@ function gradSchoolCardHtml(li){
   if(S.region==="us"&&li.st) place+=" · "+li.st;
   else if(S.region==="ca"&&li.prov) place+=" · "+li.prov;
   else if(S.region==="uk"&&li.reg) place+=" · "+ukRegLabel(li.reg);
+  else if(S.region==="au"&&li.st) place+=" · "+auStateLabel(li.st);
   else if(S.region==="eu"&&li.country) place+=" · "+euCountryLabel(li.country);
   else if(S.region==="hksg"&&li.country) place+=" · "+hksgAreaLabel(li.country);
   else if(S.region==="jp"&&li.area) place+=" · "+jpRegionLabel(li.area);
@@ -2288,7 +2290,7 @@ function filterGroupHtml(labelCn,labelEn,chips){
 function areaChipsHtml(field,labelOf){
   var vals=[], seen={};
   lightList(S.region,"ug").forEach(function(li){var v=li[field]; if(v&&!seen[v]){seen[v]=1;vals.push(v);}});
-  if(S.region==="au"){ var ord=["nsw","vic","qld","wa","sa","act","tas"]; vals.sort(function(a,b){var ia=ord.indexOf(a),ib=ord.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);}); }
+  if(S.region==="au"){ var ord=["nsw","vic","qld","wa","sa","act","tas","nt"]; vals.sort(function(a,b){var ia=ord.indexOf(a),ib=ord.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);}); }
   var cur=S.filt[S.region+":ug"]||"全部";
   return chipBtn("filter",'data-kind="area" data-val="全部"',L("全部","All"),cur==="全部")
     + vals.map(function(v){return chipBtn("filter",'data-kind="area" data-val="'+esc(v)+'"',esc(labelOf(v)),cur===v);}).join("");
@@ -2457,6 +2459,33 @@ function euCountryChipsHtml(){
     return chipBtn("eucountry",'data-country="'+c.key+'"',L(c.zh,c.en)+' · '+c.count,S.euCountry===c.key);
   }).join("")+'</div></div>';
 }
+/* 研究生「按学校找」子地区筛选（2026-12-14 补齐轮）：筹码与本科
+   areaChipsHtml 同款（选项从研究生名单数据聚合、纯标签无计数），但状态
+   独立存 S.gradArea[region]、点击走独立 act="gradarea"，绝不碰本科
+   filt[region+":ug"]（照港新 hksgArea 先例，防串改本科筛选状态）。
+   日本选项照本科用 JP_REGIONS 写死筹码；澳排序数组含 nt（北领地）。 */
+var GRAD_AREA={
+  uk:{field:"reg",labelOf:function(v){return ukRegLabel(v);},zh:"地区",enT:"Region"},
+  ca:{field:"prov",labelOf:function(v){return v;},zh:"省份",enT:"Province"},
+  au:{field:"st",labelOf:function(v){return auStateLabel(v);},zh:"州 / 领地",enT:"State / Territory"},
+  jp:{field:"area",labelOf:function(v){return jpRegionLabel(v);},zh:"地区",enT:"Region"}
+};
+function gradAreaVal(){ return S.gradArea[S.region]||"全部"; }
+function gradAreaMatch(li){ var cfg=GRAD_AREA[S.region]; if(!cfg) return true; var cur=gradAreaVal(); return cur==="全部"||!!(li&&li[cfg.field]===cur); }
+function gradAreaChipsHtml(){
+  var cfg=GRAD_AREA[S.region]; if(!cfg) return "";
+  var vals=[], seen={};
+  if(S.region==="jp"){ vals=JP_REGIONS.map(function(r){return r.key;}); }
+  else{
+    lightList(S.region,"grad").forEach(function(li){var v=li[cfg.field]; if(v&&!seen[v]){seen[v]=1;vals.push(v);}});
+    if(S.region==="au"){ var ord=["nsw","vic","qld","wa","sa","act","tas","nt"]; vals.sort(function(a,b){var ia=ord.indexOf(a),ib=ord.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);}); }
+  }
+  var cur=gradAreaVal();
+  return '<div class="selgroup">'+grpLabelHtml(cfg.zh,cfg.enT)+'<div class="chips">'
+    + chipBtn("gradarea",'data-val="全部"',L("全部","All"),cur==="全部")
+    + vals.map(function(v){return chipBtn("gradarea",'data-val="'+esc(v)+'"',esc(cfg.labelOf(v)),cur===v);}).join("")
+    +'</div></div>';
+}
 /* 港新研究生地区筛选筹码（全部/香港/新加坡）：与欧洲研究生页国家筹码同构，
    计数由研究生名单动态算、不写死；状态存 S.hksgArea，与本科独立。 */
 function hksgInArea(li){ return S.hksgArea==="全部"||!!(li&&li.country===S.hksgArea); }
@@ -2496,8 +2525,11 @@ function gradBySchoolBodyHtml(){
   if(S.region==="hksg"){
     h+='<div style="margin-bottom:14px;">'+hksgAreaChipsHtml()+'</div>';
   }
+  if(GRAD_AREA[S.region]){
+    h+='<div style="margin-bottom:14px;">'+gradAreaChipsHtml()+'</div>';
+  }
   var qk=S.region+":grad", q=S.q[qk]||"";
-  var gN=lightList(S.region,"grad").filter(function(li){return li.ap>0&&(S.region!=="hksg"||hksgInArea(li));}).length;
+  var gN=lightList(S.region,"grad").filter(function(li){return li.ap>0&&(S.region!=="hksg"||hksgInArea(li))&&gradAreaMatch(li);}).length;
   h+='<section class="neu-panel search-panel"><h2 class="font-brush" style="font-size:18px;margin:0 0 8px;">'+L("搜索学校","Search schools")+'</h2>'
     + searchBarHtml("q-"+qk,q,L("输入学校名称搜索","Search by school name"))
     + '<p class="small dim" style="margin:8px 0 0;line-height:1.55;">'+L("已收录研究生数据的学校中有研究生项目的 "+gN+" 所"+(S.region==="us"?"，按最近一年研究生在读人数排序":"")+"；没有研究生项目的学校、以及新扩充尚未收录研究生数据的学校不在此列出。","Of the schools with graduate data collected so far, "+gN+" have graduate programs"+(S.region==="us"?" , sorted by latest graduate enrollment":"")+"; schools with no graduate programs — and newly added schools whose graduate data has not been collected yet — aren't listed here.")+'</p></section>'
@@ -2655,6 +2687,7 @@ function renderGradList(){
   var list=lightList(S.region,"grad");
   if(S.region==="eu") list=list.filter(function(li){return li.country===S.euCountry;});
   if(S.region==="hksg") list=list.filter(hksgInArea);
+  if(GRAD_AREA[S.region]) list=list.filter(gradAreaMatch);
   list=list.filter(function(li){return nameMatches(li.cn,li.en,q,li.al);});
   /* 定稿 GradSchoolsView：美国按最近一年研究生在读人数降序。 */
   if(S.region==="us") list=list.slice().sort(function(a,b){return (b.tot||0)-(a.tot||0);});
@@ -2663,7 +2696,7 @@ function renderGradList(){
   else {
     /* 分页（2026-12-10 定案，研究生按学校找名单与本科统一每页 50 所）：
        签名＝搜索词＋欧洲国家／港新地区子筛选，规则同 pgState。 */
-    var gSig=q+"|"+(S.region==="eu"?S.euCountry:"")+"|"+(S.region==="hksg"?S.hksgArea:"");
+    var gSig=q+"|"+(S.region==="eu"?S.euCountry:"")+"|"+(S.region==="hksg"?S.hksgArea:"")+"|"+(GRAD_AREA[S.region]?gradAreaVal():"");
     var gPg=pgState(S.region+":grad",gSig,list);
     h+='<section class="neu-panel list-panel" id="gzpanel">';
     gPg.items.forEach(function(li){h+=gradSchoolCardHtml(li);});
@@ -4544,6 +4577,7 @@ document.addEventListener("click",function(e){
   }
   else if(act==="eucountry"){ var nc=el.getAttribute("data-country"); if(S.euPin&&euPinLi()&&euPinLi().country!==nc){ S.euPin=null; } S.euCountry=nc; render(); }
   else if(act==="hksgarea"){ S.hksgArea=el.getAttribute("data-val"); render(); }
+  else if(act==="gradarea"){ S.gradArea[S.region]=el.getAttribute("data-val"); render(); }
   else if(act==="eusys"){ S.euCalcSys=el.getAttribute("data-sys"); render(); }
   else if(act==="euthrgo"){
     var en2=$("in-euthr"), ev=en2?parseFloat(en2.value):NaN, eerr=$("euerr");
