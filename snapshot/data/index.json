@@ -24453,7 +24453,7 @@
    "city": "黄金海岸 · 昆士兰州",
    "st": "qld",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 35,
    "photoUrl": "snapshot/photos/au-bond.jpg",
    "photoCredit": {
@@ -24468,7 +24468,7 @@
    "city": "墨尔本 · 维多利亚州",
    "st": "vic",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 19,
    "photoUrl": "snapshot/photos/au-vu.jpg",
    "photoCredit": {
@@ -24486,7 +24486,7 @@
    "city": "珀斯 · 西澳大利亚州",
    "st": "wa",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 30,
    "photoUrl": "snapshot/photos/au-ecu-au.jpg",
    "photoCredit": {
@@ -24501,7 +24501,7 @@
    "city": "多校区（悉尼/墨尔本/布里斯班等）· 总部北悉尼",
    "st": "nsw",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 54,
    "photoUrl": "snapshot/photos/au-acu.jpg",
    "photoCredit": {
@@ -24519,7 +24519,7 @@
    "city": "堪培拉 · 首都领地",
    "st": "act",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 31,
    "photoUrl": "snapshot/photos/au-canberra.jpg",
    "photoCredit": {
@@ -24534,7 +24534,7 @@
    "city": "罗克汉普顿（主校区）＋悉尼/墨尔本/布里斯班等城市校区 · 昆士兰州",
    "st": "qld",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 50,
    "photoUrl": "snapshot/photos/au-cqu.jpg",
    "photoCredit": {
@@ -24552,7 +24552,7 @@
    "city": "汤斯维尔 · 昆士兰州",
    "st": "qld",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 71,
    "photoUrl": "snapshot/photos/au-jcu.jpg",
    "photoCredit": {
@@ -24570,7 +24570,7 @@
    "city": "珀斯 · 西澳大利亚州",
    "st": "wa",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 43,
    "photoUrl": "snapshot/photos/au-murdoch.jpg",
    "photoCredit": {
@@ -24585,7 +24585,7 @@
    "city": "达尔文",
    "st": "nt",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 49,
    "photoUrl": "snapshot/photos/au-cdu.jpg",
    "photoCredit": {
@@ -24603,7 +24603,7 @@
    "city": "图文巴 · 昆士兰州",
    "st": "qld",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 61,
    "photoUrl": "snapshot/photos/au-unisq.jpg",
    "photoCredit": {
@@ -24621,7 +24621,7 @@
    "city": "新南威尔士州（多校区）",
    "st": "nsw",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 128,
    "photoUrl": "snapshot/photos/au-charles-sturt.jpg",
    "photoCredit": {
@@ -24636,7 +24636,7 @@
    "city": "阿米代尔 · 新南威尔士州",
    "st": "nsw",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 48,
    "photoUrl": "snapshot/photos/au-une-au.jpg",
    "photoCredit": {
@@ -24651,7 +24651,7 @@
    "city": "利斯莫尔 · 新南威尔士州",
    "st": "nsw",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 51,
    "photoUrl": "snapshot/photos/au-southern-cross.jpg",
    "photoCredit": {
@@ -24666,7 +24666,7 @@
    "city": "巴拉瑞特 · 维多利亚州",
    "st": "vic",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 37,
    "photoUrl": "snapshot/photos/au-federation.jpg",
    "photoCredit": {
@@ -24684,7 +24684,7 @@
    "city": "阳光海岸 · 昆士兰州",
    "st": "qld",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 60,
    "photoUrl": "snapshot/photos/au-unisc.jpg",
    "photoCredit": {
@@ -24702,7 +24702,7 @@
    "city": "弗里曼特尔 · 西澳大利亚州",
    "st": "wa",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 53,
    "photoUrl": "snapshot/photos/au-notre-dame-au.jpg",
    "photoCredit": {
@@ -24720,7 +24720,7 @@
    "city": "库兰邦 · 新南威尔士州",
    "st": "nsw",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 18,
    "photoUrl": "snapshot/photos/au-avondale.jpg",
    "photoCredit": {
@@ -24735,7 +24735,7 @@
    "city": "阿德莱德 · 南澳大利亚州",
    "st": "sa",
    "tier": "other",
-   "fp": 0,
+   "fp": 2,
    "ap": 62,
    "photoUrl": "snapshot/photos/au-torrens.jpg",
    "photoCredit": {

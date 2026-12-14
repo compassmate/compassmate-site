@@ -1433,6 +1433,18 @@ var CA_DISC_EXTRA=[
   {key:"education",zh:"教育学",en:"Education"},
   {key:"environment",zh:"环境",en:"Environment"}
 ];
+/* 澳洲详解学科集（2026-12-14 A1/A2 批新增医学与健康、教育学、法学、工商管理、
+   管理类、环境、机械七科）：标签走 discLabel 的 DISCIPLINES / JP_DISCIPLINES /
+   EU_DISC_EXTRA 既有条目，此处只定热门页的卡片集。 */
+var AU_DISC_EXTRA=[
+  {key:"med",zh:"医学与健康",en:"Medicine & Health"},
+  {key:"education",zh:"教育学",en:"Education"},
+  {key:"law",zh:"法学",en:"Law"},
+  {key:"mba",zh:"工商管理",en:"Business Administration (MBA)"},
+  {key:"management",zh:"管理类",en:"Management"},
+  {key:"environment",zh:"环境",en:"Environment"},
+  {key:"mechanical",zh:"机械",en:"Mechanical Engineering"}
+];
 function discLabel(k){
   for(var i=0;i<DISCIPLINES.length;i++)if(DISCIPLINES[i].key===k)return en()?DISCIPLINES[i].en:DISCIPLINES[i].zh;
   for(var j=0;j<EU_DISC_EXTRA.length;j++)if(EU_DISC_EXTRA[j].key===k)return en()?EU_DISC_EXTRA[j].en:EU_DISC_EXTRA[j].zh;
@@ -1446,6 +1458,7 @@ function gradDiscs(region){
   if(region==="eu") return base.concat(EU_DISC_EXTRA);
   if(region==="hksg") return base.concat(HKSG_DISC_EXTRA);
   if(region==="ca") return base.concat(CA_DISC_EXTRA);
+  if(region==="au") return base.concat(AU_DISC_EXTRA);
   return base;
 }
 function regionAvailable(region,level){
@@ -2601,7 +2614,7 @@ function popularIntroHtml(){
   var fT=fl.reduce(function(a,li){return a+(li.fp||0);},0);
   if(S.region==="us") return L("十五学科共 "+fT+" 个热门研究生项目，全部按项目官网核对。艺术类写清作品集与试镜要求；医学与健康类逐个项目标明留学生能不能申请；文科类写清资助格局，只招博士的项目带硕博连读标记。",fT+" featured graduate programs across fifteen disciplines, all researched from program official sites. Arts programs spell out portfolio and audition requirements; every Medicine & Health program states whether international students are eligible; the humanities entries spell out the funding picture, and PhD-only programs carry the PhD-track badge.");
   if(S.region==="ca") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程、教育学、环境——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。每个项目都标明 thesis-based / course-based / 是否带 co-op。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics, Electrical Engineering, Education or Environment — and compare "+fT+" featured graduate programs on requirements, tuition and deadlines. Each program states whether it is thesis-based / course-based / with co-op.");
-  if(S.region==="au") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics or Electrical Engineering — and compare "+fT+" featured Australian graduate programs on requirements, tuition and deadlines.");
+  if(S.region==="au") return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程、医学与健康、教育学、法学、工商管理、管理类、环境、机械——再横向比较 "+fT+" 个热门研究生项目的要求、学费与截止日期。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics, Electrical Engineering, Medicine & Health, Education, Law, Business Administration (MBA), Management, Environment or Mechanical Engineering — and compare "+fT+" featured Australian graduate programs on requirements, tuition and deadlines.");
   if(S.region==="eu") return L("先选学科，再横向比较"+euCountryInfo(S.euCountry).zh+"的 "+euCountryProgramCount(S.euCountry)+" 个精选研究生项目的要求、学费与截止日期，全部按项目官网核对。","Start from a discipline and compare "+euCountryInfo(S.euCountry).en+"'s "+euCountryProgramCount(S.euCountry)+" featured graduate programs side by side — requirements, tuition and deadlines, all from the programs' official pages.");
   if(S.region==="jp") return L("精选 "+fT+" 个研究生项目（理工 25 + 商科社科 25），全部按项目官网核对：先选学科，再横向比较要求、学费与截止。注意「研究生」是非学位预备身份、不是硕士——每所学校的研究生页有专节说明。",fT+" featured graduate programs (25 STEM + 25 business & social sciences), each checked against the program's official site: pick a discipline, then compare requirements, tuition and deadlines. Note that a kenkyusei is a non-degree preparatory status, not a master's student — every school's graduate page has a dedicated section on it.");
   if(S.region==="hksg"){ var hfT=fl.filter(hksgInArea).reduce(function(a,li){return a+(li.fp||0);},0); return L("先选学科——计算机科学、数据科学、金融、商业分析、电子工程、教育学、医学与健康、管理类——再横向比较 "+hfT+" 个热门研究生项目的要求、学费与截止日期，全部按项目官网核对。","Pick a discipline — Computer Science, Data Science, Finance, Business Analytics, Electrical Engineering, Education, Medicine & Health or Management — and compare "+hfT+" featured Hong Kong & Singapore graduate programs on requirements, tuition and deadlines, all checked against the programmes' official pages."); }
