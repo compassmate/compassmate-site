@@ -1768,6 +1768,7 @@ var NAVS=[
   {key:"saved",zh:"收藏",en:"Saved",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8l2.5 5.1 5.6.8-4 4 1 5.6-5.1-2.7-5.1 2.7 1-5.6-4-4 5.6-.8z"/></svg>'},
   {key:"me",zh:"关于",en:"About",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.9 4.2-5.8 7.5-5.8s6.1 1.9 7.5 5.8"/></svg>'}
 ];
+var _navHtmlCache="";
 function renderNav(){
   var h="";
   NAVS.forEach(function(n){
@@ -1776,7 +1777,12 @@ function renderNav(){
     if(n.key==="saved"){ var fc=(window.CMX&&typeof CMX.favCount==="number")?CMX.favCount:Object.keys(S.favs||{}).length; label=L("收藏 ("+fc+")","Saved ("+fc+")"); }
     h+='<button data-act="nav" data-tab="'+n.key+'" aria-label="'+esc(label)+'"><span class="nav-pill'+(S.tab===n.key&&!S.view?" on":"")+'">'+n.svg+'<span>'+esc(label)+'</span></span></button>';
   });
-  $("bottomnav").innerHTML=h;
+  /* 2026-12-15 修复（Lan 真机报障：每次打开 App 底部导航要点两三次才动）：
+     启动期桥初始化（存取对账＋截止表载入）完成后会再整页 render 一次，
+     旧写法无条件 innerHTML 重建五个导航钮——手指正按着的钮在触摸中途被
+     换掉，这一次点击就丢了。导航内容没变（同标签页／同语言／同收藏数）
+     时跳过 DOM 替换，钮还是原来那批节点，点击不再被吞。 */
+  if(h!==_navHtmlCache){ _navHtmlCache=h; $("bottomnav").innerHTML=h; }
 }
 /* ============ 导航改版（§22，Lan 2026-11-27 拍板）：首页国家板块 +
    内页紧凑国家切换 + 学段整行开关。旧 switchersHtml（地区/学段两组同款
