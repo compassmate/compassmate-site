@@ -411,7 +411,7 @@
         padding-bottom: env(safe-area-inset-bottom);
         display: flex; justify-content: space-around;
       }
-      .bottomnav button { flex: 1; display: flex; justify-content: center; padding: 0; min-height: 56px; }
+      .bottomnav button { flex: 1; display: flex; justify-content: center; padding: 0; min-height: 56px; touch-action: manipulation; }
       .bottomnav .nav-pill { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 66px; border-radius: 20px; padding: 5px 0; font-size: 12px; color: var(--dim); white-space: nowrap; }
       .bottomnav .nav-pill.on { background: var(--neu-key-base); color: var(--text); font-weight: 700;
         box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
@@ -4528,11 +4528,25 @@ function openProgram(region,code){
   S.view={type:"program",region:region,code:code};
   cmScrollTop(); render();
 }
+/* 底部导航改为「手指一落下就切页」（2026-12-15 二次修复）：click 要等手指
+   抬起才触发，启动期页面重画/主线程繁忙时这一下 click 会被吞掉，表现为
+   「第一下没反应、第二下才动」。pointerdown 在触摸落下瞬间先执行切页，
+   随后跟来的 click 由时间戳去重、不会重复触发。键盘 Enter/空格仍走
+   click 分支，行为不变。 */
+var _navStamp={tab:"",at:0};
+function navGo(nt){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; S.transferReturn=false; S.detailStack.length=0; S.restoreScroll=null; if(nt==="calc") clearThrPin(); S.tab=nt; cmScrollTop(); render(); }
+document.addEventListener("pointerdown",function(e){
+  if(e.isPrimary===false) return;
+  if(e.pointerType==="mouse"&&e.button!==0) return;
+  var el=e.target&&e.target.closest?e.target.closest('[data-act="nav"]'):null;
+  if(!el) return;
+  var nt=el.getAttribute("data-tab"); _navStamp={tab:nt,at:Date.now()}; navGo(nt);
+},true);
 document.addEventListener("click",function(e){
   var el=e.target.closest?e.target.closest("[data-act]"):null;
   if(!el) return;
   var act=el.getAttribute("data-act");
-  if(act==="nav"){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; S.transferReturn=false; S.detailStack.length=0; S.restoreScroll=null; if(el.getAttribute("data-tab")==="calc") clearThrPin(); S.tab=el.getAttribute("data-tab"); cmScrollTop(); render(); }
+  if(act==="nav"){ var nt2=el.getAttribute("data-tab"); if(_navStamp.tab===nt2&&Date.now()-_navStamp.at<900) return; _navStamp={tab:nt2,at:Date.now()}; navGo(nt2); }
   else if(act==="lang"){ S.lang=el.getAttribute("data-lang"); saveUiLang(S.lang); render(); }
   else if(act==="region"){ if(S.thrPinRegion&&el.getAttribute("data-region")!==S.thrPinRegion) clearThrPin(); S.region=el.getAttribute("data-region"); S.est=null; noteLastVisit(); render(); }
   else if(act==="level"){ if(el.getAttribute("data-level")!=="ug") clearThrPin(); S.level=el.getAttribute("data-level"); S.est=null; noteLastVisit(); render(); }
