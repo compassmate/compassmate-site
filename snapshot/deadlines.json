@@ -7391,6 +7391,17 @@
   "sourceNote": ""
  },
  {
+  "schoolSlug": "unr",
+  "level": "undergrad",
+  "programScope": "school",
+  "labelCn": "申请截止",
+  "labelEn": "Application deadline",
+  "date": "2026-12-31",
+  "monthOnly": false,
+  "entryTerm": "2027 春季入学",
+  "sourceNote": "官网标注延期（deadline extended）；材料提交截止 2027 年 1 月 7 日"
+ },
+ {
   "schoolSlug": "georgia-state",
   "level": "undergrad",
   "programScope": "school",
@@ -9343,10 +9354,10 @@
   "programScope": "school",
   "labelCn": "RD",
   "labelEn": "Regular Decision",
-  "date": "2026-12-01",
+  "date": "2026-12-07",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": ""
+  "sourceNote": "官网公布延期（原 12 月 1 日），补充材料截止 12 月 14 日"
  },
  {
   "schoolSlug": "vanderbilt",
