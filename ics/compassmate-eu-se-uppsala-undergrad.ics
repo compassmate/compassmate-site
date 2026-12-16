@@ -4,7 +4,7 @@ PRODID:-//CompassMate//Deadline//CN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:eu-se-uppsala-undergrad-本科秋季入学国际轮次申请截止（universityadmissions.se）-2027-01-15@compassmate.app
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:乌普萨拉大学 本科秋季入学国际轮次申请截止（universityadmissions.se）截止
@@ -17,7 +17,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eu-se-uppsala-undergrad-本科申请费与证明材料截止-2027-02-01@compassmate.app
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:乌普萨拉大学 本科申请费与证明材料截止截止
