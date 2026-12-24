@@ -410,9 +410,10 @@
         padding: 6px 6px 0;
         padding-bottom: env(safe-area-inset-bottom);
         display: flex; justify-content: space-around;
+        touch-action: manipulation;
       }
       .bottomnav button { flex: 1; display: flex; justify-content: center; padding: 0; min-height: 56px; touch-action: manipulation; }
-      .bottomnav .nav-pill { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 66px; border-radius: 20px; padding: 5px 0; font-size: 12px; color: var(--dim); white-space: nowrap; }
+      .bottomnav .nav-pill { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 66px; border-radius: 20px; padding: 5px 0; font-size: 12px; color: var(--dim); white-space: nowrap; touch-action: manipulation; }
       .bottomnav .nav-pill.on { background: var(--neu-key-base); color: var(--text); font-weight: 700;
         box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
       .bottomnav svg { width: 24px; height: 24px; }
@@ -4550,6 +4551,18 @@ function cmNavLog(kind,detail){
   }catch(e){}
 }
 cmNavLog("boot","");
+/* 2026-12-24 第二轮诊断加强：记录回前台时刻（vis/fg），以及回前台后第一下
+   是否到达（pd1＝最近一次回前台后底栏收到的第一次 pointerdown）。只记日志，
+   不改任何行为。 */
+var _navFgPending=false;
+try{
+  document.addEventListener("visibilitychange",function(){
+    cmNavLog("vis",document.visibilityState);
+    if(document.visibilityState==="visible") _navFgPending=true;
+  });
+  window.addEventListener("focus",function(){ cmNavLog("fg","focus"); _navFgPending=true; });
+  window.addEventListener("blur",function(){ cmNavLog("fg","blur"); });
+}catch(e){}
 var _navStamp={tab:"",at:0};
 function navGo(nt){ cmNavLog("go",nt); S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; S.transferReturn=false; S.detailStack.length=0; S.restoreScroll=null; if(nt==="calc") clearThrPin(); S.tab=nt; cmScrollTop(); render(); }
 document.addEventListener("pointerdown",function(e){
@@ -4557,7 +4570,9 @@ document.addEventListener("pointerdown",function(e){
   if(e.pointerType==="mouse"&&e.button!==0) return;
   var el=e.target&&e.target.closest?e.target.closest('[data-act="nav"]'):null;
   if(!el) return;
-  var nt=el.getAttribute("data-tab"); _navStamp={tab:nt,at:Date.now()}; cmNavLog("pd",nt); navGo(nt);
+  var nt=el.getAttribute("data-tab"); _navStamp={tab:nt,at:Date.now()}; cmNavLog("pd",nt);
+  if(_navFgPending){ cmNavLog("pd1",nt); _navFgPending=false; }
+  navGo(nt);
 },true);
 document.addEventListener("click",function(e){
   var el=e.target.closest?e.target.closest("[data-act]"):null;
