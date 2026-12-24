@@ -416,6 +416,8 @@
       .bottomnav .nav-pill.on { background: var(--neu-key-base); color: var(--text); font-weight: 700;
         box-shadow: 5px 5px 16px var(--neu-shadow-dark), -5px -5px 16px var(--neu-shadow-light), inset 0 1px 0 var(--neu-highlight); }
       .bottomnav svg { width: 24px; height: 24px; }
+      /* 按下反馈（2026-12-24），与全站 :active 口径一致；同时作底栏第一下诊断脚手架。 */
+      .bottomnav button:active .nav-pill { transform: translateY(1px); }
       @media (prefers-color-scheme: dark) {
         .bottomnav { background: #2f3237; }
         .bottomnav .nav-pill.on { background: #3b3e43; color: #f2f3f5;
@@ -4533,14 +4535,28 @@ function openProgram(region,code){
    「第一下没反应、第二下才动」。pointerdown 在触摸落下瞬间先执行切页，
    随后跟来的 click 由时间戳去重、不会重复触发。键盘 Enter/空格仍走
    click 分支，行为不变。 */
+/* 2026-12-24 底栏第一下诊断自记日志：只记 boot（页面启动）/pd（手指落下）/
+   go（执行切页）三种事件，只存本机、最多留最近 200 条。
+   读法：localStorage.getItem("cm:navlog")。 */
+function cmNavLog(kind,detail){
+  try{
+    var a=null;
+    try{ a=JSON.parse(localStorage.getItem("cm:navlog")); }catch(e){}
+    if(!Array.isArray(a)) a=[];
+    a.push([Date.now(),kind,detail||""]);
+    if(a.length>200) a=a.slice(-200);
+    localStorage.setItem("cm:navlog",JSON.stringify(a));
+  }catch(e){}
+}
+cmNavLog("boot","");
 var _navStamp={tab:"",at:0};
-function navGo(nt){ S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; S.transferReturn=false; S.detailStack.length=0; S.restoreScroll=null; if(nt==="calc") clearThrPin(); S.tab=nt; cmScrollTop(); render(); }
+function navGo(nt){ cmNavLog("go",nt); S.view=null; S.calcFrom=null; S.compareReturn=false; S.compareFrom=null; S.transferReturn=false; S.detailStack.length=0; S.restoreScroll=null; if(nt==="calc") clearThrPin(); S.tab=nt; cmScrollTop(); render(); }
 document.addEventListener("pointerdown",function(e){
   if(e.isPrimary===false) return;
   if(e.pointerType==="mouse"&&e.button!==0) return;
   var el=e.target&&e.target.closest?e.target.closest('[data-act="nav"]'):null;
   if(!el) return;
-  var nt=el.getAttribute("data-tab"); _navStamp={tab:nt,at:Date.now()}; navGo(nt);
+  var nt=el.getAttribute("data-tab"); _navStamp={tab:nt,at:Date.now()}; cmNavLog("pd",nt); navGo(nt);
 },true);
 document.addEventListener("click",function(e){
   var el=e.target.closest?e.target.closest("[data-act]"):null;
