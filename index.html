@@ -1572,7 +1572,6 @@ function shortTuitionText(raw,en){
   pick=cands.find(function(a){ return /标准档|standard (rate|tier)/i.test(a.before); })||null;
   if(!pick) pick=cands.find(function(a){ return strictYearOf(a)===2026; })||null;
   if(!pick) pick=cands.find(function(a){ return /非\s?EEA|非欧盟|非\s?EU|外国学生|留学生学费|non-EU|non-EEA/i.test(a.beforeW||a.before)&&!/滑动定价/.test(a.before); })||null;
-  if(!pick&&en) pick=cands.find(function(a){ return yearLastOf(a)===2026&&/年|per year/.test(a.period); })||null;
   if(!pick){
     var sr=cands.filter(function(a){ return a.isRange&&/区间|大致|样本年费|典型区间/.test(a.before); });
     if(sr.length) pick=sr.reduce(function(x,y){ return (yearLastOf(y)??0)>(yearLastOf(x)??0)?y:x; },sr[0]);
@@ -1595,7 +1594,9 @@ function shortTuitionText(raw,en){
   var basis="";
   var bm=pick.after.match(/^（(20\d{2}) 年度起/);
   if(bm) basis=en?" (from "+bm[1]+")":"（"+bm[1]+" 年度起）";
-  return pick.text.replace(/\s+/g,"")+per+basis;
+  var amt=pick.text.replace(/\s+/g,"");
+  var shown=en?amt.replace(/^([\d.,–-]+)瑞郎$/, "CHF $1").replace("或", " or "):amt;
+  return shown+per+basis;
 }
 function euLangTagText(raw,en){
   var t=(raw||"").replace(/\s+/g," ");
@@ -2005,7 +2006,7 @@ function compareEntries(){
   return (CM.compareList()||[]).filter(function(e){ return e&&e.level==="undergrad"&&e.slug; });
 }
 function cmpNone(){ return L("暂无","No data"); }
-function cmpTuition(li){ return shortTuitionText(pick(li.tuiCn,li.tuiEn),en())||cmpNone(); }
+function cmpTuition(li){ return shortTuitionText(li.tuiCn,en())||cmpNone(); }
 function cmpDeadline(region,slug){
   if(!(window.CM&&CM.nextEvent)) return cmpNone();
   var nx=CM.nextEvent(region,"ug",slug);
@@ -2173,23 +2174,23 @@ function ugCardHtml(u){
     var badge=li.lang==="fr"?'<span style="display:inline-flex;align-items:center;border-radius:999px;background:var(--gold);color:#fff;padding:4px 12px;font-size:12px;font-weight:700;">'+L("法语授课","French-taught")+'</span>'
       :li.lang==="bilingual"?'<span style="display:inline-flex;align-items:center;border-radius:999px;background:var(--gold);color:#fff;padding:4px 12px;font-size:12px;font-weight:700;">'+L("英法双语 · 可全英文就读","Bilingual · English stream available")+'</span>':"";
     return '<article class="srow">'+rowHeadHtml(li,"ca",li.tier==="famous"?L("知名大学","Leading Universities"):L("其他大学","Other Universities"),sub+" · "+li.city+"， "+(li.prov||""))
-      +rowStatsHtml([[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("国际生学费（加元 CAD）","International tuition (CAD)")]],1)
+      +rowStatsHtml([[esc(shortTuitionText(li.tuiCn,en())),L("国际生学费（加元 CAD）","International tuition (CAD)")]],1)
       +(badge?'<div style="margin-top:8px;">'+badge+'</div>':"")
       +rowKeysHtml("ca",li.s)+'</article>';
   }
   if(region==="uk"){
     return '<article class="srow">'+rowHeadHtml(li,"uk",li.tier==="g5"?L("顶尖名校","Top Universities"):li.tier==="russell"?L("罗素集团","Russell Group"):L("其他大学","Other Universities"),sub+" · "+li.city+" · "+ukRegLabel(li.reg))
-      +rowStatsHtml([[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("国际生学费（英镑 GBP）","International tuition (GBP)")]],1)
+      +rowStatsHtml([[esc(shortTuitionText(li.tuiCn,en())),L("国际生学费（英镑 GBP）","International tuition (GBP)")]],1)
       +rowKeysHtml("uk",li.s)+'</article>';
   }
   if(region==="au"){
     return '<article class="srow">'+rowHeadHtml(li,"au",li.tier==="go8"?L("八大名校","Group of Eight"):L("其他大学","Other Universities"),sub+" · "+li.city)
-      +rowStatsHtml([[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("国际生学费（澳元 AUD）","International tuition (AUD)")]],1)
+      +rowStatsHtml([[esc(shortTuitionText(li.tuiCn,en())),L("国际生学费（澳元 AUD）","International tuition (AUD)")]],1)
       +rowKeysHtml("au",li.s)+'</article>';
   }
   if(region==="jp"){
     var engTag=teachRaw?jpEngTagText(teachRaw,en()):"";
-    var cellsJ=[[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("学费","Tuition")]];
+    var cellsJ=[[esc(shortTuitionText(li.tuiCn,en())),L("学费","Tuition")]];
     if(engTag) cellsJ.push([esc(engTag),L("英语授课项目","English-taught programmes")]);
     return '<article class="srow">'+rowHeadHtml(li,"jp",jpGroupLabel(li.grp),sub+" · "+(li.jp||"")+" · "+li.city+" · "+jpRegionLabel(li.area))
       +rowStatsHtml(cellsJ,cellsJ.length)
@@ -2198,12 +2199,12 @@ function ugCardHtml(u){
   if(region==="hksg"){
     var curLab=li.country==="sg"?L("国际生学费（新加坡元 SGD）","International tuition (SGD)"):L("非本地生学费（港元 HKD）","Non-local tuition (HKD)");
     return '<article class="srow">'+rowHeadHtml(li,"hksg",hksgAreaLabel(li.country),sub+" · "+li.city)
-      +rowStatsHtml([[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),curLab]],1)
+      +rowStatsHtml([[esc(shortTuitionText(li.tuiCn,en())),curLab]],1)
       +rowKeysHtml("hksg",li.s)+'</article>';
   }
   /* eu */
   var langTag=teachRaw?euLangTagText(teachRaw,en()):"";
-  var cellsE=[[esc(shortTuitionText(pick(li.tuiCn,li.tuiEn),en())),L("学费","Tuition")]];
+  var cellsE=[[esc(shortTuitionText(li.tuiCn,en())),L("学费","Tuition")]];
   if(langTag) cellsE.push([esc(langTag),L("授课语言","Teaching language")]);
   return '<article class="srow">'+rowHeadHtml(li,"eu",euCountryLabel(li.country),sub+" · "+li.city)
     +rowStatsHtml(cellsE,cellsE.length)
