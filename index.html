@@ -1181,102 +1181,6 @@ var S={
 function en(){return S.lang==="en";}
 function L(zh,enT){return en()?enT:zh;}
 function pick(cn,enV){return en()?(enV||cn||""):(cn||"");}
-/* ---- 研究生学校总览页的英文显示清洗（只在英文界面渲染时用；数据、搜索、中文界面都不经过这里） ---- */
-var CJK_L="\\u3005-\\u3007\\u3040-\\u30fa\\u30fc-\\u30ff\\u3400-\\u9fff\\uf900-\\ufaff";
-var CJK_RE=new RegExp("["+CJK_L+"]"), LATIN_RE=/[A-Za-z\u00c0-\u024f]/;
-var CJK_NAME="(?:第 ?\\d+ ?)?["+CJK_L+"](?:["+CJK_L+"・·/／-]*["+CJK_L+"])?";
-var CJK_TAIL_RE=new RegExp(CJK_NAME+"(?:[(（]["+CJK_L+"・]+[)）]["+CJK_L+"]*)?\\s*$");
-/* 「未公布」「非 X」等不是名称：删掉会改变意思，留着 */
-var CJK_NOTE_RE=/未公布|未找到|未列|全校统一|[非不] ?[A-Za-z]/;
-var CJK_DASH_RE=new RegExp(CJK_NAME+" ?[—–] ?(?=[A-Z]|the )","g");
-var CJK_COMMA_RE=new RegExp(CJK_NAME+", (?=(?:Graduate |Law |Business )?School\\b|[A-Z][a-z]+ (?:Business |Law )?School\\b)","g");
-var CJK_LEAD_RE=new RegExp("^(\\s*(?:- )?)"+CJK_NAME+" (?=[A-Z])");
-var CJK_EDGE_RE=new RegExp("^\\s*"+CJK_NAME+"[\\s:：]*(?=[A-Za-z(])|\\s*"+CJK_NAME+"\\s*$","g");
-/* 带引号的专攻/研究科/项目名且后面紧跟英文名：当普通名称处理；带引号的文件名、术语不动 */
-var CJK_QUOTED_RE=/「([^「」]*(?:専攻|专攻|研究科|コース|プログラム|项目))」\s*(?=[(（][^)）]*[A-Za-z])/g;
-function hasCjk(s){return CJK_RE.test(s||"");}
-/* 从 i 处的左括号找配对右括号（半角/全角混用也认）；找不到返回 -1 */
-function parenEnd(s,i){
-  for(var d=0;i<s.length;i++){
-    if("(（[".indexOf(s.charAt(i))>-1) d++;
-    else if(")）]".indexOf(s.charAt(i))>-1&&--d===0) return i;
-  }
-  return -1;
-}
-/* 括号内容：纯中日文段去掉；中英混排段只去两端的中日文；带数字的中日文段（金额标签等）保留 */
-function cleanEnParen(s){
-  var segs=[], cur="", d=0, i, c;
-  for(i=0;i<s.length;i++){
-    c=s.charAt(i);
-    if("(（[".indexOf(c)>-1) d++; else if(")）]".indexOf(c)>-1) d--;
-    if(d===0&&(/[，、；]/.test(c)||(/[,;]/.test(c)&&s[i+1]===" "))){ segs.push([cur,/[;；]/.test(c)?"; ":", "]); cur=""; }
-    else cur+=c;
-  }
-  segs.push([cur,""]);
-  var out="", sep="";
-  segs.forEach(function(g){
-    var t=g[0];
-    if(hasCjk(t)){
-      if(CJK_NOTE_RE.test(t)) ;
-      else if(!LATIN_RE.test(t)&&!/\d/.test(t)) t="";
-      else if(LATIN_RE.test(t)) t=t.replace(CJK_EDGE_RE,"");
-    }
-    t=t.trim();
-    if(t){ out+=(out?sep:"")+t; sep=g[1]; }
-  });
-  return out;
-}
-function cleanEnLine(s){
-  var out="", i=0, lastName="";
-  while(i<s.length){
-    var e="(（[".indexOf(s.charAt(i))>-1?parenEnd(s,i):-1;
-    if(e<0){ out+=s.charAt(i++); continue; }
-    var raw=s.slice(i+1,e), m=out.match(CJK_TAIL_RE);
-    if(m&&CJK_NOTE_RE.test(m[0])) m=null;
-    if(m&&s[i]!=="["&&LATIN_RE.test(raw)){
-      var name=cleanEnParen(cleanEnLine(raw)), head=out.slice(0,m.index);
-      /* 「甲 (A) 乙 (B)」连写：两个英文名之间补逗号；B 已含 A 时只留 B */
-      if(lastName&&head.slice(-lastName.length-1)===lastName+" ")
-        head=name.indexOf(lastName)>-1?head.slice(0,-lastName.length-1):head.slice(0,-1)+", ";
-      out=head+name; lastName=name;
-    } else if(hasCjk(raw)&&!(m&&!LATIN_RE.test(raw))){
-      var kept=cleanEnParen(cleanEnLine(raw));
-      out=out.replace(/\s+$/,"");
-      if(kept) out+=" "+(s[i]==="["?"["+kept+"]":"("+kept+")");
-      if(/[A-Za-z0-9]/.test(s[e+1]||"")) out+=" ";
-    } else out+=s.slice(i,e+1);
-    i=e+1;
-  }
-  return out.replace(CJK_DASH_RE,"").replace(CJK_COMMA_RE,"").replace(CJK_LEAD_RE,"$1");
-}
-/* 学校研究生页英文显示清洗：只删「已有英文对应」的中日文名，其余中日文（地址、文件名、无英文的词）原样留 */
-function cleanEnText(t){
-  if(!hasCjk(t)) return t||"";
-  return String(t).split("\n").map(function(l){
-    if(!hasCjk(l)) return l;
-    var r=cleanEnLine(l.replace(CJK_QUOTED_RE,"$1 "));
-    if(r===l) return l;
-    return r.replace(/\s*、\s*/g,function(m,i,a){return hasCjk(a[i-1])||hasCjk(a[i+m.length])?m:", ";})
-      .replace(/\s*｜\s*/g," | ").replace(/ ・ /g," · ").replace(/\s*（([^（）]*)）(?=(.?))/g,function(m,x,nx){return hasCjk(m)?m:" ("+x+")"+(/[A-Za-z0-9]/.test(nx)?" ":"");})
-      .replace(/(\S) {2,}/g,"$1 ").replace(/ +([,;:.)])/g,"$1");
-  }).join("\n");
-}
-/* 项目英文名：先按上面清洗，再截掉行尾中日文注记（「，…」「——…」） */
-function cleanEnName(t){
-  var r=cleanEnText(t).replace(/（/g," (").replace(/）/g,")").replace(/ {2,}/g," ");
-  if(!hasCjk(r)) return r.trim();
-  return r.split(/——|，/).filter(function(x){return !hasCjk(x);}).join(", ").trim()||t;
-}
-/* 学位栏没有英文字段，且混有中文说明句：只认「M.Sc.（理学硕士）」「硕士（Laurea Magistrale）」两种整串形状，其余原样留 */
-function cleanEnDegree(t){
-  t=t||"";
-  var m=t.match(new RegExp("^([^（）"+CJK_L+"，；。]+?)\\s*[(（]["+CJK_L+"，、]+[)）]$"))||t.match(new RegExp("^["+CJK_L+"]+[(（]([^（）()"+CJK_L+"]+)[)）]$"));
-  return m?m[1].trim():t;
-}
-/* 与 pick 同义，英文界面多一道清洗；没有英文稿而回落中文稿时不清洗，原样给出 */
-function pickEn(cn,enV){return en()&&enV?cleanEnText(enV):pick(cn,enV);}
-/* 副题各段：英文界面去掉含中日文的段（不猜译），用「 · 」连接；入参为未转义文本 */
-function subLine(segs){return segs.filter(function(x){return x&&!(en()&&hasCjk(x));}).map(esc).join(" · ");}
 /* school-name matching rule (same as main app) */
 function stripApos(s){return String(s||"").replace(/['\u2018\u2019]/g,"");}
 function nameMatches(nameCn,nameEn,rawQ,aliases){
@@ -1632,6 +1536,10 @@ function totalYearsNote(before,en){
   var c=m[1]==="两"?"二":m[1],i=TOTAL_YEARS_NUM.indexOf(c),n=i>=0?i+2:+c;
   return en?" ("+n+"-year total)":"（"+(n===2?"两":TOTAL_YEARS_NUM[n-2])+"年总计）";
 }
+/* 本科段开头的括注写明「N 年总费」的（如新加坡社科大学：全日制 4 年总费），
+   本科价就是整个学程的总价：只在本科段取数，不落到后面研究生段的
+   「/年」价，并标「（N年总计）」（Lan 2026-12-26 定）。 */
+var UG_TOTAL_RE = /^本科（(?:[^）]*[^\d第）])?([二两三四五六七八]|[2-8])\s?年总学?费[^）]*）：/;
 function findAmounts(t,re){
   re=re||AMT_RE;
   var out=[]; re.lastIndex=0; var m;
@@ -1667,6 +1575,8 @@ function strictYearOf(a){
 function shortTuitionText(raw,en){
   var t=(raw||"").replace(/\s+/g," ").trim();
   if(!t) return "";
+  var ugTotal=t.match(UG_TOTAL_RE);
+  if(ugTotal) t=t.split(/\s研究生：/)[0];
   var amounts=findAmounts(t),ext=false;
   var byCourse=en?"By course":"按课程公布";
   if(amounts.length===0){
@@ -1728,6 +1638,7 @@ function shortTuitionText(raw,en){
   var bm=pick.after.match(/^（(20\d{2}) 年度起/);
   if(bm) basis=en?" (from "+bm[1]+")":"（"+bm[1]+" 年度起）";
   if(!per&&!basis) basis=totalYearsNote(pick.before,en);
+  if(!per&&!basis&&ugTotal) basis=totalYearsNote(ugTotal[1]+"年总费",en);
   var amt=pick.text.replace(/\s+/g,"");
   if(ext){
     var cm=amt.match(/瑞典克朗|加元|SEK|CAD|AUD/),cur=cm?cm[0]:"",num=amt.split(cur).join("");
@@ -2918,11 +2829,11 @@ function programRowHtml(p){
   var badges="";
   if(p.feat) badges+='<span class="tag gold">'+L("热门","Featured")+'</span>';
   if(p.phd) badges+='<span class="tag gold">'+L("硕博连读","PhD-track only")+'</span>';
-  if(p.type) badges+='<span class="tag">'+esc(typeShort(pickEn(p.type,p.typeEn)))+'</span>';
-  return '<button class="prog-row" data-act="program" data-region="'+S.region+'" data-code="'+esc(p.code)+'" aria-label="'+esc(en()?cleanEnName(p.nameEn):p.nameEn)+'">'+
-    '<span style="display:block;font-weight:700;font-size:16px;">'+esc(en()?(cleanEnName(p.nameEn)||p.nameCn):(p.nameCn||p.nameEn))+'</span>'+
-    (en()?"":(p.nameEn?'<span class="small dim" style="display:block;">'+esc(p.nameEn)+'</span>':""))+
-    '<span class="small dim" style="display:block;margin-top:4px;">'+esc(schoolName)+' · '+esc(en()?cleanEnDegree(p.degree):p.degree)+(pickEn(p.dur,p.durEn)?' · '+esc(pickEn(p.dur,p.durEn)):"")+'</span>'+
+  if(p.type) badges+='<span class="tag">'+esc(typeShort(pick(p.type,p.typeEn)))+'</span>';
+  return '<button class="prog-row" data-act="program" data-region="'+S.region+'" data-code="'+esc(p.code)+'" aria-label="'+esc(p.nameEn)+'">'+
+    '<span style="display:block;font-weight:700;font-size:16px;">'+esc(en()?(p.nameEn||p.nameCn):(p.nameCn||p.nameEn))+'</span>'+
+    (en()?(p.nameCn?'<span class="small dim" style="display:block;">'+esc(p.nameCn)+'</span>':""):(p.nameEn?'<span class="small dim" style="display:block;">'+esc(p.nameEn)+'</span>':""))+
+    '<span class="small dim" style="display:block;margin-top:4px;">'+esc(schoolName)+' · '+esc(p.degree)+(pick(p.dur,p.durEn)?' · '+esc(pick(p.dur,p.durEn)):"")+'</span>'+
     (badges?'<span style="display:block;margin-top:6px;">'+badges+'</span>':"")+'</button>';
 }
 function runMajorSearch(){
@@ -3008,7 +2919,7 @@ function programDetailHtml(region,code){
   /* D8（定稿 GradProgramView 名下构成）：学科＋学位两枚胶囊在题上，
      题为英文项目名，学校入口是下划线文字链接「X · 研究生页 →」。 */
   h+='<p style="margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;"><span class="tag" style="background:var(--surface2);font-weight:700;">'+esc(discLabel(p.disc))+'</span>'+(p.degree?'<span class="tag" style="background:transparent;border:1px solid var(--border);">'+esc(p.degree)+'</span>':"")+'</p>';
-  h+='<h1 class="dname" style="margin-top:10px;">'+esc(en()?(cleanEnName(p.nameEn)||p.nameCn):(p.nameEn||p.nameCn))+'</h1>';
+  h+='<h1 class="dname" style="margin-top:10px;">'+esc(p.nameEn||p.nameCn)+'</h1>';
   if(li) h+='<p style="margin:8px 0 0;"><button data-act="school" data-region="'+region+'" data-level="grad" data-slug="'+p.slug+'" style="background:none;border:none;padding:0;cursor:pointer;font-size:16px;font-weight:500;color:var(--text);text-decoration:underline;text-underline-offset:2px;">'+esc(en()?li.en:li.cn)+L(" · 研究生页 →"," — graduate page →")+'</button></p>';
   else if(EXTRA_SCHOOL_NAMES[p.slug]) h+='<p class="dim" style="margin:8px 0 0;">'+esc(en()?EXTRA_SCHOOL_NAMES[p.slug].en:EXTRA_SCHOOL_NAMES[p.slug].cn)+'</p>';
   if(p.phd) h+='<div class="notice phd-note" style="margin:12px 0;">'+L("这个项目没有可单独申请的终端硕士：硕士学位只是攻读博士过程中的一站，或研究型硕士只面向已在读的博士生。想单独读硕士的，请看没有这条提示的项目。","This program has no separately applicable terminal master's: the master's is earned en route to the PhD, or the research master's is only for enrolled PhD students. For a standalone master's, look at programs without this note.")+'</div>';
@@ -3050,11 +2961,9 @@ function gradSchoolDetailHtml(region,slug){
     else if(region==="eu") cityBit=" · "+esc(li.city)+" · "+esc(euCountryLabel(li.country));
     else cityBit=" · "+esc(li.city);
   }
-  /* 英文界面副题不出中文校名；含中日文的城市段也不出 */
-  var subHtml=en()?subLine([li&&(hasCjk(li.city)?"":li.city+(region==="us"?", "+(li.st||""):region==="ca"?", "+caProvLabel(li.prov):"")),li&&region==="eu"&&euCountryLabel(li.country),"Graduate"]):esc(sub)+cityBit+' · 研究生';
-  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+subHtml+'</p>';
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+cityBit+' · '+L("研究生","Graduate")+'</p>';
   /* 1 · 学院名单（定稿首板块） */
-  if(pickEn(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究生院 / 学院名单","Graduate schools & colleges")+'</h2><div class="prose">'+nl(pickEn(gs.colleges_text,gs.colleges_text_en))+'</div>';
+  if(pick(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究生院 / 学院名单","Graduate schools & colleges")+'</h2><div class="prose">'+nl(pick(gs.colleges_text,gs.colleges_text_en))+'</div>';
   /* 2 · 统计（美：最新年三格卡；其余：概况卡的在读/国际两行） */
   if(region==="us"&&gs.enroll&&gs.enroll.length){
     var ly=gs.enroll[gs.enroll.length-1];
@@ -3064,9 +2973,9 @@ function gradSchoolDetailHtml(region,slug){
       '<div class="gl-cell"><div class="gl-v tnum">'+(ly[1]?(Math.round(ly[2]/ly[1]*1000)/10)+"%":"—")+'</div><div class="gl-k">'+L("国际生占比","International share")+'</div></div>'+
       '</div>';
   } else if(region!=="us"){
-    var srows=gradField(L("研究生在读","Graduate enrollment"),pickEn(gs.enrollment_text,gs.enrollment_text_en))+
-      gradField(L("国际研究生","International graduate students"),pickEn(gs.intl_text,gs.intl_text_en))+
-      gradField(L("特点","Features"),pickEn(gs.features_text,gs.features_text_en));
+    var srows=gradField(L("研究生在读","Graduate enrollment"),pick(gs.enrollment_text,gs.enrollment_text_en))+
+      gradField(L("国际研究生","International graduate students"),pick(gs.intl_text,gs.intl_text_en))+
+      gradField(L("特点","Features"),pick(gs.features_text,gs.features_text_en));
     if(srows) h+='<h2 class="sec-title">'+L("研究生概况","Graduate overview")+'</h2><div class="card" style="padding:6px 16px;">'+srows+'</div>';
   }
   /* 3 · 申请季 */
@@ -3080,8 +2989,8 @@ function gradSchoolDetailHtml(region,slug){
   /* 5 · 全部研究生项目 */
   h+='<div id="allprog"><div class="loading">'+L("加载中…","Loading…")+'</div></div>';
   /* 6 · 研究生学费（美带定稿金胶囊「学校统一价 · 非项目学费」） */
-  if(pickEn(gs.tuition_text,gs.tuition_text_en)){
-    h+='<h2 class="sec-title">'+L("研究生学费","Graduate tuition")+(region==="us"?' <span class="tag gold" style="vertical-align:2px;">'+L("学校统一价 · 非项目学费","School-wide rate · Not program tuition")+'</span>':"")+'</h2><div class="prose">'+nl(pickEn(gs.tuition_text,gs.tuition_text_en))+'</div>';
+  if(pick(gs.tuition_text,gs.tuition_text_en)){
+    h+='<h2 class="sec-title">'+L("研究生学费","Graduate tuition")+(region==="us"?' <span class="tag gold" style="vertical-align:2px;">'+L("学校统一价 · 非项目学费","School-wide rate · Not program tuition")+'</span>':"")+'</h2><div class="prose">'+nl(pick(gs.tuition_text,gs.tuition_text_en))+'</div>';
   }
   /* 7 · 近五年研究生在读（IPEDS，仅美） */
   if(region==="us"&&gs.enroll&&gs.enroll.length){
@@ -3090,7 +2999,7 @@ function gradSchoolDetailHtml(region,slug){
     h+='</table></div><p class="small dim">'+L("IPEDS Fall Enrollment 研究生口径；「国际」指非居民（Nonresident）学生。","IPEDS Fall Enrollment, graduate level; “international” = nonresident students.")+'</p>';
   }
   /* 8 · 研究生招生联系方式 */
-  if(pickEn(gs.contact_text,gs.contact_text_en)) h+='<h2 class="sec-title">'+L("研究生招生联系方式","Graduate admissions contact")+'</h2><div class="prose">'+nl(pickEn(gs.contact_text,gs.contact_text_en))+'</div>';
+  if(pick(gs.contact_text,gs.contact_text_en)) h+='<h2 class="sec-title">'+L("研究生招生联系方式","Graduate admissions contact")+'</h2><div class="prose">'+nl(pick(gs.contact_text,gs.contact_text_en))+'</div>';
   h+=backBarHtml(backBtnHtml(L("返回学校列表","Back to school list")))+'</div>';
   return h;
 }
@@ -3870,20 +3779,20 @@ function jpGradSchoolHtml(slug){
   var gs=gd.schools[slug]||{};
   var name=li?(en()?li.en:li.cn):slug, sub=li?(en()?li.cn:li.en):"";
   var h='<div class="wrap">'+gradHeadHtml(L("返回学校列表","Back to school list"),L("学校研究生页","Graduate overview"));
-  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+(en()?subLine([li&&li.jp,li&&li.city,li&&jpGroupLabel(li.grp),"Graduate"]):esc(sub)+(li?' · '+esc(li.jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(li.grp)):"")+' · 研究生')+'</p>';
-  if(pickEn(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究科名单","Graduate schools")+'</h2>'+structuredHtml(pickEn(gs.colleges_text,gs.colleges_text_en));
-  if(pickEn(gs.routes_text,gs.routes_text_en)) h+='<h2 class="sec-title">'+L("读研路线","Routes into a degree")+'</h2>'+structuredHtml(pickEn(gs.routes_text,gs.routes_text_en));
-  if(pickEn(gs.kenkyusei_text,gs.kenkyusei_text_en)){
+  h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub)+(li?' · '+esc(li.jp)+' · '+esc(li.city)+' · '+esc(jpGroupLabel(li.grp)):"")+' · '+L("研究生","Graduate")+'</p>';
+  if(pick(gs.colleges_text,gs.colleges_text_en)) h+='<h2 class="sec-title">'+L("研究科名单","Graduate schools")+'</h2>'+structuredHtml(pick(gs.colleges_text,gs.colleges_text_en));
+  if(pick(gs.routes_text,gs.routes_text_en)) h+='<h2 class="sec-title">'+L("读研路线","Routes into a degree")+'</h2>'+structuredHtml(pick(gs.routes_text,gs.routes_text_en));
+  if(pick(gs.kenkyusei_text,gs.kenkyusei_text_en)){
     h+='<div class="teachbox"><div class="tk">'+L("研究生（非学位）制度","THE KENKYUSEI SYSTEM (NON-DEGREE RESEARCH STUDENT)")+'</div>'+
       '<p class="small dim" style="margin:6px 0;">'+L("「研究生」是非学位预备身份，不是硕士。下面是这所学校自己的规则与费用（官网原文口径），各校差别很大、不能互相套用。","A kenkyusei is a non-degree preparatory status, not a master's student. The rules and fees below are this school's own, exactly as published — they differ sharply from school to school.")+'</p>'+
-      structuredHtml(pickEn(gs.kenkyusei_text,gs.kenkyusei_text_en))+'</div>';
+      structuredHtml(pick(gs.kenkyusei_text,gs.kenkyusei_text_en))+'</div>';
   }
-  if(pickEn(gs.english_text,gs.english_text_en)) h+='<h2 class="sec-title">'+L("英语授课项目","English-taught graduate programs")+'</h2>'+structuredHtml(pickEn(gs.english_text,gs.english_text_en));
-  if(pickEn(gs.tuition_text,gs.tuition_text_en)) h+='<h2 class="sec-title">'+L("研究生学费","Graduate tuition")+'</h2>'+structuredHtml(pickEn(gs.tuition_text,gs.tuition_text_en));
-  if(pickEn(gs.intl_text,gs.intl_text_en)||pickEn(gs.admission_text,gs.admission_text_en)){
+  if(pick(gs.english_text,gs.english_text_en)) h+='<h2 class="sec-title">'+L("英语授课项目","English-taught graduate programs")+'</h2>'+structuredHtml(pick(gs.english_text,gs.english_text_en));
+  if(pick(gs.tuition_text,gs.tuition_text_en)) h+='<h2 class="sec-title">'+L("研究生学费","Graduate tuition")+'</h2>'+structuredHtml(pick(gs.tuition_text,gs.tuition_text_en));
+  if(pick(gs.intl_text,gs.intl_text_en)||pick(gs.admission_text,gs.admission_text_en)){
     h+='<h2 class="sec-title">'+L("研究生概况","Graduate overview")+'</h2>';
-    if(pickEn(gs.intl_text,gs.intl_text_en)) h+='<h3 class="sub-title">'+L("留学生数据","International graduate students")+'</h3>'+structuredHtml(pickEn(gs.intl_text,gs.intl_text_en));
-    if(pickEn(gs.admission_text,gs.admission_text_en)) h+='<h3 class="sub-title">'+L("录取数据","Admission data")+'</h3>'+structuredHtml(pickEn(gs.admission_text,gs.admission_text_en));
+    if(pick(gs.intl_text,gs.intl_text_en)) h+='<h3 class="sub-title">'+L("留学生数据","International graduate students")+'</h3>'+structuredHtml(pick(gs.intl_text,gs.intl_text_en));
+    if(pick(gs.admission_text,gs.admission_text_en)) h+='<h3 class="sub-title">'+L("录取数据","Admission data")+'</h3>'+structuredHtml(pick(gs.admission_text,gs.admission_text_en));
   }
   /* 申请季：定稿位置在研究生概况之后、热门项目之前（与通用研究生页「概况 → 申请季 → 热门」同序） */
   h+=seasonToolsHtml("jp","grad",slug);
@@ -3893,7 +3802,7 @@ function jpGradSchoolHtml(slug){
     fps.forEach(function(p){h+=programRowHtml(p);});
   }
   h+='<div id="allprog"><div class="loading">'+L("加载中…","Loading…")+'</div></div>';
-  if(pickEn(gs.contact_text,gs.contact_text_en)) h+='<h2 class="sec-title">'+L("研究生招生联系方式","Graduate admissions contact")+'</h2><div class="prose">'+nl(pickEn(gs.contact_text,gs.contact_text_en))+'</div>';
+  if(pick(gs.contact_text,gs.contact_text_en)) h+='<h2 class="sec-title">'+L("研究生招生联系方式","Graduate admissions contact")+'</h2><div class="prose">'+nl(pick(gs.contact_text,gs.contact_text_en))+'</div>';
   h+=backBarHtml(backBtnHtml(L("返回学校列表","Back to school list")))+'</div>';
   return h;
 }
