@@ -364,7 +364,10 @@
       .item-line { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px dashed var(--border); font-size: 15px; width: 100%; text-align: left; }
       .item-line .nm { min-width: 0; overflow-wrap: break-word; }
       .item-line .cn { color: var(--dim); font-size: 14px; }
-      .item-line .deg { color: var(--dim); font-size: 13px; flex: 0 0 auto; }
+      .item-line .deg { color: var(--dim); font-size: 13px; flex: 0 1 auto; text-align: right; overflow-wrap: break-word; }
+      /* 学位栏最多占 52%（与英文行同一上限），超长学位在栏内折行，不越出行框、不挤掉项目名；短学位照旧不收缩 */
+      .item-line > .nm + * { flex: 0 0 auto; max-width: 52%; }
+      .item-line > .nm + * > .deg { min-width: 0; }
       /* 研究生名单英文行：英文学位可能很长，允许折行、最多占半行，不挤掉项目名 */
       .item-line.en-row > :nth-child(2) { flex: 0 1 auto; max-width: 52%; }
       .item-line.en-row .deg { flex: 0 1 auto; text-align: right; overflow-wrap: break-word; }
