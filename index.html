@@ -365,6 +365,10 @@
       .item-line .nm { min-width: 0; overflow-wrap: break-word; }
       .item-line .cn { color: var(--dim); font-size: 14px; }
       .item-line .deg { color: var(--dim); font-size: 13px; flex: 0 0 auto; }
+      /* 研究生名单英文行：英文学位可能很长，允许折行、最多占半行，不挤掉项目名 */
+      .item-line.en-row > :nth-child(2) { flex: 0 1 auto; max-width: 52%; }
+      .item-line.en-row .deg { flex: 0 1 auto; text-align: right; overflow-wrap: break-word; }
+      .item-line.en-row .detail-mark { flex: 0 0 auto; }
       .detail-mark { color: var(--gold); font-weight: 700; font-size: 13px; border: 1px solid var(--gold); border-radius: 6px; padding: 1px 7px; flex: 0 0 auto; }
       /* forms */
       .field { margin-bottom: 14px; }
@@ -1380,6 +1384,13 @@ function euCountryLabel(key){var c=euCountryInfo(key);return en()?c.en:c.zh;}
 var UK_REG={"england":["英格兰","England"],"scotland":["苏格兰","Scotland"],"wales":["威尔士","Wales"],"northern-ireland":["北爱尔兰","Northern Ireland"]};
 function ukRegLabel(code){var v=UK_REG[code];return v?(en()?v[1]:v[0]):(code||"");}
 var AU_ST={"nsw":["新州","New South Wales"],"vic":["维州","Victoria"],"qld":["昆州","Queensland"],"wa":["西澳","Western Australia"],"sa":["南澳","South Australia"],"act":["首都领地","Australian Capital Territory"],"tas":["塔州","Tasmania"],"nt":["北领地","Northern Territory"]};
+/* 加拿大省名：数据与筛选状态始终用中文原值，只在英文界面显示时换成官方英文名；表外值原样显示。 */
+var CA_PROV_EN={
+  "安大略省":"Ontario","魁北克省":"Quebec","不列颠哥伦比亚省":"British Columbia","阿尔伯塔省":"Alberta","曼尼托巴省":"Manitoba",
+  "萨斯喀彻温省":"Saskatchewan","新斯科舍省":"Nova Scotia","新不伦瑞克省":"New Brunswick","纽芬兰与拉布拉多省":"Newfoundland and Labrador"
+};
+function caProvEn(v){return CA_PROV_EN[v]||v||"";}
+function caProvLabel(v){return en()?caProvEn(v):(v||"");}
 function auStateLabel(code){var v=AU_ST[code];return v?(en()?v[1]:v[0]):(code||"");}
 var REGION_ZH={us:"美国",ca:"加拿大",uk:"英国",au:"澳大利亚",eu:"欧洲",jp:"日本",hksg:"港新"};
 var REGION_EN={us:"United States",ca:"Canada",uk:"United Kingdom",au:"Australia",eu:"Europe",jp:"Japan",hksg:"Hong Kong & Singapore"};
@@ -1732,10 +1743,20 @@ function structuredHtml(text){
   });
   return out;
 }
+/* 研究生全部项目名单行（grad-all-*.json）：[原名, 中文名, 学位, featuredCode, 英文显示名, 英文学位]，
+   后两列由 scripts/fix-degree-en.py 生成。英文模式只出英文名＋英文学位、不带副名；
+   学位译不出（第 5 列空）时宁可不显示，也不漏中文。中文模式三处各走原逻辑。 */
+function gradRowCls(){return en()?"item-line en-row":"item-line";}
+function gradRowNameEn(it){return it[4]||it[0]||it[1]||"";}
+function gradRowDegree(it){
+  var d=it[2]||"";
+  if(!en()) return d;
+  return it[5]||(/[\u3000-\u30ff\u3400-\u9fff\uff00-\uffef]/.test(d)?"":d);
+}
 /* Japan list rows carry three names: [original(Japanese), Chinese, degree, featuredCode, English] */
 function jpGroupListHtml(groups,opts){
   opts=opts||{};
-  var h="";
+  var h="", cls=opts.gradAll?gradRowCls():"item-line";
   groups.forEach(function(g){
     var gname=pick(g.gCn||g.g,g.gEn||g.g);
     if(en()&&g.gEn) gname=g.gEn; if(!en()&&g.gCn) gname=g.gCn;
@@ -1745,12 +1766,13 @@ function jpGroupListHtml(groups,opts){
       var main=en()?(eng||orig||cn):(cn||orig);
       var others=[];
       [cn,orig,eng].forEach(function(x){ if(x&&x!==main&&others.indexOf(x)===-1) others.push(x); });
+      if(opts.gradAll){ deg=gradRowDegree(it); if(en()) others=[]; }
       var sub=others.length?' <span class="cn">'+esc(others.join(" · "))+'</span>':"";
       var right=deg?'<span class="deg">'+esc(deg)+'</span>':"";
       if(opts.featuredLink&&code){
-        h+='<button class="item-line" data-act="program" data-region="jp" data-code="'+esc(code)+'"><span class="nm">'+esc(main)+sub+'</span><span style="display:flex;gap:8px;align-items:center;"><span class="detail-mark">'+L("详情","Details")+'</span>'+right+'</span></button>';
+        h+='<button class="'+cls+'" data-act="program" data-region="jp" data-code="'+esc(code)+'"><span class="nm">'+esc(main)+sub+'</span><span style="display:flex;gap:8px;align-items:center;"><span class="detail-mark">'+L("详情","Details")+'</span>'+right+'</span></button>';
       } else {
-        h+='<div class="item-line"><span class="nm">'+esc(main)+sub+'</span>'+(right?'<span style="display:flex;gap:8px;">'+right+'</span>':"")+'</div>';
+        h+='<div class="'+cls+'"><span class="nm">'+esc(main)+sub+'</span>'+(right?'<span style="display:flex;gap:8px;">'+right+'</span>':"")+'</div>';
       }
     });
   });
@@ -1758,7 +1780,7 @@ function jpGroupListHtml(groups,opts){
 }
 function groupListHtml(groups,opts){
   opts=opts||{};
-  var h="";
+  var h="", cls=opts.gradAll?gradRowCls():"item-line";
   groups.forEach(function(g,gi){
     var gname=pick(g.gCn||g.g,g.gEn||g.g);
     if(en()&&g.gEn) gname=g.gEn; if(!en()&&g.gCn) gname=g.gCn;
@@ -1767,13 +1789,14 @@ function groupListHtml(groups,opts){
       var nm=it[0], cn=it[1]||"", deg=it[2]||"", extra=it[3]||"";
       var main=en()?(nm||cn):(cn||nm);
       var sub=en()?(cn&&cn!==main?cn:""):(nm&&nm!==main?nm:"");
+      if(opts.gradAll){ deg=gradRowDegree(it); if(en()){ main=gradRowNameEn(it); sub=""; } }
       var right="";
       if(opts.kindCol&&extra) right+='<span class="deg">'+esc(extra)+'</span>';
       if(deg) right+='<span class="deg">'+esc(deg)+'</span>';
       if(opts.featuredLink&&extra){
-        h+='<button class="item-line" data-act="program" data-region="'+opts.region+'" data-code="'+esc(extra)+'"><span class="nm">'+esc(main)+(sub?' <span class="cn">'+esc(sub)+'</span>':"")+'</span><span style="display:flex;gap:8px;align-items:center;"><span class="detail-mark">'+L("详情","Details")+'</span>'+right+'</span></button>';
+        h+='<button class="'+cls+'" data-act="program" data-region="'+opts.region+'" data-code="'+esc(extra)+'"><span class="nm">'+esc(main)+(sub?' <span class="cn">'+esc(sub)+'</span>':"")+'</span><span style="display:flex;gap:8px;align-items:center;"><span class="detail-mark">'+L("详情","Details")+'</span>'+right+'</span></button>';
       } else {
-        h+='<div class="item-line"><span class="nm">'+esc(main)+(sub?' <span class="cn">'+esc(sub)+'</span>':"")+'</span>'+(right?'<span style="display:flex;gap:8px;">'+right+'</span>':"")+'</div>';
+        h+='<div class="'+cls+'"><span class="nm">'+esc(main)+(sub?' <span class="cn">'+esc(sub)+'</span>':"")+'</span>'+(right?'<span style="display:flex;gap:8px;">'+right+'</span>':"")+'</div>';
       }
     });
   });
@@ -2046,7 +2069,7 @@ function compareFields(region,rows){
   var F=[];
   function add(label,get){ F.push([label,rows.map(get)]); }
   if(region==="ca"){
-    add(L("所在地","Location"),function(li){ return li.city+", "+(li.prov||""); });
+    add(L("所在地","Location"),function(li){ return li.city+", "+caProvLabel(li.prov); });
     add(L("学校分组","Group"),function(li){ return cmpTierLabel("ca",li); });
     add(L("授课语言","Teaching language"),function(li){ return li.lang==="fr"?L("法语授课","French-taught"):li.lang==="bilingual"?L("英法双语 · 可全英文就读","Bilingual · English stream available"):L("英语授课","English-taught"); });
     add(L("国际生学费（加元 CAD）","International tuition (CAD)"),cmpTuition);
@@ -2194,7 +2217,7 @@ function ugCardHtml(u){
   if(region==="ca"){
     var badge=li.lang==="fr"?'<span style="display:inline-flex;align-items:center;border-radius:999px;background:var(--gold);color:#fff;padding:4px 12px;font-size:12px;font-weight:700;">'+L("法语授课","French-taught")+'</span>'
       :li.lang==="bilingual"?'<span style="display:inline-flex;align-items:center;border-radius:999px;background:var(--gold);color:#fff;padding:4px 12px;font-size:12px;font-weight:700;">'+L("英法双语 · 可全英文就读","Bilingual · English stream available")+'</span>':"";
-    return '<article class="srow">'+rowHeadHtml(li,"ca",li.tier==="famous"?L("知名大学","Leading Universities"):L("其他大学","Other Universities"),sub+" · "+li.city+"， "+(li.prov||""))
+    return '<article class="srow">'+rowHeadHtml(li,"ca",li.tier==="famous"?L("知名大学","Leading Universities"):L("其他大学","Other Universities"),sub+" · "+li.city+"， "+caProvLabel(li.prov))
       +rowStatsHtml([[esc(shortTuitionText(li.tuiCn,en())),L("国际生学费（加元 CAD）","International tuition (CAD)")]],1)
       +(badge?'<div style="margin-top:8px;">'+badge+'</div>':"")
       +rowKeysHtml("ca",li.s)+'</article>';
@@ -2238,7 +2261,7 @@ function ugCardHtml(u){
 function gradSchoolCardHtml(li){
   var place=li.city;
   if(S.region==="us"&&li.st) place+=" · "+li.st;
-  else if(S.region==="ca"&&li.prov) place+=" · "+li.prov;
+  else if(S.region==="ca"&&li.prov) place+=" · "+caProvLabel(li.prov);
   else if(S.region==="uk"&&li.reg) place+=" · "+ukRegLabel(li.reg);
   else if(S.region==="au"&&li.st) place+=" · "+auStateLabel(li.st);
   else if(S.region==="eu"&&li.country) place+=" · "+euCountryLabel(li.country);
@@ -2382,7 +2405,7 @@ function searchPanelHtml(){
       chipBtn("filter",'data-kind="tier" data-val="all"',L("全部","All"),curT==="all")
       +chipBtn("filter",'data-kind="tier" data-val="famous"',L("知名大学","Leading Universities"),curT==="famous")
       +chipBtn("filter",'data-kind="tier" data-val="other"',L("其他大学","Other Universities"),curT==="other"));
-    h+=filterGroupHtml("省份","Province",areaChipsHtml("prov",function(v){return v;}));
+    h+=filterGroupHtml("省份","Province",areaChipsHtml("prov",caProvLabel));
   } else if(S.region==="uk"){
     var curU=S.filt["uk:tier"]||"all";
     h+=filterGroupHtml("分类","Category",
@@ -2530,7 +2553,7 @@ function euCountryChipsHtml(){
    日本选项照本科用 JP_REGIONS 写死筹码；澳排序数组含 nt（北领地）。 */
 var GRAD_AREA={
   uk:{field:"reg",labelOf:function(v){return ukRegLabel(v);},zh:"地区",enT:"Region"},
-  ca:{field:"prov",labelOf:function(v){return v;},zh:"省份",enT:"Province"},
+  ca:{field:"prov",labelOf:function(v){return caProvLabel(v);},zh:"省份",enT:"Province"},
   au:{field:"st",labelOf:function(v){return auStateLabel(v);},zh:"州 / 领地",enT:"State / Territory"},
   jp:{field:"area",labelOf:function(v){return jpRegionLabel(v);},zh:"地区",enT:"Region"}
 };
@@ -2845,17 +2868,19 @@ function runMajorSearch(){
         h+='<h3 class="sub-title" style="margin-top:18px;">'+(li?'<button data-act="school" data-region="'+S.region+'" data-level="grad" data-slug="'+gr.slug+'" style="font:inherit;color:inherit;text-align:left;padding:4px 0;">'+esc(en()?li.en:li.cn)+' ›</button>':'<span style="display:block;padding:4px 0;">'+esc(schoolNameFor(S.region,gr.slug))+'</span>')+'</h3>';
         gr.items.slice(0,Math.max(0,400-shown)).forEach(function(it){
           shown++;
-          var main, sub;
-          if(S.region==="jp"){
-            main=en()?(it[4]||it[0]||it[1]):(it[1]||it[0]);
+          var main, sub, deg=gradRowDegree(it);
+          if(en()){
+            main=gradRowNameEn(it); sub="";
+          } else if(S.region==="jp"){
+            main=it[1]||it[0];
             var oth=[]; [it[1],it[0],it[4]].forEach(function(x){if(x&&x!==main&&oth.indexOf(x)===-1)oth.push(x);});
             sub=oth.join(" · ");
           } else {
-            main=en()?(it[0]||it[1]):(it[1]||it[0]);
-            sub=en()?(it[1]&&it[1]!==main?it[1]:""):(it[0]&&it[0]!==main?it[0]:"");
+            main=it[1]||it[0];
+            sub=it[0]&&it[0]!==main?it[0]:"";
           }
-          if(it[3]) h+='<button class="item-line" data-act="program" data-region="'+S.region+'" data-code="'+esc(it[3])+'"><span class="nm">'+esc(main)+(sub?' <span class="cn">'+esc(sub)+'</span>':"")+'</span><span style="display:flex;gap:8px;align-items:center;"><span class="detail-mark">'+L("详情","Details")+'</span><span class="deg">'+esc(it[2]||"")+'</span></span></button>';
-          else h+='<div class="item-line"><span class="nm">'+esc(main)+(sub?' <span class="cn">'+esc(sub)+'</span>':"")+'</span><span class="deg">'+esc(it[2]||"")+'</span></div>';
+          if(it[3]) h+='<button class="'+gradRowCls()+'" data-act="program" data-region="'+S.region+'" data-code="'+esc(it[3])+'"><span class="nm">'+esc(main)+(sub?' <span class="cn">'+esc(sub)+'</span>':"")+'</span><span style="display:flex;gap:8px;align-items:center;"><span class="detail-mark">'+L("详情","Details")+'</span><span class="deg">'+esc(deg)+'</span></span></button>';
+          else h+='<div class="'+gradRowCls()+'"><span class="nm">'+esc(main)+(sub?' <span class="cn">'+esc(sub)+'</span>':"")+'</span><span class="deg">'+esc(deg)+'</span></div>';
         });
       });
     }
@@ -2914,7 +2939,7 @@ function gradSchoolDetailHtml(region,slug){
   var cityBit="";
   if(li&&li.city){
     if(region==="us") cityBit=" · "+esc(li.city)+", "+esc(li.st||"");
-    else if(region==="ca") cityBit=" · "+esc(li.city)+", "+esc(li.prov||"");
+    else if(region==="ca") cityBit=" · "+esc(li.city)+", "+esc(caProvLabel(li.prov));
     else if(region==="eu") cityBit=" · "+esc(li.city)+" · "+esc(euCountryLabel(li.country));
     else cityBit=" · "+esc(li.city);
   }
@@ -2976,7 +3001,7 @@ function fillAllPrograms(region,slug){
     var id="allp-"+region+"-"+slug;
     h+='<p class="dim" style="margin:0 0 10px;">'+L("共 "+entry.total+" 个","Total: "+entry.total+" programs")+'</p>';
     h+=expandBarHtml(id,L("全部研究生项目名单","the full list of graduate programs"),L("共 "+entry.total+" 个",entry.total+" programs"));
-    h+=expBodyHtml(id,'<div style="margin-top:8px;">'+(region==="jp"?jpGroupListHtml(entry.groups,{featuredLink:true}):groupListHtml(entry.groups,{region:region,featuredLink:true}))+'</div>');
+    h+=expBodyHtml(id,'<div style="margin-top:8px;">'+(region==="jp"?jpGroupListHtml(entry.groups,{featuredLink:true,gradAll:true}):groupListHtml(entry.groups,{region:region,featuredLink:true,gradAll:true}))+'</div>');
     var note2=en()?(entry.noteEn||entry.noteCn||""):(entry.noteCn||"");
     if(meta&&meta.note) note2=meta.note;
     if(note2) h+='<div class="prose small dim" style="margin-top:12px;">'+nl(note2)+'</div>';
@@ -3530,7 +3555,7 @@ function regionDetailHtml(region,slug){
   var h='<div class="wrap">'+detailHeadHtml(L("返回学校列表","Back to school list"),favLangHtml(region,"ug",slug));
   h+=detailPhotoHtml(li);
   var metaLine;
-  if(region==="ca") metaLine=esc(sub)+' · '+esc(li.city)+", "+esc(li.prov||"")+' · '+L("公立大学","Public university")+' · '+esc(thrTierLabel("ca",li.tier));
+  if(region==="ca") metaLine=esc(sub)+' · '+esc(li.city)+", "+esc(caProvLabel(li.prov))+' · '+L("公立大学","Public university")+' · '+esc(thrTierLabel("ca",li.tier));
   else if(region==="uk") metaLine=esc(sub)+' · '+esc(li.city)+", "+esc(ukRegLabel(li.reg))+' · '+esc(thrTierLabel("uk",li.tier));
   else if(region==="hksg") metaLine=esc(sub)+' · '+esc(li.city)+' · '+esc(hksgAreaLabel(li.country));
   else metaLine=esc(sub)+' · '+esc(li.city)+' · '+esc(thrTierLabel("au",li.tier));

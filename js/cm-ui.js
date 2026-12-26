@@ -212,6 +212,25 @@ function remindWhenText(nx) {
     : "已开启 — 下一次将在 " + (fire.getMonth() + 1) + " 月 " + fire.getDate() + " 日上午 9:00 提醒你。";
 }
 
+/* 入学季（entryTerm）英文对照：只在显示层映射，数据快照不动。英文界面按
+ * 整串精确匹配查表，未命中（含本就是英文的写法）与中文界面一律原样
+ * 返回；不做模式替换。与正式版 season.ts 的 entryTermText 同一张表。 */
+var CM_ENTRY_TERM_EN = {
+  "2027 秋季入学": "Fall 2027 entry",
+  "2027 春季入学": "Spring 2027 entry",
+  "2027 入学": "2027 entry",
+  "2027 入学（7 月开学）": "2027 entry (classes start in July)",
+  "Spring 2028（2028 年 1 月入学）": "Spring 2028 (January 2028 entry)",
+  "2027 年 5 月开学 (Class of 2028)": "Starts May 2027 (Class of 2028)",
+  "2027 冬季入学": "Winter 2027 entry",
+  "2028 冬/春季入学": "Winter/Spring 2028 entry",
+  "2028 春季入学": "Spring 2028 entry",
+  "2027 入学季（1/5/8 月三次入学）": "2027 entry (three intakes: January, May, August)"
+};
+function cmEntryTerm(s) {
+  return en() && Object.prototype.hasOwnProperty.call(CM_ENTRY_TERM_EN, s) ? CM_ENTRY_TERM_EN[s] : s;
+}
+
 /* ---------------- 详情页截止区：下一截止 + 提醒开关 + 加入日历 ----------------
  * 构建 2 第二组（可发现性）：提醒开关归位到截止日期信息旁边——有结构化
  * 截止板块的详情页把本函数输出嵌进该板块；没有的页由 seasonToolsHtml
@@ -227,7 +246,7 @@ function remindRowsHtml(region, level, slug) {
   if (nx) {
     h += '<div class="rowline"><div class="rl">' + L("下一截止", "Next deadline") + '</div><div class="rv">' +
       esc(en() ? nx.labelEn : nx.labelCn) + ' · ' + esc(nx.dateText) + ' · <b class="' + (nx.days != null && nx.days <= 7 ? "days-red" : "") + '">' + esc(cmCountdown(nx.days)) + '</b>' +
-      (nx.entryTerm ? '<br><span class="small dim">' + esc(nx.entryTerm) + '</span>' : "") + '</div></div>';
+      (nx.entryTerm ? '<br><span class="small dim">' + esc(cmEntryTerm(nx.entryTerm)) + '</span>' : "") + '</div></div>';
     var on = CM.reminderOn(region, level, slug);
     var bellSvg = '<svg class="remind-bell' + (on ? "" : " wiggle") + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>';
     var subText = on ? remindWhenText(nx) : L("打开后，每个截止提前 7 天、上午 9:00 本地通知你，不用自己记日期。", "When on, a local notification reaches you 7 days before each deadline, at 9:00 AM — no need to remember dates yourself.");
@@ -366,7 +385,7 @@ function transferSeasonHtml() {
       '<button data-act="school" data-region="' + r.fav.region + '" data-level="' + r.fav.level + '" data-slug="' + esc(r.fav.slug) + '" style="background:none;border:none;padding:0;cursor:pointer;text-align:left;"><span class="font-brush" style="font-size:16px;color:var(--text);">' + esc(name) + ' ›</span></button>' +
       '<div style="margin-top:4px;font-size:15px;">' + esc(en() ? r.ev.labelEn : r.ev.labelCn) + ' · ' + esc(r.ev.dateText) +
       (r.days != null ? ' · <b class="' + (r.days <= 7 ? "days-red" : "") + '">' + esc(cmCountdown(r.days)) + '</b>' : '') + '</div>' +
-      (r.ev.entryTerm ? '<div class="small" style="color:var(--dim);margin-top:2px;">' + esc(r.ev.entryTerm) + '</div>' : '') +
+      (r.ev.entryTerm ? '<div class="small" style="color:var(--dim);margin-top:2px;">' + esc(cmEntryTerm(r.ev.entryTerm)) + '</div>' : '') +
       '</div>';
   });
   return h + '</section>';
@@ -509,7 +528,7 @@ function cmCardFacts(region, level, slug) {
   } else if (region === "ca") {
     add("分组", "Group", li.tier === "famous" ? "知名大学" : "其他大学", li.tier === "famous" ? "Leading universities" : "Other universities");
     if (li.lang === "fr") add("授课语言", "Teaching language", "法语授课为主", "Mainly French-taught");
-    if (li.prov) add("所在省", "Province", li.prov);
+    if (li.prov) add("所在省", "Province", li.prov, caProvEn(li.prov));
   } else if (region === "uk") {
     add("分组", "Group", li.tier === "g5" ? "G5 顶尖名校" : (li.tier === "other" ? "其他大学" : "罗素集团"), li.tier === "g5" ? "G5" : (li.tier === "other" ? "Other universities" : "Russell Group"));
     if (li.reg) add("地区", "Region", ukRegLabel(li.reg));
