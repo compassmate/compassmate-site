@@ -4567,7 +4567,7 @@ function usCalcHtml(){
   var algo=en()?[
     "The baseline is each school's overall admission rate (latest release from the U.S. Department of Education's College Scorecard).",
     "Tests: where your SAT / ACT falls within the school's middle 50% — below the 25th percentile pulls the estimate down noticeably, above the 75th lifts it, and near the middle it barely adjusts.",
-    "GPA: for schools with a CDS band distribution (94 schools), your GPA's percentile among enrolled freshmen is interpolated from the distribution; for schools with only a mean (30 schools), your GPA is compared with the mean as a “mean-based estimate, no bands”, with third-party predicted values and IPEDS-basis means specially labelled; for schools with no GPA data (302 schools), the GPA factor is left out and only the admission rate and tests are used, which the results state.",
+    "GPA: for schools with a CDS band distribution (100 schools), your GPA's percentile among enrolled freshmen is interpolated from the distribution; for schools with only a mean (30 schools), your GPA is compared with the mean as a “mean-based estimate, no bands”, with third-party predicted values and IPEDS-basis means specially labelled; for schools with no GPA data (308 schools), the GPA factor is left out and only the admission rate and tests are used, which the results state.",
     "For percentage-scale schools (e.g. freshman means of 93.52 or 94.0/100), your GPA is first converted with 60 + 10 × GPA before comparing; weighted-scale means and distributions are not directly comparable with an unweighted GPA, and the results label this.",
     "When both signals exist they are combined as a geometric mean; the chance range widens with fewer signals and weaker bases — fewer signals, wider range.",
     "Tiers follow the midpoint of the range: ≥70% Safety, 40%–70% Match, <40% Reach.",
@@ -4575,7 +4575,7 @@ function usCalcHtml(){
   ]:[
     "基准是学校整体录取率（美国教育部 College Scorecard 最新发布）。",
     "标化：看你的 SAT / ACT 落在该校录取中间 50% 的什么位置——在 25 分位以下会明显拉低，在 75 分位以上会明显拉高，中点附近基本不调整。",
-    "GPA：有 CDS 分段分布的学校（94 所），按分布插值出你的 GPA 在该校入学新生中的百分位；只有平均值的学校（30 所），拿你的 GPA 与该校均值比，按「均值估算、无分段」处理，其中第三方预测值与 IPEDS 口径均值会特别标注；没有 GPA 数据的学校（302 所），GPA 项留空、只用录取率与标化算，结果里会写明。",
+    "GPA：有 CDS 分段分布的学校（100 所），按分布插值出你的 GPA 在该校入学新生中的百分位；只有平均值的学校（30 所），拿你的 GPA 与该校均值比，按「均值估算、无分段」处理，其中第三方预测值与 IPEDS 口径均值会特别标注；没有 GPA 数据的学校（308 所），GPA 项留空、只用录取率与标化算，结果里会写明。",
     "百分制学校（如石溪、RIT 的新生均值是 93.52、94.0/100）先把你的 GPA 按 60 + 10 × GPA 换到百分制再比；加权口径学校的均值 / 分布与未加权 GPA 不可直接比较，结果里会标注。",
     "两个信号都有时取几何平均合成；概率区间按信号多少与口径强弱放宽——信号越少、口径越弱，区间越宽。",
     "分档按概率中值：≥70% 保底、40%–70% 匹配、<40% 冲刺。",
