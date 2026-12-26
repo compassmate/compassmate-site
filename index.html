@@ -4429,7 +4429,8 @@ function euCalcHtml(){
       : L("高考总分占本省满分的百分比（例如总分 600、满分 750，即 80%）","Gaokao total as a percentage of your province's full marks (e.g. 600 out of 750 = 80%)"))+'</label>'+
       '<input type="number" id="in-euthr" min="0" max="100" step="0.5" inputmode="decimal" placeholder="'+L("选填","Optional")+'" value="'+(S.euCalcScore!=null?S.euCalcScore:"")+'"></div>';
     h+='<p class="small" id="euerr" role="alert" style="color:var(--gold);display:none;"></p>';
-    h+='<button class="btn-red" data-act="euthrgo" style="width:100%;">'+L("对照"+info.zh+" "+info.count+" 所大学","Check against the "+info.count+" universities in "+info.en)+'</button>';
+    var euN=lightList("eu","ug").filter(function(li){return li.country===country;}).length;
+    h+='<button class="btn-red" data-act="euthrgo" style="width:100%;">'+L("对照"+info.zh+" "+euN+" 所大学","Check against the "+euN+" universities in "+info.en)+'</button>';
   } else {
     h+='<p style="margin:14px 0 0;">'+(country==="fr"
       ? L("法国没有官方高考分数线，没有数值可对照。下面逐校列出各校对中国申请人的公布口径，点学校名进详情页看全文。","France publishes no official Gaokao cut-off line, so there is no number to check against. Each school's published position for Chinese applicants is listed below — tap a school to read its full page.")
@@ -4523,7 +4524,7 @@ function calcTitleHtml(){
   if(S.level==="grad")
     return '<h1 class="calc-h1 calc-title">'+L("研究生没有录取概率测算","No chances estimator for graduate study")+'</h1><p class="calc-intro">'+gradNoCalcText(region)+'</p>';
   if(region==="us"){
-    var n=lightList("us","ug").length||426;
+    var n=lightList("us","ug").length;
     return '<h1 class="calc-h1 calc-title">'+L("录取概率测算","Admission Chances")+'</h1><p class="calc-intro">'+L("填入你的成绩，测算结果会把 "+n+" 所学校分成冲刺、匹配、保底三档，并给出每所的概率区间与测算依据。","Enter your scores and the results sort all "+n+" schools into Reach, Match, and Safety, with a chance range and the basis for each estimate.")+'</p>';
   }
   if(region==="jp")
@@ -4543,7 +4544,8 @@ function gradNoCalcText(region){
   if(region==="uk") return L("研究生录取由各项目逐个决定，英国项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科成绩要求（英国学位等级 First / 2:1 与项目公布的中国本科对应口径）、语言等级带、GRE/GMAT 口径与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and UK programs don't publish admission rates, so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published degree-class requirement (First / 2:1, with any China-equivalent basis the program publishes), language band, GRE/GMAT position, and deadline to check yourself against.");
   if(region==="au") return L("研究生录取由各项目逐个决定，澳洲项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科成绩要求（澳洲 WAM / GPA 口径）、IELTS 语言要求、GRE/GMAT 口径与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and Australian programs don't publish admission rates, so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published grade requirement (Australian WAM / GPA basis), IELTS requirement, GRE/GMAT position, and deadline to check yourself against.");
   if(region==="eu") return L("研究生录取由各项目逐个决定，欧洲项目也不公布录取率，没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科背景、成绩口径、GRE/GMAT 口径、语言与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and European programs don't publish admission rates, so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published background, grade, GRE/GMAT, language, and deadline requirements to check yourself against.");
-  return L("研究生录取由各项目逐个决定，日本项目也不公布录取率——留学罗盘 50 个精选项目都没有公布——没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科背景、成绩口径、GRE/GMAT 口径、语言、选拔方式与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and Japanese programs don't publish admission rates — none of the 50 featured programs here does — so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published background, grade, GRE/GMAT, language, selection-method and deadline requirements to check yourself against.");
+  var gjpN=(DATA["grad-jp"]&&DATA["grad-jp"].programs)?DATA["grad-jp"].programs.length:null;
+  return L("研究生录取由各项目逐个决定，日本项目也不公布录取率——留学罗盘"+(gjpN!=null?(" "+gjpN+" 个"):"")+"精选项目都没有公布——没有诚实的概率可算。请看热门项目详情页：每个项目都列了官网公布的本科背景、成绩口径、GRE/GMAT 口径、语言、选拔方式与截止要求，可以逐项对照自己是否达标。","Graduate admissions are decided program by program, and Japanese programs don't publish admission rates — none of the"+(gjpN!=null?(" "+gjpN):"")+" featured programs here does — so there is no honest probability to calculate. Use the featured program pages instead: each one lists the published background, grade, GRE/GMAT, language, selection-method and deadline requirements to check yourself against.");
 }
 /* 研究生测算页跳转钮（2026-12-08 Lan 真机点名改版）：原研究生入口
    三卡（gradCalcCardsHtml）是选校页研究生入口的复制件，已撤下；说明
@@ -4775,6 +4777,20 @@ function render(){
     }
   }
   else if(S.tab==="calc"){
+    /* 测算/对照页的学校计数（intro 与各对照钮）一律取自 DATA.index /
+       DATA["grad-jp"] 本身——与测算实际遍历的数据集同源。索引未到时
+       先显示加载中、数据到达后重画，绝不显示兜底或过期计数（原美国
+       intro 的 ||426 兜底即在此竞态下漏出、与结果总数对不上）。 */
+    if(!DATA.index){
+      app.innerHTML='<div class="loading">'+L("加载中…","Loading…")+'</div>';
+      loadData("index").then(function(){ if(!S.view&&S.tab==="calc") render(); });
+      return;
+    }
+    if(S.level==="grad"&&S.region==="jp"&&!DATA["grad-jp"]){
+      app.innerHTML='<div class="loading">'+L("加载中…","Loading…")+'</div>';
+      loadData("grad-jp").then(function(){ if(!S.view&&S.tab==="calc") render(); });
+      return;
+    }
     app.innerHTML=calcWrap(calcHtml());
     if(S.region==="eu"&&S.level==="ug"){
       loadData("eu").then(function(){
