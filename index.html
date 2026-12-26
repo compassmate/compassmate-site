@@ -2002,7 +2002,7 @@ function jpGroupListHtml(groups,opts){
       var orig=it[0]||"", cn=it[1]||"", deg=it[2]||"", code=it[3]||"", eng=it[4]||"";
       var main=en()?(eng||orig||cn):(cn||orig);
       var others=[];
-      [cn,orig,eng].forEach(function(x){ if(x&&x!==main&&others.indexOf(x)===-1) others.push(x); });
+      (opts.gradAll?[cn,orig]:[cn,orig,eng]).forEach(function(x){ if(x&&x!==main&&others.indexOf(x)===-1) others.push(x); });
       if(opts.gradAll) deg=gradRowDegree(it);
       if(en()){ others=[]; if(!opts.gradAll) main=enName(main); }
       var sub=others.length?' <span class="cn">'+esc(others.join(" · "))+'</span>':"";
@@ -3112,7 +3112,7 @@ function runMajorSearch(){
             main=gradRowNameEn(it); sub="";
           } else if(S.region==="jp"){
             main=it[1]||it[0];
-            var oth=[]; [it[1],it[0],it[4]].forEach(function(x){if(x&&x!==main&&oth.indexOf(x)===-1)oth.push(x);});
+            var oth=[]; [it[1],it[0]].forEach(function(x){if(x&&x!==main&&oth.indexOf(x)===-1)oth.push(x);});
             sub=oth.join(" · ");
           } else {
             main=it[1]||it[0];
