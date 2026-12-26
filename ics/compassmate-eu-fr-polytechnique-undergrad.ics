@@ -20,12 +20,12 @@ UID:eu-fr-polytechnique-undergrad-Round 3 申请截止（窗口 2027 年 1 月 7
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-SUMMARY:巴黎综合理工学院 Round 3 申请截止（窗口 2027 年 1 月 7 日起，14:00 CET）截止
+SUMMARY:巴黎综合理工学院 Round 3 申请截止（窗口 2027 年 1 月 8 日起，14:00 CET）截止
 DESCRIPTION:2027 年入学
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:巴黎综合理工学院 Round 3 申请截止（窗口 2027 年 1 月 7 日起，14:00 CET）截止提醒
+DESCRIPTION:巴黎综合理工学院 Round 3 申请截止（窗口 2027 年 1 月 8 日起，14:00 CET）截止提醒
 END:VALARM
 END:VEVENT
 END:VCALENDAR
