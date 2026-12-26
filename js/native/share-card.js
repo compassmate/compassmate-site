@@ -557,7 +557,7 @@ export async function renderShareCard(school, personal, opts = {}) {
   const ctx = canvas.getContext('2d');
 
   const primaryName = en ? school.nameEn : school.nameCn;
-  const secondaryName = en ? school.nameCn : school.nameEn;
+  const secondaryName = en ? '' : school.nameEn; // 英文卡只出英文校名
   const meta = en ? school.metaEn : school.metaCn;
   const block = personal ? buildPersonalBlock(personal, lang) : null;
 
@@ -749,11 +749,15 @@ export async function renderShareCard(school, personal, opts = {}) {
   ctx.lineTo(TEXT_R, FOOTER_LINE_Y);
   ctx.stroke();
 
-  embossText(ctx, '留学罗盘', 93, 1326, 38, '#EFF0F1', '#C2C3C7');
-  const brandW = measureCardText(ctx, '留学罗盘', 38);
-  ctx.font = font(31);
-  ctx.fillStyle = '#C4C5C9';
-  ctx.fillText('CompassMate', 93 + brandW + 16, 1326);
+  if (en) {
+    embossText(ctx, 'CompassMate', 93, 1326, 38, '#EFF0F1', '#C2C3C7');
+  } else {
+    embossText(ctx, '留学罗盘', 93, 1326, 38, '#EFF0F1', '#C2C3C7');
+    const brandW = measureCardText(ctx, '留学罗盘', 38);
+    ctx.font = font(31);
+    ctx.fillStyle = '#C4C5C9';
+    ctx.fillText('CompassMate', 93 + brandW + 16, 1326);
+  }
 
   /* 标语/日期右界内收至 QR_SAFE_R 给二维码让位：中文标语 28px 原样，
    * 英文标语较长时逐级缩字号（下限 20），不压品牌行、不压码面。 */
@@ -826,7 +830,7 @@ export async function shareCardImage(canvas, school, personal, opts = {}) {
   const share = await getPlugin('Share');
   if (fs && share) {
     const written = await fs.writeFile({ path: filename, data: base64, directory: 'CACHE' });
-    await share.share({ title: '留学罗盘选校卡', files: [written.uri] });
+    await share.share({ title: opts.lang === 'en' ? 'CompassMate share card' : '留学罗盘选校卡', files: [written.uri] });
     return { ok: true, via: 'share-sheet' };
   }
   const a = document.createElement('a');

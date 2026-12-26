@@ -70,6 +70,9 @@ function formatDate(d, lang) {
   return `${d.getFullYear()} 年 ${d.getMonth() + 1} 月 ${d.getDate()} 日`;
 }
 
+/* 英文通知里的入学季：对照表在 cm-ui.js（页面全局函数）；没有页面环境时原样返回 */
+const termEn = (t) => (typeof globalThis.cmEntryTermEn === 'function' ? globalThis.cmEntryTermEn(t) : t);
+
 /** 组装一条通知（纯函数，可单测）。 */
 export function buildNotification(key, fav, event, lang = 'cn', now = new Date()) {
   const fire = reminderFireDate(event, now);
@@ -86,7 +89,7 @@ export function buildNotification(key, fav, event, lang = 'cn', now = new Date()
         : `距${name}${label}截止还有 ${daysAtFire} 天`,
     body:
       lang === 'en'
-        ? `Deadline: ${formatDate(deadline, 'en')}${event.entryTerm ? ` · ${event.entryTerm}` : ''}`
+        ? `Deadline: ${formatDate(deadline, 'en')}${event.entryTerm ? ` · ${termEn(event.entryTerm)}` : ''}`
         : `截止日期：${formatDate(deadline, 'cn')}${event.entryTerm ? ` · ${event.entryTerm}` : ''}`,
     schedule: { at: fire, allowWhileIdle: true },
     extra: { schoolKey: key, slug: fav.slug, level: fav.level },

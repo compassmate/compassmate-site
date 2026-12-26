@@ -225,11 +225,165 @@ var CM_ENTRY_TERM_EN = {
   "2027 冬季入学": "Winter 2027 entry",
   "2028 冬/春季入学": "Winter/Spring 2028 entry",
   "2028 春季入学": "Spring 2028 entry",
-  "2027 入学季（1/5/8 月三次入学）": "2027 entry (three intakes: January, May, August)"
+  "2027 入学季（1/5/8 月三次入学）": "2027 entry (three intakes: January, May, August)",
+  /* 以下 2026-12-26 补：其余六个地区 deadlines.json 里出现过的取值；年份未明一类没有收，原样显示 */
+  "2 月入学": "February entry",
+  "2025 年 9 月入学": "September 2025 entry",
+  "2025 年入学": "2025 entry",
+  "2025年10月入学": "October 2025 entry",
+  "2025年4月入学": "April 2025 entry",
+  "2025年春季学期": "Spring semester 2025",
+  "2025年秋季学期": "Fall semester 2025",
+  "2026 入学周期": "2026 entry cycle",
+  "2026 夏季入学（Summer 2026）": "Summer 2026 entry",
+  "2026 年入学": "2026 entry",
+  "2026 年入学（Trimester 1, 2026）": "2026 entry (Trimester 1, 2026)",
+  "2026 年入学（Trimester 3, 2026）": "2026 entry (Trimester 3, 2026)",
+  "2026 秋季入学（Fall 2026）": "Fall 2026 entry",
+  "2026/27 入学": "2026/27 entry",
+  "2026/27 冬季学期": "Winter semester 2026/27",
+  "2026–2027 学年申请季": "2026–2027 application cycle",
+  "2026–2027 学年申请季（9 月入学）": "2026–2027 application cycle (September entry)",
+  "2026–2027 学年（9 月入学）": "2026–2027 academic year (September entry)",
+  "2026–27 周期": "2026–27 cycle",
+  "2026年10月/2027年4月入学": "October 2026 / April 2027 entry",
+  "2026年10月入学": "October 2026 entry",
+  "2026年4月入学": "April 2026 entry",
+  "2026年9月/2027年4月入学": "September 2026 / April 2027 entry",
+  "2026年9月入学": "September 2026 entry",
+  "2026年秋季入学": "Fall 2026 entry",
+  "2027 冬季入学（Winter 2027）": "Winter 2027 entry",
+  "2027 夏季入学（Summer 2027）": "Summer 2027 entry",
+  "2027 夏季入学（Summer 2027，in-person）": "Summer 2027 entry (in-person)",
+  "2027 年 1 月入学": "January 2027 entry",
+  "2027 年 10 月入学": "October 2027 entry",
+  "2027 年 2 月入学": "February 2027 entry",
+  "2027 年 2 月入学（Semester 1）": "February 2027 entry (Semester 1)",
+  "2027 年 2 月入学（Semester 1）／2027 年 7 月入学（Semester 2）": "February 2027 entry (Semester 1) / July 2027 entry (Semester 2)",
+  "2027 年 2 月入学（Semester 1，2027-02-01 开学）": "February 2027 entry (Semester 1, classes start 1 February 2027)",
+  "2027 年 2 月入学（Semester 1，2027-02-22 开学）": "February 2027 entry (Semester 1, classes start 22 February 2027)",
+  "2027 年 2 月入学（Term 1）": "February 2027 entry (Term 1)",
+  "2027 年 2 月入学／2027 年 7 月入学": "February 2027 entry / July 2027 entry",
+  "2027 年 3 月入学（Trimester 1）": "March 2027 entry (Trimester 1)",
+  "2027 年 5 月/9 月班": "May / September 2027 cohorts",
+  "2027 年 5 月入学（May 2027）": "May 2027 entry",
+  "2027 年 5/6 月入学（Term 2）": "May / June 2027 entry (Term 2)",
+  "2027 年 6 月班（June 2027）": "June 2027 cohort",
+  "2027 年 7 月入学（Semester 2）": "July 2027 entry (Semester 2)",
+  "2027 年 8 月入学": "August 2027 entry",
+  "2027 年 8 月入学（Semester 2）": "August 2027 entry (Semester 2)",
+  "2027 年 9 月 intake": "September 2027 intake",
+  "2027 年 9 月入学": "September 2027 entry",
+  "2027 年 9 月入学（2026 年 10 月 1 日开放）": "September 2027 entry (opens 1 October 2026)",
+  "2027 年 9 月入学（2027 年 9 月 6 日开学）": "September 2027 entry (classes start 6 September 2027)",
+  "2027 年 9 月入学（September 2027）": "September 2027 entry",
+  "2027 年 9 月入学（Term 3）": "September 2027 entry (Term 3)",
+  "2027 年 9 月或 1 月入学": "September or January 2027 entry",
+  "2027 年 9 月或 2028 年 1 月入学": "September 2027 or January 2028 entry",
+  "2027 年入学": "2027 entry",
+  "2027 年入学季": "2027 entry",
+  "2027 年入学（2027 intake）": "2027 entry",
+  "2027 年入学（2027–2028 学年）": "2027 entry (2027–2028 academic year)",
+  "2027 年入学（27/28 entry，2027 年 9/10 月开学）": "2027 entry (27/28 entry; classes start September / October 2027)",
+  "2027 年秋季入学": "Fall 2027 entry",
+  "2027 年秋季学期入学": "Fall semester 2027 entry",
+  "2027 春夏入学（Spring/Summer 2027，5月开学）": "Spring/Summer 2027 entry (classes start in May)",
+  "2027 春季入学（Spring 2027）": "Spring 2027 entry",
+  "2027 秋季/2028 冬季入学（Fall 2027 / Winter 2028）": "Fall 2027 / Winter 2028 entry",
+  "2027 秋季入学（Fall 2027）": "Fall 2027 entry",
+  "2027-28 入学": "2027-28 entry",
+  "2027-28 学年入学": "2027-28 academic year entry",
+  "2027-28 秋季入学": "Fall 2027-28 entry",
+  "2027/28 入学": "2027/28 entry",
+  "2027/28 冬季学期（9 月入学）": "Winter semester 2027/28 (September entry)",
+  "2027/28 学年": "2027/28 academic year",
+  "2027/28 学年入学": "2027/28 academic year entry",
+  "2027–2028 学年": "2027–2028 academic year",
+  "2027–2028 学年入学": "2027–2028 academic year entry",
+  "2027–2028 学年（9 月入学）": "2027–2028 academic year (September entry)",
+  "2027年10月入学": "October 2027 entry",
+  "2027年10月预科入学": "October 2027 entry (preparatory course)",
+  "2027年12月入学": "December 2027 entry",
+  "2027年4月 / 9月入学": "April / September 2027 entry",
+  "2027年4月/10月入学": "April / October 2027 entry",
+  "2027年4月/9月入学": "April / September 2027 entry",
+  "2027年4月入学": "April 2027 entry",
+  "2027年4月及2026年9月入学": "April 2027 and September 2026 entry",
+  "2027年4月或9月入学": "April or September 2027 entry",
+  "2027年9月入学": "September 2027 entry",
+  "2027年9月或2028年4月入学": "September 2027 or April 2028 entry",
+  "2027年秋季入学": "Fall 2027 entry",
+  "2028 冬季入学（Winter 2028）": "Winter 2028 entry",
+  "2028 年入学": "2028 entry",
+  "9 月入学": "September entry",
+  "9 月入学（Typical Entry）": "September entry (Typical Entry)",
+  "AY2027 入学": "AY2027 entry",
+  "AY2027/28 入学": "AY2027/28 entry",
+  "Early Semester 1 Nursing 2027 入学（2027-01-25 开学）": "Early Semester 1 Nursing 2027 entry (classes start 25 January 2027)",
+  "July 2027 入学": "July 2027 entry",
+  "Semester 1 2027 入学": "Semester 1 2027 entry",
+  "Semester 1, 2026 入学": "Semester 1, 2026 entry",
+  "Semester 1, 2027 入学": "Semester 1, 2027 entry",
+  "Semester 2 2027 入学": "Semester 2 2027 entry",
+  "Semester 2, 2026 入学": "Semester 2, 2026 entry",
+  "Semester 3, 2026 入学": "Semester 3, 2026 entry",
+  "Session 1 2027 入学（2027-03-08 开学）": "Session 1 2027 entry (classes start 8 March 2027)",
+  "Session 1, 2027 入学": "Session 1, 2027 entry",
+  "Session 2, 2026 入学": "Session 2, 2026 entry",
+  "Session 2, 2027 入学": "Session 2, 2027 entry",
+  "Session 3, 2027 入学": "Session 3, 2027 entry",
+  "Study Period 1, 2027 入学": "Study Period 1, 2027 entry",
+  "Study Period 2, 2027 入学": "Study Period 2, 2027 entry",
+  "Summer 2027 入学": "Summer 2027 entry",
+  "Summer Term 2027 入学": "Summer Term 2027 entry",
+  "Term 1 2027 入学": "Term 1 2027 entry",
+  "Term 3 2027 入学": "Term 3 2027 entry",
+  "Term 4 2027 入学": "Term 4 2027 entry",
+  "Term 5 2027 入学": "Term 5 2027 entry",
+  "Trimester 1 2026 入学": "Trimester 1 2026 entry",
+  "Trimester 1 2027 入学": "Trimester 1 2027 entry",
+  "Trimester 1, 2027 入学": "Trimester 1, 2027 entry",
+  "Trimester 2 2026 入学": "Trimester 2 2026 entry",
+  "Trimester 2 2027 入学": "Trimester 2 2027 entry",
+  "Trimester 2, 2027 入学": "Trimester 2, 2027 entry",
+  "Trimester 3 2026 入学": "Trimester 3 2026 entry",
+  "Trimester 3, 2027 入学": "Trimester 3, 2027 entry",
+  "冬季入学": "Winter entry",
+  "冬季入学（1 月）": "Winter entry (January)",
+  "冬季入学（Winter）": "Winter entry",
+  "冬季入学（Winter，次年 1 月）": "Winter entry (January of the following year)",
+  "冬季学期": "Winter semester",
+  "夏/秋入学": "Summer / Fall entry",
+  "夏季入学": "Summer entry",
+  "夏季入学（5 月）": "Summer entry (May)",
+  "夏季入学（Summer）": "Summer entry",
+  "夏季学期": "Summer semester",
+  "年度入学": "Annual entry",
+  "春季入学": "Spring entry",
+  "春季入学（5 月）": "Spring entry (May)",
+  "春季入学（Spring，7 月）": "Spring entry (July)",
+  "春季入学（Spring，次年 5 月）": "Spring entry (May of the following year)",
+  "春季学期": "Spring semester",
+  "次年 1 月入学": "January entry (the following year)",
+  "次年 5 月入学": "May entry (the following year)",
+  "次年 9 月入学": "September entry (the following year)",
+  "秋季入学": "Fall entry",
+  "秋季入学（9 月）": "Fall entry (September)",
+  "秋季入学（Autumn，2–3 月）": "Fall entry (Autumn, February–March)",
+  "秋季入学（Fall）": "Fall entry",
+  "秋季入学（Fall，9 月）": "Fall entry (September)",
+  "秋季入学（Fall，唯一入学季）": "Fall entry (the only intake)",
+  "秋季学期": "Fall semester",
+  "第 1 学期入学（Semester 1）": "Semester 1 entry",
+  "第 1 学期入学（Semester 1，2 月）": "Semester 1 entry (February)",
+  "第 2 学期入学（Semester 2）": "Semester 2 entry",
+  "第 2 学期入学（Semester 2，7 月）": "Semester 2 entry (July)",
+  "第 2 学期入学（Semester 2，7–8 月）": "Semester 2 entry (July–August)"
 };
-function cmEntryTerm(s) {
-  return en() && Object.prototype.hasOwnProperty.call(CM_ENTRY_TERM_EN, s) ? CM_ENTRY_TERM_EN[s] : s;
+function cmEntryTermEn(s) {
+  return Object.prototype.hasOwnProperty.call(CM_ENTRY_TERM_EN, s) ? CM_ENTRY_TERM_EN[s] : s;
 }
+function cmEntryTerm(s) { return en() ? cmEntryTermEn(s) : s; }
 
 /* ---------------- 详情页截止区：下一截止 + 提醒开关 + 加入日历 ----------------
  * 构建 2 第二组（可发现性）：提醒开关归位到截止日期信息旁边——有结构化
@@ -307,13 +461,13 @@ function centerCountdownHtml(r) {
 }
 function seasonCenterCardHtml(r) {
   var f = r.fav;
-  var name = en() ? f.nameEn : f.nameCn, sub = en() ? f.nameCn : f.nameEn;
+  var name = en() ? f.nameEn : f.nameCn, sub = zhSub(f.nameEn);
   var h = '<article class="neu-card season-card">';
   h += '<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;"><button data-act="school" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" style="flex:1;min-width:0;text-align:left;background:none;border:none;padding:0;cursor:pointer;"><span class="font-brush" style="font-size:20px;line-height:1.35;letter-spacing:.02em;color:var(--text);">' + esc(name) + ' ›</span></button>' +
     /* S7（2026-12-03 按定稿重排）：已收藏丸改定稿 .neu-key 浮雕丸
        （全 App 的 .btn-fav 口径不动、只此一处按定稿换）。 */
     '<button type="button" class="neu-key font-brush" data-act="fav" data-region="' + f.region + '" data-level="' + f.level + '" data-slug="' + esc(f.slug) + '" aria-label="' + esc(L("取消收藏" + f.nameCn, "Remove " + f.nameEn + " from saved")) + '" style="flex:none;border-radius:999px;padding:8px 16px;font-size:14px;letter-spacing:.05em;">★ ' + L("已收藏", "Saved") + '</button></div>';
-  h += '<div class="small" style="color:var(--dim);margin-top:4px;">' + esc(sub) + ' · ' + esc((en() ? REGION_EN[f.region] : REGION_ZH[f.region]) || f.region) + ' · ' + (f.level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</div>';
+  h += '<div class="small" style="color:var(--dim);margin-top:4px;">' + esc(sub) + esc((en() ? REGION_EN[f.region] : REGION_ZH[f.region]) || f.region) + ' · ' + (f.level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</div>';
   if (r.next) {
     var on = CM.reminderOn(f.region, f.level, f.slug);
     /* S9：截止行随提醒开关变灰联动（定稿 reminderOn ? 正文色 : dim）。 */
@@ -472,7 +626,7 @@ function checklistHtml(region, level, slug) {
   var attrs = ' data-region="' + region + '" data-level="' + level + '" data-slug="' + esc(slug) + '"';
   var h = '<div class="season-scope"><div style="padding:0 16px;">' + backTop;
   h += '<h1 class="font-brush" style="font-size:24px;margin:16px 0 2px;">' + esc(en() ? v.nameEn : v.nameCn) + '</h1>' +
-    '<p style="margin:0;color:var(--dim);">' + esc(en() ? v.nameCn : v.nameEn) + ' · ' + L("申请清单", "Application checklist") + ' · ' + (level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</p>';
+    '<p style="margin:0;color:var(--dim);">' + esc(zhSub(v.nameEn)) + L("申请清单", "Application checklist") + ' · ' + (level === "ug" ? L("本科", "Undergraduate") : L("研究生", "Graduate")) + '</p>';
   h += '<div class="card" style="padding:14px 16px;margin-top:14px;">';
   if (v.next) {
     h += '<div>' + esc(en() ? v.next.labelEn : v.next.labelCn) + ' · ' + esc(v.next.dateText) + ' · <b class="' + (v.days != null && v.days <= 7 ? "days-red" : "") + '">' + esc(cmCountdown(v.days)) + '</b></div>';
@@ -538,7 +692,7 @@ function cmCardFacts(region, level, slug) {
   } else if (region === "eu") {
     add("国家", "Country", euCountryLabel(li.country));
     var es = (DATA.eu && DATA.eu.schools && DATA.eu.schools[slug]) || null;
-    if (es) add("授课语言", "Teaching language", pick(es.teach_lang_cn, es.teach_lang_en));
+    if (es) add("授课语言", "Teaching language", pickDetail(es.teach_lang_cn, es.teach_lang_en));
   } else if (region === "jp") {
     add("分组", "Group", jpGroupLabel(li.grp));
     add("地区", "Region", jpRegionLabel(li.area));
@@ -550,7 +704,7 @@ function cmCardFacts(region, level, slug) {
   } else {
     placeCn = REGION_ZH[region]; placeEn = REGION_EN[region];
   }
-  var cityCn = li.city || "", cityEn = li.city || "";
+  var cityCn = li.city || "", cityEn = window.cityEn(li.city);
   if (region === "us" && li.st) { cityCn = li.city + ", " + li.st; cityEn = cityCn; }
   return {
     slug: slug, nameCn: li.cn, nameEn: li.en,
