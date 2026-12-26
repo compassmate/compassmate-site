@@ -1526,6 +1526,16 @@ var EXT_AMT_RE = /\d[\d,]*(?:\.\d+)?(?:\s?[-–—~～〜]\s?\d[\d,]*(?:\.\d+)?)
    数会以偏概全：这类有歧义的维持「见详情页」，不猜。 */
 var EXT_HOLD_RE = /学费按专业|按领域缴学费|学费与杂费|\d\s?\+\s?国际学生费/;
 var EXT_CODE = { "瑞典克朗": "SEK", "加元": "CAD" };
+/* 原文写明是「三年总学费」这类多年合计的，短值后标「（三年总计）」，免得
+   混在「/年」行里被读成一年的价（Lan 2026-12-26 定）。只看金额前紧贴的
+   措辞；初年度合计、第 N 年、年份（2026 年…）都不算。 */
+var TOTAL_YEARS_RE = /(?:^|[^\d第十])([二两三四五六七八]|[2-8])\s?年制?(?:总学费|学费总计|学费合计|总费用?|合计|总计)(?:约|为|：)?\s?$/;
+var TOTAL_YEARS_NUM = "二三四五六七八";
+function totalYearsNote(before,en){
+  var m=before.match(TOTAL_YEARS_RE); if(!m) return "";
+  var c=m[1]==="两"?"二":m[1],i=TOTAL_YEARS_NUM.indexOf(c),n=i>=0?i+2:+c;
+  return en?" ("+n+"-year total)":"（"+(n===2?"两":TOTAL_YEARS_NUM[n-2])+"年总计）";
+}
 function findAmounts(t,re){
   re=re||AMT_RE;
   var out=[]; re.lastIndex=0; var m;
@@ -1621,6 +1631,7 @@ function shortTuitionText(raw,en){
   var basis="";
   var bm=pick.after.match(/^（(20\d{2}) 年度起/);
   if(bm) basis=en?" (from "+bm[1]+")":"（"+bm[1]+" 年度起）";
+  if(!per&&!basis) basis=totalYearsNote(pick.before,en);
   var amt=pick.text.replace(/\s+/g,"");
   if(ext){
     var cm=amt.match(/瑞典克朗|加元|SEK|CAD|AUD/),cur=cm?cm[0]:"",num=amt.split(cur).join("");
