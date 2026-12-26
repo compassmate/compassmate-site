@@ -3494,6 +3494,17 @@ function ccDetailHtml(slug){
   h+=backBarHtml(backBtn)+'</div>';
   return h;
 }
+/* 系统保障的对象形态（4 所 SUNY 校的 guaranteeNotes 为 {text, 两条官方原文,
+   source_urls}）：逐段呈现，缺哪段略哪段。 */
+function nyGuaranteeHtml(gn){
+  var h="";
+  if(gn.text) h+='<div class="prose small">'+nl(gn.text)+'</div>';
+  if(gn.transfer_guarantee_official) h+='<div class="prose small" style="margin-top:8px;">'+L("官方原文（转学录取保障）：","Official wording — Transfer Guarantee: ")+nl(gn.transfer_guarantee_official)+'</div>';
+  if(gn.transfer_paths_official) h+='<div class="prose small" style="margin-top:8px;">'+L("官方原文（课程折算保障）：","Official wording — Transfer Paths: ")+nl(gn.transfer_paths_official)+'</div>';
+  var urls=(gn.source_urls||[]).filter(Boolean);
+  if(urls.length) h+='<p class="small dim" style="margin:8px 0 0;line-height:1.65;overflow-wrap:anywhere;">'+L("来源：","Sources: ")+urls.map(function(u){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(u)+'</a>';}).join(" · ")+'</p>';
+  return h;
+}
 /* 纽约社区大学详情页（降级形态，2026-12-09）：纽约无 UC 式逐校去向矩阵，
    去向只呈现各校官方公布的主要去向名单＋个别人数/占比（口径与年份随数据
    标注）；校际通道与系统保障单独成节；SUNY 校的录取保障限纽约州居民，
@@ -3539,7 +3550,7 @@ function nyCcDetailHtml(c){
     (c.pathways||[]).forEach(function(p){
       h+='<h3 class="sub-title" style="margin-top:14px;">'+esc(p.name)+'</h3><div class="prose small">'+nl(p.description||"")+'</div>';
     });
-    if(c.guaranteeNotes) h+='<h3 class="sub-title" style="margin-top:14px;">'+L("系统保障","System guarantee")+'</h3><div class="prose small">'+nl(c.guaranteeNotes)+'</div>';
+    if(c.guaranteeNotes) h+='<h3 class="sub-title" style="margin-top:14px;">'+L("系统保障","System guarantee")+'</h3>'+(typeof c.guaranteeNotes==="object"?nyGuaranteeHtml(c.guaranteeNotes):'<div class="prose small">'+nl(c.guaranteeNotes)+'</div>');
     h+='</div>';
   }
   /* 官方入口 */
