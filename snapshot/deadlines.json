@@ -1276,7 +1276,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "秋季入学（Fall）",
-  "sourceNote": "与 ECE-3 相同，国际与国内相同",
+  "sourceNote": "与该校 MSc in Electrical Engineering (Thesis) 相同，国际与国内相同",
   "dateMmDd": "12-15"
  },
  {
@@ -18129,7 +18129,7 @@
   "date": "2027-02-15",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "常规决定日期；美国境外国际生秋季最终截止为5月1日，见gaps"
+  "sourceNote": "常规决定日期；美国境外国际生秋季最终截止为5月1日"
  },
  {
   "schoolSlug": "bethel-minnesota",
@@ -20626,7 +20626,7 @@
   "date": "2026-11-01",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "Early Action 截止（校方页面另载 11 月 13 日，见 gaps）"
+  "sourceNote": "Early Action 截止（校方页面另载 11 月 13 日）"
  },
  {
   "schoolSlug": "unc-asheville",
@@ -22364,7 +22364,7 @@
   "monthOnly": false,
   "programScope": "私费外国人留学生选拔（全学部）",
   "schoolSlug": "jp-ibaraki",
-  "sourceNote": "2027 年度要项口径：出愿截止 2027 年 1 月 21 日，个别试验 2027 年 2 月 13 日，合格发表 2027 年 2 月 19 日；出愿开始日两说并存（1 月 8 日 / 1 月 19 日，见冲突记录）"
+  "sourceNote": "2027 年度要项口径：出愿截止 2027 年 1 月 21 日，个别试验 2027 年 2 月 13 日，合格发表 2027 年 2 月 19 日；出愿开始日两说并存（1 月 8 日 / 1 月 19 日）"
  },
  {
   "date": "2026-11-05",
@@ -22595,7 +22595,7 @@
   "monthOnly": false,
   "programScope": "私费外国人留学生选拔（理学部・工学部・农学部等）",
   "schoolSlug": "jp-shinshu",
-  "sourceNote": "理学部・工学部等官方案内：出愿期间 2027 年 1 月 14–21 日；经法学部・纤维学部的日程本次未逐个核到"
+  "sourceNote": "理学部・工学部等官方案内：出愿期间 2027 年 1 月 14–21 日；经法学部・纤维学部的日程未逐个核到"
  },
  {
   "schoolSlug": "jp-shizuoka",
@@ -22749,7 +22749,7 @@
   "monthOnly": false,
   "programScope": "私费外国人留学生入试（经济学部・工学部・情报学部册要项）",
   "schoolSlug": "jp-yamaguchi",
-  "sourceNote": "2027 年度要项（经济・工・情报学部册）：出愿期间 2026 年 8 月 19 日 – 9 月 1 日；合格发表 2026 年 10 月 5 日。其余学部册要项的日程本次未逐册核"
+  "sourceNote": "2027 年度要项（经济・工・情报学部册）：出愿期间 2026 年 8 月 19 日 – 9 月 1 日；合格发表 2026 年 10 月 5 日。其余学部册要项的日程未逐册核"
  },
  {
   "schoolSlug": "jp-yamanashi",
@@ -25521,7 +25521,7 @@
   "date": "2026-11-30",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "转学生口径（与直录分开标注）：官网 Fall 2027 Admission Deadlines 页转学生栏，Cal State Apply 提交期与新生相同（2026-10-01 至 2026-11-30）；另有 SJSU 补充申请截止 2027-01-24、部分成绩单截止 2027-03-23。春季转学另见 transfer 段（Spring 2027 申请期 2026-07-01 至 2026-08-31）。"
+  "sourceNote": "转学生口径（与直录分开标注）：官网 Fall 2027 Admission Deadlines 页转学生栏，Cal State Apply 提交期与新生相同（2026-10-01 至 2026-11-30）；另有 SJSU 补充申请截止 2027-01-24、部分成绩单截止 2027-03-23。春季转学：Spring 2027 申请期 2026-07-01 至 2026-08-31。"
  },
  {
   "date": "2026-11-30",
@@ -25543,7 +25543,7 @@
   "monthOnly": false,
   "programScope": "school",
   "schoolSlug": "cal-poly-pomona",
-  "sourceNote": "CPP 官网新生页：非 impacted 专业在优先期后继续接受申请至 2027-03-01，个别专业满额可提前关闭；CSU 申请状态通知另载 Accounting、Finance, Real Estate, and Law、Psychology 三专业于 2027-01-06 关闭（经 CSU Application Dates & Deadlines 通知转引，入库前建议在 Cal State Apply 申请状态页复核）"
+  "sourceNote": "CPP 官网新生页：非 impacted 专业在优先期后继续接受申请至 2027-03-01，个别专业满额可提前关闭；CSU 申请状态通知另载 Accounting、Finance, Real Estate, and Law、Psychology 三专业于 2027-01-06 关闭（经 CSU Application Dates & Deadlines 通知转引，建议在 Cal State Apply 申请状态页复核）"
  },
  {
   "schoolSlug": "cal-poly-san-luis-obispo",
@@ -27270,7 +27270,7 @@
   "dateMmDd": "01-15",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学（Fall 2027）",
-  "sourceNote": "官网国际生录取页（Admission – steps, requirements and costs）仅以月-日公布本科秋季截止为 January 15，未标注年份；按当前申请季对应 Fall 2027 入学，date 留空并以 dateMmDd 记录。"
+  "sourceNote": "官网国际生录取页（Admission – steps, requirements and costs）仅以月-日公布本科秋季截止为 January 15，未标注年份；按当前申请季对应 Fall 2027 入学。"
  },
  {
   "schoolSlug": "ca-sherbrooke",
@@ -27387,7 +27387,7 @@
   "dateMmDd": "02-01",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学（Fall 2027）",
-  "sourceNote": "官网各研究生项目页公布2月1日为秋季入学申请截止（如 MSc Mathematics and Statistics、MA Political Science、MA Social Justice and Equity Studies、MPH 项目页），仅给月-日、未注年份，故 date=null 并以 dateMmDd 记录；研究生无全校统一截止，逐项目核对。"
+  "sourceNote": "官网各研究生项目页公布2月1日为秋季入学申请截止（如 MSc Mathematics and Statistics、MA Political Science、MA Social Justice and Equity Studies、MPH 项目页），仅给月-日、未注年份；研究生无全校统一截止，逐项目核对。"
  },
  {
   "schoolSlug": "ca-brock",
@@ -27399,7 +27399,7 @@
   "dateMmDd": "01-15",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学（Fall 2027）",
-  "sourceNote": "官网教育学院 MEd 项目资料公布申请截止1月15日，仅月-日口径、未注年份，故 date=null 并以 dateMmDd 记录。"
+  "sourceNote": "官网教育学院 MEd 项目资料公布申请截止1月15日，仅月-日口径、未注年份。"
  },
  {
   "schoolSlug": "ca-brock",
@@ -27411,7 +27411,7 @@
   "dateMmDd": "02-15",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学（Fall 2027）",
-  "sourceNote": "官网 Applied Health Sciences MA/MSc 项目信息表公布申请截止2月15日、9月入学，仅月-日口径、未注年份，故 date=null 并以 dateMmDd 记录。"
+  "sourceNote": "官网 Applied Health Sciences MA/MSc 项目信息表公布申请截止2月15日、9月入学，仅月-日口径、未注年份。"
  },
  {
   "schoolSlug": "ca-acadia",
@@ -27543,7 +27543,7 @@
   "date": "2026-11-02",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学（Fall 2027）",
-  "sourceNote": "官网 Application Deadlines 页：JD 截止 2026-11-02 并标注 CLOSED，经 OUAC 的 OLSAS 申请；法学院项目页另写作 2026-11-01，两源差一天，已记入 conflicts，未自行裁决。"
+  "sourceNote": "官网 Application Deadlines 页：JD 截止 2026-11-02 并标注 CLOSED，经 OUAC 的 OLSAS 申请；法学院项目页另写作 2026-11-01，两源差一天，未自行裁决。"
  },
  {
   "schoolSlug": "ca-lakehead",
@@ -27554,7 +27554,7 @@
   "date": "2026-11-02",
   "monthOnly": false,
   "entryTerm": "2027 春夏入学（Spring/Summer 2027，5月开学）",
-  "sourceNote": "官网 BEd（Consecutive）录取要求页：推荐申请截止 2026-11-02（桑德贝 P/J 与 I/S、奥里利亚 I/S 已延期），经 OUAC 的 TEAS 申请；该项目自 2027年5月起改为三学期12个月制（教师教育官网），与学费页『2 year Consecutive』旧称的冲突已记入 conflicts。"
+  "sourceNote": "官网 BEd（Consecutive）录取要求页：推荐申请截止 2026-11-02（桑德贝 P/J 与 I/S、奥里利亚 I/S 已延期），经 OUAC 的 TEAS 申请；该项目自 2027年5月起改为三学期12个月制（教师教育官网），与学费页『2 year Consecutive』旧称不一致。"
  },
  {
   "schoolSlug": "ca-lakehead",
@@ -27577,7 +27577,7 @@
   "dateMmDd": "02-01",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学（Fall 2027）",
-  "sourceNote": "官网国际生 Dates and Fees 页：研究生申请全年受理，秋季入学推荐在 2月1日前提交完整申请（冬季 9月16日、春季 1月15日）；该页只给月-日口径、无锚定年份，故 date=null 并记 dateMmDd。具体项目另有自定截止（如心理学）。"
+  "sourceNote": "官网国际生 Dates and Fees 页：研究生申请全年受理，秋季入学推荐在 2月1日前提交完整申请（冬季 9月16日、春季 1月15日）；该页只给月-日口径、无锚定年份。具体项目另有自定截止（如心理学）。"
  },
  {
   "schoolSlug": "ca-lakehead",
@@ -27611,7 +27611,7 @@
   "dateMmDd": "06-15",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学（Fall 2027）",
-  "sourceNote": "特伦特官网国际生重要日期页：本科与研究生证书项目秋季（9月）申请截止6月15日（官网仅给月-日、逐年适用，故 date=null）"
+  "sourceNote": "特伦特官网国际生重要日期页：本科与研究生证书项目秋季（9月）申请截止6月15日（官网仅给月-日、逐年适用）"
  },
  {
   "schoolSlug": "ca-trent",
@@ -27790,7 +27790,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "本科录取与入学考试（工程 TOL、建筑全国统考等）绑定，各项目日历不同；采集时（2026-12-10）官网尚未公布 2027/28 学年本科非欧盟申请人的统一截止日期，故 date 填 null，官网未公布统一日期。"
+  "sourceNote": "本科录取与入学考试（工程 TOL、建筑全国统考等）绑定，各项目日历不同；采集时（2026-12-10）官网尚未公布 2027/28 学年本科非欧盟申请人的统一截止日期，故不列具体日期。"
  },
  {
   "schoolSlug": "eu-it-sapienza",
@@ -27802,7 +27802,7 @@
   "dateMmDd": "05-15",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "最近完整官方周期（2026/27 学年）：国际预选平台 MoveIn 于 2025-12-22 开放，非欧盟需签证申请人预选截止 2026-05-15；获预选录取者须于 2026-06-30 前完成 Universitaly 预注册。2027/28 学年日历在采集时尚未公布，按历年同月日记录为循环日期，入库时须以新周期公告复核。"
+  "sourceNote": "最近完整官方周期（2026/27 学年）：国际预选平台 MoveIn 于 2025-12-22 开放，非欧盟需签证申请人预选截止 2026-05-15；获预选录取者须于 2026-06-30 前完成 Universitaly 预注册。2027/28 学年日历在采集时尚未公布，按历年同月日记录为循环日期，须以新周期公告复核。"
  },
  {
   "schoolSlug": "eu-it-sapienza",
@@ -27814,7 +27814,7 @@
   "dateMmDd": "05-15",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "同本科口径：2026/27 学年 MoveIn 预选非欧盟截止 2026-05-15，硕士预选项目同样适用；预选申请费 €30/份、每人最多 2 份。2027/28 学年日历未公布，按同月日记录，入库时须复核。"
+  "sourceNote": "同本科口径：2026/27 学年 MoveIn 预选非欧盟截止 2026-05-15，硕士预选项目同样适用；预选申请费 €30/份、每人最多 2 份。2027/28 学年日历未公布，按同月日记录，须复核。"
  },
  {
   "schoolSlug": "eu-it-sapienza",
@@ -27826,7 +27826,7 @@
   "dateMmDd": "06-17",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "第 42 期（2026/27 学年）博士招生简章（校长令 D.R. n. 998/2026，2026-05-15 发布）申请截止为 2026-06-17 14:00（中欧时间），共 95 个博士项目（简章附件 A 逐项清点）。下一期简章未公布，按同月日记录，入库时须复核。"
+  "sourceNote": "第 42 期（2026/27 学年）博士招生简章（校长令 D.R. n. 998/2026，2026-05-15 发布）申请截止为 2026-06-17 14:00（中欧时间），共 95 个博士项目（简章附件 A 逐项清点）。下一期简章未公布，按同月日记录，须复核。"
  },
  {
   "schoolSlug": "eu-it-bologna",
@@ -27925,7 +27925,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "加泰罗尼亚公立大学本科走 Generalitat 统一预注册（preinscripció universitària）：2026 年周期为 6 月 2–26 日（6 月轮）、9 月 16–17 日（9 月轮，仅余位）；2027 年周期日历尚未由 Generalitat 公布，按往年节奏预计仍在 6 月，故 date 填 null 并给出 2026 周期月日作参照（dateMmDd 为 6 月轮起始日）。来源：Generalitat Canal Universitats 预注册日历（经 TecnoCampus 等官方附属中心日历页核对）。",
+  "sourceNote": "加泰罗尼亚公立大学本科走 Generalitat 统一预注册（preinscripció universitària）：2026 年周期为 6 月 2–26 日（6 月轮）、9 月 16–17 日（9 月轮，仅余位）；2027 年周期日历尚未由 Generalitat 公布，按往年节奏预计仍在 6 月，故以 2026 周期月日作参照（所列为 6 月轮起始日）。来源：Generalitat Canal Universitats 预注册日历（经 TecnoCampus 等官方附属中心日历页核对）。",
   "dateMmDd": "06-02"
  },
  {
@@ -27937,7 +27937,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "加泰罗尼亚官方硕士（Màster Universitari）由各校自行预注册（preinscripció de màster），各项目轮次与截止不同、无全区统一日期，官网未公布全校统一截止；须逐项目查各校硕士预注册日历。date 填 null。"
+  "sourceNote": "加泰罗尼亚官方硕士（Màster Universitari）由各校自行预注册（preinscripció de màster），各项目轮次与截止不同、无全区统一日期，官网未公布全校统一截止；须逐项目查各校硕士预注册日历。"
  },
  {
   "schoolSlug": "eu-es-uab",
@@ -27948,7 +27948,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "UAB 博士项目由博士学校按项目公布申请轮次与截止，官网未公布全校统一博士截止；CSC-UAB 合作博士另有年度征集，以博士学校页面为准。date 填 null。"
+  "sourceNote": "UAB 博士项目由博士学校按项目公布申请轮次与截止，官网未公布全校统一博士截止；CSC-UAB 合作博士另有年度征集，以博士学校页面为准。"
  },
  {
   "schoolSlug": "eu-es-ucm",
@@ -27959,7 +27959,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "马德里六所公立大学统一预注册（Distrito Único）：UCM 公布的 2026-27 周期中，外国学制申请者窗口为 2026 年 6 月 5 日至 7 月 6 日 14:00（普通窗口 6 月 5–26 日），特别轮 7 月 20–24 日；2027-28 日历尚未公布，date 填 null，dateMmDd 为窗口起始月日。来源：UCM 预注册日历页口径。",
+  "sourceNote": "马德里六所公立大学统一预注册（Distrito Único）：UCM 公布的 2026-27 周期中，外国学制申请者窗口为 2026 年 6 月 5 日至 7 月 6 日 14:00（普通窗口 6 月 5–26 日），特别轮 7 月 20–24 日；2027-28 日历尚未公布，所列为窗口起始月日。来源：UCM 预注册日历页口径。",
   "dateMmDd": "06-05"
  },
  {
@@ -27971,7 +27971,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "UCM 官方硕士分三轮：2026-27 周期第一轮 2026 年 1 月 28 日–2 月 20 日、第二轮 4 月 27 日–5 月 22 日、特别轮 9 月 1–4 日（UCM 硕士招生处官方名单页）。2027 入学轮次日期尚未公布，date 填 null 并以第二轮截止月日为参照口径之一（各轮日期见本注记）。",
+  "sourceNote": "UCM 官方硕士分三轮：2026-27 周期第一轮 2026 年 1 月 28 日–2 月 20 日、第二轮 4 月 27 日–5 月 22 日、特别轮 9 月 1–4 日（UCM 硕士招生处官方名单页）。2027 入学轮次日期尚未公布，以第二轮截止月日为参照之一。",
   "dateMmDd": "02-20"
  },
  {
@@ -27983,7 +27983,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "UCM 博士由博士学校按学年发布申请与录取日历，各项目一致执行学校日历；2027 入学日历以 edoctorado.ucm.es 为准，本文件未收具体日期，date 填 null。"
+  "sourceNote": "UCM 博士由博士学校按学年发布申请与录取日历，各项目一致执行学校日历；2027 入学日历以 edoctorado.ucm.es 为准，此处未收具体日期。"
  },
  {
   "schoolSlug": "eu-es-upf",
@@ -27994,7 +27994,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "加泰罗尼亚公立大学本科走 Generalitat 统一预注册（preinscripció universitària）：2026 年周期为 6 月 2–26 日（6 月轮）、9 月 16–17 日（9 月轮，仅余位）；2027 年周期日历尚未由 Generalitat 公布，按往年节奏预计仍在 6 月，故 date 填 null 并给出 2026 周期月日作参照（dateMmDd 为 6 月轮起始日）。来源：Generalitat Canal Universitats 预注册日历（经 TecnoCampus 等官方附属中心日历页核对）。",
+  "sourceNote": "加泰罗尼亚公立大学本科走 Generalitat 统一预注册（preinscripció universitària）：2026 年周期为 6 月 2–26 日（6 月轮）、9 月 16–17 日（9 月轮，仅余位）；2027 年周期日历尚未由 Generalitat 公布，按往年节奏预计仍在 6 月，故以 2026 周期月日作参照（所列为 6 月轮起始日）。来源：Generalitat Canal Universitats 预注册日历（经 TecnoCampus 等官方附属中心日历页核对）。",
   "dateMmDd": "06-02"
  },
  {
@@ -28006,7 +28006,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "UPF 官方硕士分多轮预注册（2025-26 周期共 5 轮、跨 11 月至次年 8 月），各项目轮次不同、无统一截止，官网逐项目公布；2027 入学轮次以 UPF 硕士页面为准。date 填 null。"
+  "sourceNote": "UPF 官方硕士分多轮预注册（2025-26 周期共 5 轮、跨 11 月至次年 8 月），各项目轮次不同、无统一截止，官网逐项目公布；2027 入学轮次以 UPF 硕士页面为准。"
  },
  {
   "schoolSlug": "eu-es-upf",
@@ -28281,7 +28281,7 @@
   "date": "2027-01-22",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "阿尔托招生服务页 Application periods for studies starting in 2027：英语授课本科申请期 2027 年 1 月 7–22 日，经 Studyinfo 提交；注意与全国联合申请窗口（1 月 7–21 日、芬兰时间 15:00 截止）相邻但截止日不同，本校本科以阿尔托口径 1 月 22 日为准，入库时请保留此差异说明。"
+  "sourceNote": "阿尔托招生服务页 Application periods for studies starting in 2027：英语授课本科申请期 2027 年 1 月 7–22 日，经 Studyinfo 提交；注意与全国联合申请窗口（1 月 7–21 日、芬兰时间 15:00 截止）相邻但截止日不同，本校本科以阿尔托口径 1 月 22 日为准。"
  },
  {
   "schoolSlug": "eu-fi-aalto",
@@ -28391,7 +28391,7 @@
   "date": "2027-06-28",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "维也纳大学公布的非欧盟申请期：2027/28 冬季学期为 2027-05-31 至 2027-06-28，本行取截止日。日期经学校申请期页面与两家转引官网的升学平台交叉核对（2026-11-28 核查），入库时须以 studieren.univie.ac.at 申请期页面当年公布为准。"
+  "sourceNote": "维也纳大学公布的非欧盟申请期：2027/28 冬季学期为 2027-05-31 至 2027-06-28，本行取截止日。日期经学校申请期页面与两家转引官网的升学平台交叉核对（2026-11-28 核查），须以 studieren.univie.ac.at 申请期页面当年公布为准。"
  },
  {
   "schoolSlug": "eu-at-vienna",
@@ -28459,7 +28459,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "加泰罗尼亚公立大学本科走 Generalitat 统一预注册（preinscripció universitària）：2026 年周期为 6 月 2–26 日（6 月轮）、9 月 16–17 日（9 月轮，仅余位）；2027 年周期日历尚未由 Generalitat 公布，按往年节奏预计仍在 6 月，故 date 填 null 并给出 2026 周期月日作参照（dateMmDd 为 6 月轮起始日）。来源：Generalitat Canal Universitats 预注册日历（经 TecnoCampus 等官方附属中心日历页核对）。",
+  "sourceNote": "加泰罗尼亚公立大学本科走 Generalitat 统一预注册（preinscripció universitària）：2026 年周期为 6 月 2–26 日（6 月轮）、9 月 16–17 日（9 月轮，仅余位）；2027 年周期日历尚未由 Generalitat 公布，按往年节奏预计仍在 6 月，故以 2026 周期月日作参照（所列为 6 月轮起始日）。来源：Generalitat Canal Universitats 预注册日历（经 TecnoCampus 等官方附属中心日历页核对）。",
   "dateMmDd": "06-02"
  },
  {
@@ -28471,7 +28471,7 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "加泰罗尼亚官方硕士（Màster Universitari）由各校自行预注册（preinscripció de màster），各项目轮次与截止不同、无全区统一日期，官网未公布全校统一截止；须逐项目查各校硕士预注册日历。date 填 null。"
+  "sourceNote": "加泰罗尼亚官方硕士（Màster Universitari）由各校自行预注册（preinscripció de màster），各项目轮次与截止不同、无全区统一日期，官网未公布全校统一截止；须逐项目查各校硕士预注册日历。"
  },
  {
   "schoolSlug": "eu-es-ub",
@@ -28482,6 +28482,6 @@
   "date": null,
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "UB 博士项目由 UB 博士学校按项目开放申请（finder 中各项目标注 Open admission 状态），无全校统一截止；date 填 null。"
+  "sourceNote": "UB 博士项目由 UB 博士学校按项目开放申请（finder 中各项目标注 Open admission 状态），无全校统一截止。"
  }
 ]
