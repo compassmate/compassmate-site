@@ -528,7 +528,7 @@ function cmCardFacts(region, level, slug) {
   } else if (region === "ca") {
     add("分组", "Group", li.tier === "famous" ? "知名大学" : "其他大学", li.tier === "famous" ? "Leading universities" : "Other universities");
     if (li.lang === "fr") add("授课语言", "Teaching language", "法语授课为主", "Mainly French-taught");
-    if (li.prov) add("所在省", "Province", li.prov, caProvEn(li.prov));
+    if (li.prov) add("所在省", "Province", li.prov);
   } else if (region === "uk") {
     add("分组", "Group", li.tier === "g5" ? "G5 顶尖名校" : (li.tier === "other" ? "其他大学" : "罗素集团"), li.tier === "g5" ? "G5" : (li.tier === "other" ? "Other universities" : "Russell Group"));
     if (li.reg) add("地区", "Region", ukRegLabel(li.reg));
