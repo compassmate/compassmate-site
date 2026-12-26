@@ -15154,7 +15154,7 @@
    "en": "Uppsala University",
    "city": "乌普萨拉 · 乌普萨拉省",
    "country": "se",
-   "teachCn": "本科：英语授课项目共 8 个——乌普萨拉校区的全球英语研究、工业工程可持续发展工学学士，以及哥特兰校区（维斯比）的 4 个游戏设计项目、能源转型、领导力—质量管理—改进；其余本科与五年制工学/医学/法学长学制项目以瑞典语授课为主。研究生：硕士项目以英语授课为主（本名单 80 余个），博士研究以英语为主。",
+   "teachCn": "本科：英语授课项目共 8 个——乌普萨拉校区的全球英语研究、工业工程可持续发展工学学士，以及哥特兰校区（维斯比）的 4 个游戏设计项目、能源转型、领导力—质量管理—改进；其余本科与五年制工学/医学/法学长学制项目以瑞典语授课为主。研究生：硕士项目以英语授课为主（本名单 120 个），博士研究以英语为主。",
    "teachEn": "Bachelor's: 8 programmes are taught in English – Global English Studies and the BSc in Engineering in Sustainable Development in Industrial Engineering in Uppsala, plus four Game Design programmes, Energy Transition and Leadership – Quality Management – Improvement at Campus Gotland (Visby). All other bachelor's and the long integrated engineering, medicine and law programmes are taught mainly in Swedish. Master's programmes are taught mainly in English; doctoral research is mainly in English.",
    "introCn": "乌普萨拉大学创建于1477年，是瑞典及北欧地区最古老的大学，位于斯德哥尔摩以北约70公里的乌普萨拉市。学校设九个学院，学生逾50,000人；除乌普萨拉主校区外，在哥特兰岛维斯比设有哥特兰校区。",
    "introEn": "Uppsala University, founded in 1477, is the oldest university in Sweden and the Nordic countries. About 70 km north of Stockholm, it has nine faculties and more than 50,000 students, plus Campus Gotland in Visby.",
@@ -25459,7 +25459,7 @@
    "city": "隆德 · 斯科讷省",
    "country": "se",
    "fp": 2,
-   "ap": 107,
+   "ap": 144,
    "photoUrl": "snapshot/photos/eu-se-lund.jpg"
   },
   {
@@ -25479,7 +25479,7 @@
    "city": "乌普萨拉 · 乌普萨拉省",
    "country": "se",
    "fp": 2,
-   "ap": 83,
+   "ap": 120,
    "photoUrl": "snapshot/photos/eu-se-uppsala.jpg"
   },
   {
@@ -25489,7 +25489,7 @@
    "city": "斯德哥尔摩 · 斯德哥尔摩省",
    "country": "se",
    "fp": 2,
-   "ap": 73,
+   "ap": 90,
    "photoUrl": "snapshot/photos/eu-se-stockholm.jpg"
   },
   {
