@@ -376,7 +376,7 @@
     "https://bond.edu.au/program/master-of-business-administrationmaster-of-project-management/fees",
     "https://bond.edu.au/current-students/study-information/academic-calendar",
     "https://bond.edu.au/preview-link/node/4483/fbc9b01d-a8f1-4801-8843-dbb7c4f47f8f",
-    "https://bond.edu.au/study/program-finder?delivery_mode[]=On-Campus&intake[]=January 2027&program_category[]=Undergraduate",
+    "https://bond.edu.au/study/program-finder?delivery_mode[]=On-Campus&intake[]=January%202027&program_category[]=Undergraduate",
     "https://bond.edu.au/study/program-finder?program_category[]=Postgraduate",
     "https://commons.wikimedia.org/wiki/File:Water_cascade,_bell_tower_and_clock_tower_at_Bond_University_.jpg",
     "https://bond.edu.au"
@@ -659,7 +659,7 @@
    "features_text": "入学季：一年三学期（Trimester 1/2/3），多数授课型课程在 Trimester 1 或 2 入学、少数在 Trimester 3 招生。语言口径：全校统一标准（IELTS 6.0，单项不低于 5.5），本科与研究生同档，高于标准的课程以官网 Annex 为准。申请：须持至少等同 AQF 学士学位的学历，各课程具体要求见课程页；研究型走专门的 HDR 申请通道。",
    "features_text_en": "Intakes: three trimesters a year; most coursework courses admit in Trimester 1 or 2 and a minority in Trimester 3. Language: one university-wide standard (IELTS 6.0, no sub-band below 5.5) for undergraduate and graduate study alike; courses above the standard follow the official Annex. Applications: a qualification at least equivalent to an AQF bachelor's degree, with course-specific requirements on course pages; research degrees use the separate HDR channel.",
    "source_urls": [
-    "https://www.parliament.nsw.gov.au/tp/files/191060/UNE annual report.pdf",
+    "https://www.parliament.nsw.gov.au/tp/files/191060/UNE%20annual%20report.pdf",
     "https://www.une.edu.au/about-une",
     "https://www.une.edu.au/international/apply/eligibility/academic-requirements",
     "https://www.une.edu.au/international/apply/eligibility/english-language-requirements",
