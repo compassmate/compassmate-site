@@ -1506,15 +1506,25 @@ function magSvg(sz){return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 24 
    纠正轮）：名单行只许短值——从各校现行字段原文提炼主学费金额与授课
    语言/英语授课短标签，不编新数据、不改口径；长文只在详情页。 */
 var AMT_RE = /(?:£|€|¥|A\$|AU\$|CAD\s?\$|C\$|\$)\s?\d[\d,]*(?:\.\d+)?|\d[\d,]*(?:\.\d+)?\s?瑞郎/g;
-function findAmounts(t){
-  var out=[]; AMT_RE.lastIndex=0; var m;
-  while((m=AMT_RE.exec(t))){
-    var end=AMT_RE.lastIndex; var text=m[0];
+/* 补充币种（只写币名/代码、不带币符的原文）：瑞典克朗 / SEK、加元 / CAD、
+   澳元代码 AUD。只在原有币符规则一个金额都抓不到、即将落「见详情页」
+   时才启用，故已有短值的学校输出不受影响。丹麦克朗 DKK 暂不收
+   （哥本哈根原文是硕士口径且分两档，待 Lan 定）。 */
+var EXT_AMT_RE = /\d[\d,]*(?:\.\d+)?(?:\s?[-–—~～〜]\s?\d[\d,]*(?:\.\d+)?)?\s?(?:瑞典克朗|加元|(?:SEK|CAD|AUD)(?!\s?\d))|(?:瑞典克朗|SEK|加元|CAD|AUD)\s?\d[\d,]*(?:\.\d+)?(?:\s?[-–—~～〜]\s?(?:SEK|CAD|AUD)?\s?\d[\d,]*(?:\.\d+)?)?/g;
+/* 原文按专业/领域并列多价、学费与杂费合报、或拆成两项相加的，单取一个
+   数会以偏概全：这类有歧义的维持「见详情页」，不猜。 */
+var EXT_HOLD_RE = /学费按专业|按领域缴学费|学费与杂费|\d\s?\+\s?国际学生费/;
+var EXT_CODE = { "瑞典克朗": "SEK", "加元": "CAD" };
+function findAmounts(t,re){
+  re=re||AMT_RE;
+  var out=[]; re.lastIndex=0; var m;
+  while((m=re.exec(t))){
+    var end=re.lastIndex; var text=m[0];
     var rest=t.slice(end,end+26);
     var r=rest.match(/^\s?[-–—~～〜]\s?(?:£|€|¥|A\$|AU\$|\$)?\s?\d[\d,]*(?:\.\d+)?/)||rest.match(/^\s+to\s+(?:£|€|¥|A\$|\$)\s?\d[\d,]*(?:\.\d+)?/)||rest.match(/^\s?或\s?(?:£|€|¥|A\$|AU\$|\$)?\s?\d[\d,]*(?:\.\d+)?/);
     var ar=rest.match(/^\s?→\s?((?:£|€|¥|A\$|AU\$|\$)\s?\d[\d,]*(?:\.\d+)?)/);
-    if(ar){ text=ar[1]; end+=ar[0].length; AMT_RE.lastIndex=end; }
-    if(r){ text+=r[0]; end+=r[0].length; AMT_RE.lastIndex=end; }
+    if(ar){ text=ar[1]; end+=ar[0].length; re.lastIndex=end; }
+    if(r){ text+=r[0]; end+=r[0].length; re.lastIndex=end; }
     var after=t.slice(end,end+20);
     var period="";
     var pm=after.match(/^[^，。；;、）)]{0,10}?((?:\/|／)\s?(?:年|学期|月|session)|per year|per annum|per semester|per session|每年|每学年)/);
@@ -1540,14 +1550,15 @@ function strictYearOf(a){
 function shortTuitionText(raw,en){
   var t=(raw||"").replace(/\s+/g," ").trim();
   if(!t) return "";
-  var amounts=findAmounts(t);
+  var amounts=findAmounts(t),ext=false;
   var byCourse=en?"By course":"按课程公布";
   if(amounts.length===0){
     if(/学费：无|不收学费|不收取学费|does not charge tuition/i.test(t)) return en?"None":"无";
     if(/按学院公布/.test(t)||/by college|per college/i.test(t)) return en?"By college":"按学院公布";
     if(/按课程|逐课程|逐课|逐页公布|per course|by course/i.test(t)) return byCourse;
     if(/未公布|not published/i.test(t)) return en?"Not published":"未公布";
-    return en?"See profile":"见详情页";
+    amounts=findAmounts(t,EXT_AMT_RE); ext=true;
+    if(amounts.length===0||EXT_HOLD_RE.test(t)) return en?"See profile":"见详情页";
   }
   if(/未公布（(全校统一|统一区间|按课程)/.test(t)||/^未公布（官网按课程/.test(t)) return byCourse;
   var first=amounts[0];
@@ -1568,6 +1579,7 @@ function shortTuitionText(raw,en){
   });
   var nonDom=cands.filter(function(a){ return !/本国\/欧盟生|EU\/EEA 学生|欧盟生\s?$/.test(a.before.slice(-16)); });
   if(nonDom.length) cands=nonDom;
+  if(cands.length===0&&ext) return en?"See profile":"见详情页";
   if(cands.length===0) cands=amounts;
   var pick=null;
   pick=cands.find(function(a){ return /标准档|standard (rate|tier)/i.test(a.before); })||null;
@@ -1584,7 +1596,10 @@ function shortTuitionText(raw,en){
   if(!pick) pick=cands[0]||null;
   if(!pick) return en?"See profile":"见详情页";
   var per="";
-  if(pick.period){
+  /* 金额前紧贴「每学期」的以它为准（后面括号里的「约合每年」是换算值） */
+  if(ext&&/每学期\s?$/.test(pick.before)) per=en?"/semester":"/学期";
+  else if(ext&&/每年[^，。；、]{0,14}$/.test(pick.before)) per=en?"/year":"/年";
+  else if(pick.period){
     per=/年|per year/.test(pick.period)?(en?"/year":"/年"):/学期|semester/.test(pick.period)?(en?"/semester":"/学期"):/session/.test(pick.period)?(en?"/session":"/学期"):"";
   }
   if(!per){
@@ -1596,6 +1611,11 @@ function shortTuitionText(raw,en){
   var bm=pick.after.match(/^（(20\d{2}) 年度起/);
   if(bm) basis=en?" (from "+bm[1]+")":"（"+bm[1]+" 年度起）";
   var amt=pick.text.replace(/\s+/g,"");
+  if(ext){
+    var cm=amt.match(/瑞典克朗|加元|SEK|CAD|AUD/),cur=cm?cm[0]:"",num=amt.split(cur).join("");
+    if(en) return (EXT_CODE[cur]||cur)+" "+num+per+basis;
+    return (/^[A-Z]/.test(cur)?cur+" "+num:amt)+per+basis;
+  }
   var shown=en?amt.replace(/^([\d.,–-]+)瑞郎$/, "CHF $1").replace("或", " or "):amt;
   return shown+per+basis;
 }
