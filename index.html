@@ -1727,12 +1727,42 @@ function magSvg(sz){return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 24 
 var AMT_RE = /(?:£|€|¥|A\$|AU\$|CAD\s?\$|C\$|\$)\s?\d[\d,]*(?:\.\d+)?|\d[\d,]*(?:\.\d+)?\s?瑞郎/g;
 /* 补充币种（只写币名/代码、不带币符的原文）：瑞典克朗 / SEK、加元 / CAD、
    澳元代码 AUD。只在原有币符规则一个金额都抓不到、即将落「见详情页」
-   时才启用，故已有短值的学校输出不受影响。丹麦克朗 DKK 暂不收
-   （哥本哈根原文是硕士口径且分两档，待 Lan 定）。 */
+   时才启用，故已有短值的学校输出不受影响。丹麦克朗 DKK
+   只在哥本哈根那种分档写法里认，见 heldTuitionText。 */
 var EXT_AMT_RE = /\d[\d,]*(?:\.\d+)?(?:\s?[-–—~～〜]\s?\d[\d,]*(?:\.\d+)?)?\s?(?:瑞典克朗|加元|(?:SEK|CAD|AUD)(?!\s?\d))|(?:瑞典克朗|SEK|加元|CAD|AUD)\s?\d[\d,]*(?:\.\d+)?(?:\s?[-–—~～〜]\s?(?:SEK|CAD|AUD)?\s?\d[\d,]*(?:\.\d+)?)?/g;
 /* 原文按专业/领域并列多价、学费与杂费合报、或拆成两项相加的，单取一个
-   数会以偏概全：这类有歧义的维持「见详情页」，不猜。 */
+   数会以偏概全。官网口径已逐所核实的写法（2026-12-26）由 heldTuitionText
+   给出带标注的短值：分档价标「按学科 / 按专业」、合报价标「含杂费」、两项
+   相加的写明是哪两项；对不上这些写法的仍显示「见详情页」，不猜。 */
 var EXT_HOLD_RE = /学费按专业|按领域缴学费|学费与杂费|\d\s?\+\s?国际学生费/;
+var HELD_KU = /类每年\s?DKK\s?(\d[\d,]*)，[^。；]*?类每年\s?DKK\s?(\d[\d,]*)/;
+var HELD_FIELD = /按领域缴学费.*?每年\s?(\d[\d,]*)\s?瑞典克朗；[^。；]*?每年\s?(\d[\d,]*)\s?瑞典克朗/;
+var HELD_MAJOR = /学费按专业[^；。]*?\d[^；。]*?\/年/;
+var HELD_INCL = /学费与杂费估算约\s?(\d[\d,]*)\s?加元|(\d[\d,]*)\s?加元\/年（[^）]*含学费与杂费）/;
+var HELD_SUM = /学费\s?CAD\s?(\d[\d,]*)\s?\+\s?国际学生费\s?CAD\s?(\d[\d,]*)/;
+function heldTuitionText(t, en) {
+  var yr = en ? "/year" : "/年";
+  var ku = t.match(HELD_KU);
+  if (ku) return en ? "DKK " + ku[1] + " or " + ku[2] + yr + " (by programme)" : "DKK " + ku[1] + "或" + ku[2] + yr + "（按专业）";
+  var fd = t.match(HELD_FIELD);
+  if (fd) return en ? "SEK " + fd[1] + "–" + fd[2] + yr + " (by field)" : fd[1] + "–" + fd[2] + "瑞典克朗" + yr + "（按学科）";
+  var mj = t.match(HELD_MAJOR);
+  if (mj) {
+    var ns = (mj[0].match(/\d{1,3}(?:,\d{3})+/g) || []).map(function (x) { return +x.replace(/,/g, ""); });
+    if (ns.length > 1) {
+      var rg = Math.min.apply(null, ns).toLocaleString("en-US") + "–" + Math.max.apply(null, ns).toLocaleString("en-US");
+      return en ? "CAD " + rg + yr + " (by programme)" : rg + "加元" + yr + "（按专业）";
+    }
+  }
+  var ic = t.match(HELD_INCL);
+  if (ic) return en ? "CAD " + (ic[1] || ic[2]) + yr + " (incl. other fees)" : (ic[1] || ic[2]) + "加元" + yr + "（含杂费）";
+  var sm = t.match(HELD_SUM);
+  if (sm) {
+    var n = (+sm[1].replace(/,/g, "") + +sm[2].replace(/,/g, "")).toLocaleString("en-US");
+    return "CAD " + n + yr + (en ? " (tuition + international fee)" : "（学费+国际学生费）");
+  }
+  return "";
+}
 var EXT_CODE = { "瑞典克朗": "SEK", "加元": "CAD" };
 /* 原文写明是「三年总学费」这类多年合计的，短值后标「（三年总计）」，免得
    混在「/年」行里被读成一年的价（Lan 2026-12-26 定）。只看金额前紧贴的
@@ -1804,6 +1834,7 @@ function shortTuitionText(raw,en){
     if(/按学院公布/.test(t)||/by college|per college/i.test(t)) return en?"By college":"按学院公布";
     if(/按课程|逐课程|逐课|逐页公布|per course|by course/i.test(t)) return byCourse;
     if(/未公布|not published/i.test(t)) return en?"Not published":"未公布";
+    var held=heldTuitionText(t,en); if(held) return held;
     amounts=findAmounts(t,EXT_AMT_RE); ext=true;
     if(amounts.length===0||EXT_HOLD_RE.test(t)) return en?"See profile":"见详情页";
   }
