@@ -1636,6 +1636,16 @@ function totalYearsNote(before,en){
    本科价就是整个学程的总价：只在本科段取数，不落到后面研究生段的
    「/年」价，并标「（N年总计）」（Lan 2026-12-26 定）。 */
 var UG_TOTAL_RE = /^本科（(?:[^）]*[^\d第）])?([二两三四五六七八]|[2-8])\s?年总学?费[^）]*）：/;
+/* 新加坡公立大学的名单行一律显示未获补助的全价（Lan 2026-12-26 定）：
+   本科段里写明「未获补助 / 不享补助」且该句以新加坡元 S$ 计价的，只在这
+   一句里取数，不取前面获 MOE 补助的价。限定 S$，其他国家的学校不会触发。
+   同句并列两档年费（非实验室 / 实验室）的合成区间，避免只报低档。 */
+var SG_UNSUB_RE = /(?:未获补助|不享补助|without the (?:Tuition )?Grant|(?:non-|un)subsidi[sz]ed)(?:(?:(?!\. )[^。；])*?[^A-Z。；])?S\$\s?\d(?:(?!\. )[^。；])*/i;
+var SG_TWO_TIER_RE = /S\$\s?(\d[\d,]*)\s?[（(][^）)]*[）)]\s?\/\s?S\$\s?(\d[\d,]*)\s?[（(][^）)]*[）)]\s?(?:\/年|per year)/;
+function sgUnsubClause(t){
+  var m=t.split(/\s(?:研究生|Graduate|Postgraduate)[：:]/)[0].match(SG_UNSUB_RE);
+  return m?m[0].replace(SG_TWO_TIER_RE,"S$$$1–$2/年"):"";
+}
 function findAmounts(t,re){
   re=re||AMT_RE;
   var out=[]; re.lastIndex=0; var m;
@@ -1673,6 +1683,8 @@ function shortTuitionText(raw,en){
   if(!t) return "";
   var ugTotal=t.match(UG_TOTAL_RE);
   if(ugTotal) t=t.split(/\s研究生：/)[0];
+  var unsub=sgUnsubClause(t);
+  if(unsub) t=unsub;
   var amounts=findAmounts(t),ext=false;
   var byCourse=en?"By course":"按课程公布";
   if(amounts.length===0){
@@ -1730,6 +1742,7 @@ function shortTuitionText(raw,en){
     if(/每学期/.test(tail)) per=en?"/semester":"/学期";
     else if(/年学费|每学年|每年|学年/.test(tail)) per=en?"/year":"/年";
   }
+  if(!per&&unsub&&/^\s?[\/／]\s?学分/.test(pick.after)) per=en?"/credit":"/学分";
   var basis="";
   var bm=pick.after.match(/^（(20\d{2}) 年度起/);
   if(bm) basis=en?" (from "+bm[1]+")":"（"+bm[1]+" 年度起）";
