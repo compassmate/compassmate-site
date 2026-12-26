@@ -923,7 +923,7 @@
   ],
   "total": 114,
   "noteCn": "本名单按 LMU 官网查找器 Master 结果列示，共 114 行，与查找器 116 条结果的差额为 2 条：(1) Informatik (Nebenfach) 为辅修变体，并入 Informatik (Hauptfach) 行内注记，不另计行；(2) Theaterforschung und kulturelle Praxis，查找器标注「Kein Studienbeginn möglich」（不可入学），不在本名单内。学校官网公布 Master 总数 117（WS 2025/26），与查找器筛选 116 相差 1 条，口径未明，特此并记。名称一律以查找器拼写为准（如 Statistics and Data Science、Epidemiologie、Physics、Empirische Kulturwissenschaft und Europäische Ethnologie、Pädagogik mit Schwerpunkt Bildungsforschung und Bildungsmanagement、Meteorology、Neuro-cognitive Psychology 等均按查找器拼写在列）。\\\"Promotion Medical Research\\\" 不在查找器 116 条内（对应 4 个博士子项目、并非硕士项目），不列入本名单。查找器中 Lehramt、Promotion、Zertifikat 为独立类别、不在上述 116 条内，不在本名单内。授课语言：查找器未逐项标注，本名单未标注。",
-  "noteEn": ""
+  "noteEn": "This list follows the Master results of the LMU official website finder, 114 rows in total. The difference of 2 from the finder's 116 results: (1) Informatik (Nebenfach) is a minor-subject variant; it is merged into the Informatik (Hauptfach) row as an in-row note and not counted as a separate row; (2) Theaterforschung und kulturelle Praxis is marked \"Kein Studienbeginn möglich\" (no entry possible) in the finder and is not in this list. The total number of Master's programmes published on the university's official website is 117 (WS 2025/26), 1 more than the finder's filter result of 116; the basis for this is not stated, and it is recorded here. All names follow the spelling in the finder (e.g. Statistics and Data Science, Epidemiologie, Physics, Empirische Kulturwissenschaft und Europäische Ethnologie, Pädagogik mit Schwerpunkt Bildungsforschung und Bildungsmanagement, Meteorology and Neuro-cognitive Psychology are all listed as spelled in the finder). \"Promotion Medical Research\" is not among the finder's 116 results (it corresponds to 4 doctoral sub-programmes and is not a master's programme), so it is not included in this list. In the finder, Lehramt, Promotion and Zertifikat are separate categories, not among the 116 results above, and are not in this list. Language of instruction: the finder does not mark it item by item, so this list does not mark it."
  },
  "eu-de-tum": {
   "groups": [
@@ -1862,7 +1862,7 @@
   ],
   "total": 113,
   "noteCn": "本名单与 TUM 官网目录的 Master 筛选一致，共 113 行。学校官网目录全量 181 条 = Bachelor 53 + Master 114 + 其他 14（Staatsexamen/证书等，不在本科与研究生名单内）。Master 筛选 114 条按学位类型为 M.Sc. 98、M.A. 4、MBA 3、M.Ed. 8、MAS 1；其中 MAS 的 Sustainable Real Estate 为继续教育（进修型）硕士，不计入，故本名单共 113 行。授课语言：目录列表页无逐项语言字段，仅简介明确写出的已标注——8 个 M.Ed. 均为 German only（行内标注），Health Science – Prevention and Health Promotion 简介明确提及 English（行内标注），其余未标注。校区仅在名称/简介明确区分处注明（Singapore 4 条、Heilbronn 3 条、München 1 条）。",
-  "noteEn": ""
+  "noteEn": "This list matches the Master filter of the TUM official website catalogue, 113 rows in total. The full catalogue on the university's official website has 181 entries = Bachelor 53 + Master 114 + other 14 (Staatsexamen/certificates etc., not in the undergraduate or graduate lists). By degree type, the 114 entries under the Master filter are M.Sc. 98, M.A. 4, MBA 3, M.Ed. 8, MAS 1; of these, the MAS Sustainable Real Estate is a continuing education (further training) master's and is not counted, so this list has 113 rows. Language of instruction: the catalogue list page has no language field for each item, so only those whose short description states it explicitly are marked: all 8 M.Ed. are German only (marked in the row), and the description of Health Science – Prevention and Health Promotion explicitly mentions English (marked in the row); the rest are not marked. Campus is noted only where the name/description clearly distinguishes it (Singapore 4, Heilbronn 3, München 1)."
  },
  "eu-de-heidelberg": {
   "groups": [
@@ -2508,7 +2508,7 @@
   ],
   "total": 79,
   "noteCn": "本名单按具名项目列示海德堡大学硕士课程，共 79 行。学校官网 all-subjects 页按学位形式计，硕士层级共 135 条（consecutive Master 76、M.Ed. 22、M.Ed. Erweiterungsfach 20、职业教学 7、LL.M. 3、Magister Theologiae 1、继续教育硕士 6）；本名单同一项目的不同学位形式合并为 1 行。目录明确标注「继续教育」的 5 个独立项目不计入：Governance of Risk and Resources、International Health、Management, Ethics and Innovation in the Non-Profit Sector、Medical Biometry/Biostatistics、Medical Education；官网口径的第 6 个继续教育条目为 Protestant Theology 的继续教育形式，该项目另有 M.Ed. 与 Magister Theologiae 形式，故保留成行。M.Ed. 与 LL.M. 均保留。其中 Data and Computer Science、Mathematics of Machine Learning and Data Science、Sociocultural Anthropology 三个项目均为现行开设项目：海德堡 all-subjects 数据库按学科（Subject）组织，三个项目分别挂在 Computer Science、Mathematics、Anthropology 学科之下——Data and Computer Science（M.Sc.，全英文授课，冬/夏学期入学）；Mathematics of Machine Learning and Data Science（M.Sc.，全英文授课，仅冬季学期入学）；Sociocultural Anthropology（M.A.，全英文授课，须搭配一门辅修科目）。授课语言：目录未逐条标注；上述三条的 English 标注来自各自官网项目页。",
-  "noteEn": ""
+  "noteEn": "This list shows Heidelberg University's master's programmes by named programme, 79 rows in total. Counted by degree form, the all-subjects page on the university's official website has 135 entries at master's level (consecutive Master 76, M.Ed. 22, M.Ed. Erweiterungsfach 20, vocational teaching 7, LL.M. 3, Magister Theologiae 1, continuing education master's 6); this list merges different degree forms of the same programme into 1 row. The 5 stand-alone programmes explicitly marked \"continuing education\" in the catalogue are not counted: Governance of Risk and Resources; International Health; Management, Ethics and Innovation in the Non-Profit Sector; Medical Biometry/Biostatistics; Medical Education. The 6th continuing education entry on the official website's basis is the continuing education form of Protestant Theology; that programme also has M.Ed. and Magister Theologiae forms, so its row is kept. M.Ed. and LL.M. are both kept. The three programmes Data and Computer Science, Mathematics of Machine Learning and Data Science, and Sociocultural Anthropology are all currently offered: Heidelberg's all-subjects database is organised by subject, and the three programmes sit under the subjects Computer Science, Mathematics and Anthropology respectively: Data and Computer Science (M.Sc., taught entirely in English, entry in winter/summer semester); Mathematics of Machine Learning and Data Science (M.Sc., taught entirely in English, entry in winter semester only); Sociocultural Anthropology (M.A., taught entirely in English, must be combined with a minor subject). Language of instruction: the catalogue does not mark it entry by entry; the English marking of the three programmes above comes from their own pages on the official website."
  },
  "eu-de-rwth": {
   "groups": [
@@ -4026,7 +4026,7 @@
   ],
   "total": 71,
   "noteCn": "本名单与 KIT 官方总表（Stand: 12. Mai 2026，WS 2026/27 与 SS 2027）及官网目录一致：MSc 45、MA 5、MEd 20，共 70 个在读项目，另加目录单列的 auslaufend（停招收尾）项目 1 个，合计 71 行。该总表公布总数 Summe: 115（BA 4、BEd 10、BSc 31、MA 5、MEd 20、MSc 45，本科与研究生合计）。分组采用官网目录的五大领域分组加 “International Schools” 一组。HECTOR School of Engineering and Management 的继续教育硕士（weiterbildend）出现在 KIT 主目录中（官方总表标注 “Weiterbildungsstudiengang” 并附 hector 链接，官网目录列于 International Schools 组），已列入本名单并在行内标 weiterbildend；同组的 Optics and Photonics M.Sc.（Karlsruhe School of Optics and Photonics）非继续教育项目，不作此标注。Lehramt 的 MEd 在目录中以独立行列出，含 Hauptfach 与 Erweiterungsfach（扩展科目）两种，均按独立行列示。注意 Wirtschaftsingenieurwesen M.Sc.（德语项目）与新设的 Industrial Engineering and Management M.Sc.（官方总表标注 “Neuer Studiengang!”）在目录中为两个不同行，分别列示，未合并。目录中无以命名项目形式列出的博士（Promotion）项目，故无 PhD 行；目录未逐项目标注授课语言，故各行不注语言。Zertifikat 等非学位课程不在本名单内。",
-  "noteEn": ""
+  "noteEn": "This list matches KIT's official overview table (Stand: 12. Mai 2026, WS 2026/27 and SS 2027) and the official website catalogue: MSc 45, MA 5, MEd 20, i.e. 70 active programmes, plus 1 auslaufend (being phased out, not admitting new students) programme listed separately in the catalogue, 71 rows in total. The total published in that table is Summe: 115 (BA 4, BEd 10, BSc 31, MA 5, MEd 20, MSc 45; undergraduate and graduate combined). Grouping follows the five subject areas of the official website catalogue plus an \"International Schools\" group. The continuing education (weiterbildend) master's programmes of the HECTOR School of Engineering and Management appear in KIT's main catalogue (marked \"Weiterbildungsstudiengang\" with a hector link in the official overview table, and listed in the International Schools group in the website catalogue); they are included in this list and marked weiterbildend in the row. Optics and Photonics M.Sc. (Karlsruhe School of Optics and Photonics) in the same group is not a continuing education programme and is not marked this way. The MEd programmes for Lehramt are listed as separate rows in the catalogue, in two types, Hauptfach and Erweiterungsfach (extension subject), and both are shown here as separate rows. Note that Wirtschaftsingenieurwesen M.Sc. (German-taught programme) and the newly established Industrial Engineering and Management M.Sc. (marked \"Neuer Studiengang!\" in the official overview table) are two different rows in the catalogue; they are shown separately and not merged. The catalogue has no doctoral (Promotion) programmes listed as named programmes, so there are no PhD rows; the catalogue does not mark the language of instruction programme by programme, so no language is noted in the rows. Zertifikat and other non-degree courses are not in this list."
  },
  "eu-de-tuberlin": {
   "groups": [
@@ -4872,7 +4872,7 @@
   ],
   "total": 97,
   "noteCn": "本名单取自 TU Berlin 官方课程目录与模块转换系统（Moses），该目录共列 152 条记录，其中硕士层级 97 条（本科层级 54 条、非学位的 MINTgrün Orientierungsstudium 1 条不计入，见本科名单说明）。该目录未公布官方项目总数，也未逐项目标注授课语言，故各行不注语言。分组按目录 “Anbieter” 列：Fakultät I–VII、School of Education (SETUB，教师教育)、TUB/Co。TUB/Co 组 5 个项目为 TU Berlin 继续教育类项目（MBA/MBL 及 Wissenschaftsmanagement M.Sc.），按目录列入。Lehramt 的 MEd 均为目录独立行，含 Quereinstieg（Q-Master，跨专业入读教师硕士）诸行，分别列示。目录中无以命名项目形式列出的博士（Promotion）项目，故无 PhD 行。注意同名异学位行：Sprache und Kommunikation 在目录中同时列有 Master of Arts 与 Master of Science 两行，分别列示；本科 Wirtschaftsinformatik 在硕士层级对应名称为 Information Systems Management (Wirtschaftsinformatik)，按目录原名列入。Energie- und Prozesstechnik（本科）与 Energie- und Verfahrenstechnik（硕士）名称差异为目录原文如此。学校主站项目门户的完整名单请以官网为准。",
-  "noteEn": ""
+  "noteEn": "This list is taken from TU Berlin's official course catalogue and module transfer system (Moses). That catalogue has 152 records in total, of which 97 are at master's level (54 at bachelor's level and 1 non-degree MINTgrün Orientierungsstudium are not counted; see the note on the undergraduate list). The catalogue does not publish an official total number of programmes and does not mark the language of instruction programme by programme, so no language is noted in the rows. Grouping follows the catalogue's \"Anbieter\" column: Fakultät I–VII, School of Education (SETUB, teacher education), TUB/Co. The 5 programmes in the TUB/Co group are TU Berlin continuing education programmes (MBA/MBL and Wissenschaftsmanagement M.Sc.), included as in the catalogue. The MEd programmes for Lehramt are all separate rows in the catalogue, including the Quereinstieg rows (Q-Master, entry to a teaching master's from another field), and are shown separately. The catalogue has no doctoral (Promotion) programmes listed as named programmes, so there are no PhD rows. Note rows with the same name but different degrees: Sprache und Kommunikation is listed in the catalogue as both a Master of Arts row and a Master of Science row, shown separately; the master's level counterpart of the bachelor's Wirtschaftsinformatik is named Information Systems Management (Wirtschaftsinformatik) and is included under its original catalogue name. The difference in name between Energie- und Prozesstechnik (bachelor's) and Energie- und Verfahrenstechnik (master's) is as in the original catalogue. For the full list on the programme portal of the university's main site, please refer to the official website."
  },
  "eu-de-huberlin": {
   "groups": [
@@ -5574,7 +5574,7 @@
   ],
   "total": 86,
   "noteCn": "本名单按具名项目列示柏林洪堡大学硕士课程，共 86 行：学校官网目录硕士层级条目 104 条，同一项目的 M.Ed./M.Sc. 等学位形式合并为 1 行。目录中的 International Cooperation for Sustainable Development 为 Zertifikat 证书条目，（HU 全部 3 条证书条目均不在本名单内，另两条见本科名单说明）。授课语言：目录逐条标注为 English 者已在行内标「— English」，未标注者不标。Charité 承担的医学类项目不在 HU 自身目录内，不在本名单内。",
-  "noteEn": ""
+  "noteEn": "This list shows the master's programmes of Humboldt-Universität zu Berlin by named programme, 86 rows in total: the university's official website catalogue has 104 entries at master's level, and the M.Ed./M.Sc. and other degree forms of the same programme are merged into 1 row. International Cooperation for Sustainable Development in the catalogue is a Zertifikat (certificate) entry (none of HU's 3 certificate entries is in this list; for the other two, see the note on the undergraduate list). Language of instruction: entries individually marked as English in the catalogue are marked \"— English\" in the row; those not marked there are not marked here. Medical programmes run by Charité are not in HU's own catalogue and are not in this list."
  },
  "eu-de-fuberlin": {
   "groups": [
@@ -6545,7 +6545,7 @@
   ],
   "total": 117,
   "noteCn": "本名单以 FU 官方《Amtsblatt 20/2026 — Zulassungsordnung für das Wintersemester 2026/27》附件为准（该附件逐项列出 Lehramtsmaster、konsekutive Master 与 weiterbildende Master 及 Abschlussziel），并含 FU 官网 studienangebot 合作项目子页的 Polymer Science 与 Charité 合作硕士 7 个，共 117 行。FU 官方公布总数 173 个 Studiengänge、其中 Master 95 个；本名单 117 条高于 95，差异原因：(1) Lehramtsmaster（M.Ed.）按附件「1. Fach」逐学科列示 19 条（附件「2. Fach」为同一批项目的第二学科重复列示，只计一次）；(2) 另计 Charité 合作硕士 7 条与 weiterbildende Master 4 条，官方 95 的口径未说明是否含此两类。附件中标注「0、keine Zulassung」或「Zulassung ausgesetzt」的在列项目（Ägyptologie、Klassische Archäologie、Meteorologie、Pharmazeutische Forschung、Public Economics、Theaterwissenschaft、Turkologie、Digital Studies of Ancient Texts、Niederlandistik im internationalen Kontext、Public Health: Psychosoziale Prävention und Gesundheitsförderung 等）仍予保留，因其仍在官方目录中。合并计数说明：Bioinformatik、Statistik 同时见于 Charité 合作子页，只计一次；Chinastudien/Japanologie/Koreastudien 条目内含的 Integrierte 变体（附件注：Integrierte 变体该学期 keine Zulassung）未单列；Computational Neuroscience（合作子页英文名）与附件 Computational Neurosciences 为同一项目，只计一次。博士：FU 官方目录未把 Promotion 列为具名学位项目（FU 博士为各学科个别 Promotion），故本名单无 PhD 行。Zertifikat 类不在本名单内。教学语言：附件不逐项标注；仅对 FU 官网「Englischsprachige Studiengänge」页明确列为全英文授课（无需德语）的项目标注 English，其余不标；该页另列 Biodiversity, Evolution and Ecology、Biology、Interdisziplinäre Lateinamerikastudien 为「需德语」组，未标 English 即因此。",
-  "noteEn": ""
+  "noteEn": "This list is based on the annex to FU's official \"Amtsblatt 20/2026 — Zulassungsordnung für das Wintersemester 2026/27\" (the annex itemises Lehramtsmaster, konsekutive Master and weiterbildende Master with their Abschlussziel), and also includes Polymer Science from the cooperative programmes subpage of studienangebot on the FU official website and 7 master's programmes run jointly with Charité, 117 rows in total. FU's officially published total is 173 Studiengänge, of which 95 are Master; the 117 entries in this list are more than 95 for these reasons: (1) Lehramtsmaster (M.Ed.) are shown subject by subject according to \"1. Fach\" in the annex, 19 entries (\"2. Fach\" in the annex repeats the same programmes as a second subject and is counted only once); (2) 7 Charité joint master's programmes and 4 weiterbildende Master are also counted, and the official basis for 95 does not say whether these two categories are included. Listed programmes marked \"0, keine Zulassung\" or \"Zulassung ausgesetzt\" in the annex (Ägyptologie, Klassische Archäologie, Meteorologie, Pharmazeutische Forschung, Public Economics, Theaterwissenschaft, Turkologie, Digital Studies of Ancient Texts, Niederlandistik im internationalen Kontext, Public Health: Psychosoziale Prävention und Gesundheitsförderung, etc.) are still kept, because they are still in the official catalogue. Notes on merged counting: Bioinformatik and Statistik also appear on the Charité cooperation subpage and are counted only once; the Integrierte variants contained in the Chinastudien/Japanologie/Koreastudien entries (annex note: keine Zulassung for the Integrierte variants in that semester) are not listed separately; Computational Neuroscience (English name on the cooperation subpage) and Computational Neurosciences in the annex are the same programme and are counted only once. Doctoral: FU's official catalogue does not list Promotion as a named degree programme (doctorates at FU are individual Promotion in each discipline), so this list has no PhD rows. Zertifikat programmes are not in this list. Language of instruction: the annex does not mark it item by item; only programmes explicitly listed on the \"Englischsprachige Studiengänge\" page of the FU official website as taught entirely in English (no German required) are marked English, and the rest are not marked; that page separately lists Biodiversity, Evolution and Ecology, Biology, and Interdisziplinäre Lateinamerikastudien in the \"German required\" group, which is why they are not marked English."
  },
  "eu-de-freiburg": {
   "groups": [
@@ -7342,7 +7342,7 @@
   ],
   "total": 97,
   "noteCn": "本名单按具名项目列示弗莱堡大学硕士课程，共 97 行。学校官网目录硕士层级按学位形式（M.Sc./M.Ed./M.Ed. Erweiterungsfach 等）逐项计数为 133 条，本名单同一项目的学位形式在行内合并注明、按项目计 95 行；另 Magister 2 条（Katholische Theologie，含 Kirchliches Examen 形式）单独成行，本节共 97 行。目录中有 2 处变体级「已取消」，已在行内注明：Mathematik 的 M.Sc. 形式已取消（其 M.Ed. 等形式在招，本行按在招形式计）；Molecular Medicine 的另一个 M.Sc. 条目已取消（本行按在招的 M.Sc. 计）。继续教育（weiterbildend）项目保留并在行内标注，共 8 条（Biomedical Sciences、Global Urban Health、Interdisziplinäre Gesundheitsförderung、International Taxation (MBA)、Palliative Care、Parodontologie und Implantattherapie、Solar Energy Engineering、Taxation）。Mikrosystemtechnik 目录注明德语授课，已在行内标注；其余各行目录未逐条标注语言，未标注。全目录对照：本科变体口径 101 + 硕士变体口径 133 + Staatsexamen/Magister 6 = 240，与目录显示总数一致。",
-  "noteEn": ""
+  "noteEn": "This list shows the University of Freiburg's master's programmes by named programme, 97 rows in total. Counted item by item by degree form (M.Sc./M.Ed./M.Ed. Erweiterungsfach etc.), the university's official website catalogue has 133 entries at master's level; this list notes the degree forms of the same programme together within one row, giving 95 rows by programme; a further 2 Magister entries (Katholische Theologie, including the Kirchliches Examen form) have their own rows, so this section has 97 rows in total. The catalogue has 2 variant-level \"cancelled\" entries, noted in the rows: the M.Sc. form of Mathematik has been cancelled (its M.Ed. and other forms are open for admission; the row is counted on the forms open for admission); another M.Sc. entry for Molecular Medicine has been cancelled (the row is counted on the M.Sc. open for admission). Continuing education (weiterbildend) programmes are kept and marked in the row, 8 in total (Biomedical Sciences, Global Urban Health, Interdisziplinäre Gesundheitsförderung, International Taxation (MBA), Palliative Care, Parodontologie und Implantattherapie, Solar Energy Engineering, Taxation). The catalogue states that Mikrosystemtechnik is taught in German, which is marked in the row; for the other rows the catalogue does not mark the language entry by entry, so it is not marked. Check against the full catalogue: 101 on the bachelor's variant basis + 133 on the master's variant basis + 6 Staatsexamen/Magister = 240, matching the total shown in the catalogue."
  },
  "eu-de-bonn": {
   "groups": [
@@ -9372,7 +9372,7 @@
   ],
   "total": 124,
   "noteCn": "本名单按学位项目列示阿姆斯特丹大学硕士课程，共 124 行。学校官网硕士目录页显示 Results: 279 of 279，但这 279 是「卡片」数：目录把大量 track（方向）卡与项目卡并列（如 Finance、Business Administration、Psychology、Chemistry、Physics and Astronomy 等项目的每个 track 各出一张卡）。本名单按学位项目级别整理，track 一律并入母项目、不单独成行，故行数显著少于 279。主体学位项目（普通 master、research master、dual master、joint degree、advanced LLM）已按官网目录列入；个别新设 / 改名项目可能遗漏，完整名单请以官网为准。授课语言：仅在官网明确者标注 English / Dutch；其余标「未注明」。Psychology 在官方目录中同时有荷兰语版与英文版，标 Dutch & English。排除项：pre-master 与 schakelprogramma（衔接课程）不收；executive / post-master 教育排除——Amsterdam MBA、各类 Executive MSc 与 post-master 会计/牙科专科等属高管/继续教育，不在本名单（官网主目录对 executive 项目另设入口）；PhD 在荷兰不是目录学位项目，官网目录亦未将其列为 programme，故不在本名单内。教师培训类：官网把各学科的 lerarenopleiding（教师培训硕士）与双轨「Educatie en communicatie」按学科逐张出卡（社会与行为科学学院官网称其 43 个硕士中有 23 个为教师培训项目），本名单在相关学院下以伞形行各收一行，未按学科逐一展开——这是本名单与官网卡片口径的主要差额来源之一。同一项目在官方目录中以不同语言版重复出现者只计一行；research master、dual master、joint degree、advanced master 为真实不同学位项目，分别成行。",
-  "noteEn": ""
+  "noteEn": "This list shows the University of Amsterdam's master's programmes by degree programme, 124 rows in total. The master's catalogue page on the university's official website shows Results: 279 of 279, but this 279 is the number of \"cards\": the catalogue places many track cards alongside programme cards (for example, each track of Finance, Business Administration, Psychology, Chemistry, Physics and Astronomy and other programmes has its own card). This list is compiled at degree programme level; all tracks are merged into their parent programme and have no row of their own, so the number of rows is well below 279. The main degree programmes (regular master, research master, dual master, joint degree, advanced LLM) have been included according to the official website catalogue; a few newly established / renamed programmes may be missing, so please refer to the official website for the full list. Language of instruction: marked English / Dutch only where the official website is explicit; the rest are marked \"not stated\". Psychology has both a Dutch and an English version in the official catalogue and is marked Dutch & English. Exclusions: pre-master and schakelprogramma (bridging courses) are not included; executive / post-master education is excluded: Amsterdam MBA, the various Executive MSc programmes and post-master accounting/dental specialist programmes etc. are executive/continuing education and are not in this list (the main catalogue on the official website has a separate entry point for executive programmes); in the Netherlands a PhD is not a catalogue degree programme, and the official website catalogue does not list it as a programme either, so it is not in this list. Teacher training: the official website has a separate card per subject for the lerarenopleiding (teacher training master's) and the dual-track \"Educatie en communicatie\" (the official website of the Social and Behavioural Sciences faculty says 23 of its 43 master's programmes are teacher training programmes); this list has one umbrella row for each under the relevant faculty and does not expand them subject by subject, which is one of the main sources of the difference between this list and the website's card basis. Where the same programme appears more than once in the official catalogue in different language versions, only one row is counted; research master, dual master, joint degree and advanced master are genuinely different degree programmes and have separate rows."
  },
  "eu-nl-tudelft": {
   "groups": [
@@ -10994,7 +10994,7 @@
   ],
   "total": 147,
   "noteCn": "本名单与乌得勒支大学官方硕士索引一致，共 147 行，与官方总数完全相同。索引页本身按字母顺序排列、不分学院；学院归属按 UU 各学院/研究院官网归属划分，跨学院项目（如 Medical Humanities、History and Philosophy of Science、教师培训类 educatie en communicatie 项目归 Graduate School of Teaching／人文学院）只计一次。排除项：索引页之外的 pre-master、post-initial／继续教育短课、双学位组合不在本名单内；Epidemiology Postgraduate 虽名为 Postgraduate，但官网硕士索引正式列入，予以保留并在此注明；Geneeskunde、Diergeneeskunde、Farmacie 为与本科衔接的职业硕士，官网索引列入，予以保留。同名英荷双语变体（如 Cultural History and Heritage / Cultuurgeschiedenis en erfgoed、Intercultural Communication / Interculturele communicatie、Literature Today / Literatuur vandaag、History of Politics and Society / Geschiedenis van politiek en maatschappij）为不同语言轨道，官网索引分列，本名单分行保留。授课语言逐行按官方索引页标注（含 Multilingual 多语轨道）。",
-  "noteEn": ""
+  "noteEn": "This list matches Utrecht University's official master's index, 147 rows in total, exactly the same as the official total. The index page itself is in alphabetical order and not divided by faculty; faculty assignment follows the official websites of UU's faculties/graduate schools, and cross-faculty programmes (e.g. Medical Humanities, History and Philosophy of Science; the teacher training educatie en communicatie programmes are placed under the Graduate School of Teaching / Faculty of Humanities) are counted only once. Exclusions: pre-master, post-initial / continuing education short courses and double degree combinations outside the index page are not in this list; Epidemiology Postgraduate, although named Postgraduate, is formally included in the official website's master's index, so it is kept and noted here; Geneeskunde, Diergeneeskunde and Farmacie are professional master's programmes that follow on from the bachelor's, are included in the website index, and are kept. English/Dutch variants of the same programme (e.g. Cultural History and Heritage / Cultuurgeschiedenis en erfgoed, Intercultural Communication / Interculturele communicatie, Literature Today / Literatuur vandaag, History of Politics and Society / Geschiedenis van politiek en maatschappij) are different language tracks listed separately in the website index, and this list keeps them in separate rows. Language of instruction is marked row by row according to the official index page (including Multilingual tracks)."
  },
  "eu-nl-groningen": {
   "groups": [
@@ -11863,7 +11863,7 @@
   ],
   "total": 99,
   "noteCn": "本名单按独立学位项目列示格罗宁根大学硕士课程，共 99 行（含 research master，已在名称后标注 (research)），与学校官方目录（Master's programmes 字母序、各学院页、in English 页）一致。官网字母页共列约 204 个条目，差额约 105 条为同一学位下的 track / profile / 双学位（DDM）/ 全日制-非全日制变体子页，不单列，例如 Arts and Culture、International Relations、Psychology、Nederlands Recht 等项目下的专修方向，以及 Accountancy and Controlling 的 profile 页、Spatial Sciences 与 Economics and Business 的 DDM 页。校方宣传的“120+ master's programmes”把这类 track 也计入，故与本名单口径不同。授课语言：in-English 页列出的项目标 English；荷兰语项目（医学、牙医、荷兰法、公证法、税法、药学、教师教育等）标 Dutch；双轨项目如实标 English and Dutch。排除：pre-master、post-master / post-initiële opleidingen、executive 与继续教育项目。",
-  "noteEn": ""
+  "noteEn": "This list shows the University of Groningen's master's programmes by separate degree programme, 99 rows in total (including research master, marked (research) after the name), matching the university's official catalogue (Master's programmes alphabetical list, faculty pages, in English page). The alphabetical pages on the official website have about 204 entries in total; the difference of about 105 consists of track / profile / double degree (DDM) / full-time and part-time variant subpages under the same degree, which are not listed separately, for example the specialisations under Arts and Culture, International Relations, Psychology, Nederlands Recht and other programmes, as well as the profile pages of Accountancy and Controlling and the DDM pages of Spatial Sciences and Economics and Business. The \"120+ master's programmes\" the university advertises also counts such tracks, so its basis differs from this list. Language of instruction: programmes listed on the in-English page are marked English; Dutch-taught programmes (medicine, dentistry, Dutch law, notarial law, tax law, pharmacy, teacher education, etc.) are marked Dutch; dual-track programmes are marked English and Dutch as they are. Excluded: pre-master, post-master / post-initiële opleidingen, executive and continuing education programmes."
  },
  "eu-nl-leiden": {
   "groups": [
@@ -14072,7 +14072,7 @@
   ],
   "total": 263,
   "noteCn": "本名单与莱顿大学官网 Study Programmes 目录（type=master）一致，共 263 行。口径：莱顿目录把专修/变体也单列为条目（如 Astronomy and …、Biology and …、Teaching …、Language and Culture Education: … 系列），本名单按目录保留，故行数远高于“约 83 个主项目”的口径；Advanced Master 处理方式：Advanced LL.M. 与普通硕士同等计入、保留在行内名称中（Air and Space Law、European and International Business Law、European and International Human Rights Law、Law and Digital Technologies、Peace, Justice and Development、Public International Law，共 6 条），未另设类别。分组按项目所属学院整理（目录本身不带学院字段）。授课语言：目录条目本身大多不标注；仅对官方 master brochure 页明确标注 EN/NL 的项目及名称自带 (English-taught) / (Dutch-taught) 的项目填写，其余标未注明。排除：pre-master、post-master 与继续教育（目录未单列此类）。",
-  "noteEn": ""
+  "noteEn": "This list matches the Study Programmes catalogue (type=master) on Leiden University's official website, 263 rows in total. Basis: the Leiden catalogue also lists specialisations/variants as separate entries (e.g. the Astronomy and …, Biology and …, Teaching … and Language and Culture Education: … series), and this list keeps them as in the catalogue, so the number of rows is far higher than on the \"about 83 main programmes\" basis. Treatment of Advanced Master: Advanced LL.M. programmes are counted in the same way as regular master's programmes and kept in the row name (Air and Space Law; European and International Business Law; European and International Human Rights Law; Law and Digital Technologies; Peace, Justice and Development; Public International Law; 6 in total), with no separate category. Grouping is by the faculty each programme belongs to (the catalogue itself has no faculty field). Language of instruction: most catalogue entries themselves do not mark it; it is filled in only for programmes explicitly marked EN/NL on the official master brochure page and those whose name itself carries (English-taught) / (Dutch-taught), and the rest are marked not stated. Excluded: pre-master, post-master and continuing education (the catalogue does not list these categories separately)."
  },
  "eu-nl-eur": {
   "groups": [
@@ -15068,7 +15068,7 @@
   ],
   "total": 114,
   "noteCn": "本名单按鹿特丹伊拉斯姆斯大学官网硕士总览目录（A–Z）列示，共 114 行；该目录共列 120 条，不计入 6 条并注明理由：① post-master（官网卡片自标「Post-master」）4 条——Corporate Communication、Executive MBA、International Full-time MBA、Maritime Economics and Logistics（同属 post-initial 的 Global Executive MBA、Customs and Supply Chain Compliance 等未出现在该总览目录中，亦不在本名单内）；② Economics of Markets and Organisations——官网卡片明示该 specialisation 已 discontinued，不计入；③ Health Sciences 在目录中重复出现两条（研究型硕士与 post-initial 70EC 同名），只计一行。EUR 官方年报（2025）注册口径为 53 个硕士学位项目（含研究型硕士）：总览目录把 ESE/RSM 等伞形学位的 specialisation/track 作为独立条目单列（如 Behavioural Economics、Data Science and Marketing Analytics 均为 MSc Economics and Business / Econometrics and Management Science 的方向），故目录行数多于注册学位数——本名单按目录口径列入，伞形学位本身（如 MSc Business Administration）不另行重复计列。含 RSM、Erasmus MC、ISS（海牙）与 IHS 的目录条目；Governance of Migration and Diversity 两轨为 ISS 与 ESSB 合办，列于 ISS。授课语言：官网总览卡片未系统显示语言字段，仅对卡片说明明确为 Dutch / 荷语项目者记 Dutch，其余记未注明。",
-  "noteEn": ""
+  "noteEn": "This list follows the master's overview catalogue (A–Z) on the official website of Erasmus University Rotterdam, 114 rows in total. That catalogue has 120 entries; 6 are not counted, for these reasons: (1) post-master (marked \"Post-master\" on the website card itself), 4 entries: Corporate Communication, Executive MBA, International Full-time MBA, Maritime Economics and Logistics (Global Executive MBA, Customs and Supply Chain Compliance etc., which are also post-initial, do not appear in that overview catalogue and are not in this list either); (2) Economics of Markets and Organisations: the website card states that this specialisation is discontinued, so it is not counted; (3) Health Sciences appears twice in the catalogue (the research master's and the post-initial 70EC programme have the same name) and is counted as one row only. On the registration basis of EUR's official annual report (2025) there are 53 master's degree programmes (including research master's): the overview catalogue lists specialisations/tracks of umbrella degrees at ESE/RSM etc. as separate entries (e.g. Behavioural Economics and Data Science and Marketing Analytics are both specialisations of MSc Economics and Business / Econometrics and Management Science), so the catalogue has more rows than there are registered degrees. This list follows the catalogue basis, and the umbrella degrees themselves (e.g. MSc Business Administration) are not listed again. It includes the catalogue entries of RSM, Erasmus MC, ISS (The Hague) and IHS. The two tracks of Governance of Migration and Diversity are run jointly by ISS and ESSB and are listed under ISS. Language of instruction: the overview cards on the official website do not systematically show a language field; only programmes whose card description clearly says Dutch / Dutch-taught are recorded as Dutch, and the rest are recorded as not stated."
  },
  "eu-nl-vu": {
   "groups": [
@@ -21568,7 +21568,7 @@
    {
     "g": "Executive 学位/文凭项目（仅限 essec.edu Executive Diplomas 页列示者）",
     "gCn": "高管学位/文凭项目（仅限 essec.edu Executive Diplomas 页列示者）",
-    "gEn": "",
+    "gEn": "Executive degree / diploma programmes (only those listed on the essec.edu Executive Diplomas page)",
     "items": [
      [
       "Executive Mastère Spécialisé® Direction Financière et Contrôle (DFC)",
@@ -21686,7 +21686,7 @@
   ],
   "total": 34,
   "noteCn": "计数规则：同一项目多校区/多申请入口只计 1 条——招生子站索引页中 MiM 的两条（Admission sur Concours Prépas / Applying with a Degree）为同一项目的两个申请入口，已合并；Executive MBA 的 European Track / Hybrid / Online 等形式在 Executive Diplomas 页与 MBA 分组中重复出现，只在 MBA 组计条。MSc in Marketing Management and Digital（新加坡，英文）与 Mastère Spécialisé® Marketing Management et Digital（Cergy，法文）是 ESSEC 分别列示的两个不同项目（学位类型与授课语言均不同），按真实变体分别计条。层级口径：仅 MiM 按官网 Grande École 定位记为 diplôme visé — grade de master；带 “Master in …” 标题的项目按官网原标题记录，不表述为 Diplôme National de Master（官网索引页未逐项注明其国家硕士属性）；MSc 一律记为 diplôme d'établissement (label MSc CGE)，Mastère Spécialisé® 一律记为 diplôme d'établissement (label MS CGE)，均不等于国家硕士文凭（Diplôme National de Master）。Executive 口径：只列 Executive Diplomas 官方页列示的学位 / 文凭类项目（Executive MBA 已在 MBA 组计条、不重复）；纯证书与短期项目（Certificates & Executive Certificates、ESSEC Online 证书课、定制培训）已排除，为非学位项目。索引页差异：学校硕士索引页未列 MSc in Sustainability Transformation 与 MS MUI，但两者均见于 ESSEC Registrar 2026-2027 官方开学名单与 ESSEC 自报名单，故予列入并在条目内注明。",
-  "noteEn": ""
+  "noteEn": "Counting rule: the same programme with several campuses/application routes counts as 1 entry only. The two MiM entries on the admissions subsite index page (Admission sur Concours Prépas / Applying with a Degree) are two application routes to the same programme and have been merged; the European Track / Hybrid / Online and other formats of the Executive MBA appear both on the Executive Diplomas page and in the MBA group and are counted only in the MBA group. MSc in Marketing Management and Digital (Singapore, English) and Mastère Spécialisé® Marketing Management et Digital (Cergy, French) are two different programmes listed separately by ESSEC (different degree type and language of instruction) and are counted separately as genuine variants. Level basis: only the MiM is recorded as diplôme visé — grade de master, following its Grande École positioning on the official website; programmes titled \"Master in …\" are recorded under their original website titles and are not described as Diplôme National de Master (the website index page does not state item by item whether they are national master's degrees); all MSc are recorded as diplôme d'établissement (label MSc CGE) and all Mastère Spécialisé® as diplôme d'établissement (label MS CGE), neither of which is equivalent to the national master's diploma (Diplôme National de Master). Executive basis: only degree / diploma programmes shown on the official Executive Diplomas page are listed (the Executive MBA is already counted in the MBA group and is not repeated); pure certificates and short programmes (Certificates & Executive Certificates, ESSEC Online certificate courses, custom training) are excluded as non-degree programmes. Index page differences: the school's master's index page does not list MSc in Sustainability Transformation or MS MUI, but both appear in the ESSEC Registrar's official 2026-2027 programme start list and in ESSEC's self-reported list, so they are included and noted in the entry."
  },
  "eu-fr-pariscite": {
   "groups": [
@@ -23240,7 +23240,7 @@
    {
     "g": "Master in Management (MiM / Programme Grande École) — 1 个项目，4 个 tracks",
     "gCn": "管理学硕士 (MiM / Programme Grande École) — 1 个项目，4 个 tracks",
-    "gEn": "Master in Management (MiM / Programme Grande École) — 1 个项目，4 个 tracks",
+    "gEn": "Master in Management (MiM / Programme Grande École) — 1 programme, 4 tracks",
     "items": [
      [
       "Master in Management — Finance Track",
@@ -23404,7 +23404,7 @@
    {
     "g": "MSc — Online（EDHEC Online，diplôme d'établissement，label MSc CGE）— PARTIAL，见覆盖说明",
     "gCn": "MSc — 在线（EDHEC Online，diplôme d'établissement，label MSc CGE）— PARTIAL，见覆盖说明",
-    "gEn": "MSc — Online— PARTIAL，见覆盖说明",
+    "gEn": "MSc — Online (EDHEC Online, diplôme d'établissement, label MSc CGE) — PARTIAL, see coverage note",
     "items": [
      [
       "Online MSc in Corporate Finance",
@@ -23482,7 +23482,7 @@
    {
     "g": "Executive 学位项目（仅限学位类）",
     "gCn": "仅限学位类",
-    "gEn": "Executive 学位项目",
+    "gEn": "Executive degree programmes (degrees only)",
     "items": [
      [
       "Executive Master Business & Management",
@@ -23512,7 +23512,7 @@
   ],
   "total": 27,
   "noteCn": "主体完整，在线 MSc 命名有 1 处官方口径不一（见下，该组为部分名单）。层级口径：MiM 记为 diplôme visé — grade de master（EDHEC 官网 FAQ 明示 MiM 经法国高教部授权授予 BAC+5 学位并带 grade de master）；所有 MSc 一律按官方原标题记录为 diplôme d'établissement (label MSc CGE)，不升级为国家硕士文凭（Diplôme National de Master）——EDHEC 官网 FAQ 的说法：其全日制 MSc 项目 “are accredited by the CEFDG at master's grade”、MiM 与 MSc “both deliver the Master's Grade”，此为学校自述的 grade 表述，与 Diplôme National de Master 不是同一概念，不作等同处理。计数：MiM 各 track 的第二年即衔接下列 MSc 特殊化（MiM 学生毕业时同时获得 MiM 与所选 MSc），但 MiM tracks 与独立招生的 MSc 项目在官网分别列示、分别招生，故不合并；MSc in Climate Change & Sustainable Finance 与 MSc in Sustainable Business Transformation 在官网 Sustainability 分组中与 Finance/Business 分组重复出现，只计 1 条（归入其主分组）。不在本名单内：Advanced Management Programme 与 Short courses（Executive Education 非学位项目，官网未将其列为学位项目）；EDHEC Online 的证书课与 MOOCs（非学位）；官网旧手册中的 “MSc & Global MBA Double Degree” 未在现行 Programmes 页与导航中出现，不在本名单内。部分名单（仅 Online MSc 组）：EDHEC Online 距离学习页称 “offers 4 online MSc programs” 却列出 5 个名称，且其中数据类项目在 EDHEC Online 不同页面有 “Business Analytics & AI for Management” 与 “Data Management & Business Analytics” 两种标题——本名单按该页列出的 5 个名称计条并注明异名，确切现行标题请以官网为准。",
-  "noteEn": ""
+  "noteEn": "The main part is complete; the official basis for naming the online MSc programmes is inconsistent in 1 place (see below; that group is a partial list). Level basis: the MiM is recorded as diplôme visé — grade de master (the FAQ on EDHEC's official website states that the MiM awards a BAC+5 degree authorised by the French Ministry of Higher Education and carries the grade de master); all MSc are recorded under their original official titles as diplôme d'établissement (label MSc CGE) and are not upgraded to the national master's diploma (Diplôme National de Master). The EDHEC website FAQ says that its full-time MSc programmes \"are accredited by the CEFDG at master's grade\" and that the MiM and MSc \"both deliver the Master's Grade\"; this is the school's own wording about the grade, is not the same concept as the Diplôme National de Master, and is not treated as equivalent. Counting: the second year of each MiM track leads into the MSc specialisations below (MiM students receive both the MiM and the chosen MSc on graduation), but the MiM tracks and the MSc programmes with their own admissions are listed and recruited separately on the official website, so they are not merged; MSc in Climate Change & Sustainable Finance and MSc in Sustainable Business Transformation appear both in the Sustainability group and in the Finance/Business groups on the official website and are counted as 1 entry each (placed in their main group). Not in this list: Advanced Management Programme and Short courses (Executive Education non-degree programmes; the official website does not list them as degree programmes); EDHEC Online certificate courses and MOOCs (non-degree); the \"MSc & Global MBA Double Degree\" in an old brochure on the official website does not appear on the current Programmes page or in the navigation and is not in this list. Partial list (Online MSc group only): the EDHEC Online distance learning page says it \"offers 4 online MSc programs\" but lists 5 names, and the data programme among them has two titles on different EDHEC Online pages, \"Business Analytics & AI for Management\" and \"Data Management & Business Analytics\". This list counts the 5 names listed on that page and notes the alternative name; for the exact current titles please refer to the official website."
  },
  "eu-ie-tcd": {
   "groups": [
@@ -24928,7 +24928,7 @@
   ],
   "total": 156,
   "noteCn": "本名单一行 = 一个独立课程；同一课程在全日制与非全日制两部分重复出现（如 M.B.A.、M.Ed.、各 M.Phil.）只计一次；全日制/非全日制、面授/在线变体不重复计。学位类型取课程的最高学位：名称后标 M.Sc./M.Phil./LL.M. 等者记 Master taught；D.Clin.Psych.、D.Couns.Psych.、D.Ch.Dent. 为专业博士（Professional Doctorate）；H.Dip. 为学位级高等文凭，单列；只有 P.Grad.Dip. 出口的课程记 P.Grad.Dip.（NFQ Level 9，学位级文凭）。M.Phil. 在 TCD 多为授课型（含课程+论文），按 Master taught 计。官网未公布研究生目录的官方总条数；全校 A–Z 的 502 条为本科/研究生/微证书/短期课程混合口径，不能作研究生总数。本名单授课型 146 条，为学校简章汇总表中的全部「硕士级或 P.Grad.Dip./H.Dip. 级」条目（全日制与非全日制合并计数）。不在本名单内（简章汇总表与 A–Z 中存在但不合口径）：仅 P.Grad.Cert. 出口的课程（如 Advanced Ageing and Frailty Studies、Leading and Implementing Sustainable Finance、Sustainable Development for Business、Statistics and Data Science、Mental Health Psychosocial Interventions、Specialist Practice 系列、Quantitative Methods and Data Analysis for Healthcare、French for Teachers、Irish for Teachers、Diversity and Inclusion in Further Education and Training、Advanced Radiation Therapy Practice 的 Cert/Dip 分流）——研究生证书低于学位级文凭，不计；Clinical Exercise 的 Certificate/Diploma（在线）不计；Divinity (B.D.) 为学士级学位，不计；全部 Micro-credentials（微证书）与短期课程不计。未列部分：① 研究型学位（PhD / M.Litt. / M.Sc. by research）在 TCD 不进授课目录，而是按 24 个学院各自招生，本名单只列其中 5 个学院共 10 条，其余学院的研究学位未逐条列出、未计数，完整名单请以各学院官网为准；② 个别课程的现行改名（如 Business Analytics → Business Analytics and AI for Management）已按 A–Z 与商学院官网现名标注。",
-  "noteEn": ""
+  "noteEn": "In this list one row = one separate course; a course that appears in both the full-time and part-time sections (e.g. M.B.A., M.Ed., the various M.Phil.) is counted only once; full-time/part-time and in-person/online variants are not counted twice. The degree type is the highest award of the course: those with M.Sc./M.Phil./LL.M. etc. after the name are recorded as Master taught; D.Clin.Psych., D.Couns.Psych. and D.Ch.Dent. are professional doctorates (Professional Doctorate); H.Dip. is a degree-level higher diploma, listed separately; courses with only a P.Grad.Dip. exit are recorded as P.Grad.Dip. (NFQ Level 9, degree-level diploma). At TCD the M.Phil. is mostly a taught degree (courses + dissertation) and is counted as Master taught. The official website does not publish an official total for the postgraduate catalogue; the 502 entries in the university-wide A–Z are on a mixed basis of undergraduate/postgraduate/micro-credential/short courses and cannot be used as a postgraduate total. The 146 taught entries in this list are all the \"master's level or P.Grad.Dip./H.Dip. level\" entries in the summary table of the university prospectus (full-time and part-time counted together). Not in this list (present in the prospectus summary table and A–Z but outside the basis): courses with only a P.Grad.Cert. exit (e.g. Advanced Ageing and Frailty Studies, Leading and Implementing Sustainable Finance, Sustainable Development for Business, Statistics and Data Science, Mental Health Psychosocial Interventions, the Specialist Practice series, Quantitative Methods and Data Analysis for Healthcare, French for Teachers, Irish for Teachers, Diversity and Inclusion in Further Education and Training, and the Cert/Dip streams of Advanced Radiation Therapy Practice): a postgraduate certificate is below a degree-level diploma and is not counted; the Certificate/Diploma in Clinical Exercise (online) is not counted; Divinity (B.D.) is a bachelor's level degree and is not counted; all Micro-credentials and short courses are not counted. Parts not listed: (1) research degrees (PhD / M.Litt. / M.Sc. by research) are not in the taught catalogue at TCD but are recruited separately by its 24 schools; this list includes only 10 entries from 5 of those schools, and the research degrees of the other schools are not listed one by one and not counted, so for the full list please refer to the official website of each school; (2) current renamings of individual courses (e.g. Business Analytics → Business Analytics and AI for Management) are marked with the current names in the A–Z and on the Trinity Business School official website."
  },
  "eu-ie-ucd": {
   "groups": [
@@ -27168,7 +27168,7 @@
   ],
   "total": 259,
   "noteCn": "本名单一行 = 一个独立课程，按 UCD 各学院官方项目页/手册汇总，分组按学院结构；全日制/非全日制、面授/在线变体只计一次（如 MSc Artificial Intelligence for Medicine and Medical Research 的 FT/PT 两列、MSc Medical Imaging 的多个入学季与学制列法、MSc Animal Science 的 FT/PT 列法）。同一课程被两个学院页面交叉列出（如 MSc Food Business Strategy 见于 Agriculture and Food Science 页与 Smurfit 手册、MSc Animal Science 见于 AgFood 页与 Veterinary 学科页）只计一次，归入先列出的学院并注明。学位类型按各页标注：Master taught 为主；Graduate Diploma（GradDip，NFQ Level 9 学位级文凭）单独成行并注明；Professional Masters 按 Master taught 计。官网未公布研究生目录的官方总条数。不在本名单内（各页中存在但不合口径）：Professional Certificate / Professional Diploma / Graduate Certificate 级课程（如 Toxicology (Professional Certificate)、Data Science (Professional Diploma) (Online)、Professional Diploma (Architecture)、ProfDip Foundations of Sustainable Development、Clinical Dermatology 专业文凭、各放射影像 Professional Certificate 系列、Cross Sectional Anatomy 等短期课程）——低于学位级文凭或属 CPD，不计；微证书不计。未列部分：① School of Nursing, Midwifery and Health Systems 的授课页只按主题列出，本名单仅列官方 Pathway 名册中逐条列明的 10 个 MSc 级项目，该学院大量 GradDip/GradCert 级 pathway 未逐条列出；② School of Public Health, Physiotherapy and Sports Science 无公开的项目清单页，本名单 5 条据 Graduate Admissions 官方活动页的项目专场标题列示，可能未全；③ Arts & Humanities 页中 Clinton Institute 与 CNN 合办的新闻类课程及 Languages 页一处未标名的 MA 在页面上未给出正式课程名，不在本名单内、未计数；④ 研究型学位（PhD / Research Masters）UCD 按学院招生、无统一命名目录，本名单仅列 2 条，其余不计；完整名单请以各学院官网为准。个别项目改名（如 Business Analytics & AI、Digital Innovation）按 2027/2028 版手册现名。",
-  "noteEn": ""
+  "noteEn": "In this list one row = one separate course, compiled from the official programme pages/brochures of UCD's schools and grouped by school structure; full-time/part-time and in-person/online variants are counted only once (e.g. the FT/PT columns of MSc Artificial Intelligence for Medicine and Medical Research, the several intakes and durations listed for MSc Medical Imaging, and the FT/PT listing of MSc Animal Science). A course cross-listed on two schools' pages (e.g. MSc Food Business Strategy on the Agriculture and Food Science page and in the Smurfit brochure, MSc Animal Science on the AgFood page and the Veterinary subject page) is counted only once, placed in the school that lists it first, and noted. Degree types follow each page: mainly Master taught; Graduate Diploma (GradDip, NFQ Level 9 degree-level diploma) has its own row and is noted; Professional Masters are counted as Master taught. The official website does not publish an official total for the postgraduate catalogue. Not in this list (present on the pages but outside the basis): courses at Professional Certificate / Professional Diploma / Graduate Certificate level (e.g. Toxicology (Professional Certificate), Data Science (Professional Diploma) (Online), Professional Diploma (Architecture), ProfDip Foundations of Sustainable Development, the professional diploma in Clinical Dermatology, the various radiography/imaging Professional Certificate courses, Cross Sectional Anatomy and other short courses): they are below a degree-level diploma or are CPD, and are not counted; micro-credentials are not counted. Parts not listed: (1) the taught course page of the School of Nursing, Midwifery and Health Systems lists by theme only, so this list includes only the 10 MSc-level programmes set out one by one in the official Pathway register, and the school's many GradDip/GradCert-level pathways are not listed one by one; (2) the School of Public Health, Physiotherapy and Sports Science has no public programme list page; the 5 entries in this list are based on the titles of programme sessions on the official Graduate Admissions events page and may be incomplete; (3) the journalism courses run jointly by the Clinton Institute and CNN on the Arts & Humanities page, and one unnamed MA on the Languages page, have no formal course name on the page, so they are not in this list and not counted; (4) UCD recruits for research degrees (PhD / Research Masters) by school and has no unified catalogue of named programmes; this list includes only 2 entries and does not count the rest. For the full list please refer to the official website of each school. Renamed programmes (e.g. Business Analytics & AI, Digital Innovation) follow the current names in the 2027/2028 edition of the brochure."
  },
  "eu-ie-ucc": {
   "groups": [
@@ -28654,7 +28654,7 @@
   ],
   "total": 177,
   "noteCn": "本名单一行一个独立学位项目，保留官网课程检索器所示名称、代码与学院归属，共 177 条（授课型 158 + 研究型 19）；等级分 Master taught（Level 9）/ Master research / PhD（Level 10）。同一项目多入口代码只计一行（如 Midwifery、Nursing Studies）；仅当某 PgDip/PgCert 代码本身就是硕士母项目入口（检索器注明 “PG Diploma (Year 1); Masters (Year 2)” 或 “PG Cert (Year 1); MSc (Year 2)”）时计为 1 个硕士母项目（护理类 PDNG/PDNIC/PDNMS/PDNN/PDNOCN/PDNSMH/PDNTE 与 PCSE）。学院简称：CACSSS = College of Arts, Celtic Studies and Social Sciences；CUBS = College of Business and Law；CoMH = College of Medicine and Health；SEFS = College of Science, Engineering and Food Science；ACE = Adult Continuing Education；CIRTL = Centre for the Integration of Research, Teaching and Learning；TPI = Turning Point Institute。计数说明：官网检索器「Postgraduate」类型共 247 条，剔除 PgCert / PgDip / Higher Diploma / 证书等出口奖与非学位条目、并合并重复（Redesigning the Post-Industrial City 在 CACSSS 与 SEFS 两学院筛选下各出现一次，只列 1 次；Nursing Studies MSc 两个入口代码 MSCNU/MSCNU2 只计 1 次）后，得 173 个学位项目；再加不在 Postgraduate 类型内、单列于「Adult Continuing Education」类型的硕士 4 个（Food Studies and Irish Foodways、Mindfulness Based Wellbeing、Personal & Management Coaching、Trauma Studies），共 177 条。授课型 158 条中含 1 个 Level 8 授课学士 Law LLB（毕业生入学 graduate-entry），按检索器列示计入并在行内注明。检索器 Level 统计亦吻合：Level 10 共 10 条（即本名单研究博士 10 个）；Level 8 共 29 条（均为 HD/LLB/CNMP，其中仅 LLB 计入学位）。不在本名单内（Postgraduate 类型 247 条内）：各类 PgCert、PgDip、Higher Diploma 与证书条目（代码清单从略），另微证书（75 条）与 CPD（127 条）全部排除。局限（研究型口径）：官网检索器未将按学科划分的普通研究型 PhD（如各学科 PhD）列为独立条目，本名单研究型 19 条仅为检索器列示的结构化/队列/职业博士与 MRes 项目，不代表 UCC 全部可攻读博士的学科；授课型名单按检索器口径为完整。其他注：官网检索器条目含 2026/27 入学项目（如 Cybersecurity 2026 年 9 月开学、Midwifery 2027 年 3 月入学）；个别代码在检索器中为小写或待定（ckj17、tbc、SEOS (TBC)），原样保留；检索器学院标签缺失的条目（Cybersecurity、Integrative Counselling & Psychotherapy、部分 ACE 硕士）已按详情页学校/授课单位归属并在行内注明。",
-  "noteEn": ""
+  "noteEn": "In this list one row is one separate degree programme, keeping the name, code and college shown in the course finder on the official website, 177 entries in total (taught 158 + research 19); levels are Master taught (Level 9) / Master research / PhD (Level 10). A programme with several entry codes counts as one row only (e.g. Midwifery, Nursing Studies); only where a PgDip/PgCert code is itself the entry point to a parent master's programme (the finder notes \"PG Diploma (Year 1); Masters (Year 2)\" or \"PG Cert (Year 1); MSc (Year 2)\") is it counted as 1 parent master's programme (nursing PDNG/PDNIC/PDNMS/PDNN/PDNOCN/PDNSMH/PDNTE, and PCSE). College abbreviations: CACSSS = College of Arts, Celtic Studies and Social Sciences; CUBS = College of Business and Law; CoMH = College of Medicine and Health; SEFS = College of Science, Engineering and Food Science; ACE = Adult Continuing Education; CIRTL = Centre for the Integration of Research, Teaching and Learning; TPI = Turning Point Institute. Counting note: the \"Postgraduate\" type in the website finder has 247 entries in total; after removing PgCert / PgDip / Higher Diploma / certificate and other exit awards and non-degree entries, and merging duplicates (Redesigning the Post-Industrial City appears once under each of the CACSSS and SEFS college filters and is listed only 1 time; the two entry codes of Nursing Studies MSc, MSCNU/MSCNU2, are counted only 1 time), there are 173 degree programmes; adding 4 master's programmes that are not in the Postgraduate type but listed separately under the \"Adult Continuing Education\" type (Food Studies and Irish Foodways, Mindfulness Based Wellbeing, Personal & Management Coaching, Trauma Studies) gives 177 in total. The 158 taught entries include 1 Level 8 taught bachelor's, Law LLB (graduate-entry), counted as listed in the finder and noted in the row. The finder's Level statistics also match: Level 10 has 10 entries (i.e. the 10 research doctorates in this list); Level 8 has 29 entries (all HD/LLB/CNMP, of which only the LLB is counted as a degree). Not in this list (among the 247 entries of the Postgraduate type): the various PgCert, PgDip, Higher Diploma and certificate entries (list of codes omitted); in addition, micro-credentials (75) and CPD (127) are all excluded. Limitation (basis for research degrees): the website finder does not list ordinary research PhDs by discipline (e.g. PhDs in each subject) as separate entries, so the 19 research entries in this list are only the structured/cohort/professional doctorates and MRes programmes shown in the finder and do not represent all the disciplines in which a doctorate can be taken at UCC; the taught list is complete on the finder's basis. Other notes: the finder entries include programmes with 2026/27 entry (e.g. Cybersecurity starting in September 2026, Midwifery with entry in March 2027); a few codes are in lower case or pending in the finder (ckj17, tbc, SEOS (TBC)) and are kept as they are; entries with no college tag in the finder (Cybersecurity, Integrative Counselling & Psychotherapy, some ACE master's) have been assigned by the school/teaching unit on their detail pages and noted in the row."
  },
  "eu-ie-galway": {
   "groups": [
@@ -31791,7 +31791,7 @@
   ],
   "total": 138,
   "noteCn": "本名单一行 = 一个独立学位层次课程；同一课程的全日制/非全日制、线上/线下版本（如 History of Family MA 与其 Online 版、Human Rights in Criminal Justice 的 Online 版）只计一行。嵌套退出奖（exit award）一般不另行计数；但官网目录把 Graduate/Postgraduate Diploma 作为独立招生条目单列者（如 EDI Graduate Diploma、School Leadership PG Diploma、Chemical Engineering Graduate Diploma）各计一行。研究型课程：官网以具名条目列示者（如 KBS 的 “Accounting and Finance – Masters or PhD”、Structured PhD in Educational Leadership）逐条列出；UL 各学系普遍提供的无具名 “by research” 硕士/博士不在目录中逐条列名，仅在此注明。UL 官网简章称 “over 200 postgraduate programmes”，该总数包含 Graduate Certificate、Professional Diploma、Certificate 与微证书等非学位/次学位项目；本名单不计入的主要类别（官网同表列示）：各类 Professional Diploma、Graduate Certificate、Certificate 与微证书等非学位/次学位项目，完整类别请以官网简章为准。",
-  "noteEn": ""
+  "noteEn": "In this list one row = one separate degree-level course; full-time/part-time and online/on-campus versions of the same course (e.g. History of Family MA and its Online version, the Online version of Human Rights in Criminal Justice) count as one row only. Nested exit awards are generally not counted separately; however, where the website catalogue lists a Graduate/Postgraduate Diploma separately as its own admission entry (e.g. EDI Graduate Diploma, School Leadership PG Diploma, Chemical Engineering Graduate Diploma), each counts as one row. Research programmes: those shown on the official website as named entries (e.g. KBS's \"Accounting and Finance – Masters or PhD\", Structured PhD in Educational Leadership) are listed one by one; the unnamed \"by research\" master's/doctoral degrees generally offered by UL departments are not named one by one in the catalogue and are only noted here. The prospectus on UL's official website says \"over 200 postgraduate programmes\"; that total includes Graduate Certificate, Professional Diploma, Certificate, micro-credentials and other non-degree/sub-degree programmes. Main categories not counted in this list (shown in the same table on the official website): the various Professional Diploma, Graduate Certificate, Certificate, micro-credentials and other non-degree/sub-degree programmes; for the full categories please refer to the prospectus on the official website."
  },
  "eu-ie-dcu": {
   "groups": [
@@ -32545,7 +32545,7 @@
   ],
   "total": 89,
   "noteCn": "本名单一行 = 一个独立学位层次课程，共 89 条，按五大学院分组：商学院 17 + 工程与计算 4 + 人文与社会科学 30 + 教育学院 19 + 科学与健康 19。同一课程的全日制/非全日制以不同代码列示者（如 LLM 的 DC662/DC661、MSc Finance 的 DC511/DC558）只计一行。国际联合硕士（Erasmus Mundus / International Master，如 DC625、DC990）为 DCU 目录单列的独立学位，各计一行。研究型学位：DCU 各学院普遍提供 PhD / Masters by Research，但目录多不逐条具名；仅教育学院官网列表明列 “PhD / Masters by Research” 条目，故仅该院计一行，其余学院在此注明。DCU 官网未公布研究生课程总数。未列部分：个别新近增设课程可能未列（如商学院学费表中单列的 “MSc in Business Administration” 只有学费表一行、无课程页佐证，未计数；“MSc in Business Analytics and Artificial Intelligence” 与 MSc in Business Analytics 在 2027-28 学费表中并列两行，应为改名过渡，本名单合并为一行并注明），完整名单请以学校官网为准。排除（官网同表列示但低于学位层次，未计数）：Graduate Certificate in Strategic Public Procurement、Graduate Certificate in Autism Education 等各类证书；Professional Diploma in Clinical Supervision (DC768)、Professional Diploma in Inclusive and Special Education 等 Professional Diploma；工程与计算学院的 Access Course (DC812)、Masters Engineering Qualifier (DC830 等) 与 Single Module Programme (DC808)——均为衔接/单模块课程，非学位课程。人文与社会科学组中，MA in Contemporary Screen Industries (DC602) 仅见于较旧的官网学费表、未见于现行课程列表，按现行目录不在本名单内。",
-  "noteEn": ""
+  "noteEn": "In this list one row = one separate degree-level course, 89 entries in total, grouped by the five faculties: DCU Business School 17 + Faculty of Engineering and Computing 4 + Faculty of Humanities and Social Sciences 30 + DCU Institute of Education 19 + Faculty of Science and Health 19. Where full-time/part-time versions of the same course are shown under different codes (e.g. DC662/DC661 for the LLM, DC511/DC558 for MSc Finance), only one row is counted. International joint master's (Erasmus Mundus / International Master, e.g. DC625, DC990) are separate degrees listed individually in the DCU catalogue and each count as one row. Research degrees: DCU's faculties generally offer PhD / Masters by Research, but the catalogue mostly does not name them one by one; only the list on the DCU Institute of Education's official website explicitly shows a \"PhD / Masters by Research\" entry, so one row is counted for that faculty only, and the others are noted here. DCU's official website does not publish a total number of postgraduate courses. Parts not listed: a few recently added courses may be missing (e.g. \"MSc in Business Administration\", listed separately in the DCU Business School fee table, has only one row in the fee table and no course page to support it, so it is not counted; \"MSc in Business Analytics and Artificial Intelligence\" and MSc in Business Analytics appear as two parallel rows in the 2027-28 fee table, which is probably a renaming transition, so this list merges them into one row with a note); for the full list please refer to the university's official website. Excluded (shown in the same table on the official website but below degree level, not counted): Graduate Certificate in Strategic Public Procurement, Graduate Certificate in Autism Education and other certificates; Professional Diploma in Clinical Supervision (DC768), Professional Diploma in Inclusive and Special Education and other Professional Diplomas; the Faculty of Engineering and Computing's Access Course (DC812), Masters Engineering Qualifier (DC830 etc.) and Single Module Programme (DC808), which are all bridging/single-module courses and not degree courses. In the Faculty of Humanities and Social Sciences group, MA in Contemporary Screen Industries (DC602) appears only in an older fee table on the official website and not in the current course list; following the current catalogue, it is not in this list."
  },
  "eu-ie-maynooth": {
   "groups": [
@@ -34200,7 +34200,7 @@
   ],
   "total": 157,
   "noteCn": "授课型只收 Master（taught）与 Higher Diploma（HDip，学位级衔接文凭）；同一课程的全日制/非全日制在官网以不同代码单列者（FT/PT 代码）合并为一行、双代码并记，不重复计数；同名但学制/性质不同者（如 MA Accounting 一年制 MH28D 与转换制两年 MH30D、MSc Economics 一年制与两年制同名同组）按官网目录处理：一年/两年 MSc Economics 合并一行并注明，MA Accounting 两制分行。研究型按官网 PhD and Research Masters 页逐系列示；FT/PT 代码合并一行；MLitt = Master research，结构化研究型 MSc/MEngSc 同列；专业博士（Doctorate / DBA / Doctor of Education / Professional Doctorate）按 PhD 级别计入研究型。同一研究学位在多个系重复出现者（如 PhD Applied Linguistics & Intercultural Studies 见于 Chinese Studies、French、German、School of Modern Languages 四组，Professional Doctorate in Educational Psychology 见于 Education 与 Psychology 两组）只计一次。官网未公布研究生课程总数。授课型目录页共约 30 个系组，本名单已覆盖其中绝大多数；以下为明确未列部分：① Philosophy 授课型组未列（旧简章中的 MA Philosophy / MA Philosophy, Politics & Economics 等名称跨年变动较大，未按旧名列入）；② Psychology 组现行目录仅列 MSc Psychology（MHW54），旧简章的 MSc Environmental Psychology 未在现行目录中出现，不在本名单内；③ Sociology、Spanish & Latin American Studies 两组授课型行按官网 Postgraduate Prospectus（2021）列示，请以官网现行目录为准；④ Business 组 MSc Business（MH20D/MH21D）按 2025/26 官方费用表列入，现行目录页另列 MSc Digital Innovation 等项目，完整名单请以学校官网为准。",
-  "noteEn": ""
+  "noteEn": "The taught part includes only Master (taught) and Higher Diploma (HDip, degree-level conversion diploma); where the full-time/part-time versions of a course are listed under different codes on the official website (FT/PT codes), they are merged into one row with both codes recorded and not counted twice; courses with the same name but different length/nature (e.g. the one-year MA Accounting MH28D and the two-year conversion MH30D; the one-year and two-year MSc Economics with the same name in the same group) are handled according to the website catalogue: the one-year/two-year MSc Economics are merged into one row with a note, and the two versions of MA Accounting have separate rows. The research part is listed department by department according to the PhD and Research Masters page on the official website; FT/PT codes are merged into one row; MLitt = Master research, and structured research MSc/MEngSc are listed in the same way; professional doctorates (Doctorate / DBA / Doctor of Education / Professional Doctorate) are counted in the research part at PhD level. Where the same research degree appears in several departments (e.g. PhD Applied Linguistics & Intercultural Studies in the four groups Chinese Studies, French, German and School of Modern Languages; Professional Doctorate in Educational Psychology in the two groups Education and Psychology), it is counted only once. The official website does not publish a total number of postgraduate courses. The taught catalogue page has about 30 department groups in total, and this list covers the great majority of them; the following parts are explicitly not listed: (1) the Philosophy taught group is not listed (names such as MA Philosophy / MA Philosophy, Politics & Economics in the old prospectus change considerably from year to year and are not included under the old names); (2) the current catalogue for the Psychology group lists only MSc Psychology (MHW54); MSc Environmental Psychology from the old prospectus does not appear in the current catalogue and is not in this list; (3) the taught rows of the Sociology and Spanish & Latin American Studies groups follow the official website's Postgraduate Prospectus (2021); please refer to the current catalogue on the official website; (4) MSc Business (MH20D/MH21D) in the Business group is included according to the official 2025/26 fee table, and the current catalogue page also lists MSc Digital Innovation and other programmes; for the full list please refer to the university's official website."
  },
  "eu-ie-tudublin": {
   "groups": [
@@ -34965,7 +34965,7 @@
   ],
   "total": 86,
   "noteCn": "本名单只列 Master（taught：MSc / MA / MBS / MArch / ME / MMus / MBA）与 Higher Diploma（HDip，学位级衔接文凭，本节仅 2 条：TU067、TU958）；Postgraduate Diploma、Postgraduate Certificate、微证书、CPD 短课、International Postgraduate Bridging Programme（TU299，非学位）一概排除。TU Dublin 的同一课程常有多个 TU 代码（全日制/非全日制、9 月/1 月入学、不同校区）：本名单按「课程名 + 学位」合并为一行、多代码并记，不重复计数。例外：官网简章以不同课程名单列的 denominated 分流（如 MSc Computer Science 的两个分流 TU059、MSc Data Analytics 的三个分流 TU422、MSc Environmental Health and Safety 的三个分流 TU260）按名单分行计。分组按官网简章的学科分组（Programmes by Discipline），与费用表的学院（Faculty）划分大体对应：费用表将 Culinary/Hospitality/Tourism、Creative Arts、Law、Music、Social Sciences 均归入 Arts & Humanities 学院，本名单按简章学科拆开列组。官网未公布研究生课程总数；可对照的分项计数：Postgraduate Business 学科页称 25 条（含 PGDip 1、PGCert 2，学位级 22 条，本名单 Business 组含其他校区课程共 23 行）、Sciences and Health 学科页称 19 条（其中 PGDip 3、PGCert 1，学位级 15 条；本名单该组 13 行，可能仍漏 1–2 行）、Engineering 学科页 9 行（同一代码 FT/PT 重复列示，合并后 5 个课程，本名单 Engineering 组 6 行，另含 Tallaght 校区的 TU212）。代码新旧并存：现行学科目录表已把 FT/PT 合并到同一代码（如 Energy Management 统一为 TU208、Mechanical Engineering 统一为 TU204），本名单按现行代码列示。完整名单请以学校官网为准。",
-  "noteEn": ""
+  "noteEn": "This list includes only Master (taught: MSc / MA / MBS / MArch / ME / MMus / MBA) and Higher Diploma (HDip, degree-level conversion diploma; only 2 in this section: TU067, TU958); Postgraduate Diploma, Postgraduate Certificate, micro-credentials, CPD short courses and the International Postgraduate Bridging Programme (TU299, non-degree) are all excluded. One TU Dublin course often has several TU codes (full-time/part-time, September/January entry, different campuses): this list merges by \"course name + degree\" into one row with the codes recorded together, and does not count them twice. Exception: denominated streams listed separately under different course names in the prospectus on the official website (e.g. the two streams of MSc Computer Science TU059, the three streams of MSc Data Analytics TU422, the three streams of MSc Environmental Health and Safety TU260) are counted as separate rows as listed. Grouping follows the subject groups of the website prospectus (Programmes by Discipline), which broadly correspond to the faculties in the fee table: the fee table places Culinary/Hospitality/Tourism, Creative Arts, Law, Music and Social Sciences all under the Arts & Humanities faculty, while this list splits them into groups by prospectus discipline. The official website does not publish a total number of postgraduate courses; the partial counts that can be compared are: the Postgraduate Business discipline page says 25 (including PGDip 1, PGCert 2; degree level 22; the Business group in this list, including courses at other campuses, has 23 rows); the Sciences and Health discipline page says 19 (of which PGDip 3, PGCert 1; degree level 15; this group has 13 rows in this list and may still be missing 1–2); the Engineering discipline page has 9 rows (the same code repeated for FT/PT; 5 courses after merging; the Engineering group in this list has 6 rows, also including TU212 at the Tallaght campus). Old and new codes coexist: the current discipline catalogue tables have already merged FT/PT under the same code (e.g. Energy Management is now TU208 throughout, Mechanical Engineering TU204 throughout), and this list uses the current codes. For the full list please refer to the university's official website."
  },
  "eu-ch-eth": {
   "groups": [
@@ -35415,7 +35415,7 @@
   ],
   "total": 51,
   "noteCn": "Master 部分完整：本名单与 ETH 官网总目录页一致，共 51 条（目录页未公布官方总数，51 为逐项计数：7+16+13+9+6）。授课语言：目录页未逐项标注；ETH 官方总口径为硕士以英语为主、少数面向本国需求的项目可为德语或德英双语，故各行统一标注“英语为主（官方总口径，未逐项标注）”。注：目录页原文将一项目拼作 “Processs Engineering Master”，系官网拼写，本名单按其项目本名写作 Process Engineering。Neural Systems and Computation、Mathematics Didactics、Science Didactics 在目录页标为 external page（分别由苏黎世大学／苏黎世教育大学页面承载），仍属 ETH 目录内项目，照录。博士（不计条）：ETH 官网没有统一命名博士项目目录。ETH 博士为按系开展的个体博士研究（Dr. sc. ETH Zürich），可在其 16 个系进行；另有与苏黎世大学等合办的联合博士项目（如生命科学方向）及 Direct Doctorate（直博，与相关硕士项目绑定，官网列出 Chemistry、Chemical and Bioengineering、Computer Science、Mathematics、Physics、Electrical Engineering and Information Technology 六个直博关联硕士），但官网未发布一份完整的命名博士项目总名单，故博士不逐项列条、不计入 51 条——此为口径说明而非遗漏。MAS/DAS/CAS：不在本名单内（ETH 继续教育学院另有 MAS/MBA、DAS、CAS 目录，不属学位项目，未计数）。",
-  "noteEn": ""
+  "noteEn": "The Master part is complete: this list matches the overall catalogue page on ETH's official website, 51 entries in total (the catalogue page does not publish an official total; 51 is an item-by-item count: 7+16+13+9+6). Language of instruction: the catalogue page does not mark it item by item; ETH's official general statement is that master's programmes are mainly in English, while a few programmes serving domestic needs may be in German or in German and English, so all rows are marked \"mainly English (official general statement, not marked item by item)\". Note: the original catalogue page spells one programme as \"Processs Engineering Master\", which is the website's spelling; this list writes it under its proper name, Process Engineering. Neural Systems and Computation, Mathematics Didactics and Science Didactics are marked external page in the catalogue (hosted on pages of the University of Zurich / Zurich University of Teacher Education); they are still programmes in the ETH catalogue and are listed as they are. Doctoral (not counted): ETH's official website has no unified catalogue of named doctoral programmes. Doctorates at ETH are individual doctoral research carried out by department (Dr. sc. ETH Zürich), possible in its 16 departments; there are also joint doctoral programmes with the University of Zurich and others (e.g. in the life sciences) and the Direct Doctorate (tied to related master's programmes; the official website lists six associated master's: Chemistry, Chemical and Bioengineering, Computer Science, Mathematics, Physics, and Electrical Engineering and Information Technology), but the official website does not publish a complete overall list of named doctoral programmes, so doctorates are not listed item by item and are not counted in the 51 entries. This is an explanation of the basis, not an omission. MAS/DAS/CAS: not in this list (ETH's school for continuing education has separate MAS/MBA, DAS and CAS catalogues; they are not degree programmes and are not counted)."
  },
  "eu-ch-epfl": {
   "groups": [
@@ -35886,7 +35886,7 @@
   ],
   "total": 51,
   "noteCn": "Master 29 条，与官方公布总数 29（含 7 个 specialised 项目）一致，分组计数 4+6+4+9+1+3+2=29；授课语言与 ECTS 逐项按官方 Programs overview 表标注，表中注 (1)＝建议具备良好法语、(2)＝建议具备良好英语。名称口径两处说明：① SB 的化学工程硕士，官方项目页与学习计划站作 “Chemical Engineering and Biotechnology”，Programs overview 表曾出现 “Chemical and Biological Engineering” 的异文，此处以项目页名称为准；② IC 表内作 “Computer Sciences”，项目通行名为 Computer Science，此处按总表名并括注。排除项（均见于 edu.epfl.ch 学习计划列表、不在现行 29 个总表内，故不计条）：Communication Systems 硕士（官网项目页明示 “There is no longer a Master's program in Communication Systems”）、Micro- and Nanotechnologies for Integrated Systems（旧联合专项，未列入现行总表）。Doctoral 22 条，与官方公布总数 22 一致，按官网全表顺序（代码字母序）列出，该页未按学院分组、亦未逐项标注授课语言，故博士各行语言标“官网未逐项标注”。MAS/DAS/CAS 及 EPFL Extension School 继续教育项目不在本名单内，未计数。",
-  "noteEn": ""
+  "noteEn": "Master: 29 entries, matching the officially published total of 29 (including 7 specialised programmes), counted by group 4+6+4+9+1+3+2=29; language of instruction and ECTS are marked item by item according to the official Programs overview table, where the note (1) = good French recommended and (2) = good English recommended. Two notes on names: (1) the chemical engineering master's in SB is \"Chemical Engineering and Biotechnology\" on the official programme page and study plan site, while the Programs overview table has at one point shown the variant \"Chemical and Biological Engineering\"; the programme page name is used here; (2) the table shows \"Computer Sciences\" for IC, while the programme's usual name is Computer Science; the overview table name is used here with a note in brackets. Exclusions (all appear in the study plan list on edu.epfl.ch but not in the current overview table of 29, so they are not counted): the Communication Systems master's (the website programme page states \"There is no longer a Master's program in Communication Systems\") and Micro- and Nanotechnologies for Integrated Systems (a former joint specialised programme, not in the current overview table). Doctoral: 22 entries, matching the officially published total of 22, listed in the order of the full table on the official website (alphabetical by code); that page is not grouped by school and does not mark the language of instruction item by item, so the language in the doctoral rows is marked \"not marked item by item on the official website\". MAS/DAS/CAS and EPFL Extension School continuing education programmes are not in this list and are not counted."
  },
  "eu-ch-uzh": {
   "groups": [
@@ -37053,7 +37053,7 @@
    {
     "g": "目录 A–Z 单列（未见于 Fachbereich 分组页）",
     "gCn": "目录 A–Z 单列（未见于 Fachbereich 分组页）",
-    "gEn": "",
+    "gEn": "Listed separately in the A–Z directory (not on the Fachbereich grouping page)",
     "items": [
      [
       "Angewandte Wahrscheinlichkeit und Statistik",
@@ -37203,7 +37203,7 @@
   ],
   "total": 155,
   "noteCn": "Master 科目层完整；Doctoral 按官方目录列示。Master 部分为科目层口径：140 个科目（8 个 Fachbereich 合计 160 次列示），每科目只计一行，按其首次出现的 Fachbereich 分组，兼属的其他 Fachbereich 在行内以 [auch: …] 注记；类型构成（目录 Mono / Major / Minor 筛选）：Mono 47 / Major 70 / Minor 95（合计 212 次列示）——官网所称「200+ 硕士项目」即此含 Major/Minor 组合的口径。2 个科目（Angewandte Wahrscheinlichkeit und Statistik、Zahnmedizin）见于目录 A–Z、未见于 Fachbereich 分组页，单列于 Master 末组；目录 Mathematik 条目在筛选页另作 \\\"Mathematics\\\"，同一条目。Lehrdiplom für Maturitätsschulen 在硕士目录中作为科目在列，按目录计行。Doctoral 部分（15 条）按官方目录（degrees.uzh.ch/en/phd/）按学院列示；学校现行博士页（uzh.ch/en/studies/programs/phd）只按 7 个学院链接至各学院博士页、不逐条列项目。MAS/DAS/CAS 继续教育项目排除。",
-  "noteEn": ""
+  "noteEn": "The Master subject level is complete; Doctoral follows the official catalogue. The Master part is on a subject-level basis: 140 subjects (160 listings in total across the 8 Fachbereich), each counted as one row only and grouped under the Fachbereich where it first appears, with any other Fachbereich it also belongs to noted in the row as [auch: …]; composition by type (catalogue filters Mono / Major / Minor): Mono 47 / Major 70 / Minor 95 (212 listings in total). The \"200+ master's programmes\" stated on the official website is on this basis, including Major/Minor combinations. 2 subjects (Angewandte Wahrscheinlichkeit und Statistik, Zahnmedizin) appear in the catalogue A–Z but not on the Fachbereich grouping page, and are listed separately in the last Master group; the catalogue entry Mathematik appears as \"Mathematics\" on the filter page and is the same entry. Lehrdiplom für Maturitätsschulen is listed as a subject in the master's catalogue and is counted as a row accordingly. The Doctoral part (15 entries) is shown by faculty according to the official catalogue (degrees.uzh.ch/en/phd/); the university's current doctoral page (uzh.ch/en/studies/programs/phd) only links to the doctoral pages of the 7 faculties and does not list programmes one by one. MAS/DAS/CAS continuing education programmes are excluded."
  },
  "eu-ch-basel": {
   "groups": [
@@ -37897,7 +37897,7 @@
   ],
   "total": 85,
   "noteCn": "本名单（目录所列 Master）：85 条，与巴塞尔大学官方 Degree Programs 目录一致。博士：目录页 FAQ 明示录取涵盖 Bachelor / Master / PhD 三层，但目录列表本身不逐条列博士项目（仅 Quicklink “Doctoral Disciplines”），故博士条数 = 0 条、已明示排除原因，并非学校无博士项目，博士学科请见官网 Doctoral Disciplines 页。MAS/DAS/CAS 不在此目录，不计入。",
-  "noteEn": ""
+  "noteEn": "This list (Master as shown in the catalogue): 85 entries, matching the University of Basel's official Degree Programs catalogue. Doctoral: the FAQ on the catalogue page states that admission covers the three levels Bachelor / Master / PhD, but the catalogue list itself does not list doctoral programmes one by one (only the Quicklink \"Doctoral Disciplines\"), so the number of doctoral entries = 0, with the reason for exclusion stated. This does not mean the university has no doctoral programmes; for doctoral subjects see the Doctoral Disciplines page on the official website. MAS/DAS/CAS are not in this catalogue and are not counted."
  },
  "eu-ch-bern": {
   "groups": [
@@ -38710,7 +38710,7 @@
   ],
   "total": 92,
   "noteCn": "Master：完整。本名单列有伯尔尼大学官网目录页 Mono/Major 项目 74 条，与伯尔尼官方公布的 74 个 Master 项目恰好吻合。Master 的 Minor（30 ECTS）同本科逻辑不单列。Doctoral：部分。官方口径为 9 所研究生院下辖约 30 个博士项目，另有各学院的 individual doctorate（个人博士，无固定项目名录）。本名单列出 9 所研究生院（作为博士培养单位）+ 在官方 PhD Programs 2025–2028 页中可逐一确认名称的 9 个结构化 PhD 项目，共 18 条；其余约 12 个博士项目及 individual doctorate 在官方总目录中未逐一列名，不在本名单内，完整名单请以各研究生院官网为准。授课语言：官方总则为 Master 以德语或英语授课、研究生院项目以英语为主；学校另有官方文件《Master's degree programs with specification of teaching language》逐项标注，本名单各行只注总则。MAS/DAS/CAS 继续教育项目：排除，不在本名单内。",
-  "noteEn": ""
+  "noteEn": "Master: complete. This list has the 74 Mono/Major programmes on the catalogue page of the University of Bern's official website, exactly matching the 74 Master programmes officially published by Bern. As with the undergraduate list, Master Minors (30 ECTS) are not listed separately. Doctoral: partial. The official basis is about 30 doctoral programmes under 9 graduate schools, plus the individual doctorate in each faculty (no fixed register of programmes). This list includes the 9 graduate schools (as doctoral training units) + 9 structured PhD programmes whose names can be confirmed one by one on the official PhD Programs 2025–2028 page, 18 entries in total; the remaining 12 or so doctoral programmes and the individual doctorate are not named one by one in the official overall catalogue and are not in this list, so for the full list please refer to the official website of each graduate school. Language of instruction: the official general rule is that Master programmes are taught in German or English and graduate school programmes mainly in English; the university also has an official document, \"Master's degree programs with specification of teaching language\", which marks it item by item, while the rows in this list note only the general rule. MAS/DAS/CAS continuing education programmes: excluded, not in this list."
  },
  "eu-ch-geneva": {
   "groups": [
@@ -39514,7 +39514,7 @@
   ],
   "total": 90,
   "noteCn": "Master：接近完整。本名单 73 条，对照官方计数 74（2024-2025 总册口径；其他年份口径为 76）。差额约 1–3 条，可能为跨学院联合硕士的归属差异（如 Protéomique et bioinformatique 等旧设跨学院项目是否仍在列）与个别新设项目，完整名单请以学校官网为准。跨学院项目只计一次：Neurosciences（理学/医学/FPSE 共有）计在理学院；Sciences de l'environnement (MUSE)（理学/ISE/SdS 共有）计在理学院；Sciences biomédicales 计在理学院（医学院亦有）；Droits de l'enfant (MIDE)（FPSE/CIDE）计在 FPSE；Systèmes et services numériques（GSEM/CUI）计在 GSEM。Doctoral：部分。官方 91 个博士计数是按 mentions / orientations（方向）计的（如 Doctorat ès sciences 的各 mention 分开计），逐项名录未在一个总目录中公布。本名单只列可在官方页面逐一确认的学院层级博士学位标题 16 条，不按 mention 拆分。授课语言：Master 逐项差异大（GSEM 多个项目全英、SdS/Lettres 多为法语、FTI 为多语），仅在官方 programme 文件明确标注者注明，其余注「未逐项标注」。MAS/DAS/CAS formation continue（约 372 个项目）：排除，未单列；法学院的 LL.M. 类 MAS（International Humanitarian Law、Tax、International Dispute Settlement、Transitional Justice、MEIG 等）同属此列，不计入 Master 条数。",
-  "noteEn": ""
+  "noteEn": "Master: nearly complete. This list has 73 entries, against an official count of 74 (basis of the 2024-2025 overall catalogue; 76 on the basis of other years). The difference of about 1–3 may be due to how cross-faculty joint master's are assigned (e.g. whether older cross-faculty programmes such as Protéomique et bioinformatique are still listed) and to a few newly established programmes; for the full list please refer to the university's official website. Cross-faculty programmes are counted only once: Neurosciences (shared by science/medicine/FPSE) is counted under the Faculté des sciences; Sciences de l'environnement (MUSE) (shared by science/ISE/SdS) is counted under the Faculté des sciences; Sciences biomédicales is counted under the Faculté des sciences (also in the Faculté de médecine); Droits de l'enfant (MIDE) (FPSE/CIDE) is counted under FPSE; Systèmes et services numériques (GSEM/CUI) is counted under GSEM. Doctoral: partial. The official count of 91 doctorates is by mentions / orientations (e.g. each mention of the Doctorat ès sciences is counted separately), and an itemised register is not published in one overall catalogue. This list includes only the 16 faculty-level doctoral degree titles that can be confirmed one by one on official pages and does not split them by mention. Language of instruction: Master programmes differ greatly (several GSEM programmes are entirely in English, SdS/Lettres are mostly in French, FTI is multilingual); it is noted only where official programme documents mark it explicitly, and the rest are noted as \"not marked item by item\". MAS/DAS/CAS formation continue (about 372 programmes): excluded, not listed separately; the Faculté de droit's LL.M.-type MAS (International Humanitarian Law, Tax, International Dispute Settlement, Transitional Justice, MEIG, etc.) belong to the same category and are not counted in the Master entries."
  },
  "eu-ch-lausanne": {
   "groups": [
@@ -40154,7 +40154,7 @@
   ],
   "total": 73,
   "noteCn": "Master 42 条 + Doctorat 31 条 = 73 条。Master 对照：官方 Guide 正文称 43 Masters；其总表含跨学院项目（标 * Programmes interfacultaires）在多个学院下重复出现，合并后为 42 条，与官网「Étudier à l'Unil」页的 «42 masters» 一致。差额 1 即跨学院重复计法之差，在此标注。HEC Lausanne 部分对照：HEC 自有 Master 7 条 + 跨学院 MLaw en Droit et économie 与 MLaw en Droit, criminalité et sécurité des technologies de l'information 2 条 = 9 条，与官方口径「HEC alone has 9 Master's programmes」一致（2 条跨学院项目按首次出现计入 FDCA 组，HEC 组内以注记交叉引用、不重复计数）。Doctorat 对照：总表各学院栏共 33 行，其中 2 个跨学院博士（neurosciences；sciences humaines et sociales de la médecine et de la santé）在 SSP 与 FBM 两栏重复出现，合并后 31 条，与官网 «31 titres de doctorats répartis entre les sept facultés» 完全一致。合并的 2 条计入 SSP 组，FBM 组内以注记交叉引用。授课语言：按总表规则，标题为英文的 Master 全英文授课（如 MSc in Management、MSc in Earth Sciences）；其余法语标题项目为法语授课（总表总述口径）。Doctorat 总表未逐行标注语言，各行记为未标注。MAS/DAS/CAS 与 formation continue：不在本名单内。Guide 称 UNIL 有 11 Masters of Advanced Studies、5 Diplomas of Advanced Studies、44 Certificates of Advanced Studies——这些属继续教育、不属 Bachelor/Master/Doctorat 学位序列，本名单不列行、不计数，特此声明。",
-  "noteEn": ""
+  "noteEn": "Master 42 + Doctorat 31 = 73 entries. Master check: the text of the official Guide says 43 Masters; in its overview table, cross-faculty programmes (marked * Programmes interfacultaires) appear repeatedly under several faculties, and after merging there are 42, matching \"42 masters\" on the \"Étudier à l'Unil\" page of the official website. The difference of 1 comes from the repeated counting of cross-faculty programmes and is noted here. HEC Lausanne check: HEC's own 7 Master + 2 cross-faculty programmes, MLaw en Droit et économie and MLaw en Droit, criminalité et sécurité des technologies de l'information = 9, matching the official statement \"HEC alone has 9 Master's programmes\" (the 2 cross-faculty programmes are counted in the FDCA group, where they first appear, and are cross-referenced by a note in the HEC group without being counted again). Doctorat check: the faculty columns of the overview table have 33 rows in total, of which 2 cross-faculty doctorates (neurosciences; sciences humaines et sociales de la médecine et de la santé) appear in both the SSP and FBM columns; after merging there are 31, exactly matching \"31 titres de doctorats répartis entre les sept facultés\" on the official website. The 2 merged entries are counted in the SSP group and cross-referenced by a note in the FBM group. Language of instruction: by the rule in the overview table, Masters with an English title are taught entirely in English (e.g. MSc in Management, MSc in Earth Sciences); the other programmes, with French titles, are taught in French (general statement in the overview table). The Doctorat overview table does not mark the language row by row, so each row is recorded as not marked. MAS/DAS/CAS and formation continue: not in this list. The Guide says UNIL has 11 Masters of Advanced Studies, 5 Diplomas of Advanced Studies and 44 Certificates of Advanced Studies; these are continuing education and not part of the Bachelor/Master/Doctorat degree sequence, so this list has no rows for them and does not count them, which is hereby stated."
  },
  "eu-ch-hsg": {
   "groups": [
@@ -40378,7 +40378,7 @@
   ],
   "total": 21,
   "noteCn": "Master 14 条 + PhD 7 条 = 21 条。Master 对照：学校现行官方录取页与截止页均列 14 个项目，与官方口径「HSG states 14 Master's programmes」一致。改名提示（重要）：旧版官方材料（如 2022 年前的手册）中的 Business Management (MUG)、Management, Organization Studies and Cultural Theory (MOK)、Marketing, Services and Communication Management (MSC)、Accounting and Finance (MAccFin) 已不在现行 14 个之列——现行对应/新设为 General Management (MGM)、Marketing Management (MiMM)、Accounting and Corporate Finance (MACFin)；本名单一律以现行录取页行名为准，旧名不列行、不计数。Joint Medical Master (JMM-HSG/UZH) 与 Universität Zürich 合办、德语授课，计入 14 个之内。分组说明：HSG 的项目目录（programmes / admission 页）按层级而非按 School 分组，故 Master 部分按官网目录整体列为一组；HSG 的 6 个 Schools 为 School of Management、School of Finance、School of Economics and Political Science、Law School、School of Humanities and Social Sciences、School of Computer Science——博士部分官网录取页逐个注明了主办 School，故博士按主办 School 分组。CEMS MIM 与 double degree programmes 是叠加在 Master 之上的双学位/联盟选项、不是独立的 HSG Master 学位，不计行。PhD 对照：官方 Ph.D. 信息页明言 six schools offer seven doctoral programmes，本名单 7 条与之完全一致。其中 Graduate Programme in Economics and Finance (GPEF) 是 PEcon 与 PiF 的共同伞形结构、不是第 8 个独立项目，只计一次。",
-  "noteEn": ""
+  "noteEn": "Master 14 + PhD 7 = 21 entries. Master check: the university's current official admissions page and deadlines page both list 14 programmes, matching the official statement \"HSG states 14 Master's programmes\". Renaming note (important): Business Management (MUG), Management, Organization Studies and Cultural Theory (MOK), Marketing, Services and Communication Management (MSC) and Accounting and Finance (MAccFin) in older official materials (e.g. brochures from before 2022) are no longer among the current 14; the current counterparts/new programmes are General Management (MGM), Marketing Management (MiMM) and Accounting and Corporate Finance (MACFin). This list always uses the row names on the current admissions page; old names have no rows and are not counted. The Joint Medical Master (JMM-HSG/UZH), run jointly with Universität Zürich and taught in German, is counted within the 14. Grouping note: HSG's programme catalogue (programmes / admission pages) is grouped by level and not by School, so the Master part is listed as one group following the website catalogue; HSG's 6 Schools are School of Management, School of Finance, School of Economics and Political Science, Law School, School of Humanities and Social Sciences, and School of Computer Science. For the doctoral part, the admissions page on the official website states the host School of each programme, so doctorates are grouped by host School. CEMS MIM and the double degree programmes are double degree/alliance options added on top of a Master, not separate HSG Master degrees, and are not counted as rows. PhD check: the official Ph.D. information page states that six schools offer seven doctoral programmes, and the 7 entries in this list match this exactly. Among them, the Graduate Programme in Economics and Finance (GPEF) is the shared umbrella structure of PEcon and PiF, not an 8th separate programme, and is counted only once."
  },
  "eu-it-polimi": {
   "groups": [
@@ -40941,7 +40941,7 @@
   ],
   "total": 66,
   "noteCn": "研究生名单＝理学硕士45个＋博士21个。意大利Master Universitario为非学位进修项目，不在此列；单周期本硕连读项目计入本科名单。与博科尼大学合办的联合学位硕士按官网目录计入。",
-  "noteEn": ""
+  "noteEn": "Graduate list = 45 Master of Science + 21 doctoral programmes. The Italian Master Universitario is a non-degree further training programme and is not listed here; single-cycle combined bachelor's-master's programmes are counted in the undergraduate list. Joint degree master's programmes run with Bocconi University are counted as in the official website catalogue."
  },
  "eu-it-sapienza": {
   "groups": [
@@ -42931,7 +42931,7 @@
   ],
   "total": 226,
   "noteCn": "研究生名单＝硕士131个＋博士95个（第42期招生简章）。意大利Master Universitario与专科培训学校为非学位项目，不在此列；单周期本硕连读项目计入本科名单。",
-  "noteEn": ""
+  "noteEn": "Graduate list = 131 master's + 95 doctoral programmes (call for applications for the 42nd cycle). The Italian Master Universitario and specialisation schools are non-degree programmes and are not listed here; single-cycle combined bachelor's-master's programmes are counted in the undergraduate list."
  },
  "eu-it-bologna": {
   "groups": [
@@ -44567,7 +44567,7 @@
   ],
   "total": 183,
   "noteCn": "研究生名单全量列出硕士与博士项目；其中学校标注为联合/双学位（Joint/Double）的11个项目只列名单、不计入总数，计入总数为183个。单周期本硕连读项目计入本科名单。",
-  "noteEn": ""
+  "noteEn": "The graduate list shows all master's and doctoral programmes in full; of these, the 11 programmes marked by the university as joint/double degrees (Joint/Double) are only listed and not counted in the total, which is 183. Single-cycle combined bachelor's-master's programmes are counted in the undergraduate list."
  },
  "eu-it-bocconi": {
   "groups": [
@@ -44786,7 +44786,7 @@
   ],
   "total": 23,
   "noteCn": "研究生名单＝硕士16个＋博士7个。一年制LLM等Master Universitario类非学位进修项目未计入；单周期法学项目计入本科名单。",
-  "noteEn": ""
+  "noteEn": "Graduate list = 16 master's + 7 doctoral programmes. The one-year LLM and other non-degree further training programmes of the Master Universitario type are not counted; the single-cycle law programme is counted in the undergraduate list."
  },
  "eu-es-ub": {
   "groups": [
@@ -48492,7 +48492,7 @@
   ],
   "total": 216,
   "noteCn": "研究生名单＝官方硕士（Máster Universitario）146个＋博士70个。学校自有学位（títols propis）硕士与研究生文凭未计入。",
-  "noteEn": ""
+  "noteEn": "Graduate list = 146 official master's (Máster Universitario) + 70 doctoral programmes. Master's and postgraduate diplomas that are the university's own qualifications (títols propis) are not counted."
  },
  "eu-es-ucm": {
   "groups": [
@@ -50489,7 +50489,7 @@
   ],
   "total": 240,
   "noteCn": "研究生名单＝官方硕士（Máster Universitario）187个＋博士53个，按官网当前名单逐项计数（同一学位在多个附属中心开设的按条目计）。学校自有硕士（Máster Propio）未计入。",
-  "noteEn": ""
+  "noteEn": "Graduate list = 187 official master's (Máster Universitario) + 53 doctoral programmes, counted item by item from the current list on the official website (where the same degree is offered at several affiliated centres, it is counted by entry). The university's own master's (Máster Propio) are not counted."
  },
  "eu-es-upf": {
   "groups": [
@@ -51038,7 +51038,7 @@
   ],
   "total": 66,
   "noteCn": "研究生名单＝本校官方硕士57个＋博士9个。UPF Barcelona School of Management等机构的职业类硕士未计入。",
-  "noteEn": ""
+  "noteEn": "Graduate list = the university's own 57 official master's + 9 doctoral programmes. Professional master's from UPF Barcelona School of Management and similar institutions are not counted."
  },
  "eu-se-lund": {
   "groups": [
@@ -51924,7 +51924,7 @@
   ],
   "total": 107,
   "noteCn": "研究生名单为英语授课硕士，共列109条；其中联合/双学位项目2个只列名单、不计入总数，计入总数107个。隆德博士教育按学院与研究学科招生、无统一项目目录，未在此列。",
-  "noteEn": ""
+  "noteEn": "The graduate list covers English-taught master's programmes, 109 entries in total; of these, 2 joint/double degree programmes are only listed and not counted in the total, which is 107. Doctoral education at Lund recruits by faculty and research subject with no unified programme catalogue, and is not listed here."
  },
  "eu-se-kth": {
   "groups": [
@@ -52729,7 +52729,7 @@
   ],
   "total": 79,
   "noteCn": "研究生名单共列91条：硕士60个（其中学校标注Joint的联合学位12个只列名单、不计入总数）＋博士31个，计入总数79个。",
-  "noteEn": ""
+  "noteEn": "The graduate list has 91 entries in total: 60 master's (of which 12 joint degrees marked Joint by the university are only listed and not counted in the total) + 31 doctoral programmes; the counted total is 79."
  },
  "eu-se-uppsala": {
   "groups": [
@@ -53452,7 +53452,7 @@
   ],
   "total": 83,
   "noteCn": "研究生名单为硕士项目，共列86条；其中联合/伊拉斯谟世界计划项目3个只列名单、不计入总数，计入总数83个。博士按学科与职位空缺招生、无统一项目目录，未在此列。",
-  "noteEn": ""
+  "noteEn": "The graduate list covers master's programmes, 86 entries in total; of these, 3 joint/Erasmus Mundus programmes are only listed and not counted in the total, which is 83. Doctoral recruitment is by subject and vacancy with no unified programme catalogue, and is not listed here."
  },
  "eu-se-stockholm": {
   "groups": [
@@ -54118,7 +54118,7 @@
   ],
   "total": 73,
   "noteCn": "研究生名单为英语授课硕士，共列78条；其中联合学位5个只列名单、不计入总数，计入总数73个。博士按院系学科与职位空缺招生、无统一项目目录，未在此列。",
-  "noteEn": ""
+  "noteEn": "The graduate list covers English-taught master's programmes, 78 entries in total; of these, 5 joint degrees are only listed and not counted in the total, which is 73. Doctoral recruitment is by department subject and vacancy with no unified programme catalogue, and is not listed here."
  },
  "eu-dk-copenhagen": {
   "groups": [
@@ -55091,7 +55091,7 @@
   ],
   "total": 113,
   "noteCn": "研究生名单共列119条（英语授课59条、丹麦语授课60条）；其中Erasmus Mundus联合项目与中丹双学位共6个只列名单、不计入总数，计入总数113个。博士按职位申请、无统一学位项目目录，未在此列。",
-  "noteEn": ""
+  "noteEn": "The graduate list has 119 entries in total (59 taught in English, 60 taught in Danish); of these, 6 Erasmus Mundus joint programmes and Sino-Danish double degrees are only listed and not counted in the total, which is 113. Doctoral study is by application for positions with no unified degree programme catalogue, and is not listed here."
  },
  "eu-dk-dtu": {
   "groups": [
@@ -55361,7 +55361,7 @@
   ],
   "total": 32,
   "noteCn": "研究生名单为MSc Eng硕士项目32个，全部英语授课。博士按职位空缺申请、无独立学位项目目录，未在此列。",
-  "noteEn": ""
+  "noteEn": "The graduate list covers 32 MSc Eng master's programmes, all taught in English. Doctoral study is by application for vacancies with no separate degree programme catalogue, and is not listed here."
  },
  "eu-fi-aalto": {
   "groups": [
@@ -55925,7 +55925,7 @@
   ],
   "total": 67,
   "noteCn": "研究生名单为英语授课硕士67个（同一项目的多个学院/学位版本合并计1个）。联合学位项目未计入；博士按学院招生、无统一计数口径，未在此列，博士不收学费。",
-  "noteEn": ""
+  "noteEn": "The graduate list covers 67 English-taught master's programmes (several school/degree versions of the same programme are merged and counted as 1). Joint degree programmes are not counted; doctoral recruitment is by school with no unified counting basis and is not listed here; no tuition is charged for doctoral study."
  },
  "eu-fi-helsinki": {
   "groups": [
@@ -56498,7 +56498,7 @@
   ],
   "total": 69,
   "noteCn": "研究生名单为硕士项目69个（英语/多语种国际硕士47个＋芬兰语/瑞典语硕士22个）。联合/双学位硕士未计入；博士按学院招生，未在此列，博士免学费。",
-  "noteEn": ""
+  "noteEn": "The graduate list covers 69 master's programmes (47 international master's in English/multiple languages + 22 master's in Finnish/Swedish). Joint/double degree master's are not counted; doctoral recruitment is by faculty and is not listed here; doctoral study is tuition-free."
  },
  "eu-be-kuleuven": {
   "groups": [
@@ -58248,7 +58248,7 @@
   ],
   "total": 196,
   "noteCn": "研究生名单＝初级硕士120个＋高级硕士45个＋博士学位31个。同一项目不按授课语言或校区重复计。",
-  "noteEn": ""
+  "noteEn": "Graduate list = 120 initial master's + 45 advanced master's + 31 doctoral degrees. The same programme is not counted again for different languages of instruction or campuses."
  },
  "eu-be-ghent": {
   "groups": [
@@ -59513,7 +59513,7 @@
   ],
   "total": 145,
   "noteCn": "研究生名单＝初级硕士106个＋高级硕士28个＋博士11个（博士按学院计一个学位头衔）。",
-  "noteEn": ""
+  "noteEn": "Graduate list = 106 initial master's + 28 advanced master's + 11 doctoral programmes (doctorates are counted as one degree title per faculty)."
  },
  "eu-at-vienna": {
   "groups": [
@@ -60562,7 +60562,7 @@
   ],
   "total": 125,
   "noteCn": "研究生名单＝硕士116个＋博士9个（博士按研究领域计）。文凭单周期项目计入本科名单、不在此列。",
-  "noteEn": ""
+  "noteEn": "Graduate list = 116 master's + 9 doctoral programmes (doctorates are counted by research field). Single-cycle diploma programmes are counted in the undergraduate list and are not listed here."
  },
  "eu-at-tuwien": {
   "groups": [
@@ -60936,6 +60936,6 @@
   ],
   "total": 38,
   "noteCn": "研究生名单＝硕士35个＋博士3个。继续教育硕士（TU Wien Academy）为非学位进修项目，未计入。",
-  "noteEn": ""
+  "noteEn": "Graduate list = 35 master's + 3 doctoral programmes. Continuing education master's (TU Wien Academy) are non-degree further training programmes and are not counted."
  }
 }

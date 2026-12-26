@@ -3287,7 +3287,8 @@
        "Bachelor of Environments — B-ENVS（已停止招生，仅供在读生）",
        "环境学士 — B-ENVS（已停止招生，仅供在读生）",
        "",
-       "course"
+       "course",
+       "Bachelor of Environments — B-ENVS (closed to new students; for continuing students only)"
       ],
       [
        "Bachelor of Music — B-MUS",
@@ -3437,7 +3438,8 @@
        "Bachelor of Science (Extended) — B-SCIEXT（旧版条目，官网指引至 B-SCIEXTD）",
        "理学学士（扩展课程） — B-SCIEXT（旧版条目，官网指引至 B-SCIEXTD）",
        "",
-       "course"
+       "course",
+       "Bachelor of Science (Extended) — B-SCIEXT (superseded entry; the official website points to B-SCIEXTD)"
       ]
      ]
     },
@@ -5850,13 +5852,15 @@
        "Bachelor of Advanced Computing (Honours) — AACOM（四年制）",
        "高级计算机学士（荣誉） — AACOM（四年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Advanced Computing (Honours) — AACOM (four years)"
       ],
       [
        "Bachelor of Advanced Computing (Research and Development) (Honours) — AACRD（四年制）",
        "高级计算机（研究与开发）学士（荣誉） — AACRD（四年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Advanced Computing (Research and Development) (Honours) — AACRD (four years)"
       ],
       [
        "Bachelor of Applied Data Analytics — BADAN",
@@ -5934,7 +5938,8 @@
        "Bachelor of Engineering (Honours) — AENGI（四年制）",
        "工程学士（荣誉） — AENGI（四年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Engineering (Honours) — AENGI (four years)"
       ],
       [
        "Bachelor of Engineering (Honours) in Software Engineering",
@@ -5946,7 +5951,8 @@
        "Bachelor of Engineering (Research and Development) (Honours) — AENRD（四年制）",
        "工程（研究与开发）学士（荣誉） — AENRD（四年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Engineering (Research and Development) (Honours) — AENRD (four years)"
       ],
       [
        "Bachelor of Environment and Sustainability — BENSU",
@@ -5964,7 +5970,8 @@
        "Bachelor of Finance, Economics and Statistics (Honours) — AFEST（四年制）",
        "金融、经济与统计学学士（荣誉） — AFEST（四年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Finance, Economics and Statistics (Honours) — AFEST (four years)"
       ],
       [
        "Bachelor of Genetics",
@@ -6006,7 +6013,8 @@
        "Bachelor of Laws (Honours) — ALLB（四年制）",
        "法学学士（荣誉） — ALLB（四年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Laws (Honours) — ALLB (four years)"
       ],
       [
        "Bachelor of Mathematical Sciences — BMASC",
@@ -6036,13 +6044,15 @@
        "Bachelor of Philosophy (Honours) - Science — APHSC（PhB，四年制）",
        "哲学学士（荣誉） - 科学 — APHSC（PhB，四年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Philosophy (Honours) - Science — APHSC (PhB, four years)"
       ],
       [
        "Bachelor of Philosophy (Honours) Humanities and Social Sciences — AHUSS（PhB，四年制；Programs & Courses 作 Bachelor of Philosophy (Honours)—Humanities and Social Sciences）",
        "哲学学士（荣誉） 人文与社会科学 — AHUSS（PhB，四年制；Programs & Courses 作 Bachelor of Philosophy (Honours)—Humanities and Social Sciences）",
        "",
-       "course"
+       "course",
+       "Bachelor of Philosophy (Honours) Humanities and Social Sciences — AHUSS (PhB, four years; listed in Programs & Courses as Bachelor of Philosophy (Honours)—Humanities and Social Sciences)"
       ],
       [
        "Bachelor of Philosophy, Neuroscience, and Psychology",
@@ -6078,7 +6088,8 @@
        "Bachelor of Science (Advanced) (Honours) — ASCAD（四年制）",
        "理学学士（高级）（荣誉） — ASCAD（四年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Science (Advanced) (Honours) — ASCAD (four years)"
       ],
       [
        "Bachelor of Science (Psychology)",
@@ -6339,13 +6350,15 @@
        "Bachelor of Business Information Systems (Honours) — HBISY（一年制）",
        "商务信息系统学士（荣誉） — HBISY（一年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Business Information Systems (Honours) — HBISY (one year)"
       ],
       [
        "Bachelor of Psychology (Honours) — APSYC（四年制；官网注明 2026 年不招生）",
        "心理学学士（荣誉） — APSYC（四年制；官网注明 2026 年不招生）",
        "",
-       "course"
+       "course",
+       "Bachelor of Psychology (Honours) — APSYC (four years; the official website states no intake in 2026)"
       ],
       [
        "Bachelor of Arts (Honours) — HARTS / HART2",
@@ -6357,25 +6370,29 @@
        "Bachelor of Archaeological Practice (Honours) — HAPRC（一年制）",
        "考古实践学士（荣誉） — HAPRC（一年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Archaeological Practice (Honours) — HAPRC (one year)"
       ],
       [
        "Bachelor of Art History and Curatorship (Honours) — HAHCR（一年制）",
        "艺术史与策展学士（荣誉） — HAHCR（一年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Art History and Curatorship (Honours) — HAHCR (one year)"
       ],
       [
        "Bachelor of Classical Studies (Honours) — HCLAS（一年制）",
        "古典研究学士（荣誉） — HCLAS（一年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Classical Studies (Honours) — HCLAS (one year)"
       ],
       [
        "Bachelor of Development Studies (Honours) — HDEVS（一年制）",
        "发展研究学士（荣誉） — HDEVS（一年制）",
        "",
-       "course"
+       "course",
+       "Bachelor of Development Studies (Honours) — HDEVS (one year)"
       ],
       [
        "Bachelor of Arts (with Year in Asia) — BARTY",

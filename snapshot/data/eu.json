@@ -3505,7 +3505,7 @@
    ],
    "total": 60,
    "noteCn": "本名单按学科列示 LMU 本科课程，共 60 行，变体在行内注明。学校官网查找器 Bachelor 筛选共 110 条结果（含 Hauptfach 120 ECTS、Nebenfach 60/30 ECTS、Lehramt 等变体逐项计数）；官网 Facts & Figures（WS 2025/26）公布 Bachelor 总数 109（与查找器差 1 条，属学年目录变动）。查找器中的交叉参见条目（如 Economics → Volkswirtschaftslehre）不单列。不在本名单内：官网另行分类的 Staatsexamen（6 个：Humanmedizin、Zahnmedizin、Pharmazie、Rechtswissenschaft 及 Katholische/Evangelische Theologie 的 Magister）与 Lehramt 教学科目组合（官网口径 85），这两类请以官网为准。授课语言官网未逐项标注，本名单未标注。",
-   "noteEn": ""
+   "noteEn": "This list shows LMU's undergraduate programmes by subject, 60 rows in total, with variants noted in the row. The Bachelor filter of the finder on the university's official website gives 110 results in total (counting Hauptfach 120 ECTS, Nebenfach 60/30 ECTS, Lehramt and other variants item by item); Facts & Figures (WS 2025/26) on the official website gives a Bachelor total of 109 (1 different from the finder, due to changes in the catalogue between academic years). Cross-reference entries in the finder (e.g. Economics → Volkswirtschaftslehre) are not listed separately. Not in this list: the Staatsexamen programmes, classified separately on the official website (6: Humanmedizin, Zahnmedizin, Pharmazie, Rechtswissenschaft and the Magister in Katholische/Evangelische Theologie), and the Lehramt teaching subject combinations (85 on the official website's basis); for these two categories please refer to the official website. The official website does not mark the language of instruction item by item, so this list does not mark it."
   },
   "eu-de-tum": {
    "groups": [
@@ -4130,7 +4130,7 @@
    ],
    "total": 65,
    "noteCn": "本名单按学科列示海德堡大学本科课程：60 个 Bachelor 学科各 1 行（官网以 Fächer＋份额变体 100%/75%/50%/33%/25% 等列示的 136 条本科变体已按学科合并、变体在行内注明），Staatsexamen 5 条（Dentistry、Law、Medicine 两个教学点、Pharmacy）单独成行。学校官网称全校 190+ 个学位课程、共 103 个学科。授课语言：目录未逐条标注，本名单未标注。",
-   "noteEn": ""
+   "noteEn": "This list shows Heidelberg University's undergraduate programmes by subject: 60 Bachelor subjects with 1 row each (the 136 undergraduate variants shown on the official website as Fächer + share variants 100%/75%/50%/33%/25% etc. have been merged by subject, with variants noted in the row), and 5 Staatsexamen entries (Dentistry, Law, Medicine at two teaching sites, Pharmacy) with their own rows. The university's official website says it has 190+ degree programmes in 103 subjects in total. Language of instruction: the catalogue does not mark it entry by entry, so this list does not mark it."
   },
   "eu-de-rwth": {
    "groups": [
@@ -4713,7 +4713,7 @@
    ],
    "total": 50,
    "noteCn": "本名单按 KIT 官方总表（Stand: 12. Mai 2026，WS 2026/27 与 SS 2027）与官网目录列示本科课程。该总表公布总数 Summe: 115（BA 4、BEd 10、BSc 31、MA 5、MEd 20、MSc 45，本科与研究生合计），正文列出 30 个 BSc 行；官网目录另列 Biomedical Engineering B.Sc. 与 Environmental Engineering B.Sc. 两个总表未列的学士项目，本名单均列入本名单并在行内注明（Environmental Engineering 据 KIT 学院页为拟新开项目）。分组采用官网目录的五大领域分组；Medizintechnik B.Sc. 仅见于官方总表，暂归 Maschinenbau und Elektrotechnik 并注明。Lehramt 项目在目录中以独立行列出（各科 Hauptfach B.Ed.），按独立行列示。Carl Benz School 的 Mechanical Engineering (International) B.Sc. 在官方目录中列出，已列入本名单并注明其 Carl Benz School 特殊身份。KIT 目录中无 Staatsexamen 项目（Lebensmittelchemie 现为 B.Sc./M.Sc.）。目录未逐项目标注授课语言，故各行不注语言（各学士项目的德/英语言要求见学校另行公布的 Zulassungs- und Immatrikulationsordnung 附件）。Zertifikat 等非学位课程不在目录学位项目表中，不在本名单内。最后另列 “Auslaufende Studiengänge”（停招/收尾项目）3 行，仅可报读高年级学期。",
-   "noteEn": ""
+   "noteEn": "This list shows undergraduate programmes according to KIT's official overview table (Stand: 12. Mai 2026, WS 2026/27 and SS 2027) and the official website catalogue. The total published in that table is Summe: 115 (BA 4, BEd 10, BSc 31, MA 5, MEd 20, MSc 45; undergraduate and graduate combined), and its body lists 30 BSc rows; the website catalogue also lists two bachelor's programmes not in the overview table, Biomedical Engineering B.Sc. and Environmental Engineering B.Sc., both of which are included in this list and noted in the row (according to the KIT department page, Environmental Engineering is a planned new programme). Grouping follows the five subject areas of the website catalogue; Medizintechnik B.Sc. appears only in the official overview table and is provisionally placed under Maschinenbau und Elektrotechnik with a note. Lehramt programmes are listed as separate rows in the catalogue (Hauptfach B.Ed. in each subject) and are shown as separate rows. Mechanical Engineering (International) B.Sc. of the Carl Benz School is listed in the official catalogue; it is included in this list with a note on its special Carl Benz School status. There are no Staatsexamen programmes in the KIT catalogue (Lebensmittelchemie is now B.Sc./M.Sc.). The catalogue does not mark the language of instruction programme by programme, so no language is noted in the rows (for the German/English language requirements of each bachelor's programme, see the annex to the Zulassungs- und Immatrikulationsordnung published separately by the university). Zertifikat and other non-degree courses are not in the catalogue's table of degree programmes and are not in this list. At the end there are 3 further rows of \"Auslaufende Studiengänge\" (programmes no longer admitting new students / being phased out), open only for entry to higher semesters."
   },
   "eu-de-tuberlin": {
    "groups": [
@@ -5046,7 +5046,7 @@
    ],
    "total": 54,
    "noteCn": "本名单取自 TU Berlin 官方课程目录与模块转换系统（Moses），该目录共列 152 条记录，其中本科层级 54 条（硕士层级 97 条、非学位的 MINTgrün Orientierungsstudium 1 条不计入）。该目录未公布官方项目总数，也未逐项目标注授课语言，故各行不注语言。分组按目录 “Anbieter” 列：Fakultät I–VII、School of Education (SETUB，教师教育)。Lebensmittelchemie 在目录中同时列有 Staatsexamen（第一学位国家考试项目）与 Bachelor of Science 两个行，分别列示。Lehramt（教师培训）项目在目录中均为独立行，分别列示；Arbeitslehre 分 Kernfach（核心科目）与 Zweitfach（第二科目）两行，按目录列入。目录中同时列有 Materialwissenschaft und Werkstofftechnik B.Sc. 与 Werkstoffwissenschaften B.Sc. 两行（同属 Fakultät III），分别列示、未合并。无 Zertifikat 等纯证书课程行。学校主站项目门户的完整名单请以官网为准。",
-   "noteEn": ""
+   "noteEn": "This list is taken from TU Berlin's official course catalogue and module transfer system (Moses). That catalogue has 152 records in total, of which 54 are at bachelor's level (97 at master's level and 1 non-degree MINTgrün Orientierungsstudium are not counted). The catalogue does not publish an official total number of programmes and does not mark the language of instruction programme by programme, so no language is noted in the rows. Grouping follows the catalogue's \"Anbieter\" column: Fakultät I–VII, School of Education (SETUB, teacher education). Lebensmittelchemie is listed in the catalogue in two rows, Staatsexamen (state examination programme as a first degree) and Bachelor of Science, shown separately. Lehramt (teacher training) programmes are all separate rows in the catalogue and are shown separately; Arbeitslehre has two rows, Kernfach (core subject) and Zweitfach (second subject), included as in the catalogue. The catalogue lists both Materialwissenschaft und Werkstofftechnik B.Sc. and Werkstoffwissenschaften B.Sc. (both in Fakultät III); they are shown separately and not merged. There are no rows for pure certificate courses such as Zertifikat. For the full list on the programme portal of the university's main site, please refer to the official website."
   },
   "eu-de-huberlin": {
    "groups": [
@@ -5073,7 +5073,10 @@
       [
        "Biology",
        "生物学",
-       "Bachelor (B.A. 师范、B.Sc. 单科、B.Sc. 师范)"
+       "Bachelor (B.A. 师范、B.Sc. 单科、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education, B.Sc. single subject, B.Sc. teacher education)"
       ],
       [
        "Biophysics",
@@ -5083,12 +5086,18 @@
       [
        "Chemistry",
        "化学",
-       "Bachelor (B.A. 师范辅修、B.Sc. 单科、B.Sc. 师范)"
+       "Bachelor (B.A. 师范辅修、B.Sc. 单科、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education minor, B.Sc. single subject, B.Sc. teacher education)"
       ],
       [
        "Computer Science",
        "计算机科学",
-       "Bachelor (B.A. 师范辅修、B.Sc. 单科、B.Sc. 师范)"
+       "Bachelor (B.A. 师范辅修、B.Sc. 单科、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education minor, B.Sc. single subject, B.Sc. teacher education)"
       ],
       [
        "Cultural Theory",
@@ -5108,7 +5117,10 @@
       [
        "Economics",
        "经济学",
-       "Bachelor (B.A. 辅修、B.Sc. 单科)"
+       "Bachelor (B.A. 辅修、B.Sc. 单科)",
+       "",
+       "",
+       "Bachelor (B.A. minor, B.Sc. single subject)"
       ],
       [
        "Educational Sciences",
@@ -5118,7 +5130,10 @@
       [
        "English",
        "英语",
-       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)"
+       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education, B.Sc. teacher education minor)"
       ],
       [
        "European Ethnology",
@@ -5128,27 +5143,42 @@
       [
        "Fine Arts",
        "美术",
-       "Bachelor (B.A. 师范辅修)"
+       "Bachelor (B.A. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education minor)"
       ],
       [
        "French",
        "法语",
-       "Bachelor (B.A. 主/辅、B.A. 师范、B.Sc. 师范辅修)"
+       "Bachelor (B.A. 主/辅、B.A. 师范、B.Sc. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A. major/minor, B.A. teacher education, B.Sc. teacher education minor)"
       ],
       [
        "Gender Studies",
        "性别研究",
-       "Bachelor (B.A. 辅修)"
+       "Bachelor (B.A. 辅修)",
+       "",
+       "",
+       "Bachelor (B.A. minor)"
       ],
       [
        "General Studies in Primary Education",
        "小学教育通识研究",
-       "Bachelor (B.A. 师范)"
+       "Bachelor (B.A. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education)"
       ],
       [
        "Geography",
        "地理学",
-       "Bachelor (B.A. 单科、B.A. 师范、B.Sc. 单科、B.Sc. 师范)"
+       "Bachelor (B.A. 单科、B.A. 师范、B.Sc. 单科、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. single subject, B.A. teacher education, B.Sc. single subject, B.Sc. teacher education)"
       ],
       [
        "German Literature",
@@ -5158,7 +5188,10 @@
       [
        "German Studies",
        "德国研究",
-       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)"
+       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education, B.Sc. teacher education minor)"
       ],
       [
        "Germanistic Linguistics",
@@ -5168,7 +5201,10 @@
       [
        "Greek",
        "希腊语",
-       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范)"
+       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education, B.Sc. teacher education)"
       ],
       [
        "Historical Linguistics",
@@ -5178,37 +5214,58 @@
       [
        "History",
        "历史学",
-       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)"
+       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education, B.Sc. teacher education minor)"
       ],
       [
        "History of Science and Technology",
        "科学技术史",
-       "Bachelor (B.A.、B.A. 师范)"
+       "Bachelor (B.A.、B.A. 师范)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education)"
       ],
       [
        "Informatics",
        "信息学",
-       "Bachelor (B.A. 师范、B.Sc. 单科)"
+       "Bachelor (B.A. 师范、B.Sc. 单科)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education, B.Sc. single subject)"
       ],
       [
        "Islamic Religious Education",
        "伊斯兰宗教教育",
-       "Bachelor (B.A. 师范、B.Sc. 师范)"
+       "Bachelor (B.A. 师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education, B.Sc. teacher education)"
       ],
       [
        "Islamic Theology",
        "伊斯兰神学",
-       "Bachelor (B.A. 单科、主/辅、B.A. 小学师范)"
+       "Bachelor (B.A. 单科、主/辅、B.A. 小学师范)",
+       "",
+       "",
+       "Bachelor (B.A. single subject, major/minor, B.A. primary teacher education)"
       ],
       [
        "Italian Studies",
        "意大利研究",
-       "Bachelor (B.A. 主/辅、B.A. 师范)"
+       "Bachelor (B.A. 主/辅、B.A. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. major/minor, B.A. teacher education)"
       ],
       [
        "Latin",
        "拉丁语",
-       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)"
+       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education, B.Sc. teacher education minor)"
       ],
       [
        "Library and Information Science",
@@ -5218,32 +5275,50 @@
       [
        "Mathematics",
        "数学",
-       "Bachelor (B.A. 辅修、B.A. 师范、B.Sc. 单科、B.Sc. 师范)"
+       "Bachelor (B.A. 辅修、B.A. 师范、B.Sc. 单科、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. minor, B.A. teacher education, B.Sc. single subject, B.Sc. teacher education)"
       ],
       [
        "Media Sciences",
        "媒体科学",
-       "Bachelor (B.A. 辅修)"
+       "Bachelor (B.A. 辅修)",
+       "",
+       "",
+       "Bachelor (B.A. minor)"
       ],
       [
        "Music",
        "音乐",
-       "Bachelor (B.A. 师范辅修)"
+       "Bachelor (B.A. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education minor)"
       ],
       [
        "Musicology",
        "音乐学",
-       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范)"
+       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education, B.Sc. teacher education)"
       ],
       [
        "Natural Sciences",
        "自然科学",
-       "Bachelor (B.A. 师范、B.Sc. 师范)"
+       "Bachelor (B.A. 师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education, B.Sc. teacher education)"
       ],
       [
        "Primary Education",
        "小学教育",
-       "Bachelor (B.A. 师范、B.Sc. 师范)"
+       "Bachelor (B.A. 师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education, B.Sc. teacher education)"
       ],
       [
        "North American Studies",
@@ -5253,32 +5328,50 @@
       [
        "Philosophy",
        "哲学",
-       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范)"
+       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education, B.Sc. teacher education)"
       ],
       [
        "Physical Education",
        "体育教育",
-       "Bachelor (B.A. 师范、B.Sc. 师范)"
+       "Bachelor (B.A. 师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. teacher education, B.Sc. teacher education)"
       ],
       [
        "Physics",
        "物理学",
-       "Bachelor (B.Sc. 单科、B.Sc. 师范)"
+       "Bachelor (B.Sc. 单科、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.Sc. single subject, B.Sc. teacher education)"
       ],
       [
        "Political Science",
        "政治学",
-       "Bachelor (FU Berlin 联合，B.A. 师范、B.Sc. 师范)"
+       "Bachelor (FU Berlin 联合，B.A. 师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (FU Berlin joint, B.A. teacher education, B.Sc. teacher education)"
       ],
       [
        "Protestant Theology",
        "新教神学",
-       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)"
+       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education, B.Sc. teacher education minor)"
       ],
       [
        "Psychology",
        "心理学",
-       "Bachelor (B.Sc. 单科)"
+       "Bachelor (B.Sc. 单科)",
+       "",
+       "",
+       "Bachelor (B.Sc. single subject)"
       ],
       [
        "Regional Studies Asia/Africa",
@@ -5293,7 +5386,10 @@
       [
        "Russian Studies",
        "俄罗斯研究",
-       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)"
+       "Bachelor (B.A.、B.A. 师范、B.Sc. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A., B.A. teacher education, B.Sc. teacher education minor)"
       ],
       [
        "Scandinavian Studies",
@@ -5308,17 +5404,26 @@
       [
        "Social Sciences",
        "社会科学",
-       "Bachelor (B.A. 单科、辅修)"
+       "Bachelor (B.A. 单科、辅修)",
+       "",
+       "",
+       "Bachelor (B.A. single subject, minor)"
       ],
       [
        "Spanish",
        "西班牙语",
-       "Bachelor (B.A. 主/辅、B.A. 师范、B.Sc. 师范辅修)"
+       "Bachelor (B.A. 主/辅、B.A. 师范、B.Sc. 师范辅修)",
+       "",
+       "",
+       "Bachelor (B.A. major/minor, B.A. teacher education, B.Sc. teacher education minor)"
       ],
       [
        "Special Needs Education",
        "特殊教育",
-       "Bachelor (B.A. 小学师范、B.Sc. 师范)"
+       "Bachelor (B.A. 小学师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. primary teacher education, B.Sc. teacher education)"
       ],
       [
        "Special Needs Education and Sign Language Interpreting",
@@ -5328,12 +5433,18 @@
       [
        "Sports",
        "体育",
-       "Bachelor (B.A. 小学师范)"
+       "Bachelor (B.A. 小学师范)",
+       "",
+       "",
+       "Bachelor (B.A. primary teacher education)"
       ],
       [
        "Sports Sciences",
        "体育科学",
-       "Bachelor (B.A. 单科、B.A. 师范、B.Sc. 师范)"
+       "Bachelor (B.A. 单科、B.A. 师范、B.Sc. 师范)",
+       "",
+       "",
+       "Bachelor (B.A. single subject, B.A. teacher education, B.Sc. teacher education)"
       ],
       [
        "Computer Science, Mathematics and Physics",
@@ -5367,7 +5478,7 @@
    ],
    "total": 60,
    "noteCn": "本名单按学科列示柏林洪堡大学本科课程：官网目录本科条目 109 条按学科合并为 57 行（同一学科的 B.A./B.Sc./师范/主辅等变体在行内注明），Staatsexamen 3 条单独成行。官网目录共 219 条（本科 109、硕士 104、Staatsexamen 3、Zertifikat 3）。其中 Computer Science, Mathematics and Physics (B.Sc.) 一行在目录硕士段落中明确标注为本科（B.Sc.），按其学位归入本科。Zertifikat 证书课程 3 条（German – Mathematics – General Studies、German in a Multilingual Context、International Cooperation for Sustainable Development）不计入。医学/牙科不在 HU 自身目录内（目录注明联系 Charité），不在本名单内。本名单以官网网页版目录为准；授课语言各行未标（本科绝大多数为德语授课、英文授课极少）。",
-   "noteEn": ""
+   "noteEn": "This list shows the undergraduate programmes of Humboldt-Universität zu Berlin by subject: the 109 undergraduate entries in the official website catalogue are merged by subject into 57 rows (B.A./B.Sc./teacher training/major-minor and other variants of the same subject are noted in the row), and 3 Staatsexamen entries have their own rows. The website catalogue has 219 entries in total (undergraduate 109, master's 104, Staatsexamen 3, Zertifikat 3). One of these rows, Computer Science, Mathematics and Physics (B.Sc.), is explicitly marked as undergraduate (B.Sc.) in the master's section of the catalogue and is placed under undergraduate according to its degree. The 3 Zertifikat (certificate) courses (German – Mathematics – General Studies, German in a Multilingual Context, International Cooperation for Sustainable Development) are not counted. Medicine/dentistry are not in HU's own catalogue (which says to contact Charité) and are not in this list. This list is based on the web version of the official catalogue; the language of instruction is not marked in the rows (the great majority of undergraduate programmes are taught in German and very few in English)."
   },
   "eu-de-fuberlin": {
    "groups": [
@@ -5798,7 +5909,7 @@
    ],
    "total": 82,
    "noteCn": "本名单以 FU 官方《Amtsblatt 20/2026 — Zulassungsordnung für das Wintersemester 2026/27》附件的「Bachelor und Staatsexamen」主表为准，并含官网 studienangebot 合作项目子页的 Ost- und Mitteleuropastudien。FU 官方公布总数为 173 个 Studiengänge（78 Bachelor、95 Master）；本名单 82 条高于 78，是因为官方附件把同一学科的 Lehramt 变体、Altertumswissenschaften/Geschichte und Kultur des Vorderen Orients/Kunstgeschichte 的各 Schwerpunkt 方向逐条列示，本名单按附件列法逐条保留。未单列：附件中的 60-LP 与 30-LP Modulangebote（Zweitfächer）是 Kombinationsbachelor 的组成部分、非独立学位项目（涉及 Ägyptologie、Byzantinistik、Chinastudien、Religionswissenschaft、Management 等约 70 个模块条目）；Zertifikat 类不在本名单内。组合/师范说明：附件脚注说明带「Lehramt」与不带「Lehramt」并列者为 polyvalente Kombinationsbachelor mit Lehramtsoption，本名单按附件列法分行。Integrierte Chinastudien/Japanstudien/Koreastudien（对应条目已包含其 Integrierte 变体）未重复单列。Pferdewissenschaft 在 WS 2026/27 标注「0、keine Zulassung」，仍为目录在列项目，故保留。医学说明：FU 自身目录未列 Medizin/Zahnmedizin 本科（Staatsexamen）项目——柏林人医/牙医由 HU 与 FU 共建的 Charité – Universitätsmedizin Berlin 独立招生，故 FU 本科清单不含医学/牙医；Veterinärmedizin 为 FU 自有学院项目，正常列示。教学语言：附件不逐项标注语言；仅 Nordamerikastudien 据 FU 官网「Englischsprachige Studiengänge」页标注 English（该页列其为唯一全英文本科项目），其余不标。",
-   "noteEn": ""
+   "noteEn": "This list is based on the main table \"Bachelor und Staatsexamen\" in the annex to FU's official \"Amtsblatt 20/2026 — Zulassungsordnung für das Wintersemester 2026/27\", and also includes Ost- und Mitteleuropastudien from the cooperative programmes subpage of studienangebot on the official website. FU's officially published total is 173 Studiengänge (78 Bachelor, 95 Master); the 82 entries in this list are more than 78 because the official annex shows the Lehramt variants of the same subject and the individual Schwerpunkt specialisations of Altertumswissenschaften/Geschichte und Kultur des Vorderen Orients/Kunstgeschichte one by one, and this list keeps each of them as in the annex. Not listed separately: the 60-LP and 30-LP Modulangebote (Zweitfächer) in the annex are components of the Kombinationsbachelor and not separate degree programmes (about 70 module entries, covering Ägyptologie, Byzantinistik, Chinastudien, Religionswissenschaft, Management, etc.); Zertifikat programmes are not in this list. Note on combined/teacher training programmes: a footnote to the annex explains that where versions with and without \"Lehramt\" are listed side by side, they are polyvalente Kombinationsbachelor mit Lehramtsoption; this list gives them separate rows as in the annex. Integrierte Chinastudien/Japanstudien/Koreastudien (the corresponding entries already include their Integrierte variants) are not listed again separately. Pferdewissenschaft is marked \"0, keine Zulassung\" for WS 2026/27 but is still a listed programme in the catalogue, so it is kept. Note on medicine: FU's own catalogue does not list undergraduate (Staatsexamen) programmes in Medizin/Zahnmedizin; medicine/dentistry in Berlin is recruited separately by Charité – Universitätsmedizin Berlin, jointly established by HU and FU, so the FU undergraduate list does not include medicine/dentistry; Veterinärmedizin is a programme of FU's own faculty and is listed as normal. Language of instruction: the annex does not mark the language item by item; only Nordamerikastudien is marked English, based on the \"Englischsprachige Studiengänge\" page of the FU official website (which lists it as the only undergraduate programme taught entirely in English), and the rest are not marked."
   },
   "eu-de-freiburg": {
    "groups": [
@@ -6159,7 +6270,7 @@
    ],
    "total": 68,
    "noteCn": "本名单按学科列示弗莱堡大学本科课程，共 68 行（本科 64 + Staatsexamen 4）。学校官网目录共显示 240 个学位课程；本科层级按变体（1-field/2-field Major/Minor、polyvalent Lehramt 等）逐项计数为 101 条，本名单按学科计行、变体在行内合并注明。其中 4 个学科已被官网标注取消/停招，不在本名单内：Europäische Gesellschaften und Kulturen（停招）、Germanistik aus deutsch-französischer Perspektive（停招）、Interdisziplinäre Grundlagen der Politikwissenschaft（已取消）、Kognitionswissenschaft（已取消）。另两处为变体级取消，已在行内注明：Angewandte Politikwissenschaft 的 B.A. 双专业主修变体已取消（单专业变体在招，本行仅按单专业计）；Pflegewissenschaft 的两个目录变体一条已取消、一条在招，本行保留并注明。Staatsexamen 4 条（Humanmedizin、Pharmazie、Rechtswissenschaft、Zahnmedizin）单独成行。授课语言：目录未逐条标注，本名单未标注。",
-   "noteEn": ""
+   "noteEn": "This list shows the University of Freiburg's undergraduate programmes by subject, 68 rows in total (bachelor's 64 + Staatsexamen 4). The catalogue on the university's official website shows 240 degree programmes in total; counted item by item by variant (1-field/2-field Major/Minor, polyvalent Lehramt, etc.), the bachelor's level has 101 entries, while this list has one row per subject with variants noted together in the row. 4 subjects have been marked as cancelled/not admitting new students on the official website and are not in this list: Europäische Gesellschaften und Kulturen (not admitting new students), Germanistik aus deutsch-französischer Perspektive (not admitting new students), Interdisziplinäre Grundlagen der Politikwissenschaft (cancelled), Kognitionswissenschaft (cancelled). Two further cases are variant-level cancellations, noted in the row: the B.A. two-subject major variant of Angewandte Politikwissenschaft has been cancelled (the single-subject variant is open for admission, and this row is counted on the single-subject variant only); of the two catalogue variants of Pflegewissenschaft one has been cancelled and one is open for admission, and the row is kept with a note. 4 Staatsexamen entries (Humanmedizin, Pharmazie, Rechtswissenschaft, Zahnmedizin) have their own rows. Language of instruction: the catalogue does not mark it entry by entry, so this list does not mark it."
   },
   "eu-de-bonn": {
    "groups": [
@@ -7199,7 +7310,7 @@
    ],
    "total": 64,
    "noteCn": "本名单与阿姆斯特丹大学官网目录一致，共 64 行，与官网总数相同。官网语言筛选计数：Dutch 40 / English 24，与本名单逐项标注的授课语言合计（荷兰语 40、英文 24）完全吻合。官网领域筛选计数合计 65——比总数多 1，是因为个别跨领域项目（如 PPLE / Fiscaal Recht）在领域筛选中重复计数；本名单按项目只计一次。不在本名单内：pre-master / schakelprogramma（衔接课程，非学位项目）；post-master / executive（高管教育）不属于本科目录；同一项目在官网以英文版与荷兰语版重复出现者（如 Archaeology EN/NL、Psychology EN/NL）只计一行，授课语言按官网目录页的语言筛选归属标注。分组按官网目录的领域（area of interest）划分，与 UvA 七个学院基本对应。",
-   "noteEn": ""
+   "noteEn": "This list matches the catalogue on the University of Amsterdam's official website, 64 rows in total, the same as the website total. The website's language filter counts, Dutch 40 / English 24, exactly match the totals of the languages of instruction marked item by item in this list (Dutch 40, English 24). The website's subject area filter counts add up to 65, which is 1 more than the total, because certain cross-area programmes (e.g. PPLE / Fiscaal Recht) are counted twice in the area filter; this list counts each programme only once. Not in this list: pre-master / schakelprogramma (bridging courses, not degree programmes); post-master / executive (executive education) does not belong to the undergraduate catalogue; where the same programme appears on the official website in both an English and a Dutch version (e.g. Archaeology EN/NL, Psychology EN/NL), only one row is counted, and the language of instruction is marked according to the language filter on the website catalogue page. Grouping follows the areas of interest in the website catalogue, which broadly correspond to UvA's seven faculties."
   },
   "eu-nl-tudelft": {
    "groups": [
@@ -7665,7 +7776,7 @@
    ],
    "total": 51,
    "noteCn": "本名单按学院列示乌得勒支大学本科项目，共 51 行，与学校官方口径吻合（官网英文页称 “more than 50 bachelor's degrees”；人文学院 21 个、理学院 9 个、社会科学学院 7 个、地球科学学院 4 个）。未单列：双学位组合（dubbele bachelor，如 Economics and Mathematics、Natuur- en Sterrenkunde en Wiskunde）为两个已列入本名单项目的组合；旧名项目 Milieu-maatschappijwetenschappen / Milieu-natuurwetenschappen 已并入 Global Sustainability Science，Onderwijskunde 为 Onderwijswetenschappen 旧名，均未重复列出。Utrecht Law College 为 Rechtsgeleerdheid 的荣誉学院轨道，官网招生页单列，保留一行并注明。授课语言：英文授课项目据 UU 官方英文授课本科手册及项目页标注 English；其余仅在荷兰文目录出现的项目标注 Dutch；Economics and Business Economics 官网项目页明确称英荷双语开设。同一项目在多个学院出现（如 Biomedische wetenschappen 由医学院、理学院、兽医学院合办）只计一次，归医学院。",
-   "noteEn": ""
+   "noteEn": "This list shows Utrecht University's undergraduate programmes by faculty, 51 rows in total, consistent with the university's official figures (the English page of the official website says \"more than 50 bachelor's degrees\"; Faculty of Humanities 21, Faculty of Science 9, Faculty of Social and Behavioural Sciences 7, Faculty of Geosciences 4). Not listed separately: double degree combinations (dubbele bachelor, e.g. Economics and Mathematics, Natuur- en Sterrenkunde en Wiskunde) are combinations of two programmes already in this list; the former programmes Milieu-maatschappijwetenschappen / Milieu-natuurwetenschappen have been merged into Global Sustainability Science, and Onderwijskunde is the former name of Onderwijswetenschappen, so none of these is listed again. Utrecht Law College is the honours college track of Rechtsgeleerdheid and is listed separately on the website's admissions page, so one row is kept with a note. Language of instruction: English-taught programmes are marked English according to UU's official brochure of English-taught bachelor's programmes and the programme pages; the other programmes, which appear only in the Dutch-language catalogue, are marked Dutch; the website programme page of Economics and Business Economics states that it is offered in both English and Dutch. A programme that appears in several faculties (e.g. Biomedische wetenschappen, run jointly by the Faculty of Medical Sciences, Faculty of Science and Faculty of Veterinary Medicine) is counted only once and placed under the Faculty of Medical Sciences."
   },
   "eu-nl-groningen": {
    "groups": [
@@ -8415,7 +8526,7 @@
    ],
    "total": 70,
    "noteCn": "本名单与莱顿大学官网 Study Programmes 目录（type=bachelor）一致，70 行与目录条目一一对应。行数高于校方常引的“约 50 个本科项目”，因为官方目录把 Leiden University College 的 5 个 major（Culture, History and Society 等，均为 Liberal Arts and Sciences: Global Challenges 的主修方向、非独立学位）与新设项目（Cybersecurity & Cybercrime、Digitalisation, Governance and Society、Economie & Samenleving、National and International Politics、Modern Middle Eastern Studies 等）也单列为条目，本名单按目录保留并已在学院分组中注明 major 属性。分组按各项目所属学院归类（目录本身不带学院字段）。授课语言：目录条目本身不标注语言；仅对官网英文授课本科名单中明确列出的项目标 English，其余标未注明。",
-   "noteEn": ""
+   "noteEn": "This list matches the Study Programmes catalogue (type=bachelor) on Leiden University's official website; its 70 rows correspond one to one with the catalogue entries. The number of rows is higher than the \"about 50 undergraduate programmes\" often quoted by the university, because the official catalogue also lists as separate entries the 5 majors of Leiden University College (Culture, History and Society, etc., all majors within Liberal Arts and Sciences: Global Challenges and not separate degrees) and newly established programmes (Cybersecurity & Cybercrime; Digitalisation, Governance and Society; Economie & Samenleving; National and International Politics; Modern Middle Eastern Studies; etc.); this list keeps them as in the catalogue and notes in the faculty grouping that they are majors. Grouping is by the faculty each programme belongs to (the catalogue itself has no faculty field). Language of instruction: the catalogue entries themselves do not mark the language; only programmes explicitly included in the website's list of English-taught bachelor's programmes are marked English, and the rest are marked not stated."
   },
   "eu-nl-eur": {
    "groups": [
@@ -8660,7 +8771,7 @@
    ],
    "total": 35,
    "noteCn": "本名单按鹿特丹伊拉斯姆斯大学官网本科总览目录列示，共 35 行：同一学位的英文轨/荷兰轨、双学位（double bachelor / dubbelstudie）与非全日制（deeltijd）变体在目录中各自单列，本名单按目录逐条列出。EUR 官方年报（2024/2025）口径为 22 个本科学位项目（CROHO 注册口径，英/荷轨合并计），与目录口径不同。不计入 1 条：Fiscale Economie——目录仍列名，但其官网项目页明示「已不能再报名、该项目 definitief stopgezet（正式停招）」。另：旧年报名单中的 Algemene Cultuurwetenschappen（荷兰语文化研究）在现行本科总览目录中已无单列条目（仅余英文轨 International Bachelor Arts and Culture Studies），未单列。授课语言：目录卡片明确标注 English 的英文项目记 English，荷语项目记 Dutch，其余记未注明。",
-   "noteEn": ""
+   "noteEn": "This list follows the bachelor's overview catalogue on the official website of Erasmus University Rotterdam, 35 rows in total: English/Dutch tracks of the same degree, double degrees (double bachelor / dubbelstudie) and part-time (deeltijd) variants are each listed separately in the catalogue, and this list shows them one by one accordingly. On the basis of EUR's official annual report (2024/2025) there are 22 bachelor's degree programmes (CROHO registration basis, with English/Dutch tracks counted together), which differs from the catalogue basis. 1 entry is not counted: Fiscale Economie, still named in the catalogue, but its programme page on the official website states that enrolment is no longer possible and that the programme is definitief stopgezet (permanently discontinued). Also: Algemene Cultuurwetenschappen (cultural studies in Dutch), in the list of an old annual report, no longer has a separate entry in the current bachelor's overview catalogue (only the English track, International Bachelor Arts and Culture Studies, remains) and is not listed separately. Language of instruction: English programmes explicitly marked English on the catalogue card are recorded as English, Dutch-taught programmes are recorded as Dutch, and the rest are recorded as not stated."
   },
   "eu-nl-vu": {
    "groups": [
@@ -8977,7 +9088,7 @@
    ],
    "total": 48,
    "noteCn": "本名单按阿姆斯特丹自由大学官网本科目录（2025-2026 学习指南）列示，共 48 行，与学习指南计数（「48 bachelor programmes found」）一致。VU 官方年报（Jaarverslag 2025，附录 VII）口径为 45 个本科项目；目录另含年报未单列的 3 个联合/合作项目——与 University of Twente 合办的 Creative Technology、Mechanical Engineering，以及 FGB 学院页列明的 Universitaire Pabo。Amsterdam University College 的 Liberal Arts and Sciences 为与 UvA 的 joint degree。部分项目在目录中以英文名展示（如 Biology = Biologie、Medicine = Geneeskunde），本名单采用目录/学习指南用名，荷语注册名见年报附录。授课语言按目录卡片标注（NL / EN / NL/EN）；目录未标注者记未注明。Communication and Information Studies 等含英/荷轨的项目只计一行。",
-   "noteEn": ""
+   "noteEn": "This list follows the bachelor's catalogue on the official website of Vrije Universiteit Amsterdam (2025-2026 study guide), 48 rows in total, matching the study guide count (\"48 bachelor programmes found\"). On the basis of VU's official annual report (Jaarverslag 2025, annex VII) there are 45 bachelor's programmes; the catalogue also includes 3 joint/cooperative programmes not listed separately in the annual report: Creative Technology and Mechanical Engineering, run jointly with the University of Twente, and the Universitaire Pabo listed on the FGB faculty page. Liberal Arts and Sciences at Amsterdam University College is a joint degree with UvA. Some programmes are shown in the catalogue under English names (e.g. Biology = Biologie, Medicine = Geneeskunde); this list uses the names in the catalogue/study guide, and the registered Dutch names are in the annex to the annual report. Language of instruction is marked according to the catalogue cards (NL / EN / NL/EN); where the catalogue does not mark it, it is recorded as not stated. Programmes with English/Dutch tracks, such as Communication and Information Studies, count as one row only."
   },
   "eu-nl-tue": {
    "groups": [
@@ -10693,12 +10804,15 @@
     {
      "g": "其他本科级项目（ESSEC 官方 Bachelors 索引页列示）",
      "gCn": "其他本科级项目（ESSEC 官方 Bachelors 索引页列示）",
-     "gEn": "",
+     "gEn": "Other undergraduate-level programmes (listed on the official ESSEC Bachelors index page)",
      "items": [
       [
        "International Program in Business Administration (IPBA)",
        "工商管理国际项目（IPBA）",
-       "本科级项目"
+       "本科级项目",
+       "",
+       "",
+       "Undergraduate-level programme"
       ],
       [
        "Bachelor ACT",
@@ -10715,7 +10829,7 @@
    ],
    "total": 5,
    "noteCn": "ESSEC 官网 Bachelors 索引页共列 9 个条目，其中 Global BBA 占 3 条（French Baccalauréat / International High School Diploma / Parallel Admission）、BSc AIDAMS 占 2 条、Bachelor ACT 占 2 条——均为同一项目的不同申请入口（生源类别/平行录取），本名单按项目合并为 1 条，申请入口不单列。同一项目多校区只计 1 条。不在本名单内：证书/短期项目（ESSEC 官网另列 Certificates、Summer Schools 等，非学位项目，不列入本名单）。官网未公布本科项目官方总数，本名单条数即官方索引页合并后的项目数。",
-   "noteEn": ""
+   "noteEn": "The Bachelors index page on ESSEC's official website has 9 entries in total, of which Global BBA takes 3 (French Baccalauréat / International High School Diploma / Parallel Admission), BSc AIDAMS 2 and Bachelor ACT 2; these are all different application routes to the same programme (applicant category/parallel admission). This list merges them into 1 entry per programme and does not list application routes separately. The same programme at several campuses counts as 1 entry only. Not in this list: certificates/short programmes (ESSEC's official website also lists Certificates, Summer Schools, etc.; they are non-degree programmes and are not included in this list). The official website does not publish an official total number of undergraduate programmes; the number of entries in this list is the number of programmes after merging the official index page."
   },
   "eu-fr-pariscite": {
    "groups": [
@@ -11702,12 +11816,17 @@
       [
        "EDHEC International BBA — Dual Degree in Digital Engineering & Management",
        "EDHEC国际BBA — 数字工程与管理双学位",
-       "Bachelor / BBA 双学位 track"
+       "Bachelor / BBA 双学位 track",
+       "",
+       "",
+       "Bachelor / BBA double-degree track"
       ],
       [
        "EDHEC International BBA — Online Track（即 Online International BBA）",
        "EDHEC国际BBA — 在线方向（即 Online International BBA）",
-       "Bachelor / BBA"
+       "Bachelor / BBA",
+       "",
+       "EDHEC International BBA — Online Track (i.e. Online International BBA)"
       ]
      ]
     },
@@ -11719,7 +11838,10 @@
       [
        "BSc in International Business Analytics and Management",
        "BSc 国际商务分析与管理",
-       "BSc + EDHEC International BBA 双学位"
+       "BSc + EDHEC International BBA 双学位",
+       "",
+       "",
+       "BSc + EDHEC International BBA double degree"
       ]
      ]
     },
@@ -11743,19 +11865,22 @@
     {
      "g": "EDHEC Online — 本科级（在职/Executive）",
      "gCn": "EDHEC在线 — 本科级（在职/Executive）",
-     "gEn": "EDHEC Online — 本科级",
+     "gEn": "EDHEC Online — undergraduate level (in-service / Executive)",
      "items": [
       [
        "Executive Bachelor Management & Business Development",
        "管理与商业发展高管学士",
-       "本科级文凭项目"
+       "本科级文凭项目",
+       "",
+       "",
+       "Undergraduate-level diploma programme"
       ]
      ]
     }
    ],
    "total": 8,
    "noteCn": "主体完整，在线 BSc 名称部分为部分名单（见下）。EDHEC 本科主体为一个学位——EDHEC International BBA（4 年），官网按 4 个 tracks 列示，本名单逐条列 track；同一学位的不同 track 为真实变体，分别计条。BBA 的 Online Track 与总页所称 “Online International BBA” 为同一 track，只计 1 条。BSc in International Business Analytics and Management 为 EDHEC 与 King's College London 的双学位项目，毕业同时授予 King's BSc 与 EDHEC International BBA——它是官网单独列示的独立招生项目，故单列 1 条，但其 EDHEC 侧学位与 International BBA 重叠，特此注明。部分名单的原因：EDHEC Online 现行 Online Bachelors 页确认有全在线 BSc 项目（法语授课），但该页未逐条列出两个 BSc 的名称；两个名称以 EDHEC 官方学校手册（2022-10 版）为准，可能已更名，请以官网现行页面为准。不在本名单内：EDHEC Online 的证书/短期课程（certificates、MOOCs，非学位，不列入本名单）；Summer programme（非学位，不列入本名单）。",
-   "noteEn": ""
+   "noteEn": "The main part is complete; the names of the online BSc programmes are a partial list (see below). EDHEC's main undergraduate offer is one degree, the EDHEC International BBA (4 years), shown on the official website as 4 tracks; this list shows the tracks one by one. Different tracks of the same degree are genuine variants and are counted separately. The Online Track of the BBA and the \"Online International BBA\" mentioned on the overview page are the same track and are counted as 1 entry only. BSc in International Business Analytics and Management is a double degree programme of EDHEC and King's College London, awarding both the King's BSc and the EDHEC International BBA on graduation. It is a programme with its own admissions listed separately on the official website, so it has 1 entry of its own, but the degree on the EDHEC side overlaps with the International BBA, which is noted here. Reason for the partial list: the current Online Bachelors page of EDHEC Online confirms that there are fully online BSc programmes (taught in French), but that page does not list the names of the two BSc one by one; the two names are based on EDHEC's official school brochure (2022-10 edition) and may have changed, so please refer to the current page on the official website. Not in this list: EDHEC Online certificate/short courses (certificates, MOOCs; non-degree, not included in this list); Summer programme (non-degree, not included in this list)."
   },
   "eu-ie-tcd": {
    "groups": [
@@ -12393,7 +12518,7 @@
    ],
    "total": 115,
    "noteCn": "本名单一行 = 都柏林圣三一大学官网目录中的一个独立课程条目，共 115 条；Joint Honours 科目（JH）按目录逐条列出（TCD 的 JH 是「科目条目」，学生任选两科组合，并非每个组合单列一条）。全日制/非全日制变体不重复计；同一课程在两个分组下重复出现（如 Business Economics and Social Studies (BESS)、Economics (JH)、Clinical Speech and Language Studies）只计一次，归入首次出现的分组并注明交叉列出。「Business and a Language」在分组索引中为一条链接，但官网 A–Z 目录与官方搜索按语言拆为 5 条（French/German/Polish/Russian/Spanish），本名单按目录拆为 5 条。Engineering 与 Science 大类下的方向条目（如 Biomedical Engineering、Biochemistry）在 A–Z 目录中本身即为独立条目（如「Biochemistry: Biological and Biomedical Sciences」），本名单逐条列示。官网未公布本科目录的官方总条数；全校 A–Z 的 502 条为全校所有类型混合口径，不能作本科总数。本名单 115 条与分组索引的全部本科链接逐条对应（合并重复后，另含迎新页代码表中的 Adelaide 护理 1 条、按 A–Z 口径拆分的语言组合 4 条净增）。不在本名单内（官网目录中存在但不属于学位课程）：Drama: Foundation Diploma in Acting and Theatre (non-CAO)（预科文凭，非学位）；Dental Nursing / Dental Hygiene / Dental Technology（TR801–TR803，文凭课程，非学位）；微证书（Micro-credentials）与短期/CPD 课程。未列部分：个别条目名以分组索引为准（如 Global Business 在 A–Z 中现名为 Global and Sustainable Business (Bachelor in Business Studies)，本名单采用 A–Z 现名并注明）；Pharmacy 的 Graduate Entry 变体在官网分组索引中未单列，不在本名单内、未计数；完整名单请以学校官网为准。",
-   "noteEn": ""
+   "noteEn": "In this list one row = one separate course entry in the official website catalogue of Trinity College Dublin, 115 entries in total; Joint Honours subjects (JH) are listed one by one as in the catalogue (at TCD a JH is a \"subject entry\": students choose any two subjects to combine, and there is not a separate entry for each combination). Full-time/part-time variants are not counted twice; a course that appears under two groups (e.g. Business Economics and Social Studies (BESS), Economics (JH), Clinical Speech and Language Studies) is counted only once, placed in the group where it first appears, with the cross-listing noted. \"Business and a Language\" is one link in the grouped index, but the website's A–Z catalogue and the official search split it by language into 5 entries (French/German/Polish/Russian/Spanish), and this list follows the catalogue with 5 entries. Specialisation entries under the broad Engineering and Science areas (e.g. Biomedical Engineering, Biochemistry) are themselves separate entries in the A–Z catalogue (e.g. \"Biochemistry: Biological and Biomedical Sciences\"), and this list shows them one by one. The official website does not publish an official total for the undergraduate catalogue; the 502 entries in the university-wide A–Z are on a mixed basis of all types across the university and cannot be used as an undergraduate total. The 115 entries in this list correspond one by one to all the undergraduate links in the grouped index (after merging duplicates, plus 1 Adelaide nursing entry from the code table on the orientation page and a net increase of 4 from splitting the language combinations on the A–Z basis). Not in this list (present in the website catalogue but not degree courses): Drama: Foundation Diploma in Acting and Theatre (non-CAO) (foundation diploma, non-degree); Dental Nursing / Dental Hygiene / Dental Technology (TR801–TR803, diploma courses, non-degree); Micro-credentials and short/CPD courses. Parts not listed: a few entry names follow the grouped index (e.g. Global Business is now named Global and Sustainable Business (Bachelor in Business Studies) in the A–Z; this list uses the current A–Z name with a note); the Graduate Entry variant of Pharmacy is not listed separately in the website's grouped index, so it is not in this list and not counted; for the full list please refer to the university's official website."
   },
   "eu-ie-ucd": {
    "groups": [
@@ -13117,7 +13242,7 @@
    ],
    "total": 135,
    "noteCn": "本名单一行 = UCD 官网目录中的一个独立课程/学位学科，共 135 条：共同入学代码（DN150/DN200/DN250）与联合荣誉/人文/社会科学代码（DN520/DN530/DN700）及法律代码（DN600）下的每个学位学科单列一行（与官网 A–Z 课程表把这些学科逐条列出的口径一致）；单代码课程一行。全日制/非全日制变体不重复计；同一学科名在不同入学代码下出现者（如 Modern Languages 见于 DN530 与 DN541、Mathematics 见于 DN200 与 DN520）因入学路径与官网列法不同，按目录各计一行并注明代码。研究生入学路径的专业学位（Veterinary Medicine / Medicine / Radiography 的 Graduate Entry）学位本体为本科级专业学位，仍计入本科表并注明 (Graduate Entry)。分组按 UCD 六大学院（College）归置。官方总数：myUCD 称本科课程「over 130」；UCD 官方新闻稿称 2026/27 学年有 37 个本科入学路径（CAO 代码）+ 3 个研究生入学专业医疗路径。本名单 135 条（按学位学科展开计）与「over 130」口径吻合。注：UCD Science 学院手册称 DN200 有 27 个学位学科，CAO 代码页实际逐条列出 26 个，本名单按代码页的 26 个。不在本名单内：海外校区课程（BBS Hong Kong / BBS Singapore / BSc Sri Lanka 等，非爱尔兰校区 CAO 目录口径）；Diploma/Bachelor of Business Studies（非全日制衔接课程，未见于 CAO 代码页与 2026 课程表，未计）；证书/文凭级短期课程不计。未列部分：① DN201 Computer Science 与 DN240 Sustainability 下的学位学科（学院手册称 CS 2 个、Sustainability 3 个学科）未在 CAO 代码页逐条列出，本名单只列入学课程本体，未展开其学科；② 官网课程表中的个别非 CAO 直录课程（如 BSc Business）未计；完整名单请以学校官网为准。",
-   "noteEn": ""
+   "noteEn": "In this list one row = one separate course/degree subject in the catalogue on UCD's official website, 135 entries in total: each degree subject under the common entry codes (DN150/DN200/DN250), the joint honours/arts/social sciences codes (DN520/DN530/DN700) and the law code (DN600) has its own row (consistent with the website's A–Z course table, which lists these subjects one by one); a single-code course has one row. Full-time/part-time variants are not counted twice; where the same subject name appears under different entry codes (e.g. Modern Languages under DN530 and DN541, Mathematics under DN200 and DN520), the entry routes and the website listing differ, so each is counted as one row as in the catalogue with the code noted. Professional degrees with a graduate entry route (Graduate Entry to Veterinary Medicine / Medicine / Radiography) are themselves professional degrees at bachelor's level, so they are still counted in the undergraduate table and marked (Graduate Entry). Grouping follows UCD's six Colleges. Official totals: myUCD says there are \"over 130\" undergraduate courses; an official UCD press release says that in the 2026/27 academic year there are 37 undergraduate entry routes (CAO codes) + 3 graduate entry professional healthcare routes. The 135 entries in this list (counted by degree subject) are consistent with \"over 130\". Note: the UCD Science brochure says DN200 has 27 degree subjects, while the CAO code page actually lists 26 one by one; this list follows the 26 on the code page. Not in this list: courses at overseas campuses (BBS Hong Kong / BBS Singapore / BSc Sri Lanka etc., outside the basis of the CAO catalogue for the Irish campus); Diploma/Bachelor of Business Studies (part-time bridging courses, not found on the CAO code page or in the 2026 course table, not counted); certificate/diploma-level short courses are not counted. Parts not listed: (1) the degree subjects under DN201 Computer Science and DN240 Sustainability (the college brochure says 2 subjects for CS and 3 for Sustainability) are not listed one by one on the CAO code page, so this list shows only the entry course itself and does not expand its subjects; (2) a few direct-entry non-CAO courses in the website course table (e.g. BSc Business) are not counted; for the full list please refer to the university's official website."
   },
   "eu-ie-ucc": {
    "groups": [
@@ -13383,7 +13508,10 @@
       [
        "Paramedic Studies – Practitioner Entry",
        "急救医学研究 – 从业者入学",
-       "Bachelor（Level 8，2 年兼读）— BSCPST"
+       "Bachelor（Level 8，2 年兼读）— BSCPST",
+       "",
+       "",
+       "Bachelor (Level 8, 2 years part-time) — BSCPST"
       ],
       [
        "Pharmacy",
@@ -13480,7 +13608,10 @@
       [
        "Civil, Structural & Environmental Engineering",
        "土木、结构与环境工程",
-       "Bachelor（BE Hons 4 年 / ME Hons 5 年）— CK600"
+       "Bachelor（BE Hons 4 年 / ME Hons 5 年）— CK600",
+       "",
+       "",
+       "Bachelor (BE Hons 4 years / ME Hons 5 years) — CK600"
       ],
       [
        "Computer Science",
@@ -13602,7 +13733,7 @@
    ],
    "total": 90,
    "noteCn": "本名单一行一个独立学位项目，保留官网课程检索器所示名称、CK 代码（CAO 入学代码）与学院归属，共 90 个学位项目；多个学位名称共用同一入学代码（CK402、CK404、CK407、CK408、CK600、CK301 等）按检索器保留。等级以 Bachelor（Level 8）为主，个别条目按检索器原注标明（如 Pharmacy 为 MPharm，Level 9）。学院简称：CACSSS = College of Arts, Celtic Studies and Social Sciences；CUBS = College of Business and Law；CoMH = College of Medicine and Health；SEFS = College of Science, Engineering and Food Science。计数说明：官网检索器「Undergraduate」类型共 121 条（按学院 CACSSS 50 / CUBS 14 / CoMH 19 / SEFS 38），减去 Arts 科目条目 29 条（名称含「- Arts」、标注 “Subject available through multiple programmes”，是科目而非学位项目）与非学位条目 2 条（Dental Hygiene — Level 7 Diploma；Dental Nursing — Level 7，Special Purpose Award / Clinical Training 路径），得 90 个学位项目；本名单按学院 CACSSS 21 / CUBS 14 / CoMH 17 / SEFS 38，与检索器分学院计数一致。官网未另行公布「学位项目总数」。检索器学院标签个别缺失者按详情页归属并在行内注明（如 Science Education 归属 CACSSS 按检索器原标）。",
-   "noteEn": ""
+   "noteEn": "In this list one row is one separate degree programme, keeping the name, CK code (CAO entry code) and college shown in the course finder on the official website, 90 degree programmes in total; where several degree names share one entry code (CK402, CK404, CK407, CK408, CK600, CK301, etc.), they are kept as in the finder. The level is mainly Bachelor (Level 8), with a few entries marked as in the finder's original note (e.g. Pharmacy is MPharm, Level 9). College abbreviations: CACSSS = College of Arts, Celtic Studies and Social Sciences; CUBS = College of Business and Law; CoMH = College of Medicine and Health; SEFS = College of Science, Engineering and Food Science. Counting note: the \"Undergraduate\" type in the website finder has 121 entries in total (by college CACSSS 50 / CUBS 14 / CoMH 19 / SEFS 38); subtracting 29 Arts subject entries (names containing \"- Arts\", marked \"Subject available through multiple programmes\", which are subjects and not degree programmes) and 2 non-degree entries (Dental Hygiene — Level 7 Diploma; Dental Nursing — Level 7, Special Purpose Award / Clinical Training route) gives 90 degree programmes; by college this list has CACSSS 21 / CUBS 14 / CoMH 17 / SEFS 38, matching the finder's counts by college. The official website does not separately publish a \"total number of degree programmes\". The few entries with no college tag in the finder are assigned according to the detail page and noted in the row (e.g. Science Education is placed under CACSSS as originally tagged in the finder)."
   },
   "eu-ie-galway": {
    "groups": [
@@ -13972,7 +14103,7 @@
    ],
    "total": 67,
    "noteCn": "本名单一行一个 CAO 课程条目（一个 GY 代码一行），共 67 行；全日制／非全日制变体官网未分列，不另计；同一课程名带不同代码／方向后缀者（如 GY110 ACS 与 GY110 AWC）按官网分行各计一条。学位等级：官网表未逐行标注学位名者，课程名本身即学位名（Bachelor of …）；“Pharmacy”（GY505）与 “Law (BCL)…” 按官网原名，等级为 Bachelor。“Bachelor and Master of Engineering …” 为本硕贯通条目，按官网一行计一条，等级标注 Bachelor/Master (integrated)。官网未公布精确总数，仅称 “50+ degree courses”；本名单 67 行与该口径相符。表中 7 行 College/school 列为空白（GY201、GY207、GY204、GY209 及酒店管理三条 GY261–GY263），本名单按其课程族归入 College of Business, Public Policy & Law 并逐条注明官网该列空白——其中酒店管理三条为 Shannon College 方向，官网表未标注学院。排除：该 A–Z 表本身只列学位课程，无 micro-credentials / short courses / sub-degree certificates 混入。",
-   "noteEn": ""
+   "noteEn": "In this list one row is one CAO course entry (one row per GY code), 67 rows in total; the official website does not list full-time/part-time variants separately, so they are not counted separately; courses with the same name but different code/specialisation suffixes (e.g. GY110 ACS and GY110 AWC) are counted as one entry each, following the separate rows on the website. Degree level: where the website table does not mark the degree title row by row, the course name itself is the degree title (Bachelor of …); \"Pharmacy\" (GY505) and \"Law (BCL)…\" keep their original website names, with the level Bachelor. \"Bachelor and Master of Engineering …\" are integrated bachelor's-master's entries, counted as one entry per website row, with the level marked Bachelor/Master (integrated). The official website does not publish an exact total and only says \"50+ degree courses\"; the 67 rows in this list are consistent with that. In 7 rows of the table the College/school column is blank (GY201, GY207, GY204, GY209 and the three hotel management entries GY261–GY263); this list places them under the College of Business, Public Policy & Law according to their course family and notes for each that the column is blank on the official website; the three hotel management entries are Shannon College courses, for which the website table does not mark a college. Excluded: the A–Z table itself lists only degree courses, with no micro-credentials / short courses / sub-degree certificates mixed in."
   },
   "eu-ie-ul": {
    "groups": [
@@ -14324,7 +14455,7 @@
    ],
    "total": 62,
    "noteCn": "本名单一行 = 一个 LM 代码对应的独立学位课程，共 62 条；Common Entry 课程（LM116/LM121/LM123/LM124/LM125）按官网总表计一行，其下分流方向写在括号内，不另行计数。BE/ME、BSc/MSc 为本硕贯通（integrated）课程，官网总表与课程查找器均以单一 LM 代码列示，计一行，层次标注为 Bachelor (integrated Master's)。LM101 为 Graduate Entry 医学（须已有学士学位），官网列于本科简章总表内，按总表列示并注明；LM301 为 2026 年新增的本科直入医学。全日制/非全日制不构成新行（UL 本科 CAO 课程均为全日制列示）。官网简章总表未公布总数；本名单 62 条（AHSS 13 + 爱尔兰世界音乐舞蹈学院 5 + 教育与健康科学 20 + Kemmy 商学院 2 + 科学与工程 22）与官网 “Get informed” 页 2026 年秋季 CAO 课程名单逐条吻合（该页 AHSS 组未列 LM031、LM038 两条，以简章总表为准列入）。不在本名单内（官网同页 / 同表列示但低于学位层次，不计数）：LM180 Certificate in Equine Science（证书）；非 CAO 的 Diploma in Community, Wellness, Empowerment, Leadership & Life Skills、Certificate in Music & Dance、Diploma in Equine Science（文凭/证书）。",
-   "noteEn": ""
+   "noteEn": "In this list one row = one separate degree course with its own LM code, 62 entries in total; Common Entry courses (LM116/LM121/LM123/LM124/LM125) count as one row as in the overview table on the official website, with the streams below them given in brackets and not counted separately. BE/ME and BSc/MSc are integrated bachelor's-master's courses; both the website overview table and the course finder show them under a single LM code, so they count as one row with the level marked Bachelor (integrated Master's). LM101 is Graduate Entry medicine (a bachelor's degree is required); the official website lists it in the undergraduate prospectus overview table, so it is listed accordingly with a note; LM301 is the direct-entry undergraduate medicine course newly added in 2026. Full-time/part-time does not create a new row (UL's undergraduate CAO courses are all listed as full-time). The prospectus overview table does not publish a total; the 62 entries in this list (AHSS 13 + Irish World Academy of Music and Dance 5 + Faculty of Education & Health Sciences 20 + Kemmy Business School 2 + Faculty of Science & Engineering 22) match one by one the autumn 2026 CAO course list on the website's \"Get informed\" page (the AHSS group on that page does not list LM031 and LM038; they are included on the basis of the prospectus overview table). Not in this list (shown on the same page / in the same table on the official website but below degree level, not counted): LM180 Certificate in Equine Science (certificate); the non-CAO Diploma in Community, Wellness, Empowerment, Leadership & Life Skills, Certificate in Music & Dance, and Diploma in Equine Science (diplomas/certificate)."
   },
   "eu-ie-dcu": {
    "groups": [
@@ -14480,7 +14611,9 @@
       [
        "BA Applied Language and Translation Studies（Registry 类别表作 Languages, Cultures and Translation Technologies）",
        "BA 应用语言与翻译研究（Registry 类别表作 Languages, Cultures and Translation Technologies）",
-       "Bachelor"
+       "Bachelor",
+       "",
+       "BA Applied Language and Translation Studies (listed in the Registry category table as Languages, Cultures and Translation Technologies)"
       ],
       [
        "BA Economics, Politics and Law",
@@ -14726,7 +14859,7 @@
    ],
    "total": 72,
    "noteCn": "本名单一行 = 一个 DC 代码对应的独立学位课程，共 72 条；Common/General Entry（DC127/DC163/DC175/DC180/DC200）计一行，其分流学位写在备注内；分流学位另有独立 CAO 代码可直入者（如 DC160/DC161/DC162/DC166/DC168/DC181、各 BEng）按官网单列各计一行。DC002–DC005 为同一 BEd 的不同招生通道，官网目录以独立代码单列，按目录各计一行；Joint Honours 的五个代码（DC009/DC291/DC292/DC293/DC295）同理。BEng and MEng、DC205 的 BSc and MSc 为本硕贯通，官网以单一代码列示，计一行并注明。DCU 官网明示其全部本科学位均为 NFQ Level 8 荣誉学位，不设 Level 7 学位；层次统一标注 Bachelor。官网课程总页未公布总数；本名单按五大学院分组：商学院 11 + 工程与计算 9 + 人文与社会科学 16 + 教育学院 15 + 科学与健康 21 = 72 条。分组归属说明：DC203/DC205/DC206 为教师教育学位，由教育学院与科学与健康学院合办；教育学院官网现行本科名单将其列于本院名下（Registry 的 QQI 表则把 DC205 列在科学与健康学院下），本名单从教育学院名单归组、全表只计一次，并在该组注明。DC155：2027/28 课程单作 “Applied Language and Translation Studies”，Registry 类别表作 “Languages, Cultures and Translation Technologies”，应为改名过渡，两名并注。排除（官网列示但低于学位层次，不计数）：DCU Advance/International Foundation Year 等预科课程（DC555 等）、Institute of Education 的 Foundation Programme in Education and Training（无学位、无代码）。未单列：DC180 分流学位 BSc Bioprocessing 在 2027/28 课程单中无 CAO 代码（仅经 DC180 入读），已注于 DC180 行下，不另计数；DC175 的四个分流学位（Physics with Biomedical Sciences / Physics with Astronomy / Applied Physics / Physics with Data Analytics）同样无独立代码，不另计数。",
-   "noteEn": ""
+   "noteEn": "In this list one row = one separate degree course with its own DC code, 72 entries in total; Common/General Entry courses (DC127/DC163/DC175/DC180/DC200) count as one row, with their stream degrees given in the notes; stream degrees that also have their own CAO code for direct entry (e.g. DC160/DC161/DC162/DC166/DC168/DC181, the various BEng) each count as one row as listed separately on the official website. DC002–DC005 are different admission routes to the same BEd; the website catalogue lists them under separate codes, so each counts as one row; the same applies to the five Joint Honours codes (DC009/DC291/DC292/DC293/DC295). BEng and MEng, and the BSc and MSc of DC205, are integrated bachelor's-master's courses shown under a single code on the official website, and count as one row with a note. DCU's official website states that all its undergraduate degrees are NFQ Level 8 honours degrees and that it has no Level 7 degrees; the level is marked Bachelor throughout. The overall course page on the official website does not publish a total; this list is grouped by the five faculties: DCU Business School 11 + Faculty of Engineering and Computing 9 + Faculty of Humanities and Social Sciences 16 + DCU Institute of Education 15 + Faculty of Science and Health 21 = 72 entries. Note on grouping: DC203/DC205/DC206 are teacher education degrees run jointly by the DCU Institute of Education and the Faculty of Science and Health; the current undergraduate list on the DCU Institute of Education's official website places them under that institute (while the Registry's QQI table lists DC205 under the Faculty of Science and Health); this list groups them according to the DCU Institute of Education's list, counts them only once in the whole table, and notes this in that group. DC155: the 2027/28 course list has \"Applied Language and Translation Studies\" while the Registry category table has \"Languages, Cultures and Translation Technologies\"; this is probably a renaming transition, and both names are noted. Excluded (shown on the official website but below degree level, not counted): DCU Advance/International Foundation Year and other foundation courses (DC555 etc.), and the Institute of Education's Foundation Programme in Education and Training (no degree, no code). Not listed separately: BSc Bioprocessing, a stream degree of DC180, has no CAO code in the 2027/28 course list (entry only through DC180); it is noted under the DC180 row and not counted separately; the four stream degrees of DC175 (Physics with Biomedical Sciences / Physics with Astronomy / Applied Physics / Physics with Data Analytics) likewise have no separate codes and are not counted separately."
   },
   "eu-ie-maynooth": {
    "groups": [
@@ -15177,7 +15310,7 @@
    ],
    "total": 79,
    "noteCn": "本名单一行 = 梅努斯大学官网 Course Finder / 官方费用表中的一个独立列名学位，共 79 条（含同一 CAO 代码下的 denominated 分支，如 MH404 的 7 个分支、MH409 的 14 个分支、MH502 的 4 个分支、MH212 的 3 个分支、MH401 的 2 个分支——官网费用表逐分支单列，故逐行计）。同一学位在多个学科组重复出现（如 MH101 见于 Ancient Classics、Arts、Chinese Studies 等组）只计一次。通识入口学位按目录列示：MH101 Bachelor of Arts、MH201 Bachelor of Science 为宽口径入口学位，其内部学科（subjects）不另行计数。全日制/非全日制为同一学位者只计一次；官网以不同代码或不同名称单列者（如 MH003 全日制与 MH004 灵活制 Early Childhood、MUB11 非全日制在职 Community and Youth Work）分别成行。官网 Course Finder 未公布本科课程总数；本名单 79 条与官方 2026/27 国际本科费用表逐代码对应（MH001–MH804 各代码段均有对应）。排除：Certificate / Diploma 类短期与成人教育证书课程（如 Certificate in Addiction Studies、Certificate in Local History 等，属成人与社区教育系证书项目，非学位，不计入）；微证书（micro-credentials）不计入；Study Abroad / INTO 学期课程（INTOC）非学位，不计入。未列部分：① 2027 入学新课 MH102 BA Education Studies（Arts with Education Studies）已见校方宣传，但官网 Course Finder 学科表与 2026/27 费用表均未列，不在本名单内、未计数；② MH804 第三个选项 BA Local History, Cultural Heritage and Environment 仅见于成人教育系宣传材料，Course Finder 的 Arts 组仅列 MH804 下 2 个学位，故本名单按 Finder 列 2 条并在此注明；完整名单请以学校官网为准。",
-   "noteEn": ""
+   "noteEn": "In this list one row = one separately named degree in the Course Finder / official fee table on Maynooth University's official website, 79 entries in total (including denominated branches under the same CAO code, e.g. 7 branches of MH404, 14 of MH409, 4 of MH502, 3 of MH212 and 2 of MH401; the website fee table lists each branch separately, so each counts as a row). Where the same degree appears in several subject groups (e.g. MH101 in the Ancient Classics, Arts, Chinese Studies and other groups), it is counted only once. General entry degrees are listed as in the catalogue: MH101 Bachelor of Arts and MH201 Bachelor of Science are broad entry degrees, and the subjects within them are not counted separately. Where full-time/part-time are the same degree, it is counted only once; those listed separately on the official website under different codes or names (e.g. Early Childhood MH003 full-time and MH004 flexible, Community and Youth Work MUB11 part-time in-service) have their own rows. The website's Course Finder does not publish a total number of undergraduate courses; the 79 entries in this list correspond code by code to the official 2026/27 international undergraduate fee table (every code range from MH001–MH804 has a match). Excluded: Certificate / Diploma short courses and adult education certificate courses (e.g. Certificate in Addiction Studies, Certificate in Local History, etc.; these are certificate programmes of the adult and community education department, non-degree, not counted); micro-credentials are not counted; Study Abroad / INTO semester courses (INTOC) are non-degree and not counted. Parts not listed: (1) MH102 BA Education Studies (Arts with Education Studies), a new course for 2027 entry, already appears in the university's publicity, but neither the Course Finder subject table nor the 2026/27 fee table lists it, so it is not in this list and not counted; (2) the third option of MH804, BA Local History, Cultural Heritage and Environment, appears only in publicity material of the adult education department; the Arts group in the Course Finder lists only 2 degrees under MH804, so this list has 2 entries following the Finder, noted here. For the full list please refer to the university's official website."
   },
   "eu-ie-tudublin": {
    "groups": [
@@ -15989,7 +16122,7 @@
    ],
    "total": 147,
    "noteCn": "本名单只列学位级课程——NFQ Level 8 荣誉学士（Bachelor）与 Level 7 普通学士（Bachelor），共 147 条；Level 6 Higher Certificate 不在本名单内。一行 = 一个 TU 代码课程；同一课程名在不同校区以不同代码开设者（如 TU772/TU787 Business (General Entry)、TU902/TU932、TU915/TU916）按官网目录分别成行；同一课程在多个学科组重复出现者（如 TU914 Business Computing 见于 Business 与 Computing 两组、TU965 见于 Business 与 Languages 两组、TU917 见于 Law 与 Languages 两组）只计一次，归入其 CAO 学科表所在组并在行内注明。非全日制/在职变体（如 TU722 Learn & Work）官网以独立代码列示者单独成行；同一代码的全日制/非全日制不重复计。TU805/TU804/TU809 等 Level 8 工程通识入口之后分流的 TU821–TU826 等二年级专业方向不是独立 CAO 课程，未另行计数。官网 CAO 学科表各页条目总数（含 Level 6）：Architecture 7、Business 27、Computing 19、Sciences & Health 31、Engineering 26、Culinary 10、Social Science & Education 9、Sports & Leisure 6，合计约 149 条（含 Level 6）；本名单的 147 条为学位级条数，与官网含 Level 6 的总数不直接对应。不在本名单内（Level 6 Higher Certificate，非学位）：TU651 Applied Biology、TU652 Computing、TU654 Pharmacy Technician Studies、TU670 Business、TU673 Business Management、TU674 Business & Finance、TU675 Marketing、TU655 Computing — Networking Technologies (Learn and Work) 等；另排除 Foundation/预科、Springboard、微证书与全部非全日制 CPD 短期课程。分组完整性：Architecture（7/7）、Culinary（10/10）、Social Science & Education（9/9）、Sports & Leisure（6/6）、Creative Arts, Design & Media（官网该页全表 14 行）、Law（2/2）为完整名单；Engineering 官网表 26 条，本名单列 25 条，余 1 条（Level 7）官网未明确列示，不在本名单内；Business 官网表 27 条（含 4 条 Level 6），学位级 23 条，本名单列 23 条；Computing 官网表 19 条（含 1 条 Level 6），学位级 18 条，本名单列 16 条，余 2 条未列；Sciences & Health 官网表 31 条（含 2 条 Level 6），学位级 29 条，本名单列 30 条——多出的 TU944 Culinary Science 见于食品科学学院官网 Level 8 名单，可能在 CAO 表中归入其他组或仅供高级入读（advanced entry）。2027 新课 TU842 Information Systems with Digital Transformation、TU848 Health Informatics 已见官网新课公告页，本名单列 TU842（归 Computing 组），TU848 学科归属官网未明，未列。TU480 Politics, Society and Media 经 National Tertiary Office 申请、非 CAO 直申，仍按官网 Creative Arts 表列示并注明。完整名单请以学校官网为准。",
-   "noteEn": ""
+   "noteEn": "This list includes only degree-level courses: NFQ Level 8 honours bachelor's (Bachelor) and Level 7 ordinary bachelor's (Bachelor), 147 entries in total; Level 6 Higher Certificate is not in this list. One row = one course with a TU code; courses with the same name offered at different campuses under different codes (e.g. TU772/TU787 Business (General Entry), TU902/TU932, TU915/TU916) have separate rows as in the website catalogue; a course that appears in several discipline groups (e.g. TU914 Business Computing in both Business and Computing, TU965 in both Business and Languages, TU917 in both Law and Languages) is counted only once, placed in the group of its CAO discipline table and noted in the row. Part-time/in-service variants shown on the official website under their own code (e.g. TU722 Learn & Work) have their own row; full-time/part-time under the same code are not counted twice. The second-year specialisations such as TU821–TU826, entered after Level 8 general engineering entry courses such as TU805/TU804/TU809, are not separate CAO courses and are not counted separately. Total entries on each page of the website's CAO discipline tables (including Level 6): Architecture 7, Business 27, Computing 19, Sciences & Health 31, Engineering 26, Culinary 10, Social Science & Education 9, Sports & Leisure 6, about 149 in total (including Level 6); the 147 entries in this list are the degree-level count and do not correspond directly to the website total including Level 6. Not in this list (Level 6 Higher Certificate, non-degree): TU651 Applied Biology, TU652 Computing, TU654 Pharmacy Technician Studies, TU670 Business, TU673 Business Management, TU674 Business & Finance, TU675 Marketing, TU655 Computing — Networking Technologies (Learn and Work), etc.; Foundation courses, Springboard, micro-credentials and all part-time CPD short courses are also excluded. Completeness by group: Architecture (7/7), Culinary (10/10), Social Science & Education (9/9), Sports & Leisure (6/6), Creative Arts, Design & Media (full table of 14 rows on that website page) and Law (2/2) are complete lists; for Engineering the website table has 26 entries and this list has 25, the remaining 1 (Level 7) not being clearly shown on the official website and not in this list; for Business the website table has 27 entries (including 4 Level 6), 23 at degree level, and this list has 23; for Computing the website table has 19 entries (including 1 Level 6), 18 at degree level, and this list has 16, with the remaining 2 not listed; for Sciences & Health the website table has 31 entries (including 2 Level 6), 29 at degree level, and this list has 30: the extra one, TU944 Culinary Science, appears in the Level 8 list on the food science school's official website and may be placed in another group in the CAO table or be for advanced entry only. The new 2027 courses TU842 Information Systems with Digital Transformation and TU848 Health Informatics already appear on the website's new courses announcement page; this list includes TU842 (in the Computing group), while the discipline of TU848 is not clear on the official website, so it is not listed. TU480 Politics, Society and Media is applied for through the National Tertiary Office and not directly through the CAO; it is still listed according to the website's Creative Arts table, with a note. For the full list please refer to the university's official website."
   },
   "eu-ch-eth": {
    "groups": [
@@ -16151,7 +16284,7 @@
    ],
    "total": 24,
    "noteCn": "本名单与 ETH 官网总目录页一致，该页按 5 个学科领域分组列出全部 Bachelor 项目，共 24 条，与 ETH 公布的 24 个 Bachelor 项目相同。授课语言：目录页未逐项标注；ETH 官方总口径为本科第一年以德语授课、高年级以德语为主、部分课程为英语（硕士阶段转以英语为主），故本科各行统一标注“德语为主（部分课程英语）”。MAS/DAS/CAS 等继续教育项目不在本名单内，不计入本科及研究生名单。",
-   "noteEn": ""
+   "noteEn": "This list matches the overall catalogue page on ETH's official website, which lists all Bachelor programmes in 5 subject area groups, 24 entries in total, the same as the 24 Bachelor programmes published by ETH. Language of instruction: the catalogue page does not mark it item by item; ETH's official general statement is that the first year of the bachelor's is taught in German and later years mainly in German, with some courses in English (master's level changes to mainly English), so all undergraduate rows are marked \"mainly German (some courses in English)\". MAS/DAS/CAS and other continuing education programmes are not in this list and are not counted in the undergraduate or graduate lists."
   },
   "eu-ch-epfl": {
    "groups": [
@@ -16258,7 +16391,7 @@
    ],
    "total": 13,
    "noteCn": "本名单与 EPFL 官网目录一致，共 13 个本科项目，与官方总数 13 相同（分组计数 3+3+4+2+1=13）。授课语言：EPFL 官方口径为本科以法语授课为主（“The EPFL Bachelors are taught in French”；多数课程为法语，二年级起英文课程可达 50%），目录未逐项标注，各行统一按此总口径标注。两点说明：① Chemistry and Chemical Engineering 为 SB 的一个联合项目（CGC），学校学习计划站将其拆作 Chemistry／Chemical Engineering 两个学习计划条目，不重复计数；② IC 的 Communication Systems 自 2026 年秋季起停招、将转型为 Artificial Intelligence 本科——该 AI 本科官网宣布 2027–2028 学年才招首批学生，尚未进入现行 13 个项目目录，故仍按现行目录列 Communication Systems，AI 本科不计条、仅在此注明。",
-   "noteEn": ""
+   "noteEn": "This list matches the catalogue on EPFL's official website, 13 undergraduate programmes in total, the same as the official total of 13 (count by group 3+3+4+2+1=13). Language of instruction: EPFL's official statement is that the bachelor's is taught mainly in French (\"The EPFL Bachelors are taught in French\"; most courses are in French, and from the second year English courses can reach 50%); the catalogue does not mark it item by item, so all rows are marked according to this general statement. Two notes: (1) Chemistry and Chemical Engineering is one joint programme of SB (CGC); the school's study plan site splits it into two study plan entries, Chemistry / Chemical Engineering, which are not counted twice; (2) Communication Systems in IC stops admitting new students from autumn 2026 and will be transformed into a bachelor's in Artificial Intelligence; the official website announces that this AI bachelor's will admit its first students only in the 2027–2028 academic year, and it is not yet in the current catalogue of 13 programmes, so Communication Systems is still listed following the current catalogue, and the AI bachelor's is not counted and only noted here."
   },
   "eu-ch-uzh": {
    "groups": [
@@ -16761,7 +16894,7 @@
     {
      "g": "目录 A–Z 单列（未见于 Fachbereich 分组页）",
      "gCn": "目录 A–Z 单列（未见于 Fachbereich 分组页）",
-     "gEn": "",
+     "gEn": "Listed separately in the A–Z directory (not on the Fachbereich grouping page)",
      "items": [
       [
        "Astronomie und Astrophysik",
@@ -16773,7 +16906,7 @@
    ],
    "total": 89,
    "noteCn": "本名单按苏黎世大学官网目录的科目（Studienprogramm）列示本科课程。目录按 8 个 Fachbereich（学科领域）组织、非按学院（Fakultät）；同一科目可属多个 Fachbereich：本科共 89 个科目（合计 116 次列示）。本名单每科目只计一行，按其首次出现的 Fachbereich 分组，兼属的其他 Fachbereich 在行内以 [auch: …] 注记。类型构成（目录 Mono / Major / Minor 筛选）：Mono 22 / Major 49 / Minor 75（合计 146 次列示）——官网科目数即含 Major/Minor 组合的口径。UZH 官网总览称 \\\"über 200 Studienprogramme\\\"（本科与硕士合计），与本名单本科 89 + 研究生 140 = 229 个科目相符。1 个科目（Astronomie und Astrophysik）见于目录 A–Z 及 Mono/Major 名单、未见于 Fachbereich 分组页，单列于末组。UZH 学位由科目（Mono/Major/Minor）组合构成，学位层非独立招生项目，故本名单按科目层列示。教学语言：目录列表页未逐项标注，本名单未标注。Lehrdiplom 与 MAS/DAS/CAS 继续教育项目不在本科目录名单内，不在本名单内（硕士目录中的 Lehrdiplom für Maturitätsschulen 为例外，见研究生名单说明）。",
-   "noteEn": ""
+   "noteEn": "This list shows undergraduate programmes by subject (Studienprogramm) in the catalogue on the University of Zurich's official website. The catalogue is organised by 8 Fachbereich (subject areas), not by faculty (Fakultät); one subject can belong to several Fachbereich: there are 89 undergraduate subjects in total (116 listings in total). In this list each subject counts as one row only, grouped under the Fachbereich where it first appears, with any other Fachbereich it also belongs to noted in the row as [auch: …]. Composition by type (catalogue filters Mono / Major / Minor): Mono 22 / Major 49 / Minor 75 (146 listings in total); the website's subject count is on this basis, including Major/Minor combinations. UZH's website overview says \"über 200 Studienprogramme\" (bachelor's and master's combined), consistent with the undergraduate 89 + graduate 140 = 229 subjects in these lists. 1 subject (Astronomie und Astrophysik) appears in the catalogue A–Z and the Mono/Major lists but not on the Fachbereich grouping page, and is listed separately in the last group. UZH degrees are made up of combinations of subjects (Mono/Major/Minor), and the degree level is not a separate admission programme, so this list is shown at subject level. Language of instruction: the catalogue list page does not mark it item by item, so this list does not mark it. Lehrdiplom and MAS/DAS/CAS continuing education programmes are not in the undergraduate catalogue list and are not in this list (Lehrdiplom für Maturitätsschulen in the master's catalogue is an exception; see the note on the graduate list)."
   },
   "eu-ch-basel": {
    "groups": [
@@ -17047,7 +17180,7 @@
    ],
    "total": 52,
    "noteCn": "巴塞尔大学官方 Degree Programs 目录为单一 A–Z 列表（不按学院分组，学校共 7 个学院），本科与研究生合计 137 条，与目录条目一一对应。目录本身只列 Bachelor / Master 两层，博士按 “Doctoral Disciplines” 另页列示、不在此目录逐条列示，故研究生名单以 Master 为主、博士未逐条计入。MAS/DAS/CAS 继续教育项目不在此目录中，不计入。目录未逐项标注教学语言，故不逐条标语言（巴塞尔多数本科为德语、部分 Master 为英语，需逐项查项目页）。“ausserfakultäres Bachelorstudienfach” 为可供其他学院学生选修的院外科目，按目录保留为独立行。",
-   "noteEn": ""
+   "noteEn": "The University of Basel's official Degree Programs catalogue is a single A–Z list (not grouped by faculty; the university has 7 faculties in total), with 137 undergraduate and graduate entries combined, corresponding one to one with the catalogue entries. The catalogue itself lists only the Bachelor / Master levels; doctorates are shown on a separate \"Doctoral Disciplines\" page and not one by one in this catalogue, so the graduate list consists mainly of Master programmes and doctorates are not counted one by one. MAS/DAS/CAS continuing education programmes are not in this catalogue and are not counted. The catalogue does not mark the language of instruction item by item, so the language is not marked entry by entry (at Basel most bachelor's programmes are in German and some Master programmes in English; each programme page needs to be checked). \"ausserfakultäres Bachelorstudienfach\" is an extra-faculty subject that students of other faculties can choose, and is kept as a separate row as in the catalogue."
   },
   "eu-ch-bern": {
    "groups": [
@@ -17310,7 +17443,7 @@
    ],
    "total": 40,
    "noteCn": "本名单列有伯尔尼大学官网目录页 Mono / Major（主修/单科）项目，一行一个独立项目，共 40 条。伯尔尼本科结构为 Major（120 ECTS）+ Minor 或 Mono（180 ECTS）；Minor 不是可独立攻读的学位，同一学科的 Minor 与 Major 只计一次。仅以 Minor 形式存在的科目（如 Ancient Near Eastern Cultures relating to Pre-Islamic Palestine / Israel、Astronomy、Jewish Studies、Philosophy of Science、Philosophy of the Mind、Sustainable Development、Neuroscience、Principles of Law / Public Law 等约 20 个 Minor-only 条目）未单列，原因即在此。官方口径对照：伯尔尼称 39–40 个 Bachelor 项目（官网概况作 39、国际手册作约 40）；本名单 40 条与之吻合，本科部分为完整。授课语言：官方手册明示本科以德语授课（语言类专业除外）；目录页未逐项标注语言，故各行统一注「德语（官方总则）」。学院归属按目录页各项目所属学院归类。",
-   "noteEn": ""
+   "noteEn": "This list shows the Mono / Major (major/single-subject) programmes on the catalogue page of the University of Bern's official website, one row per separate programme, 40 entries in total. The bachelor's at Bern is structured as Major (120 ECTS) + Minor, or Mono (180 ECTS); a Minor is not a degree that can be taken on its own, and the Minor and Major of the same subject are counted only once. Subjects that exist only as a Minor (e.g. Ancient Near Eastern Cultures relating to Pre-Islamic Palestine / Israel, Astronomy, Jewish Studies, Philosophy of Science, Philosophy of the Mind, Sustainable Development, Neuroscience, Principles of Law / Public Law, etc., about 20 Minor-only entries) are not listed separately for this reason. Check against official figures: Bern says it has 39–40 Bachelor programmes (39 in the website overview, about 40 in the international brochure); the 40 entries in this list are consistent with this, and the undergraduate part is complete. Language of instruction: the official brochure states that the bachelor's is taught in German (except language programmes); the catalogue page does not mark the language item by item, so all rows are noted as \"German (official general rule)\". Faculty assignment follows the faculty of each programme on the catalogue page."
   },
   "eu-ch-geneva": {
    "groups": [
@@ -17532,7 +17665,7 @@
    ],
    "total": 29,
    "noteCn": "UNIGE 官方总册（2024-2025 版）公布 29 Bachelors / 74 Masters / 91 Doctorats（不计 orientations 与 mentions）；较新口径（UNIGE en chiffres 2026）为本科+硕士合计 106 个、博士 91 个。本名单本科恰为 29 条，与官方 29 的计数口径吻合。文学院（Lettres）的 Bachelor 是一个学位——Baccalauréat universitaire ès lettres，学生在约 29–35 个 disciplines（学科分支）中选读；disciplines 不是独立学位项目，故只计 1 条，并在该行注明。神学 Bachelor 的「在读 / 远程（à distance）」是同一项目的两种修读方式，只计 1 条。授课语言：本科以法语为总则；SdS、GSI 等学院的官方 programme 文件逐项标注 Français（GSI 注明部分课程以英语授课），GSEM 的 Bachelor 为法英双语项目（官方 programme 文件注明 programme bilingue）。未逐项标注者注「法语（总则）」。MAS/DAS/CAS 等 formation continue 项目排除（UNIGE 官方称此类项目约 372 个），不计入；certificats complémentaires 亦不计。",
-   "noteEn": ""
+   "noteEn": "UNIGE's official overall catalogue (2024-2025 edition) gives 29 Bachelors / 74 Masters / 91 Doctorats (not counting orientations and mentions); on a more recent basis (UNIGE en chiffres 2026) there are 106 bachelor's + master's combined and 91 doctorates. This list has exactly 29 undergraduate entries, consistent with the official counting basis of 29. The Bachelor of the Faculté des lettres is one degree, the Baccalauréat universitaire ès lettres, in which students choose from about 29–35 disciplines; disciplines are not separate degree programmes, so it is counted as 1 entry only, with a note in the row. The on-campus / distance (à distance) versions of the theology Bachelor are two modes of study of the same programme and are counted as 1 entry only. Language of instruction: French is the general rule for the bachelor's; the official programme documents of SdS, GSI and other faculties mark Français item by item (GSI notes that some courses are taught in English), and the GSEM Bachelor is a French-English bilingual programme (the official programme document states programme bilingue). Those not marked item by item are noted as \"French (general rule)\". MAS/DAS/CAS and other formation continue programmes are excluded (UNIGE officially says there are about 372 of these) and not counted; certificats complémentaires are not counted either."
   },
   "eu-ch-lausanne": {
    "groups": [
@@ -17668,7 +17801,7 @@
    ],
    "total": 16,
    "noteCn": "洛桑大学官方 Guide 2025–2026 正文称「16 Bachelors et 43 Masters」；本名单按其总表列示、跨学院项目只计一次，Bachelor 16 条，与 Guide 的 16 完全一致。UNIL 官网「Étudier à l'Unil」页另称 «15 programmes» de Bachelor / «42 masters»——与 Guide 正文的 16/43 口径差 1，应为官网页未计 BTh par formation à distance（远程版）等变体；本名单以 Guide 总表为准并保留该变体为独立一行，故 Bachelor 为 16。Master 合并后为 42（见研究生名单），两处口径差异在此标注。授课语言：Guide 总述 UNIL 授课语言为法语、英语仅用于部分 Master 与一个 Bachelor 课程；总表规则为「Les programmes dont l'intitulé est en anglais sont enseignés entièrement dans cette langue（标题为英文的项目全英文授课）」。Bachelor 标题均为法语/拉丁缩写，故各行语言记为法语（总表未逐行标注者以此总述为准）。Lettres 的 BA 不是多个独立学位，而是 1 个 BA、入学第一年组合 3 门学科、第二年起保留 2 门，学科池为：allemand, anglais, archéologie, espagnol, études slaves, français langue étrangère, français médiéval, français moderne, grec ancien, histoire, histoire ancienne, histoire de l'art, histoire et esthétique du cinéma, histoire et sciences des religions, informatique pour les sciences humaines, italien, langues et civilisations d'Asie du Sud, latin, linguistique, philosophie（另可从其他学院/大学选学科）。故 Lettres 本科只计 1 行，不按学科拆行——这正是总数能对上官方 16 的关键。排除项（不在本名单内，不计入）：Diplôme de français langue étrangère (FLE/EFLE，属 Diplôme 而非 Bachelor/Master)、Programme (Sciences)²（附加跨学科模块，非学位）、以及全部 formation continue（见研究生部分 MAS/DAS/CAS 排除说明）。",
-   "noteEn": ""
+   "noteEn": "The text of the University of Lausanne's official Guide 2025–2026 says \"16 Bachelors et 43 Masters\"; this list follows its overview table, with cross-faculty programmes counted only once, and has 16 Bachelor entries, exactly matching the 16 in the Guide. The \"Étudier à l'Unil\" page of UNIL's official website instead says \"15 programmes\" de Bachelor / \"42 masters\", 1 different from the 16/43 in the text of the Guide, probably because the website page does not count variants such as the BTh par formation à distance (distance version); this list follows the Guide's overview table and keeps that variant as a separate row, so the Bachelor count is 16. After merging, the Master count is 42 (see the graduate list); both differences in basis are noted here. Language of instruction: the Guide's general statement is that the language of instruction at UNIL is French, with English used only for some Masters and one Bachelor course; the rule in the overview table is \"Les programmes dont l'intitulé est en anglais sont enseignés entièrement dans cette langue\" (programmes with an English title are taught entirely in English). All Bachelor titles are French/Latin abbreviations, so the language in each row is recorded as French (where the overview table does not mark it row by row, this general statement applies). The BA in Lettres is not several separate degrees but 1 BA: students combine 3 subjects in the first year and keep 2 from the second year. The pool of subjects is: allemand, anglais, archéologie, espagnol, études slaves, français langue étrangère, français médiéval, français moderne, grec ancien, histoire, histoire ancienne, histoire de l'art, histoire et esthétique du cinéma, histoire et sciences des religions, informatique pour les sciences humaines, italien, langues et civilisations d'Asie du Sud, latin, linguistique, philosophie (subjects can also be chosen from other faculties/universities). The Lettres bachelor's is therefore counted as 1 row only and not split by subject, which is the key to the total matching the official 16. Exclusions (not in this list, not counted): Diplôme de français langue étrangère (FLE/EFLE, a Diplôme and not a Bachelor/Master), Programme (Sciences)² (an additional interdisciplinary module, non-degree), and all formation continue (see the note on excluding MAS/DAS/CAS in the graduate part)."
   },
   "eu-ch-hsg": {
    "groups": [
@@ -17894,18 +18027,24 @@
       [
        "Building Engineering/Architecture",
        "建筑工程/建筑学（莱科校区）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "MEDTEC School",
        "MEDTEC 医学与工程（与 Humanitas 大学合办，英语授课）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     }
    ],
    "noteCn": "本科名单按官网理学学士名单逐项收录；其中建筑工程/建筑学（五年制）与MEDTEC医学工程（六年制，与Humanitas大学合办）为单周期本硕连读项目。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the programmes in the official website's list of Bachelor of Science programmes item by item; among them, building engineering/architecture (five years) and MEDTEC medical engineering (six years, run jointly with Humanitas University) are single-cycle combined bachelor's-master's programmes.",
    "total": 29
   },
   "eu-it-sapienza": {
@@ -17928,7 +18067,10 @@
       [
        "Architecture",
        "建筑学（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Design",
@@ -18086,7 +18228,10 @@
       [
        "Building engineering and architecture",
        "建筑工程-建筑学（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -18295,7 +18440,10 @@
       [
        "Pharmaceutical Chemistry and Technology (Chimica e tecnologia farmaceutiche)",
        "制药化学与技术（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Biotechnologies",
@@ -18305,7 +18453,10 @@
       [
        "Pharmacy (Farmacia)",
        "药学（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Molecular Biology, Medicinal Chemistry and Computer Science for Pharmaceutical Applications",
@@ -18315,7 +18466,10 @@
       [
        "Pharmaceutical Chemistry and Technology (Chimica e tecnologia farmaceutiche, Latina campus)",
        "制药化学与技术（五年制，拉蒂纳校区）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -18332,7 +18486,10 @@
       [
        "Primary teacher education",
        "小学教师教育（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Social Work",
@@ -18371,47 +18528,74 @@
       [
        "Medicine and Surgery 'E' - Pontine Campus",
        "临床医学 E 班（蓬蒂内校区）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery 'A' - Roma Azienda Policlinico Umberto I",
        "临床医学 A 班（罗马翁贝托一世综合医院）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery 'F' (English-taught)",
        "临床医学 F 班（英语授课）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery 'D' - Roma Azienda Policlinico Umberto I",
        "临床医学 D 班（罗马翁贝托一世综合医院）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery HT",
        "临床医学 HT 班",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery 'B' - Roma Azienda Policlinico Umberto I",
        "临床医学 B 班（罗马翁贝托一世综合医院）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery 'C' - Roma Azienda Policlinico Umberto I",
        "临床医学 C 班（罗马翁贝托一世综合医院）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery - Roma Azienda Ospedaliera Sant'Andrea",
        "临床医学（罗马圣安德烈亚医院）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery 'G' - Rieti Campus - ASL Rieti",
        "临床医学 G 班（列蒂校区）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -18423,12 +18607,18 @@
       [
        "Dental School (Odontoiatria e protesi dentaria)",
        "口腔医学（六年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Dentistry and Dental Prosthodontics",
        "口腔医学与口腔修复（六年制，英语授课）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -18915,7 +19105,10 @@
       [
        "Giurisprudenza",
        "法学（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Diritto ed economia della proprietà immobiliare",
@@ -19002,7 +19195,7 @@
     }
    ],
    "noteCn": "本科名单＝学士165个＋单周期本硕连读18个，按官网2026/27课程目录逐项清点；同一项目在目录多个学科组重复出现的只计一次。",
-   "noteEn": "",
+   "noteEn": "Undergraduate list = 165 bachelor's + 18 single-cycle combined bachelor's-master's programmes, counted item by item from the 2026/27 course catalogue on the official website; a programme that appears in several subject groups of the catalogue is counted only once.",
    "total": 183
   },
   "eu-it-bologna": {
@@ -19593,83 +19786,128 @@
       [
        "Architecture",
        "建筑学（五年制，切塞纳）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Conservation and restoration of cultural heritage",
        "文化遗产保护与修复（五年制，拉文纳）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Law (Bologna)",
        "法学（五年制，博洛尼亚）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Law (Ravenna)",
        "法学（五年制，拉文纳）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery (Bologna, English)",
        "临床医学（六年制，英语授课）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery (Ravenna)",
        "临床医学（六年制，拉文纳）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery (Forlì)",
        "临床医学（六年制，弗利）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medicine and Surgery (Bologna, Italian)",
        "临床医学（六年制，博洛尼亚）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Pharmaceutical Chemistry and Technology",
        "制药化学与技术（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Pharmacy (Bologna)",
        "药学（五年制，博洛尼亚）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Pharmacy (Rimini, English)",
        "药学（五年制，里米尼，英语授课）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Primary Teacher Education",
        "小学教师教育（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "School of Dentistry",
        "口腔医学（六年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Veterinary Medicine (English)",
        "兽医学（五年制，英语授课）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Veterinary Medicine (Italian)",
        "兽医学（五年制，意大利语）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     }
    ],
    "noteCn": "本科名单为本科与单周期项目，按官网2026/27名单逐项收录。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list covers bachelor's and single-cycle programmes, included item by item from the 2026/27 list on the official website.",
    "total": 118
   },
   "eu-it-bocconi": {
@@ -19746,13 +19984,16 @@
       [
        "Integrated Master of Science in Law (Giurisprudenza)",
        "法学（意大利语授课）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     }
    ],
    "noteCn": "本科名单按官网2027/28本科阵容逐项收录；其中法学（五年制）为单周期本硕连读项目；世界商业学士为与南加大、香港科技大学的联合学位项目。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the 2027/28 undergraduate offer on the official website item by item; among them, law (five years) is a single-cycle combined bachelor's-master's programme; the World Bachelor in Business is a joint degree programme with the University of Southern California and the Hong Kong University of Science and Technology.",
    "total": 11
   },
   "eu-es-ub": {
@@ -20807,7 +21048,7 @@
     }
    ],
    "noteCn": "本科名单按官网本科项目页逐项去重收录，含附属学校项目与双学位条目；同校同名项目在不同领域板块重复出现的只计一次。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the programmes on the official website's undergraduate programme page item by item with duplicates removed, including affiliated school programmes and double degree entries; programmes with the same name at the same school that appear in different subject area sections are counted only once.",
    "total": 113
   },
   "eu-es-ucm": {
@@ -21366,7 +21607,7 @@
     }
    ],
    "noteCn": "本科名单按官网2026/27名单逐项收录，计入 81 条；双学位 21 条单列保留（「双学位本科」组）、不计入本科数。旧计划重复条目与附属中心条目已剔除，同一学位的英语班不重复计。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the 2026/27 list on the official website item by item, with 81 entries counted; 21 double degrees are kept separately (in the \"Double Degrees\" group) and not counted in the undergraduate number. Duplicate entries from old study plans and affiliated centre entries have been removed, and English-taught groups of the same degree are not counted again.",
    "total": 81
   },
   "eu-es-upf": {
@@ -21537,7 +21778,7 @@
     }
    ],
    "noteCn": "本科名单按官网专业表与各学院本科页汇总：单学位26个＋双学位条目4个。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list is compiled from the programme table on the official website and the undergraduate pages of each faculty: 26 single degrees + 4 double degree entries.",
    "total": 30
   },
   "eu-se-lund": {
@@ -21607,92 +21848,146 @@
       [
        "Civilingenjörsutbildning i bioteknik",
        "工学硕士—生物技术",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i brandteknik",
        "工学硕士—消防工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i datateknik",
        "工学硕士—计算机工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i ekosystemteknik",
        "工学硕士—生态系统工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i elektroteknik",
        "工学硕士—电气工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i industriell ekonomi",
        "工学硕士—工业经济",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i informations- och kommunikationsteknik",
        "工学硕士—信息与通信技术",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i kemiteknik",
        "工学硕士—化学工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i lantmäteri",
        "工学硕士—测绘工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i maskinteknik",
        "工学硕士—机械工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i maskinteknik – teknisk design",
        "工学硕士—机械工程（技术设计）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i medicin och teknik",
        "工学硕士—医学工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i risk, säkerhet och krishantering",
        "工学硕士—风险、安全与危机管理",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i teknisk fysik",
        "工学硕士—工程物理",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i teknisk matematik",
        "工学硕士—工程数学",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i teknisk nanovetenskap",
        "工学硕士—纳米科学工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civilingenjörsutbildning i väg- och vattenbyggnad",
        "工学硕士—道路与水利工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Arkitektutbildning",
        "建筑学（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -21761,7 +22056,10 @@
       [
        "Läkarprogrammet",
        "临床医学（六年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Röntgensjuksköterskeprogrammet",
@@ -21783,7 +22081,10 @@
       [
        "Juristprogrammet",
        "法学（4.5 年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -21842,7 +22143,10 @@
       [
        "Psykologprogrammet",
        "心理学（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -21922,7 +22226,7 @@
     }
    ],
    "noteCn": "本科名单按官网项目目录一级学位项目收录；其中工学（五年制）、建筑学、医学、法学、心理学等长学制项目为本硕连读/单周期项目。人文与神学院本科多为独立课程、成建制学士项目较少。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the first-cycle degree programmes in the official website's programme catalogue; among them, engineering (five years), architecture, medicine, law, psychology and other long programmes are combined bachelor's-master's/single-cycle programmes. Undergraduate study in the humanities and theology faculties is mostly in separate courses, with fewer full bachelor's programmes.",
    "total": 63
   },
   "eu-se-kth": {
@@ -21947,87 +22251,138 @@
       [
        "Architecture",
        "建筑学",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Biotechnology",
        "生物技术",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Chemical Engineering (Teknisk kemi)",
        "化学工程（技术化学）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Civil Engineering and Urban Management (Samhällsbyggnad)",
        "土木工程与城市管理（社会建设）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Computer Science (Datateknik)",
        "计算机科学（数据技术）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Design and Product Realisation",
        "设计与产品实现",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Electrical Engineering (Elektroteknik)",
        "电气工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Energy and Environment",
        "能源与环境",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Engineering and Teaching",
        "工程与教育",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Engineering Mathematics",
        "工程数学",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Engineering Physics",
        "工程物理",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Industrial Engineering and Management",
        "工业工程与管理",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Information Technology",
        "信息技术",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Materials Design",
        "材料设计",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Mechanical Engineering (Maskinteknik)",
        "机械工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Media Technology",
        "媒体技术",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Vehicle Engineering",
        "车辆工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -22097,7 +22452,7 @@
     }
    ],
    "noteCn": "本科名单按官网项目目录一级学位项目逐项收录；其中工学（五年制）与建筑学为本硕连读（单周期）项目。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the first-cycle degree programmes in the official website's programme catalogue item by item; among them, engineering (five years) and architecture are combined bachelor's-master's (single-cycle) programmes.",
    "total": 28
   },
   "eu-se-uppsala": {
@@ -22157,57 +22512,90 @@
       [
        "Master of Science in Engineering – Chemical Engineering",
        "工学硕士—化学工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Computer and Information Engineering",
        "工学硕士—计算机与信息工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Electrical Engineering",
        "工学硕士—电气工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Energy Systems Engineering",
        "工学硕士—能源系统工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Engineering Mathematics",
        "工学硕士—工程数学",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Engineering Physics",
        "工学硕士—工程物理",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Environmental and Water Engineering",
        "工学硕士—环境与水利工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Industrial Engineering and Management",
        "工学硕士—工业工程与管理",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Materials Engineering",
        "工学硕士—材料工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Molecular Biotechnology Engineering",
        "工学硕士—分子生物技术工程",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Master of Science in Engineering – Systems in Technology and Society",
        "工学硕士—技术与社会系统",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -22286,12 +22674,18 @@
       [
        "Master of Science Programme in Pharmacy",
        "药学硕士（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Medical Programme (Läkarprogrammet)",
        "临床医学（5.5 年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -22437,12 +22831,18 @@
       [
        "Law Programme (Juristprogrammet)",
        "法学（4.5 年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Psychology Programme (Psykologprogrammet)",
        "心理学（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Preschool Teacher Education Programme",
@@ -22463,7 +22863,7 @@
     }
    ],
    "noteCn": "本科名单按官网项目目录一级学位项目收录；其中工学、药学、临床医学、法学、心理学等长学制项目为本硕连读/单周期项目。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the first-cycle degree programmes in the official website's programme catalogue; among them, engineering, pharmacy, clinical medicine, law, psychology and other long programmes are combined bachelor's-master's/single-cycle programmes.",
    "total": 62
   },
   "eu-se-stockholm": {
@@ -22767,12 +23167,18 @@
       [
        "Law Programme (Juristprogrammet)",
        "法学（4.5 年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Psychology Programme (Psykologprogrammet)",
        "心理学（五年制）",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Preschool Teacher Education Programme",
@@ -22793,7 +23199,7 @@
     }
    ],
    "noteCn": "本科名单按官网课程目录一级学位项目收录；其中法学与心理学为本硕连读/单周期项目。人文学院部分小语种学士项目未逐项列全。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the first-cycle degree programmes in the official website's course catalogue; among them, law and psychology are combined bachelor's-master's/single-cycle programmes. Some bachelor's programmes in less widely taught languages in the humanities faculty are not all listed item by item.",
    "total": 59
   },
   "eu-dk-copenhagen": {
@@ -23232,7 +23638,7 @@
     }
    ],
    "noteCn": "本科名单按官网项目目录全量收录78个，全部为丹麦语授课、无英语授课本科项目。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes all 78 programmes in the official website's programme catalogue; all are taught in Danish, and there are no English-taught undergraduate programmes.",
    "total": 78
   },
   "eu-dk-dtu": {
@@ -23458,7 +23864,7 @@
     }
    ],
    "noteCn": "本科名单按官网教育统计口径收录：工程学士（BEng）20个＋理学工程学士（BSc Eng）21个；同一项目在不同校区开设的只计一次。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list follows the basis of the education statistics on the official website: 20 Bachelor of Engineering (BEng) + 21 Bachelor of Science in Engineering (BSc Eng) programmes; the same programme offered at different campuses is counted only once.",
    "total": 41
   },
   "eu-fi-aalto": {
@@ -23715,7 +24121,7 @@
     }
    ],
    "noteCn": "本科名单＝英语授课项目11个＋芬兰语/瑞典语授课项目32个。芬兰语/瑞典语本科多为一个学位项目下的招生方向。",
-   "noteEn": "",
+   "noteEn": "Undergraduate list = 11 English-taught programmes + 32 programmes taught in Finnish/Swedish. The Finnish/Swedish undergraduate entries are mostly admission specialisations under one degree programme.",
    "total": 43
   },
   "eu-fi-helsinki": {
@@ -23961,7 +24367,7 @@
     }
    ],
    "noteCn": "本科名单按官网项目目录收录；英语授课本科仅Science与Liberal Arts and Sciences两个。医学、牙科为长学制项目，兽医为学士—硕士衔接长学制，均计入本科名单。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list follows the programme catalogue on the official website; there are only two English-taught undergraduate programmes, Science and Liberal Arts and Sciences. Medicine and dentistry are long programmes, and veterinary medicine is a long programme linking bachelor's and master's; all are counted in the undergraduate list.",
    "total": 38
   },
   "eu-be-kuleuven": {
@@ -24303,7 +24709,7 @@
     }
    ],
    "noteCn": "本科名单按学校官方招生目录逐项收录：荷兰语项目44个＋英语开设的联合学士2个；同一项目的英语/荷兰语版本不重复计。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the programmes in the university's official admissions catalogue item by item: 44 Dutch-taught programmes + 2 joint bachelor's offered in English; English/Dutch versions of the same programme are not counted twice.",
    "total": 46
   },
   "eu-be-ghent": {
@@ -24629,7 +25035,7 @@
     }
    ],
    "noteCn": "本科名单按学校官方本科手册与学院名单逐项收录：根特校区44个（全部荷兰语授课）＋韩国仁川全球校区3个英语理学学士。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes the programmes in the university's official bachelor's brochure and faculty lists item by item: 44 at the Ghent campus (all taught in Dutch) + 3 English-taught Bachelor of Science programmes at the global campus in Incheon, South Korea.",
    "total": 47
   },
   "eu-at-vienna": {
@@ -24781,7 +25187,10 @@
       [
        "Catholic Theology",
        "天主教神学",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Islamic Theological Studies",
@@ -24902,7 +25311,10 @@
       [
        "Law",
        "法学",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ]
      ]
     },
@@ -24964,7 +25376,10 @@
       [
        "Pharmacy",
        "药学",
-       "本硕连读（单周期）"
+       "本硕连读（单周期）",
+       "",
+       "",
+       "Integrated bachelor's and master's (single cycle)"
       ],
       [
        "Physics",
@@ -24980,7 +25395,7 @@
     }
    ],
    "noteCn": "本科名单按官网项目查找页全量收录：本科56个＋文凭单周期3个（法学、天主教神学、药学）。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes all programmes on the official website's programme finder page: 56 bachelor's + 3 single-cycle diploma programmes (law, Catholic theology, pharmacy).",
    "total": 59
   },
   "eu-at-tuwien": {
@@ -25118,7 +25533,7 @@
     }
    ],
    "noteCn": "本科名单按学校项目代码逐项核对收录15个，全部以德语授课。",
-   "noteEn": "",
+   "noteEn": "The undergraduate list includes 15 programmes checked item by item against the university's programme codes, all taught in German.",
    "total": 15
   }
  }

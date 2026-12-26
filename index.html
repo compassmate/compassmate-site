@@ -1581,6 +1581,8 @@ var EN_DEGREE={"修士":"Master's","硕士":"Master's","博士":"Doctoral","修�
 function degreeLabel(d){if(!en()) return d||"";
   var v=EN_DEGREE[d]||cleanEnDegree(d);
   return hasCjk(v)?v:halfPunct(v);}
+/* 精选项目学位：英文界面优先用 degreeEn */
+function progDegree(p){return en()&&p.degreeEn?p.degreeEn:degreeLabel(p.degree);}
 /* 网址栏里固定的入口标签；其余自由文字标签没有英文，原样留 */
 function urlLabelText(u){
   if(!en()) return u||"";
@@ -2028,7 +2030,7 @@ function groupListHtml(groups,opts){
       var main=en()?(nm||cn):(cn||nm);
       var sub=en()?"":(nm&&nm!==main?nm:"");
       if(opts.gradAll){ deg=gradRowDegree(it); if(en()) main=gradRowNameEn(it); }
-      else if(en()){ main=enName(main); deg=degreeLabel(deg); }
+      else if(en()){ main=it[4]||enName(main); deg=it[5]||degreeLabel(deg); } /* 4/5：英文显示名、英文学位（同 grad-all），只在原文夹中文注记时有 */
       var right="";
       if(opts.kindCol&&extra) right+='<span class="deg">'+esc(extra)+'</span>';
       if(deg) right+='<span class="deg">'+esc(deg)+'</span>';
@@ -2952,7 +2954,7 @@ function gradProgramCardHtml(p){
   var dur=pickDetail(p.dur,p.durEn), nameEn=en()?cleanEnName(p.nameEn):p.nameEn;
   return '<button class="neu-card" data-act="program" data-region="'+S.region+'" data-code="'+esc(p.code)+'" aria-label="'+esc(nameEn)+'" style="display:block;width:100%;text-align:left;padding:16px;margin-bottom:12px;cursor:pointer;">'
     +'<span style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;"><span class="tag" style="background:var(--surface2);font-weight:700;">'+esc(discLabel(p.disc))+'</span>'
-    +(p.degree?'<span class="tag" style="background:transparent;border:1px solid var(--border);">'+esc(degreeLabel(p.degree))+'</span>':"")
+    +(p.degree?'<span class="tag" style="background:transparent;border:1px solid var(--border);">'+esc(progDegree(p))+'</span>':"")
     +(p.feat?'<span class="tag gold">'+L("热门","Hot")+'</span>':"")
     +(p.phd?'<span class="tag gold">'+L("硕博连读 · 无独立硕士","PhD-track only · No standalone master's")+'</span>':"")
     +'</span>'
@@ -3054,7 +3056,7 @@ function programRowHtml(p){
   return '<button class="prog-row" data-act="program" data-region="'+S.region+'" data-code="'+esc(p.code)+'" aria-label="'+esc(en()?cleanEnName(p.nameEn):p.nameEn)+'">'+
     '<span style="display:block;font-weight:700;font-size:16px;">'+esc(en()?(cleanEnName(p.nameEn)||p.nameCn):(p.nameCn||p.nameEn))+'</span>'+
     (en()?"":(p.nameEn?'<span class="small dim" style="display:block;">'+esc(p.nameEn)+'</span>':""))+
-    '<span class="small dim" style="display:block;margin-top:4px;">'+esc(schoolName)+' · '+esc(en()?cleanEnDegree(p.degree):p.degree)+(pickEn(p.dur,p.durEn)?' · '+esc(pickEn(p.dur,p.durEn)):"")+'</span>'+
+    '<span class="small dim" style="display:block;margin-top:4px;">'+esc(schoolName)+' · '+esc(en()?(p.degreeEn||cleanEnDegree(p.degree)):p.degree)+(pickEn(p.dur,p.durEn)?' · '+esc(pickEn(p.dur,p.durEn)):"")+'</span>'+
     (badges?'<span style="display:block;margin-top:6px;">'+badges+'</span>':"")+'</button>';
 }
 function runMajorSearch(){
@@ -3139,7 +3141,7 @@ function programDetailHtml(region,code){
   var h='<div class="wrap">'+gradHeadHtml(L("返回项目列表","Back to programs"),L("项目详情","Program details"));
   /* D8（定稿 GradProgramView 名下构成）：学科＋学位两枚胶囊在题上，
      题为英文项目名，学校入口是下划线文字链接「X · 研究生页 →」。 */
-  h+='<p style="margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;"><span class="tag" style="background:var(--surface2);font-weight:700;">'+esc(discLabel(p.disc))+'</span>'+(p.degree?'<span class="tag" style="background:transparent;border:1px solid var(--border);">'+esc(degreeLabel(p.degree))+'</span>':"")+'</p>';
+  h+='<p style="margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;"><span class="tag" style="background:var(--surface2);font-weight:700;">'+esc(discLabel(p.disc))+'</span>'+(p.degree?'<span class="tag" style="background:transparent;border:1px solid var(--border);">'+esc(progDegree(p))+'</span>':"")+'</p>';
   h+='<h1 class="dname" style="margin-top:10px;">'+esc(en()?(cleanEnName(p.nameEn)||p.nameCn):(p.nameEn||p.nameCn))+'</h1>';
   if(li) h+='<p style="margin:8px 0 0;"><button data-act="school" data-region="'+region+'" data-level="grad" data-slug="'+p.slug+'" style="background:none;border:none;padding:0;cursor:pointer;font-size:16px;font-weight:500;color:var(--text);text-decoration:underline;text-underline-offset:2px;">'+esc(en()?li.en:li.cn)+L(" · 研究生页 →"," — graduate page →")+'</button></p>';
   else if(EXTRA_SCHOOL_NAMES[p.slug]) h+='<p class="dim" style="margin:8px 0 0;">'+esc(en()?EXTRA_SCHOOL_NAMES[p.slug].en:EXTRA_SCHOOL_NAMES[p.slug].cn)+'</p>';
@@ -3161,7 +3163,7 @@ function programDetailHtml(region,code){
   if(pickDetail(p.fund,p.fundEn)) h+='<h2 class="sec-title">'+L("资助情况","Funding")+'</h2><div class="prose">'+nl(pickDetail(p.fund,p.fundEn))+'</div>';
   if(pickDetail(p.intl,p.intlEn)) h+='<h2 class="sec-title">'+L("留学生资格","International student eligibility")+'</h2><div class="prose">'+nl(pickDetail(p.intl,p.intlEn))+'</div>';
   if(pickDetail(p.note,p.noteEn)) h+='<h2 class="sec-title">'+L("备注","Notes")+'</h2><div class="prose">'+nl(pickDetail(p.note,p.noteEn))+'</div>';
-  if(pickDetail(p.contact,p.contactEn)||p.url) h+='<h2 class="sec-title">'+L("联系方式","Contact")+'</h2>'+(pickDetail(p.contact,p.contactEn)?'<div class="prose">'+nl(pickDetail(p.contact,p.contactEn))+'</div>':"")+(p.url?'<p style="margin-top:8px;">'+nl(urlLabelText(p.url))+'</p>':"");
+  if(pickDetail(p.contact,p.contactEn)||p.url) h+='<h2 class="sec-title">'+L("联系方式","Contact")+'</h2>'+(pickDetail(p.contact,p.contactEn)?'<div class="prose">'+nl(pickDetail(p.contact,p.contactEn))+'</div>':"")+(p.url?'<p style="margin-top:8px;">'+nl(en()&&p.urlEn?p.urlEn:urlLabelText(p.url))+'</p>':"");
   
   h+=backBarHtml(backBtnHtml(L("返回项目列表","Back to programs")))+'</div>';
   return h;
@@ -3235,7 +3237,7 @@ function fillAllPrograms(region,slug){
     var meta=region==="us"?(DATA["grad-us-meta"]||{})[slug]:null;
     var h='<h2 class="sec-title">'+L("全部研究生项目","All graduate programs")+'</h2>';
     if(!entry||!entry.groups||!entry.groups.length){
-      var note=entry?(en()?(entry.noteEn||entry.noteCn):(entry.noteCn||"")):(meta?meta.note:"");
+      var note=entry?pickDetail(entry.noteCn,entry.noteEn):(meta?pickDetail(meta.note,meta.noteEn):"");
       h+= note?'<div class="prose">'+nl(note)+'</div>':'<p class="dim">'+L("该校全部项目名单暂未收录。","The full program list for this school is not included yet.")+'</p>';
       zone.innerHTML=h; return;
     }
@@ -3243,8 +3245,8 @@ function fillAllPrograms(region,slug){
     h+='<p class="dim" style="margin:0 0 10px;">'+L("共 "+entry.total+" 个","Total: "+entry.total+" programs")+'</p>';
     h+=expandBarHtml(id,L("全部研究生项目名单","the full list of graduate programs"),L("共 "+entry.total+" 个",entry.total+" programs"));
     h+=expBodyHtml(id,'<div style="margin-top:8px;">'+(region==="jp"?jpGroupListHtml(entry.groups,{featuredLink:true,gradAll:true}):groupListHtml(entry.groups,{region:region,featuredLink:true,gradAll:true}))+'</div>');
-    var note2=en()?(entry.noteEn||entry.noteCn||""):(entry.noteCn||"");
-    if(meta&&meta.note) note2=meta.note;
+    var note2=pickDetail(entry.noteCn,entry.noteEn);
+    if(meta&&meta.note) note2=pickDetail(meta.note,meta.noteEn);
     if(note2) h+='<div class="prose small dim" style="margin-top:12px;">'+nl(note2)+'</div>';
     zone.innerHTML=h;
   });
@@ -3427,7 +3429,7 @@ function transferHubNyHtml(t,nyUs){
     else if(ct.perUnit!=null) tuCell=["$"+Number(ct.perUnit).toLocaleString("en-US"),L("国际生学费/学分","Intl tuition / credit")];
     else tuCell=[L("暂无","No data"),L("国际生学费","Intl tuition")];
     var dd=c.destinations||{};
-    if(dd.total&&dd.total.value!=null) destCell=[fmtN(dd.total.value)+(en()?"":" 人"),L("转出总人数","Transfer-out total")+(dd.total.year?L("（"," (")+esc(dd.total.year)+L("）",")"):"")];
+    if(dd.total&&dd.total.value!=null) destCell=[fmtN(dd.total.value)+(en()?"":" 人"),L("转出总人数","Transfer-out total")+(dd.total.year?L("（"," (")+esc(pickDetail(dd.total.year,dd.total.yearEn))+L("）",")"):"")];
     else if(dd.top&&dd.top.length) destCell=[dd.top.length+(en()?"":" 所"),L("主要去向（官方公布）","Top destinations (official)")];
     else destCell=[L("未公布","Not published"),L("转出总人数","Transfer-out total")];
     h+='<article class="srow">'+head+rowStatsHtml([tuCell,destCell],2)+'</article>';
@@ -3438,15 +3440,15 @@ function transferHubNyHtml(t,nyUs){
 function tagBlockHtml(tag){
   if(!tag) return "";
   var h='<h2 class="sec-title">'+L("TAG 保录（Transfer Admission Guarantee）","TAG (Transfer Admission Guarantee)")+'</h2><div class="card" style="padding:6px 16px 14px;">';
-  h+='<div class="prose small" style="margin-top:10px;">'+nl(tag.intro)+'</div>';
-  h+='<div class="rowline"><div class="rl">'+L("申请窗口","Application window")+'</div><div class="rv">'+esc(tag.window)+'</div></div>';
-  h+='<div class="rowline"><div class="rl">'+L("只能签一所","One campus only")+'</div><div class="rv">'+esc(tag.oneCampus)+'</div></div>';
+  h+='<div class="prose small" style="margin-top:10px;">'+nl(pickDetail(tag.intro,tag.introEn))+'</div>';
+  h+='<div class="rowline"><div class="rl">'+L("申请窗口","Application window")+'</div><div class="rv">'+esc(pickDetail(tag.window,tag.windowEn))+'</div></div>';
+  h+='<div class="rowline"><div class="rl">'+L("只能签一所","One campus only")+'</div><div class="rv">'+esc(pickDetail(tag.oneCampus,tag.oneCampusEn))+'</div></div>';
   h+='<h3 class="sub-title" style="margin-top:14px;">'+L("共享条件（6 校通用）","Shared criteria (all six campuses)")+'</h3><ul style="margin:6px 0 0;padding-left:20px;font-size:14px;line-height:1.7;">'
-    +(tag.shared||[]).map(function(s){return '<li>'+esc(s)+'</li>';}).join("")+'</ul>';
+    +((en()&&tag.sharedEn)||tag.shared||[]).map(function(s){return '<li>'+esc(s)+'</li>';}).join("")+'</ul>';
   h+='<h3 class="sub-title" style="margin-top:14px;">'+L("6 所参与校区的最低 GPA","Minimum GPA at the six campuses")+'</h3><div style="overflow-x:auto;"><table class="data"><tr><th>'+L("校区","Campus")+'</th><th>'+L("最低 GPA","Minimum GPA")+'</th><th>'+L("达标时间","Meet by")+'</th></tr>'
-    +(tag.campuses||[]).map(function(c){return '<tr><td>'+esc(c.name)+(en()?"":'<br><span class="small dim">'+esc(c.nameCn)+'</span>')+'</td><td>'+esc(c.gpa)+'</td><td>'+esc(c.timing)+'</td></tr>';}).join("")+'</table></div>';
-  h+='<div class="prose small" style="margin-top:10px;">'+nl(tag.excluded)+'</div>';
-  h+='<p class="small dim" style="margin:8px 0 0;line-height:1.65;">'+esc(tag.cycleNote)+'</p>';
+    +(tag.campuses||[]).map(function(c){return '<tr><td>'+esc(c.name)+(en()?"":'<br><span class="small dim">'+esc(c.nameCn)+'</span>')+'</td><td>'+esc(pickDetail(c.gpa,c.gpaEn))+'</td><td>'+esc(pickDetail(c.timing,c.timingEn))+'</td></tr>';}).join("")+'</table></div>';
+  h+='<div class="prose small" style="margin-top:10px;">'+nl(pickDetail(tag.excluded,tag.excludedEn))+'</div>';
+  h+='<p class="small dim" style="margin:8px 0 0;line-height:1.65;">'+esc(pickDetail(tag.cycleNote,tag.cycleNoteEn))+'</p>';
   return h+'</div>';
 }
 function ccDetailHtml(slug){
@@ -3468,8 +3470,8 @@ function ccDetailHtml(slug){
     +(ct.totalEstimate!=null?statCell(L("年总费用估算（含生活费）","Est. total cost / year (incl. living)"),"$"+Number(ct.totalEstimate).toLocaleString("en-US")):"")
     +statCell(L("在校人数","Students enrolled"),(c.enrollment&&c.enrollment.value!=null)?fmtN(c.enrollment.value):L("未公布","Not published"))
     +'</div>';
-  if(c.enrollment&&c.enrollment.value!=null&&c.enrollment.scope) h+='<p class="small dim" style="margin:6px 2px 0;line-height:1.65;">'+L("在校人数口径：","Enrollment basis: ")+esc(c.enrollment.scope)+'</p>';
-  if(ct.basis) h+='<p class="small dim" style="margin:4px 2px 0;line-height:1.65;">'+L("学费口径（"+(ct.year||"")+"）：","Tuition basis ("+(ct.year||"")+"): ")+esc(ct.basis)+'</p>';
+  if(c.enrollment&&c.enrollment.value!=null&&c.enrollment.scope) h+='<p class="small dim" style="margin:6px 2px 0;line-height:1.65;">'+L("在校人数口径：","Enrollment basis: ")+esc(pickDetail(c.enrollment.scope,c.enrollment.scopeEn))+'</p>';
+  if(ct.basis) h+='<p class="small dim" style="margin:4px 2px 0;line-height:1.65;">'+L("学费口径（"+(ct.year||"")+"）：","Tuition basis ("+(ct.yearEn||ct.year||"")+"): ")+esc(pickDetail(ct.basis,ct.basisEn))+'</p>';
   /* UC 去向表 */
   if(c.ucCampuses&&c.ucCampuses.length){
   h+='<h2 class="sec-title">'+L("转入 UC 去向（"+(c.ucYear||"2024-25")+" 学年 · 秋季口径）","Transfers into UC ("+(c.ucYear||"2024-25")+", fall intake)")+'</h2>';
@@ -3498,9 +3500,9 @@ function ccDetailHtml(slug){
    source_urls}）：逐段呈现，缺哪段略哪段。 */
 function nyGuaranteeHtml(gn){
   var h="";
-  if(gn.text) h+='<div class="prose small">'+nl(gn.text)+'</div>';
-  if(gn.transfer_guarantee_official) h+='<div class="prose small" style="margin-top:8px;">'+L("官方原文（转学录取保障）：","Official wording — Transfer Guarantee: ")+nl(gn.transfer_guarantee_official)+'</div>';
-  if(gn.transfer_paths_official) h+='<div class="prose small" style="margin-top:8px;">'+L("官方原文（课程折算保障）：","Official wording — Transfer Paths: ")+nl(gn.transfer_paths_official)+'</div>';
+  if(gn.text) h+='<div class="prose small">'+nl(pickDetail(gn.text,gn.textEn))+'</div>';
+  if(gn.transfer_guarantee_official) h+='<div class="prose small" style="margin-top:8px;">'+L("官方原文（转学录取保障）：","Official wording — Transfer Guarantee: ")+nl(pickDetail(gn.transfer_guarantee_official,gn.transfer_guarantee_official_en))+'</div>';
+  if(gn.transfer_paths_official) h+='<div class="prose small" style="margin-top:8px;">'+L("官方原文（课程折算保障）：","Official wording — Transfer Paths: ")+nl(pickDetail(gn.transfer_paths_official,gn.transfer_paths_official_en))+'</div>';
   var urls=(gn.source_urls||[]).filter(Boolean);
   if(urls.length) h+='<p class="small dim" style="margin:8px 0 0;line-height:1.65;overflow-wrap:anywhere;">'+L("来源：","Sources: ")+urls.map(function(u){return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(u)+'</a>';}).join(" · ")+'</p>';
   return h;
@@ -3515,7 +3517,7 @@ function nyCcDetailHtml(c){
   var h='<div class="wrap"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:16px;">'+backBtn+'<span>'+langToggleHtml()+'</span></div>';
   var name=en()?c.nameEn:c.nameCn, sub=zhSub(c.nameEn), ct=c.tuition||{};
   h+='<h1 class="dname">'+esc(name)+'</h1><p class="dim dsub" style="margin:0;">'+esc(sub+c.city)+', NY · '+esc(transferLabel(c.type))+'</p>';
-  if(c.intlNote) h+='<div style="border:2px solid var(--gold);border-radius:var(--radius);padding:12px 16px;margin-top:14px;font-size:14px;line-height:1.65;"><b>'+L("国际学生请注意：","International students:")+'</b>'+esc(c.intlNote)+'</div>';
+  if(c.intlNote) h+='<div style="border:2px solid var(--gold);border-radius:var(--radius);padding:12px 16px;margin-top:14px;font-size:14px;line-height:1.65;"><b>'+L("国际学生请注意：","International students:")+'</b>'+esc(pickDetail(c.intlNote,c.intlNoteEn))+'</div>';
   /* 基本信息卡（无照片：按无照片学校处理，不出横幅区） */
   h+='<h2 class="sec-title">'+L("基本信息","Basics")+'</h2><div class="statgrid">'
     +statCell(L("类型","Type"),transferLabel(c.type)||"—")
@@ -3526,36 +3528,36 @@ function nyCcDetailHtml(c){
     +(ct.totalEstimate!=null?statCell(L("年总费用估算（含生活费）","Est. total cost / year (incl. living)"),"$"+Number(ct.totalEstimate).toLocaleString("en-US")):"")
     +statCell(L("在校人数","Students enrolled"),(c.enrollment&&c.enrollment.value!=null)?fmtN(c.enrollment.value):L("未公布","Not published"))
     +'</div>';
-  if(c.enrollment&&c.enrollment.value!=null&&c.enrollment.scope) h+='<p class="small dim" style="margin:6px 2px 0;line-height:1.65;">'+L("在校人数口径：","Enrollment basis: ")+esc(c.enrollment.scope)+'</p>';
-  if(ct.basis) h+='<p class="small dim" style="margin:4px 2px 0;line-height:1.65;">'+L("学费口径（"+(ct.year||"")+"）：","Tuition basis ("+(ct.year||"")+"): ")+esc(ct.basis)+'</p>';
+  if(c.enrollment&&c.enrollment.value!=null&&c.enrollment.scope) h+='<p class="small dim" style="margin:6px 2px 0;line-height:1.65;">'+L("在校人数口径：","Enrollment basis: ")+esc(pickDetail(c.enrollment.scope,c.enrollment.scopeEn))+'</p>';
+  if(ct.basis) h+='<p class="small dim" style="margin:4px 2px 0;line-height:1.65;">'+L("学费口径（"+(ct.year||"")+"）：","Tuition basis ("+(ct.yearEn||ct.year||"")+"): ")+esc(pickDetail(ct.basis,ct.basisEn))+'</p>';
   /* 主要去向（名单形态） */
   var dd=c.destinations||{};
   h+='<h2 class="sec-title">'+L("主要转出去向","Main transfer destinations")+'</h2>';
   if(dd.total&&dd.total.value!=null){
-    h+='<div class="card" style="padding:6px 16px;"><div class="rowline"><div class="rl">'+L("转出总人数","Transfer-out total")+(dd.total.year?L('（',' (')+esc(dd.total.year)+L('）',')'):"")+'</div><div class="rv"><b>'+fmtN(dd.total.value)+'</b>'+L(" 人","")+'</div></div>'
-      +(dd.total.caliber?'<p class="small dim" style="margin:8px 0;line-height:1.65;">'+esc(dd.total.caliber)+'</p>':"")+'</div>';
+    h+='<div class="card" style="padding:6px 16px;"><div class="rowline"><div class="rl">'+L("转出总人数","Transfer-out total")+(dd.total.year?L('（',' (')+esc(pickDetail(dd.total.year,dd.total.yearEn))+L('）',')'):"")+'</div><div class="rv"><b>'+fmtN(dd.total.value)+'</b>'+L(" 人","")+'</div></div>'
+      +(dd.total.caliber?'<p class="small dim" style="margin:8px 0;line-height:1.65;">'+esc(pickDetail(dd.total.caliber,dd.total.caliberEn))+'</p>':"")+'</div>';
   }
   if(dd.top&&dd.top.length){
     h+='<div style="overflow-x:auto;margin-top:10px;"><table class="data"><tr><th>'+L("去向学校","Destination")+'</th><th>'+L("人数","Students")+'</th><th>'+L("口径","Basis")+'</th></tr>';
     dd.top.forEach(function(x){
-      h+='<tr><td>'+esc(x.school)+'</td><td class="tnum">'+(x.students==null?L("未公布","N/P"):fmtN(x.students))+'</td><td>'+esc(x.year||"")+'</td></tr>';
+      h+='<tr><td>'+esc(pickDetail(x.school,x.schoolEn))+'</td><td class="tnum">'+(x.students==null?L("未公布","N/P"):fmtN(x.students))+'</td><td>'+esc(pickDetail(x.year,x.yearEn))+'</td></tr>';
     });
     h+='</table></div>';
   }
-  if(dd.sourceNote) h+='<p class="small dim" style="margin:8px 2px 0;line-height:1.65;">'+esc(dd.sourceNote)+'</p>';
+  if(dd.sourceNote) h+='<p class="small dim" style="margin:8px 2px 0;line-height:1.65;">'+esc(pickDetail(dd.sourceNote,dd.sourceNoteEn))+'</p>';
   if(!(dd.top&&dd.top.length)&&!(dd.total&&dd.total.value!=null)) h+='<p class="small" style="line-height:1.65;">'+L("该校官网未公布逐校转出去向名单。","This college does not publish a per-school destination list on its official site.")+'</p>';
   /* 校际通道与保障 */
   if((c.pathways&&c.pathways.length)||c.guaranteeNotes){
     h+='<h2 class="sec-title">'+L("校际通道与保障","Pathways & guarantees")+'</h2><div class="card" style="padding:6px 16px 14px;">';
     (c.pathways||[]).forEach(function(p){
-      h+='<h3 class="sub-title" style="margin-top:14px;">'+esc(p.name)+'</h3><div class="prose small">'+nl(p.description||"")+'</div>';
+      h+='<h3 class="sub-title" style="margin-top:14px;">'+esc(pickDetail(p.name,p.nameEn))+'</h3><div class="prose small">'+nl(pickDetail(p.description,p.descriptionEn))+'</div>';
     });
-    if(c.guaranteeNotes) h+='<h3 class="sub-title" style="margin-top:14px;">'+L("系统保障","System guarantee")+'</h3>'+(typeof c.guaranteeNotes==="object"?nyGuaranteeHtml(c.guaranteeNotes):'<div class="prose small">'+nl(c.guaranteeNotes)+'</div>');
+    if(c.guaranteeNotes) h+='<h3 class="sub-title" style="margin-top:14px;">'+L("系统保障","System guarantee")+'</h3>'+(typeof c.guaranteeNotes==="object"?nyGuaranteeHtml(c.guaranteeNotes):'<div class="prose small">'+nl(pickDetail(c.guaranteeNotes,c.guaranteeNotesEn))+'</div>');
     h+='</div>';
   }
   /* 官方入口 */
   h+='<h2 class="sec-title">'+L("官方入口","Official links")+'</h2><div class="prose">'
-    +(c.tool?'<p style="margin:0 0 6px;"><a href="'+esc(c.tool.url)+'" target="_blank" rel="noopener">'+esc(c.tool.name)+' ↗</a><span class="small dim"> '+L("——官方课程对接工具：查这所学校哪些课能转、对应目标校的什么要求。","— the official articulation tool: check which of this college's courses transfer and what they count for at destination schools.")+'</span></p>':"")
+    +(c.tool?'<p style="margin:0 0 6px;"><a href="'+esc(c.tool.url)+'" target="_blank" rel="noopener">'+esc(pickDetail(c.tool.name,c.tool.nameEn))+' ↗</a><span class="small dim"> '+L("——官方课程对接工具：查这所学校哪些课能转、对应目标校的什么要求。","— the official articulation tool: check which of this college's courses transfer and what they count for at destination schools.")+'</span></p>':"")
     +(c.transferCenterUrl?'<p style="margin:0 0 6px;"><a href="'+esc(c.transferCenterUrl)+'" target="_blank" rel="noopener">'+L("学校转学中心","Transfer center")+' ↗</a></p>':"")
     +(c.website?'<p style="margin:0;"><a href="'+esc(c.website)+'" target="_blank" rel="noopener">'+L("学校官网","Official website")+' ↗</a></p>':"")
     +'</div>';
@@ -3566,7 +3568,7 @@ function nyCcDetailHtml(c){
 function usTransferSectionHtml(slug){
   var u=transferUni(slug); if(!u) return "";
   var h='<h2 class="sec-title">'+L("转学","Transfer Admission")+'</h2><div class="card" style="padding:6px 16px 14px;">';
-  if(u.noNumbersNote) h+='<p style="font-size:14px;line-height:1.65;margin:10px 0 0;">'+esc(u.noNumbersNote)+'</p>';
+  if(u.noNumbersNote) h+='<p style="font-size:14px;line-height:1.65;margin:10px 0 0;">'+esc(pickDetail(u.noNumbersNote,u.noNumbersNoteEn))+'</p>';
   (u.scopes||[]).forEach(function(sc){
     h+='<h3 class="sub-title" style="margin-top:14px;">'+esc(transferLabel(sc.labelCn))+(sc.period?' <span class="small dim" style="font-weight:400;">'+esc(sc.period)+'</span>':"")+'</h3>';
     h+='<div class="statgrid">'
@@ -3575,21 +3577,22 @@ function usTransferSectionHtml(slug){
       +statCell(L("入读","Enrolled"),fmtN(sc.enrollments))
       +statCell(L("转学录取率","Transfer admit rate"),sc.ratePct==null?L("未公布","Not published"):pctVal(sc.ratePct))
       +'</div>';
-    h+='<p class="small dim" style="margin:6px 0 0;line-height:1.65;">'+L("数据来源：","Source: ")+esc(sc.sourceLabel)+(sc.rateKind==="calculated"?L("；录取率由官方公布的申请 / 录取数计算。","; the admit rate is calculated from the officially published application / admission counts."):L("；录取率为官方公布值。","; the admit rate is the officially published figure."))+(sc.countsNote?esc(sc.countsNote):"")+'</p>';
+    h+='<p class="small dim" style="margin:6px 0 0;line-height:1.65;">'+L("数据来源：","Source: ")+esc(pickDetail(sc.sourceLabel,sc.sourceLabelEn))+(sc.rateKind==="calculated"?L("；录取率由官方公布的申请 / 录取数计算。","; the admit rate is calculated from the officially published application / admission counts."):L("；录取率为官方公布值。","; the admit rate is the officially published figure."))+(sc.countsNote?(en()&&sc.countsNoteEn?" ":"")+esc(pickDetail(sc.countsNote,sc.countsNoteEn)):"")+'</p>';
   });
   if(u.gpa){
-    h+='<div class="rowline"><div class="rl">'+L("录取 GPA","Admitted GPA")+'</div><div class="rv"><b>'+esc(u.gpa.value)+'</b>'+(u.gpa.typeLabel?' <span class="small dim">'+esc(transferLabel(u.gpa.typeLabel))+' · '+esc(transferLabel(u.gpa.scopeLabel))+'</span>':"")+'</div></div>';
+    h+='<div class="rowline"><div class="rl">'+L("录取 GPA","Admitted GPA")+'</div><div class="rv"><b>'+esc(pickDetail(u.gpa.value,u.gpa.valueEn))+'</b>'+(u.gpa.typeLabel?' <span class="small dim">'+esc(transferLabel(u.gpa.typeLabel))+' · '+esc(transferLabel(u.gpa.scopeLabel))+'</span>':"")+'</div></div>';
   }
   if(u.deadlines&&u.deadlines.length){
     h+='<h3 class="sub-title" style="margin-top:14px;">'+L("转学截止（按入学季）","Transfer deadlines by term")+'</h3>';
     u.deadlines.forEach(function(d){
-      h+='<div class="rowline"><div class="rl">'+esc(d.term||"")+'</div><div class="rv">'+esc(transferLabel(d.kindLabel))+(d.closes?' · <b>'+esc(String(d.closes).replace(/-/g,"/"))+'</b>':"")+(d.note?'<br><span class="small dim">'+esc(d.note)+'</span>':"")+'</div></div>';
+      h+='<div class="rowline"><div class="rl">'+esc(pickDetail(d.term,d.termEn))+'</div><div class="rv">'+esc(transferLabel(d.kindLabel))+(d.closes?' · <b>'+esc(String(d.closes).replace(/-/g,"/"))+'</b>':"")+(d.note?'<br><span class="small dim">'+esc(pickDetail(d.note,d.noteEn))+'</span>':"")+'</div></div>';
     });
   }
   var rq=u.requirements||{};
   /* 2026-12-09 修复：数据键为 snake_case（min_units/min_gpa/notes_cn），原代码读
      camelCase 导致全部学校的「基本要求」整节从未渲染；现两种键名都认。 */
   var rqU=rq.min_units||rq.minUnits, rqG=rq.min_gpa||rq.minGpa, rqN=rq.notes_cn||rq.notesCn;
+  if(en()){ rqU=pickDetail(rqU,rq.min_units_en); rqG=pickDetail(rqG,rq.min_gpa_en); rqN=pickDetail(rqN,rq.notes_en); }
   if(rqU||rqG||rqN){
     h+='<h3 class="sub-title" style="margin-top:14px;">'+L("基本要求","Basic requirements")+'</h3>';
     if(rqU) h+='<div class="rowline"><div class="rl">'+L("最低学分","Minimum units")+'</div><div class="rv">'+esc(rqU)+'</div></div>';
@@ -3764,8 +3767,8 @@ function usDetailHtml(slug){
         h+='<div style="display:flex;align-items:center;gap:10px;padding:3px 0;"><span class="tnum" style="flex:0 0 74px;font-size:14px;">'+labels[i]+'</span><span style="flex:1;background:var(--surface2);border-radius:5px;height:14px;"><span style="display:block;height:14px;border-radius:5px;background:var(--fill);width:'+Math.max(1,Math.round(v/max*100))+'%;"></span></span><span class="tnum" style="flex:0 0 58px;text-align:right;font-size:14px;">'+v+'%</span></div>';
       });
     }
-    if(g.bandsText) h+='<div class="prose small" style="margin-top:10px;">'+nl(g.bandsText)+'</div>';
-    if(g.meanText) h+='<div class="prose small">'+nl(g.meanText)+'</div>';
+    if(g.bandsText) h+='<div class="prose small" style="margin-top:10px;">'+nl(pickDetail(g.bandsText,g.bandsTextEn))+'</div>';
+    if(g.meanText) h+='<div class="prose small">'+nl(pickDetail(g.meanText,g.meanTextEn))+'</div>';
     h+=ibReferenceHtml(g);
     if(pickDetail(g.note,g.noteEn)) h+='<div class="prose small dim">'+nl(pickDetail(g.note,g.noteEn))+'</div>';
   }
@@ -3837,7 +3840,7 @@ function regionDetailHtml(region,slug){
       mh+=expandBarHtml(mid,L("完整专业名单","the full list of majors"),L("共 "+lst.total+" 个",lst.total+" in total"));
       mh+=expBodyHtml(mid,'<div style="margin-top:6px;">'+groupListHtml(lst.groups,{kindCol:region!=="ca"})+'</div>');
     }
-    if(pick(lst.noteCn,lst.noteEn)) mh+='<div class="prose small" style="margin-top:10px;">'+nl(pick(lst.noteCn,lst.noteEn))+'</div>';
+    if(pickDetail(lst.noteCn,lst.noteEn)) mh+='<div class="prose small" style="margin-top:10px;">'+nl(pickDetail(lst.noteCn,lst.noteEn))+'</div>';
   }
   /* admissions + thresholds */
   h+='<h2 class="sec-title">'+L("招生要求","Admission requirements")+'</h2>';
@@ -3898,7 +3901,7 @@ function euDetailHtml(slug){
       mh+=expandBarHtml(emid,L("完整专业名单","the full list of majors"),L("共 "+elst.total+" 个",elst.total+" in total"));
       mh+=expBodyHtml(emid,'<div style="margin-top:6px;">'+groupListHtml(elst.groups,{kindCol:true})+'</div>');
     }
-    if(pick(elst.noteCn,elst.noteEn)) mh+='<div class="prose small" style="margin-top:10px;">'+nl(pick(elst.noteCn,elst.noteEn))+'</div>';
+    if(pickDetail(elst.noteCn,elst.noteEn)) mh+='<div class="prose small" style="margin-top:10px;">'+nl(pickDetail(elst.noteCn,elst.noteEn))+'</div>';
   }
   h+='<h2 class="sec-title">'+L("招生要求","Admission requirements")+'</h2>';
   if(pickDetail(s.admissions_cn,s.admissions_en)) h+='<div class="prose">'+nl(pickDetail(s.admissions_cn,s.admissions_en))+'</div>';
@@ -3971,7 +3974,7 @@ function jpDetailHtml(slug){
         fh+=expandBarHtml(mid,L("完整专业名单","the full list of majors"),L("共 "+lst.total+" 个",lst.total+" in total"));
         fh+=expBodyHtml(mid,'<div style="margin-top:6px;">'+jpGroupListHtml(lst.groups,{})+'</div>');
       }
-      if(pick(lst.noteCn,lst.noteEn)) fh+='<div class="prose small" style="margin-top:10px;">'+nl(pick(lst.noteCn,lst.noteEn))+'</div>';
+      if(pickDetail(lst.noteCn,lst.noteEn)) fh+='<div class="prose small" style="margin-top:10px;">'+nl(pickDetail(lst.noteCn,lst.noteEn))+'</div>';
     }
   }
   /* selection requirements + faculty EJU bases */
