@@ -18806,12 +18806,12 @@
   "schoolSlug": "gannon",
   "level": "undergrad",
   "programScope": "school",
-  "labelCn": "滚动录取",
-  "labelEn": "Rolling Admission",
-  "date": "2027-05-01",
+  "labelCn": "医师助理项目截止",
+  "labelEn": "Physician Assistant program deadline",
+  "date": "2026-10-15",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "本科滚动录取、无固定截止，官网建议高三尽早申请；医师助理项目单独截止10月15日、放射科学11月15日（官网申请页）"
+  "sourceNote": "仅医师助理项目；本科其他专业滚动录取、无固定截止，放射科学单独截止11月15日（官网申请页）"
  },
  {
   "schoolSlug": "loyola-new-orleans",
@@ -18861,12 +18861,12 @@
   "schoolSlug": "doane",
   "level": "undergrad",
   "programScope": "school",
-  "labelCn": "滚动录取",
-  "labelEn": "Rolling Admission",
+  "labelCn": "押金可退截止（非申请截止）",
+  "labelEn": "Deposit refund deadline (not an application deadline)",
   "date": "2027-05-01",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "滚动录取、无固定申请截止；5月1日为入学押金（可退）确认日，建议高三上学期申请"
+  "sourceNote": "无固定申请截止；5月1日前入学押金可退"
  },
  {
   "schoolSlug": "elmira",
@@ -18894,12 +18894,12 @@
   "schoolSlug": "maryville-college",
   "level": "undergrad",
   "programScope": "school",
-  "labelCn": "滚动录取",
-  "labelEn": "Rolling Admission",
+  "labelCn": "竞争性奖学金截止",
+  "labelEn": "Competitive scholarship deadline",
   "date": "2026-12-01",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",
-  "sourceNote": "滚动录取、无申请截止；12月1日为竞争性奖学金申请截止，正文以此为秋季关键日期并在此注明"
+  "sourceNote": "12月1日为竞争性奖学金申请截止；申请截止为提前行动（EA）10月15日、常规申请（RD）5月1日"
  },
  {
   "schoolSlug": "medgar-evers",
@@ -20082,8 +20082,8 @@
   "schoolSlug": "franklin-college-in",
   "level": "undergrad",
   "programScope": "school",
-  "labelCn": "滚动录取",
-  "labelEn": "Rolling Admission",
+  "labelCn": "最高额助学金考虑日",
+  "labelEn": "Maximum aid consideration date",
   "date": "2026-12-01",
   "monthOnly": false,
   "entryTerm": "2027 秋季入学",

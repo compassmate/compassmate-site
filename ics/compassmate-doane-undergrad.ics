@@ -7,12 +7,12 @@ UID:doane-undergrad-滚动录取-2027-05-01@compassmate.app
 DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:多恩大学 滚动录取截止
-DESCRIPTION:2027 秋季入学 · 滚动录取、无固定申请截止；5月1日为入学押金（可退）确认日，建议高三上学期申请
+SUMMARY:多恩大学 押金可退截止（非申请截止）
+DESCRIPTION:2027 秋季入学 · 无固定申请截止；5月1日前入学押金可退
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P7D
-DESCRIPTION:多恩大学 滚动录取截止提醒
+DESCRIPTION:多恩大学 押金可退截止（非申请截止）提醒
 END:VALARM
 END:VEVENT
 END:VCALENDAR
