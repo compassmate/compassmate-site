@@ -1976,12 +1976,6 @@ function favBtnHtml(region,level,slug){
   var on=isFav(region,level,slug);
   return '<button class="btn-fav'+(on?" on":"")+'" data-act="fav" data-region="'+region+'" data-level="'+level+'" data-slug="'+esc(slug)+'" aria-label="'+(on?L("取消收藏","Remove from Saved"):L("收藏","Save"))+'">'+(on?"★ "+L("已收藏","Saved"):"☆ "+L("收藏","Save"))+'</button>';
 }
-/* 名单行数多于计入数时（欧洲 8 校：联合/双学位只列名、不计数），把另列的
-   行数写在展开条上方的总数行（条内放不下）；一致时返回空串，其余页面输出不变。 */
-function listedExtraText(entry){
-  var rows=(entry.groups||[]).reduce(function(n,g){return n+(g.items||[]).length;},0), extra=rows-entry.total;
-  return extra>0?L("，另列 "+extra+" 条不计数",", plus "+extra+" listed but not counted"):"";
-}
 function expandBarHtml(id,label,countText,countOpenOnly,goldLabel){
   var open=!!S.expanded[id];
   /* 右端圆盘球键（定稿 ListExpandBar 逐值，2026-12-03 定稿纠正轮 A24）：
@@ -3282,7 +3276,7 @@ function fillAllPrograms(region,slug){
       zone.innerHTML=h; return;
     }
     var id="allp-"+region+"-"+slug;
-    h+='<p class="dim" style="margin:0 0 10px;">'+L("共 "+entry.total+" 个","Total: "+entry.total+" programs")+listedExtraText(entry)+'</p>';
+    h+='<p class="dim" style="margin:0 0 10px;">'+L("共 "+entry.total+" 个","Total: "+entry.total+" programs")+'</p>';
     h+=expandBarHtml(id,L("全部研究生项目名单","the full list of graduate programs"),L("共 "+entry.total+" 个",entry.total+" programs"));
     h+=expBodyHtml(id,'<div style="margin-top:8px;">'+(region==="jp"?jpGroupListHtml(entry.groups,{featuredLink:true,gradAll:true}):groupListHtml(entry.groups,{region:region,featuredLink:true,gradAll:true}))+'</div>');
     var note2=pickDetail(entry.noteCn,entry.noteEn);
@@ -3938,8 +3932,6 @@ function euDetailHtml(slug){
     var emid="list-eu-"+slug;
     mh+='<h3 class="sub-title">'+L("完整专业名单","Full List of Majors")+'</h3>';
     if(elst.total>0){
-      var eExtra=listedExtraText(elst);
-      if(eExtra) mh+='<p class="dim" style="margin:0 0 10px;">'+L("共 "+elst.total+" 个",elst.total+" in total")+eExtra+'</p>';
       mh+=expandBarHtml(emid,L("完整专业名单","the full list of majors"),L("共 "+elst.total+" 个",elst.total+" in total"));
       mh+=expBodyHtml(emid,'<div style="margin-top:6px;">'+groupListHtml(elst.groups,{kindCol:true})+'</div>');
     }

@@ -44565,9 +44565,9 @@
     ]
    }
   ],
-  "total": 183,
-  "noteCn": "研究生名单全量列出硕士与博士项目；其中学校标注为联合/双学位（Joint/Double）的11个项目只列名单、不计入总数，计入总数为183个。单周期本硕连读项目计入本科名单。",
-  "noteEn": "The graduate list shows all master's and doctoral programmes in full; of these, the 11 programmes marked by the university as joint/double degrees (Joint/Double) are only listed and not counted in the total, which is 183. Single-cycle combined bachelor's-master's programmes are counted in the undergraduate list."
+  "total": 194,
+  "noteCn": "研究生名单全量列出硕士与博士项目；其中学校标注为联合/双学位（Joint/Double）的11个项目均计入总数，总数为194个。单周期本硕连读项目计入本科名单。",
+  "noteEn": "The graduate list shows all master's and doctoral programmes in full; of these, the 11 programmes marked by the university as joint/double degrees (Joint/Double) are all counted in the total, which is 194. Single-cycle combined bachelor's-master's programmes are counted in the undergraduate list."
  },
  "eu-it-bocconi": {
   "groups": [
@@ -52203,7 +52203,7 @@
       "Economic Development and Growth",
       "经济发展与增长",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52211,7 +52211,7 @@
       "Religious Roots of Europe",
       "欧洲的宗教根源",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52219,7 +52219,7 @@
       "Environmental Sciences, Policy and Management (MESPOM)",
       "环境科学、政策与管理",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52227,7 +52227,7 @@
       "Fire Safety Engineering (IMFSE)",
       "消防安全工程",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52235,7 +52235,7 @@
       "Geo-information Science and Earth Observation for Environmental Modelling and Management (GEM)",
       "面向环境建模与管理的地理信息科学与对地观测",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52243,7 +52243,7 @@
       "Membrane Engineering for Sustainable Development (MESD)",
       "面向可持续发展的膜工程",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52251,7 +52251,7 @@
       "Multimodal Communication (MULTICOM)",
       "多模态传播",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52259,7 +52259,7 @@
       "Large Scale Accelerators and Lasers (LASCALA)",
       "大型加速器与激光",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52267,7 +52267,7 @@
       "Food Innovation and Product Design (FIPDes)",
       "食品创新与产品设计",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52275,7 +52275,7 @@
       "Environmental Changes at Higher Latitudes (EnCHiL)",
       "高纬度地区环境变化",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ],
@@ -52283,16 +52283,16 @@
       "EIT Food Systems",
       "食品系统（EIT）",
       "Master",
-      "联合/双学位，不计数",
+      "联合/双学位",
       "",
       "Master"
      ]
     ]
    }
   ],
-  "total": 144,
-  "noteCn": "研究生名单为英语授课硕士，共列155条；其中联合/双学位项目11个只列名单、不计入总数，计入总数144个。隆德官网项目目录所列138条（2026年12月）均已收录；另保留8条未见于该目录的条目，申请前请以官网为准。隆德博士教育按学院与研究学科招生、无统一项目目录，未在此列。",
-  "noteEn": "The graduate list covers English-taught master's programmes, 155 entries in total; of these, 11 joint/double degree programmes are only listed and not counted in the total, which is 144. All 138 entries in Lund's programme catalogue (December 2026) are included; 8 further entries not found in that catalogue are kept, so please check the official website before applying. Doctoral education at Lund recruits by faculty and research subject with no unified programme catalogue, and is not listed here."
+  "total": 155,
+  "noteCn": "研究生名单为英语授课硕士，共列155条；其中联合/双学位项目11个，均计入总数，总数155个。隆德官网项目目录所列138条（2026年12月）均已收录；另保留8条未见于该目录的条目，申请前请以官网为准。隆德博士教育按学院与研究学科招生、无统一项目目录，未在此列。",
+  "noteEn": "The graduate list covers English-taught master's programmes, 155 entries in total; of these, 11 are joint/double degree programmes, all counted in the total, which is 155. All 138 entries in Lund's programme catalogue (December 2026) are included; 8 further entries not found in that catalogue are kept, so please check the official website before applying. Doctoral education at Lund recruits by faculty and research subject with no unified programme catalogue, and is not listed here."
  },
  "eu-se-kth": {
   "groups": [
@@ -52376,7 +52376,7 @@
       "Advanced Energy Systems and AI (Joint InnoEnergy)",
       "先进能源系统与人工智能",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52400,7 +52400,7 @@
       "Cybersecurity and Assurance (Joint Erasmus+)",
       "网络安全与保障",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52440,7 +52440,7 @@
       "ICT Innovation (Joint 28Digital)",
       "信息通信技术创新（28Digital 联合）",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52480,7 +52480,7 @@
       "Nuclear Energy (Joint InnoEnergy)",
       "核能",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52488,7 +52488,7 @@
       "Renewable Energy (Joint InnoEnergy)",
       "可再生能源",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52504,7 +52504,7 @@
       "Smart Electrical Networks and Systems (Joint InnoEnergy)",
       "智能电网与系统",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52599,7 +52599,7 @@
       "Molecular Techniques in Life Science (Joint)",
       "生命科学分子技术",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52646,7 +52646,7 @@
       "Biostatistics and Data Science (Joint)",
       "生物统计与数据科学",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52654,7 +52654,7 @@
       "Computer Simulations for Science and Engineering (Joint)",
       "科学与工程计算机模拟",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52678,7 +52678,7 @@
       "Mathematics (Joint)",
       "数学",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52725,7 +52725,7 @@
       "Decentralized Smart Energy Systems (Joint Erasmus+)",
       "去中心化智能能源系统",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -52789,7 +52789,7 @@
       "Sustainable Energy Systems (Joint InnoEnergy)",
       "可持续能源系统",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -53095,9 +53095,9 @@
     ]
    }
   ],
-  "total": 79,
-  "noteCn": "研究生名单共列91条：硕士60个（其中学校标注Joint的联合学位12个只列名单、不计入总数）＋博士31个，计入总数79个。",
-  "noteEn": "The graduate list has 91 entries in total: 60 master's (of which 12 joint degrees marked Joint by the university are only listed and not counted in the total) + 31 doctoral programmes; the counted total is 79."
+  "total": 91,
+  "noteCn": "研究生名单共列91条：硕士60个（其中学校标注Joint的联合学位12个，均计入总数）＋博士31个，总数91个。",
+  "noteEn": "The graduate list has 91 entries in total: 60 master's (of which 12 are joint degrees marked Joint by the university, all counted in the total) + 31 doctoral programmes; the total is 91."
  },
  "eu-se-uppsala": {
   "groups": [
@@ -54083,15 +54083,15 @@
     ]
    },
    {
-    "g": "Joint / Erasmus Mundus master's programmes (not counted)",
-    "gCn": "联合/伊拉斯谟世界计划硕士（不计数）",
-    "gEn": "Joint master's programmes (not counted)",
+    "g": "Joint / Erasmus Mundus master's programmes",
+    "gCn": "联合/伊拉斯谟世界计划硕士",
+    "gEn": "Joint master's programmes",
     "items": [
      [
       "Master's Programme in Analytical Chemistry – EACH (Erasmus Mundus)",
       "分析化学—EACH",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54099,7 +54099,7 @@
       "Master's Programme in Global Markets, Local Creativities (Erasmus Mundus)",
       "全球市场与地方创意",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54107,7 +54107,7 @@
       "Master's Programme in Evolutionary Biology – MEME (Erasmus Mundus)",
       "进化生物学—MEME",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54115,7 +54115,7 @@
       "Master's Programme in Innovative Medicine",
       "创新医学",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54123,7 +54123,7 @@
       "Master's Programme in Environmental Law (Joint Nordic)",
       "环境法（北欧联合）",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54131,7 +54131,7 @@
       "Master's Programme in Euroculture (Erasmus Mundus)",
       "欧洲文化",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54139,7 +54139,7 @@
       "Master's Programme in International Humanitarian Action (Erasmus Mundus)",
       "国际人道行动",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54147,7 +54147,7 @@
       "Master's Programme in Palaeobiology – PANGEA (Erasmus Mundus)",
       "古生物学—PANGEA",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54155,7 +54155,7 @@
       "Master's Programme in Sustainable and Innovative Natural Resource Management – SINReM",
       "可持续与创新自然资源管理—SINReM",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54163,16 +54163,16 @@
       "Master's Programme in Turkic Studies (double degree with Mainz)",
       "突厥学（与美因茨大学双学位）",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ]
     ]
    }
   ],
-  "total": 120,
-  "noteCn": "研究生名单为硕士项目，共列130条；其中联合/双学位/伊拉斯谟世界计划项目10个只列名单、不计入总数，计入总数120个。乌普萨拉官网国际硕士目录所列116条（2026年12月）均已收录；另有14条未见于该目录，多为瑞典语授课，瑞典语授课硕士未收全。博士按学科与职位空缺招生、无统一项目目录，未在此列。",
-  "noteEn": "The graduate list covers master's programmes, 130 entries in total; of these, 10 joint/double degree/Erasmus Mundus programmes are only listed and not counted in the total, which is 120. All 116 entries in Uppsala's international master's catalogue (December 2026) are included; 14 further entries are not in that catalogue, most of them taught in Swedish, and Swedish-taught master's programmes are not fully covered. Doctoral recruitment is by subject and vacancy with no unified programme catalogue, and is not listed here."
+  "total": 130,
+  "noteCn": "研究生名单为硕士项目，共列130条；其中联合/双学位/伊拉斯谟世界计划项目10个，均计入总数，总数130个。乌普萨拉官网国际硕士目录所列116条（2026年12月）均已收录；另有14条未见于该目录，多为瑞典语授课，瑞典语授课硕士未收全。博士按学科与职位空缺招生、无统一项目目录，未在此列。",
+  "noteEn": "The graduate list covers master's programmes, 130 entries in total; of these, 10 are joint/double degree/Erasmus Mundus programmes, all counted in the total, which is 130. All 116 entries in Uppsala's international master's catalogue (December 2026) are included; 14 further entries are not in that catalogue, most of them taught in Swedish, and Swedish-taught master's programmes are not fully covered. Doctoral recruitment is by subject and vacancy with no unified programme catalogue, and is not listed here."
  },
  "eu-se-stockholm": {
   "groups": [
@@ -54925,15 +54925,15 @@
     ]
    },
    {
-    "g": "Joint master's programmes (not counted)",
-    "gCn": "联合硕士项目（不计数）",
-    "gEn": "Joint master's programmes (not counted)",
+    "g": "Joint master's programmes",
+    "gCn": "联合硕士项目",
+    "gEn": "Joint master's programmes",
     "items": [
      [
       "Master's Programme in Molecular Techniques in Life Sciences (joint with KI and KTH)",
       "生命科学分子技术",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54941,7 +54941,7 @@
       "Master's Programme in Mathematics (joint with KTH)",
       "数学",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54949,7 +54949,7 @@
       "Master's Programme in Biostatistics and Data Science (joint with KI and KTH)",
       "生物统计与数据科学",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54957,7 +54957,7 @@
       "Master's Programme in Health Informatics (joint with Karolinska Institutet)",
       "健康信息学",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ],
@@ -54965,16 +54965,16 @@
       "Master's Programme in Transdisciplinary Studies of Climate, Environment and Energy (CIVIS joint)",
       "气候、环境与能源跨学科研究",
       "Master",
-      "联合学位项目，不计数",
+      "联合学位项目",
       "",
       "Master"
      ]
     ]
    }
   ],
-  "total": 90,
-  "noteCn": "研究生名单以英语授课硕士为主，共列95条；其中联合学位5个只列名单、不计入总数，计入总数90个。官网英文课程目录（2026年12月）的硕士学位均已收录，同一学位的不同方向合并为一条；另有少数条目为瑞典语授课或未见于该目录。博士按院系学科与职位空缺招生、无统一项目目录，未在此列。",
-  "noteEn": "The graduate list mainly covers English-taught master's programmes, 95 entries in total; of these, 5 joint degrees are only listed and not counted in the total, which is 90. All master's degrees in the English course catalogue (December 2026) are included, with specialisations of the same degree merged into one entry; a few further entries are taught in Swedish or not in that catalogue. Doctoral recruitment is by department subject and vacancy with no unified programme catalogue, and is not listed here."
+  "total": 95,
+  "noteCn": "研究生名单以英语授课硕士为主，共列95条；其中联合学位5个，均计入总数，总数95个。官网英文课程目录（2026年12月）的硕士学位均已收录，同一学位的不同方向合并为一条；另有少数条目为瑞典语授课或未见于该目录。博士按院系学科与职位空缺招生、无统一项目目录，未在此列。",
+  "noteEn": "The graduate list mainly covers English-taught master's programmes, 95 entries in total; of these, 5 are joint degrees, all counted in the total, which is 95. All master's degrees in the English course catalogue (December 2026) are included, with specialisations of the same degree merged into one entry; a few further entries are taught in Swedish or not in that catalogue. Doctoral recruitment is by department subject and vacancy with no unified programme catalogue, and is not listed here."
  },
  "eu-dk-copenhagen": {
   "groups": [
@@ -55945,9 +55945,9 @@
     ]
    }
   ],
-  "total": 111,
-  "noteCn": "研究生名单共列119条（英语授课59条、丹麦语授课60条）；其中联合/双学位项目共8个只列名单、不计入总数：Erasmus Mundus联合项目5个、中丹双学位2个（Nanoscience and Technology、Water and Environment，均在中国授课）、与隆德大学和奥斯陆大学合办的联合硕士1个（Religious Roots of Europe）；计入总数111个。博士按职位申请、无统一学位项目目录，未在此列。",
-  "noteEn": "The graduate list has 119 entries in total (59 taught in English, 60 taught in Danish); of these, 8 joint or double degrees are only listed and not counted in the total, which is 111: 5 Erasmus Mundus joint programmes, 2 Sino-Danish double degrees taught in China (Nanoscience and Technology; Water and Environment) and 1 joint master's with Lund University and the University of Oslo (Religious Roots of Europe). Doctoral study is by application for positions with no unified degree programme catalogue, and is not listed here."
+  "total": 119,
+  "noteCn": "研究生名单共列119条（英语授课59条、丹麦语授课60条）；其中联合/双学位项目共8个，均计入总数：Erasmus Mundus联合项目5个、中丹双学位2个（Nanoscience and Technology、Water and Environment，均在中国授课）、与隆德大学和奥斯陆大学合办的联合硕士1个（Religious Roots of Europe）；总数119个。博士按职位申请、无统一学位项目目录，未在此列。",
+  "noteEn": "The graduate list has 119 entries in total (59 taught in English, 60 taught in Danish); of these, 8 are joint or double degrees, all counted in the total, which is 119: 5 Erasmus Mundus joint programmes, 2 Sino-Danish double degrees taught in China (Nanoscience and Technology; Water and Environment) and 1 joint master's with Lund University and the University of Oslo (Religious Roots of Europe). Doctoral study is by application for positions with no unified degree programme catalogue, and is not listed here."
  },
  "eu-dk-dtu": {
   "groups": [
