@@ -8184,6 +8184,39 @@
  },
  {
   "schoolSlug": "uw",
+  "level": "grad",
+  "programScope": "MS in Electrical and Computer Engineering, Professional Master's Program (PMP) — University of Washington",
+  "labelCn": "PMP 第一轮截止",
+  "labelEn": "PMP Cycle 1 Deadline",
+  "date": "2027-01-05",
+  "monthOnly": false,
+  "entryTerm": "Autumn 2027",
+  "sourceNote": "仅限国际与本国全日制学生，优先考虑"
+ },
+ {
+  "schoolSlug": "uw",
+  "level": "grad",
+  "programScope": "MS in Electrical and Computer Engineering, Professional Master's Program (PMP) — University of Washington",
+  "labelCn": "PMP 第二轮截止",
+  "labelEn": "PMP Cycle 2 Deadline",
+  "date": "2027-03-05",
+  "monthOnly": false,
+  "entryTerm": "Autumn 2027",
+  "sourceNote": "全日制名额有限，兼收非全日制学生与在职人士，国际学生以此轮为最后截止"
+ },
+ {
+  "schoolSlug": "uw",
+  "level": "grad",
+  "programScope": "MS in Electrical and Computer Engineering, Professional Master's Program (PMP) — University of Washington",
+  "labelCn": "PMP 第三轮截止",
+  "labelEn": "PMP Cycle 3 Deadline",
+  "date": "2027-05-14",
+  "monthOnly": false,
+  "entryTerm": "Autumn 2027",
+  "sourceNote": "仅限非全日制学生与在职人士"
+ },
+ {
+  "schoolSlug": "uw",
   "level": "undergrad",
   "programScope": "school",
   "labelCn": "申请截止",
